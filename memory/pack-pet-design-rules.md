@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: e392b986-a88f-4781-92a7-e35ea23a36a7
-  modified: 2026-12-10T17:34:03.381Z
+  modified: 2026-12-10T17:39:54.120Z
 ---
 
 For CUSTOM animals (no source model), build on the construction of the closest pack animal, never invented proportions. Penguin v1-v3 (my own spindle/barrel shapes) were called "ugly trash"; v4 built on the pack owl/chicken grammar worked. Camel only worked after studying the pack llama up close.
@@ -36,6 +36,10 @@ Rhino v2 was called "ass up close": the fold bands were thin planks stuck onto t
 - **One mass:** neck humps and head blocks must be one hull, or sink deep into their neighbour. Separate blocks floated or left seam lines.
 - **Joins:** tails and other appendages run INTO their tuft or end piece. Ending flush at a flat face leaves a visible chip.
 - **Ears:** cupped, a thick rim leaf rooted wide in the skull with the pink bowl recessed into its face. Never a flat blade.
+
+## Rhino left unfinished (Daniel, 2026-12-10): fix in the custom-pet remake round
+- **Eyes "soulless":** pack eyes (gorilla, bear, others) are IRREGULAR shapes, slanted or cut polygons with character, not plain upright rectangles. Study their exact eye outlines close-up before any new eye.
+- **Jaw and nostrils:** still "ass" after v6. Jaw and mouth need a fresh study of how the pack does lower faces (bull, cow, horse, crocodile) close-up from the front and three-quarter views.
 
 ## Alternate pack and custom animals (Daniel, 2026-12-10)
 Interleave: after a pack animal, do one NOT in the pack (own design built on the closest pack animal's construction + real reference study), then a pack one, and so on. Don't neglect this; he won't keep reminding. Design changes must be real geometry changes (new parts, re-cut shapes, bent/segmented forms), never just a rotated or scaled existing piece - that reads as a bug, not a design.
