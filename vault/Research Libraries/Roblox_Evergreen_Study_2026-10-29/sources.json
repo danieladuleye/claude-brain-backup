@@ -1,0 +1,122 @@
+[
+  {
+    "id": "official_2021_report",
+    "title": "A Year on Roblox: 2021 in Data",
+    "url": "https://about.roblox.com/newsroom/2022/01/year-roblox-2021-data",
+    "published": "2022-01-27",
+    "inspection": "Full official article; historical rankings support presence in 2021, not current retention.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "official_2025_tournament",
+    "title": "Roblox Live Creator Tournament",
+    "url": "https://about.roblox.com/newsroom/2025/12/roblox-live-creator-tournament",
+    "published": "2025-12-04",
+    "inspection": "Official article includes Tower of Hell as a no-checkpoint competitive course.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "dated_player_review_2014",
+    "title": "Natural Disaster Survival: contemporary player review",
+    "url": "https://arbiratorrobloxnewsblog.wordpress.com/2014/03/23/game-spotlight-natural-disaster-survival-by-stickmasterluke/",
+    "published": "2014-03-23",
+    "inspection": "First-person review of map/hazard choices and double disasters; historical observations, not current playtest.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "official_classic_award_2026",
+    "title": "2026 Roblox Innovation Awards",
+    "url": "https://about.roblox.com/newsroom/2026/09/2026-roblox-innovation-awards",
+    "published": "2026-09-12",
+    "inspection": "Official recognition of Natural Disaster Survival as Best Classic Game.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "official_genres_2024",
+    "title": "Roblox Genre Insights",
+    "url": "https://about.roblox.com/newsroom/2024/07/roblox-genre-insights-what-will-you-create-next",
+    "published": "2024-07-18",
+    "inspection": "Official discussion of emergent social play, with Pizza Place and Bloxburg examples. Demand estimates are dated 2024.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "creator_onett_2019",
+    "title": "Onett: first-person Bee Swarm testimony",
+    "url": "https://devforum.roblox.com/t/issues-with-the-developer-exchange-testimonies-from-the-roblox-dev-community/282656/2",
+    "published": "2019-05-20",
+    "inspection": "Relevant complete creator post reviewed through the public JSON endpoint. Historical launch/workload account; no current staffing claim.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "creator_boat_2020",
+    "title": "chillthrill709: Build A Boat event proposal",
+    "url": "https://devforum.roblox.com/t/dev-collaboration-opportunity-for-rb-battles-season-2-upcoming-roblox-event-closed/597616/96",
+    "published": "2020-06-17",
+    "inspection": "Creator post reviewed through public JSON; historical build/launch/race structure and changing stages.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "creator_park_2017",
+    "title": "Den_S: Theme Park Tycoon 2 bug report",
+    "url": "https://devforum.roblox.com/t/guis-sometimes-do-not-properly-render-anymore-in-scrollingframes/33949",
+    "published": "2017-02-27",
+    "inspection": "Creator post identifies the live game in 2017. Used for historical existence, not present bug or retention claims.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "creator_release_article_2019",
+    "title": "Andrew Bereza: releasing Miner's Haven source",
+    "url": "https://medium.com/@berezaa/releasing-miners-haven-to-the-public-domain-b925eac1729",
+    "published": "2019-09-16",
+    "inspection": "Full creator article; community asset contributions and maintenance handoff are the relevant workload evidence.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "creator_repository_2019",
+    "title": "Miner's Haven creator repository",
+    "url": "https://github.com/berezaa/minershaven",
+    "published": "2019",
+    "inspection": "Creator repository README identifies a 2015 publication and released source; not the current live implementation.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "archived_rebirth",
+    "title": "Archived RebirthHandler",
+    "url": "https://github.com/berezaa/minershaven/blob/d5c8b41ca8ed9f1bd91176ec397e8dff9a259130/src/ServerScriptService/Main/RebirthHandler.server.lua",
+    "published": "archived-source",
+    "inspection": "Complete 481-line file inspected; selected retained item categories, reset state and reward selection.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "archived_itemloader",
+    "title": "Archived ItemLoader",
+    "url": "https://github.com/berezaa/minershaven/blob/d5c8b41ca8ed9f1bd91176ec397e8dff9a259130/src/ServerScriptService/Main/ItemLoader.server.lua",
+    "published": "archived-source",
+    "inspection": "Complete 86-line file inspected; common metadata maps cost/type to progression tiers.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "archived_crates",
+    "title": "Archived CrateItems",
+    "url": "https://github.com/berezaa/minershaven/blob/d5c8b41ca8ed9f1bd91176ec397e8dff9a259130/src/ServerStorage/CrateItems.lua",
+    "published": "archived-source",
+    "inspection": "Complete 41-line file inspected; reward eligibility references the shared item registry and wealth thresholds.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "gameplay_transcript_2019",
+    "title": "Flamingo: Pizza Place gameplay",
+    "url": "https://www.youtube.com/watch?v=b-GeT2zQMSA",
+    "published": "2019-07-12",
+    "inspection": "Complete 10:52 auto-caption transcript reviewed; one paused frame at 3:28 inspected. No full audiovisual viewing.",
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "id": "anniversary_context_2026",
+    "title": "The Hunt: Roblox 20",
+    "url": "https://www.roblox.com/spotlight/the-hunt-roblox-20",
+    "published": "2026",
+    "inspection": "Official retrospective selection. Featured year labels are not treated as exact release dates.",
+    "reviewed_utc_date": "2026-10-29"
+  }
+]

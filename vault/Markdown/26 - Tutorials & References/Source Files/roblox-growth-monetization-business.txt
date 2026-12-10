@@ -1,0 +1,48 @@
+# Roblox Growth, Monetization, and Business
+
+## One-Sentence Summary
+Tommy explains that Roblox growth is not just CCU; it depends on monetization, real metrics, content-friendly marketing, smart deal structure, and partners who can scale.
+
+## Why It Matters
+Developers can misread success if they chase players, social traffic, or quick buyers. A smaller game can be worth more than a larger one if it monetizes better, shows stronger platform metrics, and is protected by clear terms.
+
+## Chronological Notes
+
+### 1. Payments, Equity, and Contracts
+The speaker says scams are common, so paying on completion lowers risk. Reputable developers may care less about salary if they believe in the idea and want percentage upside. Equity can work, but it should match real contribution. If someone gets a percentage, use contracts and define what they will keep doing after launch.
+
+### 2. Free Marketing Depends on Clip Value
+To advertise without money, show the game to YouTubers and ask whether it has content potential. The key question is whether funny or shareable moments can happen naturally. If the game creates moments for Shorts, Reels, or TikTok, creators may promote it, and you can also make clips yourself.
+
+### 3. Monetization and Platform Metrics
+The under-16 500 engaged-user requirement is described as overblown because it can be reached with ads, though early stats may suffer if the audience is restricted. The bigger point is monetization. Many developers do not think deeply enough about what players want to buy or how the game visually presents value.
+
+### 4. YouTube Traffic Can Mislead You
+YouTube can bring money and interested players, but it can inflate stats. Viewers already understand the game because they watched someone else learn it, so session time and retention may look stronger than normal. The speaker says home recommendation stats matter more for true platform growth.
+
+### 5. Selling and Scaling Games
+When selling a 1K CCU game, ask whether the buyer will scale it or kill it. If they will kill it, selling more may make sense. If they can scale it, sell as little percentage as possible for the most money. Avoid buyers who only collect near-term revenue or add thumbnails without real growth work.
+
+### 6. Thumbnails and Creative Outsourcing
+Outsource thumbnails only if the help beats what you can do yourself. The speaker says Big Bang did not outperform his own work for him, but hiring can make sense if you lack creative skill. AI or tools can fill creative gaps when they produce better stats.
+
+## Key Framework / Process
+1. Protect deals with completion-based payment and contracts.
+2. Judge marketing by whether the game creates clips.
+3. Separate YouTube-driven stats from home recommendation stats.
+4. Improve monetization around player desire and visual clarity.
+5. Sell only to buyers with proven scaling ability.
+6. Outsource creative work only when it improves performance.
+
+## Most Useful Takeaways
+- CCU alone does not define value.
+- Weak monetization can make a large game earn less than a tiny one.
+- YouTube is useful for money, but may not prove algorithmic growth.
+- Contracts matter when percentages and post-launch duties are involved.
+- A buyer should scale the game, not just collect revenue.
+
+## How to Apply This
+Before spending more on ads or selling a game, review the metrics that reflect real platform growth. Improve monetization by making valuable purchases clear and connected to what players want. For marketing, test whether creators can easily turn the game into clips. For deals, write down payment, equity, ownership, and responsibilities before work starts.
+
+## Final Memory Hook
+Growth is not more players; growth is better metrics, stronger monetization, and smarter deals.

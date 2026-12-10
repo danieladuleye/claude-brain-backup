@@ -1,0 +1,21 @@
+{
+  "published_utc": "2026-10-29T11:59:40.296892+00:00",
+  "external_reference_products": 30,
+  "roblox_competitor_listings": 12,
+  "usable_reference_records": 42,
+  "distinct_reference_records": 42,
+  "chart_surfaces": 19,
+  "chart_rows": 475,
+  "chart_unique_games": 387,
+  "chart_retrieved_utc": "2026-10-29T07:59:56.138110+00:00",
+  "external_platforms": [
+    "App Store",
+    "CrazyGames",
+    "Epic Games Store",
+    "Google Play",
+    "Steam"
+  ],
+  "new_completed_source_game_playthroughs": 0,
+  "new_studio_prototypes": 0,
+  "source_note": "This supplement is separate from the earlier 918-resource edition; overlaps have not been counted as new unique research."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Recommended strategies",
+    "url": "https://create.roblox.com/docs/get-started/strategies",
+    "evidence": "Official Creator Hub guidance",
+    "reviewed": "2026-10-29",
+    "summary": "Design for touch and performance, bring players to the loop quickly, support social interaction and test a small version with real users."
+  },
+  {
+    "title": "Optimizing Discovery: How Great Games Reach Millions of Players on Roblox",
+    "url": "https://about.roblox.com/newsroom/2026/06/optimizing-discovery-great-games-reach-millions-players-roblox",
+    "evidence": "Official announcement published June 15, 2026",
+    "reviewed": "2026-10-29",
+    "summary": "Describes longer observation windows for retention and ongoing attention to co-play and spending. Public chart counters do not expose a game's underlying recommendation metrics."
+  }
+]

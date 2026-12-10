@@ -1,0 +1,5 @@
+Fictional seeded model. Profiles and days_played_fraction are assumptions, not measured retention.
+Unmet milestones reported with reach share; median completion time excludes never reached.
+Minted includes starting wallet. Sink coverage is not a universal target of 1.
+Scenarios use the same seed and profile assumptions; outcomes are model sensitivity, NOT causal evidence.
+Only a real player cohort and measured economy events can justify live-game changes.

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "[🎃UPD] Crack a Safe",
+    "place_id": 124300737664794,
+    "url": "https://www.roblox.com/games/124300737664794",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Native Roblox search: safe",
+    "advertised_pattern_summary": "Hidden player vaults, passive pet income and theft are advertised together.",
+    "design_interpretation_or_limit": "Player conflict, pet catalogue and event work; no complete empty-server loop established.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "Crack a Safe",
+    "place_id": 95224924055122,
+    "url": "https://www.roblox.com/games/95224924055122",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Native Roblox search: safe",
+    "advertised_pattern_summary": "Already combines collecting safes, dial opening, indexed loot and income-producing base objects.",
+    "design_interpretation_or_limit": "Direct overlap defeats a generic dial-plus-collection novelty claim; advertised pursuit and stage catalogue add scope.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[BOSS] Smash a Safe",
+    "place_id": 138192530131915,
+    "url": "https://www.roblox.com/games/138192530131915",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Native Roblox search: safe",
+    "advertised_pattern_summary": "Strength training feeds safe breaking, with hammer and aura collection.",
+    "design_interpretation_or_limit": "A familiar upgrade loop; input feel and replay value were not observed.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[🎃Event🎃] Mine a Safe",
+    "place_id": 120053427431602,
+    "url": "https://www.roblox.com/games/120053427431602",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Native Roblox search: safe",
+    "advertised_pattern_summary": "Safe breaking supplies ores for equipment crafting and numerical progression.",
+    "design_interpretation_or_limit": "Many items, zones, effects and economy relationships need production and balancing.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[NEW MAP!] Lockpicking Simulator",
+    "place_id": 5733777811,
+    "url": "https://www.roblox.com/games/5733777811",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Web search for Roblox lockpicking",
+    "advertised_pattern_summary": "Lockpicking is packaged with combat-style stats, abilities and locations.",
+    "design_interpretation_or_limit": "The description does not establish the actual lockpicking input; do not infer a precision minigame.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[🍂] 🔑👀 One Key: Remastered",
+    "place_id": 4778657790,
+    "url": "https://www.roblox.com/games/4778657790",
+    "category": "safe",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "selection_source": "Web search followed by the creator-linked forum post",
+    "advertised_pattern_summary": "Tasks and key searching support escape across maps and saved purchases.",
+    "design_interpretation_or_limit": "Map/task authoring and abilities exceed a single lock mechanic; the separate forum changelog was only partially inspected.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "🍀 Tower Of Luck [1.8]",
+    "place_id": 137183712266194,
+    "url": "https://www.roblox.com/games/137183712266194",
+    "category": "movement",
+    "retrieved_utc": "2026-10-29T23:50:16.465786+00:00",
+    "selection_source": "Current selected Roblox chart surfaces",
+    "advertised_pattern_summary": "Rising lava, supplied building blocks, random items and player combat share a tower.",
+    "design_interpretation_or_limit": "Not simply a low-cost obby: placement, combat, temporary objects and recovery interact.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[🎃]Climb For Animals Eggs🥚",
+    "place_id": 85738654635245,
+    "url": "https://www.roblox.com/games/85738654635245",
+    "category": "movement",
+    "retrieved_utc": "2026-10-29T23:50:16.465786+00:00",
+    "selection_source": "Current selected Roblox chart surfaces",
+    "advertised_pattern_summary": "Climbing and speed training support egg collection and base income.",
+    "design_interpretation_or_limit": "Shows a current progression package; does not establish that its training loop retains players or is an open lane.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "Fart Together [1-4 PLAYER OBBY] 💨",
+    "place_id": 100047964036957,
+    "url": "https://www.roblox.com/games/100047964036957",
+    "category": "movement",
+    "retrieved_utc": "2026-10-29T23:50:16.465786+00:00",
+    "selection_source": "Current selected Roblox chart surfaces",
+    "advertised_pattern_summary": "A raft's propulsion input supports explicitly advertised solo or cooperative traversal.",
+    "design_interpretation_or_limit": "A comic action can communicate quickly, but vehicle controls, currents, camera and shared input are substantial work.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "🎣 Fish or Risk!",
+    "place_id": 127719963757254,
+    "url": "https://www.roblox.com/games/127719963757254",
+    "category": "risk",
+    "retrieved_utc": "2026-10-29T23:51:14.885193+00:00",
+    "selection_source": "Native Roblox search: risk obby",
+    "advertised_pattern_summary": "Fishing offers a choice to retain a catch or risk it for an improvement, with an aquarium goal.",
+    "design_interpretation_or_limit": "Bank-versus-risk is already present in native progression games; its decision probabilities and enjoyment were not inspected.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[NEW] Risky Mining",
+    "place_id": 70720397134242,
+    "url": "https://www.roblox.com/games/70720397134242",
+    "category": "risk",
+    "retrieved_utc": "2026-10-29T23:51:14.885193+00:00",
+    "selection_source": "Native Roblox search: risk obby",
+    "advertised_pattern_summary": "Deeper elevator mining offers larger rewards and possible loss of a collected haul.",
+    "design_interpretation_or_limit": "A big ore/biome catalogue, shared losses and an unpredictable failure source add content and fairness questions.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "Risky Roads🌋",
+    "place_id": 111222336994252,
+    "url": "https://www.roblox.com/games/111222336994252",
+    "category": "risk",
+    "retrieved_utc": "2026-10-29T23:51:14.885193+00:00",
+    "selection_source": "Native Roblox search: risk obby",
+    "advertised_pattern_summary": "Driving through authored environmental obstacles supports vehicle unlocks.",
+    "design_interpretation_or_limit": "A road premise still needs driving feel, varied obstacles and a vehicle pipeline.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "[🎃] Obby Mayhem!",
+    "place_id": 85731758868174,
+    "url": "https://www.roblox.com/games/85731758868174",
+    "category": "risk",
+    "retrieved_utc": "2026-10-29T23:51:14.885193+00:00",
+    "selection_source": "Native Roblox search: risk obby",
+    "advertised_pattern_summary": "An obstacle-course bank is advertised around completion and improved times.",
+    "design_interpretation_or_limit": "Its credits explicitly name multiple contributors; simple geometry is not evidence of solo production.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "CASH OUT",
+    "place_id": 140072177977432,
+    "url": "https://www.roblox.com/games/140072177977432",
+    "category": "banking",
+    "retrieved_utc": "2026-10-29T23:54:06.417352+00:00",
+    "selection_source": "Native Roblox search: cash out",
+    "advertised_pattern_summary": "An elevator descent already advertises further floors, banking, unbanked-loss stakes and solo or group play.",
+    "design_interpretation_or_limit": "A close emotional-hook neighbour. Our draft must differentiate through player-controlled traversal rather than claiming banking is new.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "Cash Out",
+    "place_id": 123175935729757,
+    "url": "https://www.roblox.com/games/123175935729757",
+    "category": "banking",
+    "retrieved_utc": "2026-10-29T23:54:06.417352+00:00",
+    "selection_source": "Native Roblox search: cash out",
+    "advertised_pattern_summary": "A competitive shooter combines carried coins, holding bonuses and banking.",
+    "design_interpretation_or_limit": "Human opponents and shooter systems fail our small solo-first production target.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  },
+  {
+    "name": "Slap and CASH OUT!",
+    "place_id": 114280958868744,
+    "url": "https://www.roblox.com/games/114280958868744",
+    "category": "banking",
+    "retrieved_utc": "2026-10-29T23:54:06.417352+00:00",
+    "selection_source": "Native Roblox search: cash out",
+    "advertised_pattern_summary": "Slap combat already combines survival earnings, banking and losing an unsecured haul.",
+    "design_interpretation_or_limit": "The banking hook is established across genres; multiplayer combat and paid power cannot simply be imported into a skill draft.",
+    "inspection_depth": "Creator description only; mechanics not playtested"
+  }
+]

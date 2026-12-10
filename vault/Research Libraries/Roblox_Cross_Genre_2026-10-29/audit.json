@@ -1,0 +1,9 @@
+{
+  "retrieved_utc": "2026-10-29T18:09:11.378794+00:00",
+  "surfaces": 19,
+  "chart_rows": 475,
+  "unique_games": 386,
+  "comparables_refreshed": 10,
+  "failed_requests": [],
+  "evidence_limit": "Public non-personalized API sample with unspecified region/device defaults; not a representative global survey, playtest, or retention/revenue evidence."
+}

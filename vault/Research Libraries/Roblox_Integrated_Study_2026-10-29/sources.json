@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://games.roblox.com/v1/games?universeIds=10767567090,10771683352,10767895931,10769626511,2032765021,1606504507",
+    "retrieved_utc": "2026-10-29T23:44:29.813844+00:00",
+    "inspection": "Complete advertised game descriptions; no playthrough"
+  },
+  {
+    "url": "https://games.roblox.com/v1/games?universeIds=10770204379,10765490774,10770568427",
+    "retrieved_utc": "2026-10-29T23:50:16.465786+00:00",
+    "inspection": "Complete advertised game descriptions; no playthrough"
+  },
+  {
+    "url": "https://games.roblox.com/v1/games?universeIds=10763661988,10768561274,6784909110,10648430744",
+    "retrieved_utc": "2026-10-29T23:51:14.885193+00:00",
+    "inspection": "Complete advertised game descriptions; no playthrough"
+  },
+  {
+    "url": "https://games.roblox.com/v1/games?universeIds=10770031552,10375871208,10690914058",
+    "retrieved_utc": "2026-10-29T23:54:06.417352+00:00",
+    "inspection": "Complete advertised game descriptions; no playthrough"
+  },
+  {
+    "url": "https://www.roblox.com/discover/?keyword=safe",
+    "inspection": "Visible native-search game results; no account information retained"
+  },
+  {
+    "url": "https://www.roblox.com/discover/?keyword=risk%20obby",
+    "inspection": "Visible native-search game results; no account information retained"
+  },
+  {
+    "url": "https://www.roblox.com/discover/?keyword=cash%20out",
+    "inspection": "Visible native-search game results; sponsored placement not treated as demand evidence"
+  },
+  {
+    "url": "https://devforum.roblox.com/t/one-key-forum-patch-notescreators/3127248",
+    "inspection": "Partial first-post changelog excerpt only; not a complete forum review"
+  }
+]

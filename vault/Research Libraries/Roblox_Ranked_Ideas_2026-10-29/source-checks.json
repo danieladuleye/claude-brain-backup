@@ -1,0 +1,68 @@
+{
+  "reviewed_date": "2026-10-29",
+  "native_queries": [
+    "clone",
+    "giant",
+    "trap",
+    "one slot"
+  ],
+  "search_limit": "Selected visible results; exact-phrase one-slot results were not sufficiently relevant to establish novelty.",
+  "comparables": [
+    {
+      "title": "Clone Engine",
+      "url": "https://www.roblox.com/games/17882166032",
+      "observation": "Followers, upgrades and playground obstacles; not evidence of a hostile replay-escape loop.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Clone Chaos",
+      "url": "https://www.roblox.com/games/84316229168229",
+      "observation": "Following/mirroring clones and upgrades; dangerous path replay is not established by the description.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Clone Playground",
+      "url": "https://www.roblox.com/games/97508731189435",
+      "observation": "Broad clone physics sandbox; do not imitate its full simulation scope.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Giant Survival",
+      "url": "https://www.roblox.com/games/4003872968",
+      "observation": "Giant-survival premise only; listing too short for claims about its precise combat.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Build a Trap",
+      "url": "https://www.roblox.com/games/105790618962462",
+      "observation": "Build an obstacle course that a dummy runs for income, including offline activity.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Trap and Bait",
+      "url": "https://www.roblox.com/games/117957332897543",
+      "observation": "Opposing traps and bait-stealing rats; not an empty trap-game market.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Build Traps with Friends",
+      "url": "https://www.roblox.com/games/139527016733592",
+      "observation": "Shared building and traps against monsters; a close structural neighbour.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    },
+    {
+      "title": "Poly Loot",
+      "url": "https://www.roblox.com/games/124032631078772",
+      "observation": "Adjacent NPC combat and gear loop from the earlier same-day API review.",
+      "evidence": "Creator-advertised listing, not a playthrough",
+      "reviewed_date": "2026-10-29"
+    }
+  ]
+}

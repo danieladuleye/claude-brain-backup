@@ -1,0 +1,14 @@
+# Hyper Realistic Ragdoll  (universeId 10773618503, placeId 101277003916102, link https://www.roblox.com/games/101277003916102)
+
+Short note on purpose: Daniel banned ragdoll pitches. Numbers and why it works only.
+
+studied 2026-11-26 | CCU 46,993 | visits 74,241,438 | likes 91.8% (76.0k up / 6.8k down) | favourites 249,236 | created 2026-10-29 | updated 2026-11-23 | maxPlayers **1** | creator group Emo Playworks (not verified)
+
+Sources: snapshot 2026-11-26-1.json; https://games.roblox.com/v1/games?universeIds=10773618503 ; https://apis.roblox.com/game-passes/v1/universes/10773618503/game-passes?passView=Full&pageSize=100
+
+- **Numbers**: ranks #16 Top Playing Now, #25 Up-and-Coming (#19 on US), #4 Trending on computer-us only. 28 days old. Vault: 94k CCU on 11-23, 77.6k at the 11-25 earners list (about 91k there), tracker reports of 180-200k on 11-14 (unverified; the vault says the game page was unavailable then). Now 47k: about half in 3 days. Favourites per visit 0.34%, one of the best in my set. The vault's 11-25 earnings table has it at #13 top-earning new game.
+- **Why it works (structure, not a pitch)**: maxPlayers 1 means every session is a private sandbox: nobody needs to be there. The description is a list of toys (katana, minigun, rocket launcher, flamethrower, tornado/tsunami/meteor events, animals, zombies, cars) so each clip shows a different spectacle. The dummies "stumble, limp and fall in a different way", and talk back. A KO progression unlocks tools (https://progameguides.com/roblox/top-5-ragdoll-physics-games-on-roblox/ via search).
+- **Monetization (API)**: 23 passes; 17 on sale. Everything Pass 699 R$, Vehicle Pack 549, Battle Tank 399, Endless Events 299, Monster Truck 249, VIP 199, Plague Pack 199, Double KO 129, All Powers 129, All Guns 99, Heavy Pack 79, All Melee 79, Lab Controls 69, All Throwables 69, All Medic 69, Dummy Wardrobe 49, Demolition Pack 39. Six more are off-sale and hidden (Bulldozer, Ultimate Pass, Vehicle Pack II, UFO, Helicopter, Road Roller, created 11-24 and 11-25), so a next pack is staged.
+- **Packaging**: title says what it is, no tag. Thumbnail (viewed): bat hitting a glass-skull-faced dummy, impact burst, bright green plain baseplate and blue sky; icon not separately studied. Visible reaction in one frame.
+- **Clips**: "this ragdoll game got banned but it's back" 267k (https://www.youtube.com/watch?v=sVE_VrYGzWo); CaylusBlox "This Game Got BANNED Off Roblox" 1.66M (https://www.youtube.com/watch?v=gPAA_DG6Vpk), comment: "Im kinda sad they got rid of ingame achievements/stickers". The game was taken down and put back around 11-14 to 11-17 (vault, videos; cause not verified), which probably fed the curiosity.
+- **Verdict**: record only. Ragdoll banned; the retention risk is the vault's observation that few ragdoll games sit in Top Revisited.

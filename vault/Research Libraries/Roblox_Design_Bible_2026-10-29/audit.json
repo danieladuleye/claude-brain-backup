@@ -1,0 +1,28 @@
+{
+  "edition": "2026-10-29",
+  "distinct_registered_resources": 999,
+  "distinct_checked_resources": 918,
+  "checked_game_listings": 410,
+  "checked_non_game_resources": 508,
+  "checked_by_kind": {
+    "design-essay": 72,
+    "research-presentation": 3,
+    "forum": 77,
+    "game-listing": 410,
+    "official-doc": 313,
+    "platform-report": 13,
+    "research": 27,
+    "video-transcript": 3
+  },
+  "excluded_limited_or_video_leads": 81,
+  "merged_duplicate_records": 15,
+  "chart_surfaces": 19,
+  "genre_trending_surfaces": 14,
+  "newly_watched_videos": 0,
+  "newly_reviewed_video_transcripts": 3,
+  "newly_conducted_game_playthroughs": 0,
+  "synthesis_sources_in_register": 78,
+  "packet_words_including_chart_tables": 23521,
+  "narrative_words_excluding_chart_tables": 15343,
+  "published_chart_rows": 475
+}

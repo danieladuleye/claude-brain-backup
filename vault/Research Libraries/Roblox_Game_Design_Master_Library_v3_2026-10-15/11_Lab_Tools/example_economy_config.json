@@ -1,0 +1,24 @@
+{
+  "notes": "Fictional illustrative numbers, not Roblox benchmarks. Model is a single-currency upgrade treadmill, NOT a behavioral or retention predictor.",
+  "seed": 20261015,
+  "days": 21,
+  "players_per_profile": 120,
+  "loop_seconds": 40,
+  "starting_wallet": 0,
+  "base_reward_per_success": 25,
+  "failure_reward_fraction": 0.20,
+  "upgrade_cost_initial": 100,
+  "upgrade_cost_growth": 1.55,
+  "upgrade_earn_growth": 1.28,
+  "max_upgrade_level": 15,
+  "daily_quest_reward": 50,
+  "daily_quest_successes_required": 6,
+  "offline_coins_per_upgrade_per_day": 4,
+  "offline_reward_cap": 80,
+  "reward_variance_fraction": 0.20,
+  "profiles": {
+    "Casual": {"count": 120, "daily_minutes": 10, "daily_minutes_variation": 0.35, "win_probability": 0.78, "days_played_fraction": 0.55},
+    "Typical": {"count": 120, "daily_minutes": 25, "daily_minutes_variation": 0.30, "win_probability": 0.90, "days_played_fraction": 0.75},
+    "Grinder": {"count": 120, "daily_minutes": 70, "daily_minutes_variation": 0.25, "win_probability": 0.97, "days_played_fraction": 0.90}
+  }
+}

@@ -1,0 +1,65 @@
+﻿title,topic,url,source_kind,verification,priority,notes,reviewed_date
+Design index,Foundations,https://create.roblox.com/docs/production/game-design,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Design for Roblox,Audience,https://create.roblox.com/docs/production/game-design/design-for-roblox,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Core loops,Gameplay,https://create.roblox.com/docs/production/game-design/core-loops,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Prototyping,Development,https://create.roblox.com/docs/production/game-design/prototyping,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+LiveOps essentials,LiveOps,https://create.roblox.com/docs/production/game-design/liveops-essentials,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+LiveOps planning,LiveOps,https://create.roblox.com/docs/production/game-design/liveops-planning,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Content updates,LiveOps,https://create.roblox.com/docs/production/game-design/content-updates,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Season pass design,LiveOps,https://create.roblox.com/docs/production/game-design/season-pass-design,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Balance virtual economies,Economy,https://create.roblox.com/docs/production/game-design/balance-virtual-economies,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Monetization foundations,Economy,https://create.roblox.com/docs/production/game-design/monetization-foundations,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Discovery,Discovery,https://create.roblox.com/docs/discovery,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Discovery FAQ,Discovery,https://create.roblox.com/docs/discovery-faq,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Acquisition dashboard,Analytics,https://create.roblox.com/docs/production/analytics/acquisition,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Analytics overview,Analytics,https://create.roblox.com/docs/production/analytics,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Analytics dashboard,Analytics,https://create.roblox.com/docs/production/analytics/analytics-dashboard,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Get started with analytics,Analytics,https://create.roblox.com/docs/production/analytics/get-started,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Retention,Analytics,https://create.roblox.com/docs/production/analytics/retention,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Funnel events,Analytics,https://create.roblox.com/docs/production/analytics/funnel-events,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Monetization analytics,Analytics,https://create.roblox.com/docs/production/analytics/monetization,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Performance analytics,Analytics,https://create.roblox.com/docs/production/analytics/performance,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Experiments,Experiments,https://create.roblox.com/docs/production/experiments,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Configs,Experiments,https://create.roblox.com/docs/production/configs,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Ads Manager,Paid marketing,https://create.roblox.com/docs/production/promotion/ads-manager,Roblox official,Reviewed through web search/docs,Core,Current official requirements; recheck before execution.,2026-10-15
+Rewarded video ads,In-game ads,https://create.roblox.com/docs/production/promotion/rewarded-video-ads,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Ad integrations,In-game ads,https://create.roblox.com/docs/production/promotion/ad-integrations,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Experience events,LiveOps,https://create.roblox.com/docs/production/promotion/experience-events,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Experience notifications,Reactivation,https://create.roblox.com/docs/production/promotion/experience-notifications,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Player invite prompts,Social,https://create.roblox.com/docs/production/promotion/invite-prompts,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Share links,Off-platform growth,https://create.roblox.com/docs/production/promotion/share-links,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Thumbnails,Creative marketing,https://create.roblox.com/docs/production/publishing/thumbnails,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Publish experiences and places,Publishing,https://create.roblox.com/docs/production/publishing/publish-games-and-places,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Localization,Growth,https://create.roblox.com/docs/production/localization,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Security and cheat mitigation,Development,https://create.roblox.com/docs/scripting/security/security-tactics,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Performance optimization,Development,https://create.roblox.com/docs/performance-optimization,Roblox official,Reviewed through web search/docs,Core,,2026-10-15
+Safety overview,Safety,https://create.roblox.com/docs/safety,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+Monetization overview,Monetization,https://create.roblox.com/docs/production/monetization,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Monetize experiences,Monetization,https://create.roblox.com/docs/monetize-experiences,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Creator Rewards,Monetization,https://create.roblox.com/docs/creator-rewards,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Engagement-Based Payouts (deprecated),Historical,https://create.roblox.com/docs/production/monetization/engagement-based-payouts,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Developer Exchange,Monetization,https://create.roblox.com/docs/production/monetization/developer-exchange,Roblox official,Reviewed through web search/docs,Reference,Current official requirements; recheck before execution.,2026-10-15
+Recommended strategies,Growth,https://create.roblox.com/docs/get-started/strategies,Roblox official,Reviewed through web search/docs,Reference,,2026-10-15
+MDA Mechanics Dynamics Aesthetics,Design science,https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/,Academic primary,Reviewed landing page/abstract,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+PENS original research overview,Psychology,https://selfdeterminationtheory.org/player-experience-of-needs-satisfaction-pens/,Academic overview,Reviewed landing page/abstract,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+PENS/GEQ scale validation 2018,Psychology,https://doi.org/10.1016/j.ijhcs.2018.05.003,Peer-reviewed,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Social play and need satisfaction study 2020,Psychology,https://www.sciencedirect.com/science/article/pii/S1875952119300370,Peer-reviewed,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+How To Market A Game,Game marketing,https://howtomarketagame.com/,Independent educational,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Chris Zukowski talks,Game marketing,https://howtomarketagame.com/talks-and-appearances/,Independent educational,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+FTC Influencer Disclosures 101,Legal/marketing,https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers,Government guidance,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Game Maker Toolkit,Game design videos,https://gamemakerstoolkit.com/,Educational creator,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+GDC Festival of Gaming,Game design talks,https://gdconf.com/,Industry talks,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Masahiro Sakurai channel,Game design videos,https://www.youtube.com/@sora_sakurai_en,Educational creator,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Rojo,Roblox dev tools,https://github.com/rojo-rbx/rojo,GitHub repository,Reviewed landing page/abstract,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Wally,Roblox dev tools,https://github.com/UpliftGames/wally,GitHub repository,Reviewed landing page/abstract,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+ProfileStore,Persistence,https://github.com/MadStudioRoblox/ProfileStore,GitHub repository,Reviewed landing page/abstract,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Roblox Lua Style guide,Coding style,https://roblox.github.io/lua-style-guide/,Roblox documentation,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Tizzy RBLX channel,Roblox creator videos,https://www.youtube.com/@TizzyRBLX12/videos,Creator channel,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+Independent Tizzy video transcript index,Video transcripts,https://prepublish.ai/youtube-channel/tizzyrblx12,Third-party aggregator,Reviewed source/landing-page metadata,Further study,Not a claim that every video/article associated with this hub was viewed.,2026-10-15
+2026 Analytics and LiveOps Adopt Me case study,Case studies,https://about.roblox.com/newsroom/2026/08/optimize-testing-live-updates-roblox-analytics-experimentation-platform,Roblox first-party case interview,Read first-party studio interview,Core,Social incentive abuse; trade hub testing; fish asset performance issue,2026-10-15
+2026 Mobile and PC gaming benchmarks,Benchmarks,https://www.gameanalytics.com/reports/2026-mobile-pc-gaming-benchmarks,Third-party industry report,Read landing page and methodology,Supporting,Mobile non-Roblox D1 around 22%; do not reuse as Roblox baseline,2026-10-15
+Creator Hub introduction to quest design,Quests,https://create.roblox.com/docs/production/game-design/introduction-to-quest-design,Roblox official,Reviewed via web,Core,"Objective, quantity, reward; in-loop mission design",2026-10-15
+Roblox onboarding techniques,Onboarding,https://create.roblox.com/docs/production/game-design/onboarding-techniques,Roblox official,Reviewed via web,Core,Jailbreak environment hint case,2026-10-15
+Roblox UX and UI design,UX,https://create.roblox.com/docs/production/game-design/ui-ux-design,Roblox official,Reviewed via web,Core,UI hierarchy and visual language,2026-10-15
+Roblox greyboxing environment,Prototyping,https://create.roblox.com/docs/tutorials/curriculums/environmental-art/greybox-your-environment,Roblox official,Reviewed via web,Core,Greybox and playtest navigation before assets,2026-10-15
+Roblox Creator Hub greybox a playable area,Prototyping,https://create.roblox.com/docs/tutorials/curriculums/core/building/greybox-a-playable-area,Roblox official,Reviewed via web,Supporting,Test layout before final art,2026-10-15

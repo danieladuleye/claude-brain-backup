@@ -1,0 +1,49 @@
+# Game Idea Validation and Execution
+
+## One-Sentence Summary
+Tommy explains how to choose game ideas by matching them to design, audience, team ability, execution, and testing.
+
+## Why It Matters
+A game idea is useful only if it shapes the core loop, makes decisions easier, and prevents wasting months on something the team cannot build or players do not understand.
+
+## Chronological Notes
+
+### 1. Ideas Should Drive Design
+Ideas are cheap; their job is to make design easier. Grow a Garden came from offline growth and retention: plants made “something grows while you are away” clearer than a rock. If the idea creates design problems, pivot.
+
+### 2. Match the Idea to the Team
+Before choosing an idea, ask whether the team has the history to execute it. A simulator team should make simulator-style ideas; a team without FPS experience should not jump into a zombie shooter. Solo developers should start simple and scale from past work.
+
+### 3. Make the Game Fun
+A game feels fun when it responds to the player. Punching, jumping, placing seeds, or moving through grass should produce satisfying feedback. Players also need a comeback reason tied to the real goal, not just cash or daily rewards. The team should enjoy the game too; if nobody wants to play or AFK before launch, it is not strong enough.
+
+### 4. Execute Fast and Learn
+Do not spend two months on one unproven game. Release quickly, learn from failure, update weekly, and improve quality of life. Simple ideas are harder to think of than complex ones, but better for learning. Build only what supports the loop; unnecessary props or giant maps can hurt the experience.
+
+### 5. Hiring, AI, and Risk
+Judge developers by what they created, not vague “contributed visits.” You can often tell within three days if someone is motivated. Pay on completion when possible and use contracts for equity. AI should speed up work, but do not depend on it blindly; understand enough to fix bugs and judge quality.
+
+### 6. Audience, Trends, and Testing
+Design must match the audience. A Brainrot version of another game can fail if that audience expects collecting Brainrots, not killing them. Every original game is still an iteration. Fast teams can chase trends; slow teams should focus on originality because it is harder to copy. To stress test an idea, build only the core loop, make it satisfying, then test it with people who already like that niche.
+
+## Key Framework / Process
+1. Start with a simple idea and clear core loop.
+2. Check whether the team can build it quickly.
+3. Make every player action responsive.
+4. Tie comeback reasons to the main goal.
+5. Test with the right audience.
+6. Expand only after the loop is fun.
+
+## Most Useful Takeaways
+- Ideas are cheap; execution and design judgment matter more.
+- If the core loop is not fun, do not build the full game.
+- Feedback must come from the target niche.
+- Consistency creates “luck.”
+- Monetization matters; high CCU can earn less than a smaller game with better monetization.
+- YouTube can bring money and inflated stats, but home recommendation stats matter more for growth.
+
+## How to Apply This
+Write the core loop in one sentence, then remove every feature that does not support it. Build a polished version fast, test it with the intended audience, and only continue if people enjoy the response, goal, and comeback reason.
+
+## Final Memory Hook
+A good idea is not the game; it is the shortcut to a better loop.

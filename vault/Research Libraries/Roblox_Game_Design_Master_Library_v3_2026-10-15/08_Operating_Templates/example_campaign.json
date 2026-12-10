@@ -1,0 +1,13 @@
+{
+  "campaign": "Hypothetical experiment, not a performance target",
+  "monetary_unit": "USD",
+  "ad_spend": 50,
+  "impressions": 20000,
+  "clicks": 1000,
+  "attributed_plays": 600,
+  "paid_new_unique_players": 520,
+  "activated_new_players": 210,
+  "d1_returned_from_new_cohort": 78,
+  "d7_returned_from_new_cohort": 25,
+  "observed_day30_net_developer_contribution": 22.0
+}

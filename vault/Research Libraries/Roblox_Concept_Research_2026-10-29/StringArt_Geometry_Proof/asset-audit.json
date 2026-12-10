@@ -1,0 +1,6869 @@
+{
+  "blend_file": "C:\\Users\\Eriol\\.codex\\worktrees\\1361\\New project\\research\\string-art-feasibility-2026-10-29\\geometry-proof\\string-art-geometry-proof.blend",
+  "materials": [
+    "Charcoal board",
+    "Natural warm frame",
+    "Simple brass pegs",
+    "Thread 1",
+    "Thread 2",
+    "Thread 3",
+    "Thread 4"
+  ],
+  "objects": [
+    {
+      "dimensions": [
+        8.0,
+        8.0,
+        0.2
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "materials": [
+        "Charcoal board"
+      ],
+      "mesh_data": "Cube.001",
+      "modifiers": [],
+      "name": "Board",
+      "origin_world": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 12.8,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        8.48,
+        0.32,
+        0.4
+      ],
+      "evaluated_triangles": 44,
+      "evaluated_vertices": 24,
+      "location": [
+        0.0,
+        -4.04,
+        0.2
+      ],
+      "materials": [
+        "Natural warm frame"
+      ],
+      "mesh_data": "Cube.003",
+      "modifiers": [],
+      "name": "Frame bottom",
+      "origin_world": [
+        0.0,
+        -4.04,
+        0.2
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 26,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 1.063129,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.32,
+        7.76,
+        0.4
+      ],
+      "evaluated_triangles": 44,
+      "evaluated_vertices": 24,
+      "location": [
+        -4.04,
+        0.0,
+        0.2
+      ],
+      "materials": [
+        "Natural warm frame"
+      ],
+      "mesh_data": "Cube.004",
+      "modifiers": [],
+      "name": "Frame left",
+      "origin_world": [
+        -4.04,
+        0.0,
+        0.2
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 26,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.972733,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.32,
+        7.76,
+        0.4
+      ],
+      "evaluated_triangles": 44,
+      "evaluated_vertices": 24,
+      "location": [
+        4.04,
+        0.0,
+        0.2
+      ],
+      "materials": [
+        "Natural warm frame"
+      ],
+      "mesh_data": "Cube.005",
+      "modifiers": [],
+      "name": "Frame right",
+      "origin_world": [
+        4.04,
+        0.0,
+        0.2
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 26,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.972733,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        8.48,
+        0.32,
+        0.4
+      ],
+      "evaluated_triangles": 44,
+      "evaluated_vertices": 24,
+      "location": [
+        0.0,
+        4.04,
+        0.2
+      ],
+      "materials": [
+        "Natural warm frame"
+      ],
+      "mesh_data": "Cube.002",
+      "modifiers": [],
+      "name": "Frame top",
+      "origin_world": [
+        0.0,
+        4.04,
+        0.2
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 26,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 1.063129,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.42,
+        0.0,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder",
+      "modifiers": [],
+      "name": "Peg 01",
+      "origin_world": [
+        3.42,
+        0.0,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.390741,
+        0.4464,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.001",
+      "modifiers": [],
+      "name": "Peg 02",
+      "origin_world": [
+        3.390741,
+        0.4464,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.303466,
+        0.885161,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.002",
+      "modifiers": [],
+      "name": "Peg 03",
+      "origin_world": [
+        3.303466,
+        0.885161,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.159668,
+        1.308777,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.003",
+      "modifiers": [],
+      "name": "Peg 04",
+      "origin_world": [
+        3.159668,
+        1.308777,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.961807,
+        1.71,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.004",
+      "modifiers": [],
+      "name": "Peg 05",
+      "origin_world": [
+        2.961807,
+        1.71,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.713269,
+        2.081964,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.005",
+      "modifiers": [],
+      "name": "Peg 06",
+      "origin_world": [
+        2.713269,
+        2.081964,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.418305,
+        2.418305,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.006",
+      "modifiers": [],
+      "name": "Peg 07",
+      "origin_world": [
+        2.418305,
+        2.418305,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.081964,
+        2.713269,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.007",
+      "modifiers": [],
+      "name": "Peg 08",
+      "origin_world": [
+        2.081964,
+        2.713269,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        1.71,
+        2.961807,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.008",
+      "modifiers": [],
+      "name": "Peg 09",
+      "origin_world": [
+        1.71,
+        2.961807,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        1.308777,
+        3.159668,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.009",
+      "modifiers": [],
+      "name": "Peg 10",
+      "origin_world": [
+        1.308777,
+        3.159668,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        0.885161,
+        3.303466,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.010",
+      "modifiers": [],
+      "name": "Peg 11",
+      "origin_world": [
+        0.885161,
+        3.303466,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        0.4464,
+        3.390741,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.011",
+      "modifiers": [],
+      "name": "Peg 12",
+      "origin_world": [
+        0.4464,
+        3.390741,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        0.0,
+        3.42,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.012",
+      "modifiers": [],
+      "name": "Peg 13",
+      "origin_world": [
+        0.0,
+        3.42,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -0.4464,
+        3.390741,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.013",
+      "modifiers": [],
+      "name": "Peg 14",
+      "origin_world": [
+        -0.4464,
+        3.390741,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -0.885161,
+        3.303466,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.014",
+      "modifiers": [],
+      "name": "Peg 15",
+      "origin_world": [
+        -0.885161,
+        3.303466,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -1.308777,
+        3.159668,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.015",
+      "modifiers": [],
+      "name": "Peg 16",
+      "origin_world": [
+        -1.308777,
+        3.159668,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -1.71,
+        2.961807,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.016",
+      "modifiers": [],
+      "name": "Peg 17",
+      "origin_world": [
+        -1.71,
+        2.961807,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.081964,
+        2.713269,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.017",
+      "modifiers": [],
+      "name": "Peg 18",
+      "origin_world": [
+        -2.081964,
+        2.713269,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.418305,
+        2.418305,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.018",
+      "modifiers": [],
+      "name": "Peg 19",
+      "origin_world": [
+        -2.418305,
+        2.418305,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.713269,
+        2.081964,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.019",
+      "modifiers": [],
+      "name": "Peg 20",
+      "origin_world": [
+        -2.713269,
+        2.081964,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.961807,
+        1.71,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.020",
+      "modifiers": [],
+      "name": "Peg 21",
+      "origin_world": [
+        -2.961807,
+        1.71,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.159668,
+        1.308777,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.021",
+      "modifiers": [],
+      "name": "Peg 22",
+      "origin_world": [
+        -3.159668,
+        1.308777,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.303466,
+        0.885161,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.022",
+      "modifiers": [],
+      "name": "Peg 23",
+      "origin_world": [
+        -3.303466,
+        0.885161,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.390741,
+        0.4464,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.023",
+      "modifiers": [],
+      "name": "Peg 24",
+      "origin_world": [
+        -3.390741,
+        0.4464,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.42,
+        0.0,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.024",
+      "modifiers": [],
+      "name": "Peg 25",
+      "origin_world": [
+        -3.42,
+        0.0,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.390741,
+        -0.4464,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.025",
+      "modifiers": [],
+      "name": "Peg 26",
+      "origin_world": [
+        -3.390741,
+        -0.4464,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.303466,
+        -0.885161,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.026",
+      "modifiers": [],
+      "name": "Peg 27",
+      "origin_world": [
+        -3.303466,
+        -0.885161,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -3.159668,
+        -1.308777,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.027",
+      "modifiers": [],
+      "name": "Peg 28",
+      "origin_world": [
+        -3.159668,
+        -1.308777,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.961807,
+        -1.71,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.028",
+      "modifiers": [],
+      "name": "Peg 29",
+      "origin_world": [
+        -2.961807,
+        -1.71,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.713269,
+        -2.081964,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.029",
+      "modifiers": [],
+      "name": "Peg 30",
+      "origin_world": [
+        -2.713269,
+        -2.081964,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.418305,
+        -2.418305,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.030",
+      "modifiers": [],
+      "name": "Peg 31",
+      "origin_world": [
+        -2.418305,
+        -2.418305,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -2.081964,
+        -2.713269,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.031",
+      "modifiers": [],
+      "name": "Peg 32",
+      "origin_world": [
+        -2.081964,
+        -2.713269,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -1.71,
+        -2.961807,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.032",
+      "modifiers": [],
+      "name": "Peg 33",
+      "origin_world": [
+        -1.71,
+        -2.961807,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -1.308777,
+        -3.159668,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.033",
+      "modifiers": [],
+      "name": "Peg 34",
+      "origin_world": [
+        -1.308777,
+        -3.159668,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -0.885161,
+        -3.303466,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.034",
+      "modifiers": [],
+      "name": "Peg 35",
+      "origin_world": [
+        -0.885161,
+        -3.303466,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -0.4464,
+        -3.390741,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.035",
+      "modifiers": [],
+      "name": "Peg 36",
+      "origin_world": [
+        -0.4464,
+        -3.390741,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        -0.0,
+        -3.42,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.036",
+      "modifiers": [],
+      "name": "Peg 37",
+      "origin_world": [
+        -0.0,
+        -3.42,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        0.4464,
+        -3.390741,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.037",
+      "modifiers": [],
+      "name": "Peg 38",
+      "origin_world": [
+        0.4464,
+        -3.390741,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        0.885161,
+        -3.303466,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.038",
+      "modifiers": [],
+      "name": "Peg 39",
+      "origin_world": [
+        0.885161,
+        -3.303466,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        1.308777,
+        -3.159668,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.039",
+      "modifiers": [],
+      "name": "Peg 40",
+      "origin_world": [
+        1.308777,
+        -3.159668,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        1.71,
+        -2.961807,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.040",
+      "modifiers": [],
+      "name": "Peg 41",
+      "origin_world": [
+        1.71,
+        -2.961807,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.081964,
+        -2.713269,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.041",
+      "modifiers": [],
+      "name": "Peg 42",
+      "origin_world": [
+        2.081964,
+        -2.713269,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.418305,
+        -2.418305,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.042",
+      "modifiers": [],
+      "name": "Peg 43",
+      "origin_world": [
+        2.418305,
+        -2.418305,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.713269,
+        -2.081964,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.043",
+      "modifiers": [],
+      "name": "Peg 44",
+      "origin_world": [
+        2.713269,
+        -2.081964,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        2.961807,
+        -1.71,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.044",
+      "modifiers": [],
+      "name": "Peg 45",
+      "origin_world": [
+        2.961807,
+        -1.71,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.159668,
+        -1.308777,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.045",
+      "modifiers": [],
+      "name": "Peg 46",
+      "origin_world": [
+        3.159668,
+        -1.308777,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.303466,
+        -0.885161,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.046",
+      "modifiers": [],
+      "name": "Peg 47",
+      "origin_world": [
+        3.303466,
+        -0.885161,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.13,
+        0.13,
+        0.18
+      ],
+      "evaluated_triangles": 28,
+      "evaluated_vertices": 16,
+      "location": [
+        3.390741,
+        -0.4464,
+        0.29
+      ],
+      "materials": [
+        "Simple brass pegs"
+      ],
+      "mesh_data": "Cylinder.047",
+      "modifiers": [],
+      "name": "Peg 48",
+      "origin_world": [
+        3.390741,
+        -0.4464,
+        0.29
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 10,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002151,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.447357,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.347104,
+        0.66578,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.006",
+      "modifiers": [],
+      "name": "Thread 001",
+      "origin_world": [
+        3.347104,
+        0.66578,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        101.24999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000302,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.892799,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.132637,
+        1.297581,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.007",
+      "modifiers": [],
+      "name": "Thread 002",
+      "origin_world": [
+        3.132637,
+        1.297581,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        112.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000604,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.788987,
+        1.863541,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.008",
+      "modifiers": [],
+      "name": "Thread 003",
+      "origin_world": [
+        2.788987,
+        1.863541,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.770322,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.335903,
+        2.335903,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.009",
+      "modifiers": [],
+      "name": "Thread 004",
+      "origin_world": [
+        2.335903,
+        2.335903,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001197,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.198646,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.799215,
+        2.692715,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.010",
+      "modifiers": [],
+      "name": "Thread 005",
+      "origin_world": [
+        1.799215,
+        2.692715,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        146.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001486,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.617555,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.209153,
+        2.919153,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.011",
+      "modifiers": [],
+      "name": "Thread 006",
+      "origin_world": [
+        1.209153,
+        2.919153,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        157.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001769,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025255,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.598401,
+        3.008368,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.012",
+      "modifiers": [],
+      "name": "Thread 007",
+      "origin_world": [
+        0.598401,
+        3.008368,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.42,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.0,
+        2.961807,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.013",
+      "modifiers": [],
+      "name": "Thread 008",
+      "origin_world": [
+        0.0,
+        2.961807,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        180.00001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002312,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.554764,
+        2.788987,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.014",
+      "modifiers": [],
+      "name": "Thread 009",
+      "origin_world": [
+        -0.554764,
+        2.788987,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.163928,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.038323,
+        2.506733,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.015",
+      "modifiers": [],
+      "name": "Thread 010",
+      "origin_world": [
+        -1.038323,
+        2.506733,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -157.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002815,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509925,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.428533,
+        2.137951,
+        0.27
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.016",
+      "modifiers": [],
+      "name": "Thread 011",
+      "origin_world": [
+        -1.428533,
+        2.137951,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -146.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.83661,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.71,
+        1.71,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.017",
+      "modifiers": [],
+      "name": "Thread 012",
+      "origin_world": [
+        -1.71,
+        1.71,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -135.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.00327,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142584,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.874933,
+        1.25279,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.018",
+      "modifiers": [],
+      "name": "Thread 013",
+      "origin_world": [
+        -1.874933,
+        1.25279,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.426537,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.923484,
+        0.796733,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.019",
+      "modifiers": [],
+      "name": "Thread 014",
+      "origin_world": [
+        -1.923484,
+        0.796733,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -112.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003668,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687252,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.863541,
+        0.370681,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.020",
+      "modifiers": [],
+      "name": "Thread 015",
+      "origin_world": [
+        -1.863541,
+        0.370681,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -101.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.923614,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.71,
+        0.0,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.021",
+      "modifiers": [],
+      "name": "Thread 016",
+      "origin_world": [
+        -1.71,
+        0.0,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -90.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004004,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.483563,
+        -0.295099,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.022",
+      "modifiers": [],
+      "name": "Thread 017",
+      "origin_world": [
+        -1.483563,
+        -0.295099,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -78.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.319336,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.209153,
+        -0.500847,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.023",
+      "modifiers": [],
+      "name": "Thread 018",
+      "origin_world": [
+        -1.209153,
+        -0.500847,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -67.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004272,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.914054,
+        -0.610751,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.024",
+      "modifiers": [],
+      "name": "Thread 019",
+      "origin_world": [
+        -0.914054,
+        -0.610751,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -56.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.606932,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.625903,
+        -0.625903,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.025",
+      "modifiers": [],
+      "name": "Thread 020",
+      "origin_world": [
+        -0.625903,
+        -0.625903,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -45.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004466,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.370681,
+        -0.554764,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.026",
+      "modifiers": [],
+      "name": "Thread 021",
+      "origin_world": [
+        -0.370681,
+        -0.554764,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -33.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.781483,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.17083,
+        -0.412419,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.027",
+      "modifiers": [],
+      "name": "Thread 022",
+      "origin_world": [
+        -0.17083,
+        -0.412419,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -22.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004584,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.043638,
+        -0.219381,
+        0.27
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.028",
+      "modifiers": [],
+      "name": "Thread 023",
+      "origin_world": [
+        -0.043638,
+        -0.219381,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -11.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.84,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.0,
+        0.0,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.029",
+      "modifiers": [],
+      "name": "Thread 024",
+      "origin_world": [
+        0.0,
+        0.0,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004624,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.043638,
+        0.219381,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.030",
+      "modifiers": [],
+      "name": "Thread 025",
+      "origin_world": [
+        -0.043638,
+        0.219381,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        11.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.781483,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.17083,
+        0.412419,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.031",
+      "modifiers": [],
+      "name": "Thread 026",
+      "origin_world": [
+        -0.17083,
+        0.412419,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        22.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004584,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.370681,
+        0.554764,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.032",
+      "modifiers": [],
+      "name": "Thread 027",
+      "origin_world": [
+        -0.370681,
+        0.554764,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        33.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.606932,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.625903,
+        0.625903,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.033",
+      "modifiers": [],
+      "name": "Thread 028",
+      "origin_world": [
+        -0.625903,
+        0.625903,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004466,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.914054,
+        0.610751,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.034",
+      "modifiers": [],
+      "name": "Thread 029",
+      "origin_world": [
+        -0.914054,
+        0.610751,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        56.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.319336,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.209153,
+        0.500847,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.035",
+      "modifiers": [],
+      "name": "Thread 030",
+      "origin_world": [
+        -1.209153,
+        0.500847,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        67.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004272,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.483563,
+        0.295099,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.036",
+      "modifiers": [],
+      "name": "Thread 031",
+      "origin_world": [
+        -1.483563,
+        0.295099,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        78.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687252,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.863541,
+        -0.370681,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.037",
+      "modifiers": [],
+      "name": "Thread 032",
+      "origin_world": [
+        -1.863541,
+        -0.370681,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        101.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.426537,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.923484,
+        -0.796733,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.038",
+      "modifiers": [],
+      "name": "Thread 033",
+      "origin_world": [
+        -1.923484,
+        -0.796733,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        112.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003668,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142584,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.874933,
+        -1.25279,
+        0.27
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.039",
+      "modifiers": [],
+      "name": "Thread 034",
+      "origin_world": [
+        -1.874933,
+        -1.25279,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.83661,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.71,
+        -1.71,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.040",
+      "modifiers": [],
+      "name": "Thread 035",
+      "origin_world": [
+        -1.71,
+        -1.71,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.00327,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509925,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.428533,
+        -2.137951,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.041",
+      "modifiers": [],
+      "name": "Thread 036",
+      "origin_world": [
+        -1.428533,
+        -2.137951,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        146.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.163928,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.038323,
+        -2.506733,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.042",
+      "modifiers": [],
+      "name": "Thread 037",
+      "origin_world": [
+        -1.038323,
+        -2.506733,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        157.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002815,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.554764,
+        -2.788987,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.043",
+      "modifiers": [],
+      "name": "Thread 038",
+      "origin_world": [
+        -0.554764,
+        -2.788987,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.42,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.0,
+        -2.961807,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.044",
+      "modifiers": [],
+      "name": "Thread 039",
+      "origin_world": [
+        0.0,
+        -2.961807,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        180.00001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002312,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025255,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.598401,
+        -3.008368,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.045",
+      "modifiers": [],
+      "name": "Thread 040",
+      "origin_world": [
+        0.598401,
+        -3.008368,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.617555,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.209153,
+        -2.919153,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.046",
+      "modifiers": [],
+      "name": "Thread 041",
+      "origin_world": [
+        1.209153,
+        -2.919153,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -157.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001769,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.198646,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.799215,
+        -2.692715,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.047",
+      "modifiers": [],
+      "name": "Thread 042",
+      "origin_world": [
+        1.799215,
+        -2.692715,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -146.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001486,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.770322,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.335903,
+        -2.335903,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.048",
+      "modifiers": [],
+      "name": "Thread 043",
+      "origin_world": [
+        2.335903,
+        -2.335903,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -135.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001197,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.788987,
+        -1.863541,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.049",
+      "modifiers": [],
+      "name": "Thread 044",
+      "origin_world": [
+        2.788987,
+        -1.863541,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.892799,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.132637,
+        -1.297581,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.050",
+      "modifiers": [],
+      "name": "Thread 045",
+      "origin_world": [
+        3.132637,
+        -1.297581,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -112.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000604,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.447357,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.347104,
+        -0.66578,
+        0.27
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.051",
+      "modifiers": [],
+      "name": "Thread 046",
+      "origin_world": [
+        3.347104,
+        -0.66578,
+        0.27
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -101.24999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000302,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.198646,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.066634,
+        1.040982,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.052",
+      "modifiers": [],
+      "name": "Thread 047",
+      "origin_world": [
+        3.066634,
+        1.040982,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        108.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001486,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025254,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.550371,
+        1.704103,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.053",
+      "modifiers": [],
+      "name": "Thread 048",
+      "origin_world": [
+        2.550371,
+        1.704103,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.874933,
+        2.137951,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.054",
+      "modifiers": [],
+      "name": "Thread 049",
+      "origin_world": [
+        1.874933,
+        2.137951,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        138.75001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509926,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.137253,
+        2.306122,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.055",
+      "modifiers": [],
+      "name": "Thread 050",
+      "origin_world": [
+        1.137253,
+        2.306122,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        153.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142584,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.439921,
+        2.211634,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.056",
+      "modifiers": [],
+      "name": "Thread 051",
+      "origin_world": [
+        0.439921,
+        2.211634,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687253,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.124269,
+        1.895982,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.057",
+      "modifiers": [],
+      "name": "Thread 052",
+      "origin_world": [
+        -0.124269,
+        1.895982,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -176.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.486218,
+        1.432352,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.058",
+      "modifiers": [],
+      "name": "Thread 053",
+      "origin_world": [
+        -0.486218,
+        1.432352,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -161.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.610751,
+        0.914054,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.059",
+      "modifiers": [],
+      "name": "Thread 054",
+      "origin_world": [
+        -0.610751,
+        0.914054,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -146.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.501634,
+        0.439921,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.060",
+      "modifiers": [],
+      "name": "Thread 055",
+      "origin_world": [
+        -0.501634,
+        0.439921,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -131.24999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.200611,
+        0.098931,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.061",
+      "modifiers": [],
+      "name": "Thread 056",
+      "origin_world": [
+        -0.200611,
+        0.098931,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -116.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.219381,
+        -0.043638,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.062",
+      "modifiers": [],
+      "name": "Thread 057",
+      "origin_world": [
+        0.219381,
+        -0.043638,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -101.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.66578,
+        0.043638,
+        0.302
+      ],
+      "materials": [
+        "Thread 2"
+      ],
+      "mesh_data": "Cube.063",
+      "modifiers": [],
+      "name": "Thread 058",
+      "origin_world": [
+        0.66578,
+        0.043638,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -86.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.040982,
+        0.353366,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.064",
+      "modifiers": [],
+      "name": "Thread 059",
+      "origin_world": [
+        1.040982,
+        0.353366,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -71.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.257704,
+        0.840371,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.065",
+      "modifiers": [],
+      "name": "Thread 060",
+      "origin_world": [
+        1.257704,
+        0.840371,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -56.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687253,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        1.25279,
+        1.428533,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.066",
+      "modifiers": [],
+      "name": "Thread 061",
+      "origin_world": [
+        1.25279,
+        1.428533,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -41.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142584,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.997344,
+        2.022415,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.067",
+      "modifiers": [],
+      "name": "Thread 062",
+      "origin_world": [
+        0.997344,
+        2.022415,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -26.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509925,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.501634,
+        2.521885,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.068",
+      "modifiers": [],
+      "name": "Thread 063",
+      "origin_world": [
+        0.501634,
+        2.521885,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -11.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.185982,
+        2.837538,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.069",
+      "modifiers": [],
+      "name": "Thread 064",
+      "origin_world": [
+        -0.185982,
+        2.837538,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        3.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025254,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.985953,
+        2.904523,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.070",
+      "modifiers": [],
+      "name": "Thread 065",
+      "origin_world": [
+        -0.985953,
+        2.904523,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        18.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.198646,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.799215,
+        2.692715,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.071",
+      "modifiers": [],
+      "name": "Thread 066",
+      "origin_world": [
+        -1.799215,
+        2.692715,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        33.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001486,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -2.521885,
+        2.211634,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.072",
+      "modifiers": [],
+      "name": "Thread 067",
+      "origin_world": [
+        -2.521885,
+        2.211634,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        48.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.447357,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -3.060737,
+        1.509389,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.073",
+      "modifiers": [],
+      "name": "Thread 068",
+      "origin_world": [
+        -3.060737,
+        1.509389,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        63.74999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000302,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.447357,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -3.347104,
+        0.66578,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.074",
+      "modifiers": [],
+      "name": "Thread 069",
+      "origin_world": [
+        -3.347104,
+        0.66578,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -101.24999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000302,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -3.347104,
+        -0.219381,
+        0.302
+      ],
+      "materials": [
+        "Thread 3"
+      ],
+      "mesh_data": "Cube.075",
+      "modifiers": [],
+      "name": "Thread 070",
+      "origin_world": [
+        -3.347104,
+        -0.219381,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -86.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        2.198646,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -3.066634,
+        -1.040982,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.076",
+      "modifiers": [],
+      "name": "Thread 071",
+      "origin_world": [
+        -3.066634,
+        -1.040982,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -71.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.001486,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025254,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -2.550371,
+        -1.704103,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.077",
+      "modifiers": [],
+      "name": "Thread 072",
+      "origin_world": [
+        -2.550371,
+        -1.704103,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -56.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.874933,
+        -2.137951,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.078",
+      "modifiers": [],
+      "name": "Thread 073",
+      "origin_world": [
+        -1.874933,
+        -2.137951,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -41.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509926,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.137253,
+        -2.306122,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.079",
+      "modifiers": [],
+      "name": "Thread 074",
+      "origin_world": [
+        -1.137253,
+        -2.306122,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -26.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142583,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.439921,
+        -2.211634,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.080",
+      "modifiers": [],
+      "name": "Thread 075",
+      "origin_world": [
+        -0.439921,
+        -2.211634,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -11.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687253,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.124269,
+        -1.895982,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.081",
+      "modifiers": [],
+      "name": "Thread 076",
+      "origin_world": [
+        0.124269,
+        -1.895982,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        3.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.486218,
+        -1.432352,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.082",
+      "modifiers": [],
+      "name": "Thread 077",
+      "origin_world": [
+        0.486218,
+        -1.432352,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        18.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.610751,
+        -0.914054,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.083",
+      "modifiers": [],
+      "name": "Thread 078",
+      "origin_world": [
+        0.610751,
+        -0.914054,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        33.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.501634,
+        -0.439921,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.084",
+      "modifiers": [],
+      "name": "Thread 079",
+      "origin_world": [
+        0.501634,
+        -0.439921,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        48.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.200611,
+        -0.098931,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.085",
+      "modifiers": [],
+      "name": "Thread 080",
+      "origin_world": [
+        0.200611,
+        -0.098931,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        63.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.825355,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.219381,
+        0.043638,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.086",
+      "modifiers": [],
+      "name": "Thread 081",
+      "origin_world": [
+        -0.219381,
+        0.043638,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        78.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004614,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.708571,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.66578,
+        -0.043638,
+        0.302
+      ],
+      "materials": [
+        "Thread 4"
+      ],
+      "mesh_data": "Cube.087",
+      "modifiers": [],
+      "name": "Thread 082",
+      "origin_world": [
+        -0.66578,
+        -0.043638,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        93.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004535,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.477002,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.040982,
+        -0.353366,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.088",
+      "modifiers": [],
+      "name": "Thread 083",
+      "origin_world": [
+        -1.040982,
+        -0.353366,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        108.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004378,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        6.13461,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.257704,
+        -0.840371,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.089",
+      "modifiers": [],
+      "name": "Thread 084",
+      "origin_world": [
+        -1.257704,
+        -0.840371,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        123.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.004147,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.687253,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -1.25279,
+        -1.428533,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.090",
+      "modifiers": [],
+      "name": "Thread 085",
+      "origin_world": [
+        -1.25279,
+        -1.428533,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        138.75001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003845,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        5.142584,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.997344,
+        -2.022415,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.091",
+      "modifiers": [],
+      "name": "Thread 086",
+      "origin_world": [
+        -0.997344,
+        -2.022415,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        153.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003476,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        4.509925,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        -0.501634,
+        -2.521885,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.092",
+      "modifiers": [],
+      "name": "Thread 087",
+      "origin_world": [
+        -0.501634,
+        -2.521885,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        168.75
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.003049,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.8001,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.185982,
+        -2.837538,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.093",
+      "modifiers": [],
+      "name": "Thread 088",
+      "origin_world": [
+        0.185982,
+        -2.837538,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -176.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002569,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        3.025254,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        0.985953,
+        -2.904523,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.094",
+      "modifiers": [],
+      "name": "Thread 089",
+      "origin_world": [
+        0.985953,
+        -2.904523,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -161.25
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.002045,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        2.521885,
+        -2.211634,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.095",
+      "modifiers": [],
+      "name": "Thread 090",
+      "origin_world": [
+        2.521885,
+        -2.211634,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -131.24999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        0.447357,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.060737,
+        -1.509389,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.096",
+      "modifiers": [],
+      "name": "Thread 091",
+      "origin_world": [
+        3.060737,
+        -1.509389,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        -116.25001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000302,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    },
+    {
+      "dimensions": [
+        1.334418,
+        0.026,
+        0.026
+      ],
+      "evaluated_triangles": 12,
+      "evaluated_vertices": 8,
+      "location": [
+        3.347104,
+        0.219381,
+        0.302
+      ],
+      "materials": [
+        "Thread 1"
+      ],
+      "mesh_data": "Cube.097",
+      "modifiers": [],
+      "name": "Thread 092",
+      "origin_world": [
+        3.347104,
+        0.219381,
+        0.302
+      ],
+      "rotation_euler_degrees": [
+        0.0,
+        0.0,
+        93.74999
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "source_polygons": 6,
+      "topology": {
+        "boundary_edges": 0,
+        "loose_vertices": 0,
+        "non_manifold_edges": 0,
+        "signed_volume": 0.000902,
+        "zero_area_faces": 0
+      },
+      "uv_layers": [
+        "UVMap"
+      ],
+      "warnings": []
+    }
+  ],
+  "roblox_limits": {
+    "max_triangles_per_individual_mesh": 5000,
+    "note": "20,000 is the current general Roblox platform limit; use a lower project target when density or reuse requires it."
+  },
+  "scope": {
+    "collection": "StringArt_GeometryProof",
+    "require_uv": false,
+    "selected": false
+  },
+  "shared_mesh_data": {},
+  "summary": {
+    "evaluated_triangles_total": 2636,
+    "mesh_objects": 145,
+    "unique_materials": 7,
+    "unique_mesh_datablocks": 145,
+    "warning_count": 0
+  },
+  "warnings": [],
+  "world_bounds": {
+    "center": [
+      0.0,
+      0.0,
+      0.2
+    ],
+    "max": [
+      4.24,
+      4.2,
+      0.4
+    ],
+    "min": [
+      -4.24,
+      -4.2,
+      0.0
+    ],
+    "size": [
+      8.48,
+      8.4,
+      0.4
+    ]
+  }
+}

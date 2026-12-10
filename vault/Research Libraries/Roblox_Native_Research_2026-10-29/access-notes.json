@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://devforum.roblox.com/t/recommended-for-you-algorithm-improvements-that-better-value-long-term-retention/4684575",
+    "status": "Limited access: JavaScript verification page; not counted as a reviewed guidance page. Official newsroom announcement used instead."
+  },
+  {
+    "url": "https://www.roblox.com/games/97342490021056/roll-the-world",
+    "status": "Text web reader failed; official Games API supplied the complete creator description used for this case."
+  },
+  {
+    "status": "Several static text-reader game pages displayed no running experiences despite current public API counts. Do not infer zero live population from that fallback text."
+  }
+]

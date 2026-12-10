@@ -1,0 +1,317 @@
+{
+  "edition": "V3",
+  "date": "2026-10-15",
+  "additional_chapters": 12,
+  "additional_chapter_words": 10937,
+  "combined_compendium_words": 49657,
+  "simulator_included": true,
+  "source_entries_new": 50,
+  "integrated_from": "Roblox_Game_Design_Master_Library_Expanded_2026-10-15.zip",
+  "evidence_limits": "Checked indexed source pages, GDC descriptions and selected text; no claim to have watched all linked videos.",
+  "files": [
+    {
+      "path": "MASTER_COMPENDIUM.md",
+      "size_bytes": 377661
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 13980
+    },
+    {
+      "path": "EXPANSION_COMPENDIUM.md",
+      "size_bytes": 131174
+    },
+    {
+      "path": "RESEARCH_EXPANSION_V3_COMPENDIUM.md",
+      "size_bytes": 82589
+    },
+    {
+      "path": "03_Systems/01_FTUE_GAME_FEEL_LEVELS.md",
+      "size_bytes": 7871
+    },
+    {
+      "path": "03_Systems/03_SOCIAL_RETENTION_LIVEOPS.md",
+      "size_bytes": 7044
+    },
+    {
+      "path": "03_Systems/02_PROGRESSION_ECONOMY_RNG.md",
+      "size_bytes": 8815
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/10_ECONOMY_DESIGNER_WORKFLOW_AND_STRESS_TESTS.md",
+      "size_bytes": 6655
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/06_DOPAMINE_MOTIVATION_AND_NON_EXPLOITATIVE_ENGAGEMENT.md",
+      "size_bytes": 6309
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/08_RETURN_RETENTION_SOCIAL_AND_LIVEOPS.md",
+      "size_bytes": 7414
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/12_SIMULATOR_CASE_STUDY_AND_INTERPRETATION.md",
+      "size_bytes": 2678
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/11_GAME_IDEA_RESEARCH_GATE_AND_SCORECARD.md",
+      "size_bytes": 3831
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/03_SCALING_CURVES_UPGRADES_AND_PRESTIGE.md",
+      "size_bytes": 7477
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/04_RANDOMNESS_RARITIES_FAIRNESS.md",
+      "size_bytes": 4989
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/05_STATISTICS_EXPERIMENTS_AND_CAUSALITY.md",
+      "size_bytes": 6073
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/07_GAME_FEEL_FEEDBACK_AND_SATISFYING_SYSTEMS.md",
+      "size_bytes": 5823
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/02_ECONOMY_ARCHITECTURE_AND_RESOURCE_FLOWS.md",
+      "size_bytes": 10158
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/01_METRIC_DICTIONARY_AND_MEASUREMENT.md",
+      "size_bytes": 10948
+    },
+    {
+      "path": "10_Metrics_Economy_Retention/09_OCT_2026_ROBLOX_TRENDS_AND_MARKET_METHOD.md",
+      "size_bytes": 6763
+    },
+    {
+      "path": "09_Research_Sources/source_register_2026.csv",
+      "size_bytes": 12761
+    },
+    {
+      "path": "09_Research_Sources/SOURCE_REGISTER_GUIDE.md",
+      "size_bytes": 991
+    },
+    {
+      "path": "08_Operating_Templates/campaign_math.py",
+      "size_bytes": 2745
+    },
+    {
+      "path": "08_Operating_Templates/creative_test_ledger.csv",
+      "size_bytes": 200
+    },
+    {
+      "path": "08_Operating_Templates/ad_campaign_log.csv",
+      "size_bytes": 231
+    },
+    {
+      "path": "08_Operating_Templates/02_90_DAY_MARKETING_AND_GAME_BUILD_PLAN.md",
+      "size_bytes": 4966
+    },
+    {
+      "path": "08_Operating_Templates/example_campaign.json",
+      "size_bytes": 376
+    },
+    {
+      "path": "08_Operating_Templates/creator_campaigns.csv",
+      "size_bytes": 221
+    },
+    {
+      "path": "08_Operating_Templates/liveops_calendar.csv",
+      "size_bytes": 229
+    },
+    {
+      "path": "08_Operating_Templates/weekly_game_health.csv",
+      "size_bytes": 217
+    },
+    {
+      "path": "08_Operating_Templates/research_note_ledger.csv",
+      "size_bytes": 140
+    },
+    {
+      "path": "08_Operating_Templates/01_REUSABLE_GROWTH_AND_LIVEOPS_TEMPLATES.md",
+      "size_bytes": 8734
+    },
+    {
+      "path": "07_Deep_Research/16_2026_PLATFORM_UPDATES_THAT_CHANGE_STRATEGY.md",
+      "size_bytes": 6308
+    },
+    {
+      "path": "07_Deep_Research/08_COMMUNITY_SOCIAL_REFERRALS.md",
+      "size_bytes": 4871
+    },
+    {
+      "path": "07_Deep_Research/15_RESEARCH_AND_CASE_STUDY_ENGINE.md",
+      "size_bytes": 5333
+    },
+    {
+      "path": "07_Deep_Research/10_ECONOMICS_ROI_ADS_AND_FORECASTING.md",
+      "size_bytes": 6070
+    },
+    {
+      "path": "07_Deep_Research/03_DISCOVERY_ALGORITHM_AND_SEO.md",
+      "size_bytes": 5749
+    },
+    {
+      "path": "07_Deep_Research/14_LEGAL_SAFETY_POLICY_AND_TRUST.md",
+      "size_bytes": 4052
+    },
+    {
+      "path": "07_Deep_Research/01_DESIGN_FIRST_GROWTH_SYSTEM.md",
+      "size_bytes": 7729
+    },
+    {
+      "path": "07_Deep_Research/05_CREATIVES_ICONS_THUMBNAILS_CLIPS.md",
+      "size_bytes": 6746
+    },
+    {
+      "path": "07_Deep_Research/07_LIVEOPS_OPERATING_SYSTEM.md",
+      "size_bytes": 8599
+    },
+    {
+      "path": "07_Deep_Research/19_EVIDENCE_BACKED_ROBLOX_CASE_STUDIES.md",
+      "size_bytes": 9737
+    },
+    {
+      "path": "07_Deep_Research/11_BUILDING_A_GAME_PRODUCTION_QA.md",
+      "size_bytes": 7145
+    },
+    {
+      "path": "07_Deep_Research/18_NON_TIZZY_VIDEO_RESEARCH_PROGRAM.md",
+      "size_bytes": 9833
+    },
+    {
+      "path": "07_Deep_Research/04_PAID_ADS_MANAGER_PLAYBOOK.md",
+      "size_bytes": 7460
+    },
+    {
+      "path": "07_Deep_Research/06_CONTENT_AND_CREATOR_MARKETING.md",
+      "size_bytes": 6359
+    },
+    {
+      "path": "07_Deep_Research/02_MARKET_RESEARCH_AND_POSITIONING.md",
+      "size_bytes": 5713
+    },
+    {
+      "path": "07_Deep_Research/09_ANALYTICS_GROWTH_DIAGNOSTICS.md",
+      "size_bytes": 6707
+    },
+    {
+      "path": "07_Deep_Research/17_BENCHMARKS_CAUSALITY_AND_GAME_SUCCESS_MYTHS.md",
+      "size_bytes": 9037
+    },
+    {
+      "path": "07_Deep_Research/13_PLAYER_MOTIVATION_AND_PLAYTESTING.md",
+      "size_bytes": 5272
+    },
+    {
+      "path": "07_Deep_Research/12_AD_MONETIZATION_AND_FAIRNESS.md",
+      "size_bytes": 5687
+    },
+    {
+      "path": "06_Reference/tizzy_catalog.csv",
+      "size_bytes": 5793
+    },
+    {
+      "path": "06_Reference/source_register.csv",
+      "size_bytes": 20515
+    },
+    {
+      "path": "06_Reference/03_GLOSSARY_AND_MATH.md",
+      "size_bytes": 5481
+    },
+    {
+      "path": "06_Reference/02_DOCS_GITHUB_TOOLS.md",
+      "size_bytes": 8773
+    },
+    {
+      "path": "06_Reference/04_COMPETITOR_CASE_STUDY_WORKBOOK.md",
+      "size_bytes": 4592
+    },
+    {
+      "path": "06_Reference/01_VIDEO_LEARNING_LIBRARY.md",
+      "size_bytes": 7382
+    },
+    {
+      "path": "05_Templates/02_DESIGN_REVIEW_AND_HANDOFF.md",
+      "size_bytes": 3748
+    },
+    {
+      "path": "05_Templates/01_COPY_PASTE_DESIGN_TEMPLATES.md",
+      "size_bytes": 7445
+    },
+    {
+      "path": "11_Lab_Tools/REUSABLE_BALANCE_WORKSHEET.md",
+      "size_bytes": 2379
+    },
+    {
+      "path": "11_Lab_Tools/README.md",
+      "size_bytes": 2598
+    },
+    {
+      "path": "11_Lab_Tools/example_economy_config.json",
+      "size_bytes": 1069
+    },
+    {
+      "path": "11_Lab_Tools/economy_simulator.py",
+      "size_bytes": 8608
+    },
+    {
+      "path": "11_Lab_Tools/ANALYTICS_DASHBOARD_BLUEPRINT.md",
+      "size_bytes": 2829
+    },
+    {
+      "path": "01_Foundations/02_GAME_IDEATION_AND_MARKET.md",
+      "size_bytes": 7375
+    },
+    {
+      "path": "01_Foundations/03_MECHANIC_PATTERNS.md",
+      "size_bytes": 7330
+    },
+    {
+      "path": "01_Foundations/01_CORE_LOOP_DESIGN.md",
+      "size_bytes": 10879
+    },
+    {
+      "path": "04_Growth/01_MONETIZATION_AND_PLAYER_TRUST.md",
+      "size_bytes": 6234
+    },
+    {
+      "path": "04_Growth/03_MARKETING_AND_DISCOVERY.md",
+      "size_bytes": 4422
+    },
+    {
+      "path": "04_Growth/02_ANALYTICS_AND_EXPERIMENTS.md",
+      "size_bytes": 7810
+    },
+    {
+      "path": "02_Research/01_TIZZY_21_TRANSCRIPT_ATLAS.md",
+      "size_bytes": 26683
+    },
+    {
+      "path": "02_Research/00_EVIDENCE_COVERAGE_AND_RESEARCH_METHOD.md",
+      "size_bytes": 4852
+    },
+    {
+      "path": "02_Research/02_TIZZY_CROSS_VIDEO_SYNTHESIS.md",
+      "size_bytes": 8708
+    },
+    {
+      "path": "12_Research_Sources/verified_sources_2026_10_15.csv",
+      "size_bytes": 11222
+    },
+    {
+      "path": "11_Lab_Tools/demo_output/scenario_summary.csv",
+      "size_bytes": 2708
+    },
+    {
+      "path": "11_Lab_Tools/demo_output/daily_wallet_curves.csv",
+      "size_bytes": 22678
+    },
+    {
+      "path": "11_Lab_Tools/demo_output/methodology.txt",
+      "size_bytes": 460
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "query": "carry",
+    "observed": "Native Roblox experience search",
+    "scope": "Selected visible results, not a complete result set",
+    "results": [
+      {
+        "title": "Carry Me! [2 Player Obby]",
+        "place_id": 14373879477,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/14373879477"
+      },
+      {
+        "title": "Carry an Egg [2 Player Obby]",
+        "place_id": 92171645661524,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/92171645661524"
+      },
+      {
+        "title": "Carry the Glass Together! [2 Player Obby]",
+        "place_id": 81734857983173,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/81734857983173"
+      },
+      {
+        "title": "Carry a Baby [2 Player Obby]",
+        "place_id": 101863423902563,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/101863423902563"
+      },
+      {
+        "title": "TROLL Carry and Throw Tower",
+        "place_id": 131601018079005,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/131601018079005"
+      },
+      {
+        "title": "Carry a Grandma [2 Player Obby]",
+        "place_id": 130037006339872,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/130037006339872"
+      },
+      {
+        "title": "Stretch A Friend [2 Player Obby]",
+        "place_id": 113816179306818,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/113816179306818"
+      },
+      {
+        "title": "Help Mom Carry Groceries!",
+        "place_id": 110600737437088,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/110600737437088"
+      }
+    ],
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "query": "bounce",
+    "observed": "Native Roblox experience search",
+    "scope": "Selected visible results, not a complete result set",
+    "results": [
+      {
+        "title": "BOUNCE!",
+        "place_id": 113246624893526,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/113246624893526"
+      },
+      {
+        "title": "Baddie Bounces",
+        "place_id": 116837678487831,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/116837678487831"
+      },
+      {
+        "title": "Bounce a Ball",
+        "place_id": 89120931373811,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/89120931373811"
+      },
+      {
+        "title": "+1 Bubble Bounce",
+        "place_id": 80693163245976,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/80693163245976"
+      },
+      {
+        "title": "Bounce for Eggs",
+        "place_id": 122052125798612,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/122052125798612"
+      },
+      {
+        "title": "Sidejumper [180]",
+        "place_id": 86855829260459,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/86855829260459"
+      },
+      {
+        "title": "Build & Bounce Balls!",
+        "place_id": 126529909776633,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/126529909776633"
+      },
+      {
+        "title": "Bounce Battles",
+        "place_id": 131069503816792,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/131069503816792"
+      }
+    ],
+    "reviewed_utc_date": "2026-10-29"
+  },
+  {
+    "query": "disaster",
+    "observed": "Native Roblox experience search",
+    "scope": "Selected visible results; sponsored entries explicitly separated",
+    "results": [
+      {
+        "title": "disasters incoming!",
+        "place_id": 83106378095951,
+        "sponsored": true,
+        "url": "https://www.roblox.com/games/83106378095951"
+      },
+      {
+        "title": "AFTERSHOCK: Control the Disaster",
+        "place_id": 77277467210918,
+        "sponsored": true,
+        "url": "https://www.roblox.com/games/77277467210918"
+      },
+      {
+        "title": "What If Disasters",
+        "place_id": 109440485612336,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/109440485612336"
+      },
+      {
+        "title": "Create A Disaster",
+        "place_id": 131809925025014,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/131809925025014"
+      },
+      {
+        "title": "Natural Disaster Survival",
+        "place_id": 189707,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/189707"
+      },
+      {
+        "title": "Build & Survive DISASTERS",
+        "place_id": 107889397425643,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/107889397425643"
+      },
+      {
+        "title": "Be a Natural Disaster",
+        "place_id": 140538924317051,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/140538924317051"
+      },
+      {
+        "title": "Disaster Island Survival",
+        "place_id": 14833592591,
+        "sponsored": false,
+        "url": "https://www.roblox.com/games/14833592591"
+      }
+    ],
+    "reviewed_utc_date": "2026-10-29"
+  }
+]

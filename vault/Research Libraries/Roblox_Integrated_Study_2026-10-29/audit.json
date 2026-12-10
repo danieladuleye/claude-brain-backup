@@ -1,0 +1,41 @@
+{
+  "retrieved_utc": "2026-10-29T23:43:29.773627+00:00",
+  "chart_surfaces": 4,
+  "chart_rows": 377,
+  "unique_chart_games": 254,
+  "failures": [],
+  "scope": "Four dated public chart surfaces; no longitudinal analytics or causal retention evidence.",
+  "chart_filters_and_definitions": {
+    "top-trending": {
+      "applied_filters": "device=computer,age=all,country=ca",
+      "official_sort_explanation": "Top experiences with the largest relative increase in daily active users over the past week.",
+      "source_url": "https://apis.roblox.com/explore-api/v1/get-sort-content?sortId=top-trending&sessionId=a962def6-8483-4bcd-93e5-a626ab0aa257"
+    },
+    "top-playing-now": {
+      "applied_filters": null,
+      "official_sort_explanation": "Top experiences sorted by the number of concurrent users.",
+      "source_url": "https://apis.roblox.com/explore-api/v1/get-sort-content?sortId=top-playing-now&sessionId=a962def6-8483-4bcd-93e5-a626ab0aa257"
+    },
+    "up-and-coming": {
+      "applied_filters": "device=computer,age=all,country=ca",
+      "official_sort_explanation": "Top experiences published within the last 28 days sorted by user growth.",
+      "source_url": "https://apis.roblox.com/explore-api/v1/get-sort-content?sortId=up-and-coming&sessionId=a962def6-8483-4bcd-93e5-a626ab0aa257"
+    },
+    "top-revisited": {
+      "applied_filters": "device=computer,age=all,country=ca",
+      "official_sort_explanation": "Experiences sorted by the proportion of users who come back after a week. These experiences have at least 5,000 daily users, are within the top 10% of daily active users, or are among the top 30 most played experiences. The order of these experiences is subject to the device and location filters applied to this page.",
+      "source_url": "https://apis.roblox.com/explore-api/v1/get-sort-content?sortId=top-revisited&sessionId=a962def6-8483-4bcd-93e5-a626ab0aa257"
+    }
+  },
+  "complete_creator_descriptions_reviewed": 16,
+  "native_search_queries": [
+    "safe",
+    "risk obby",
+    "cash out"
+  ],
+  "new_game_playthroughs": 0,
+  "new_video_viewings": 0,
+  "new_prototypes": 0,
+  "original_918_resource_count_changed": false,
+  "published_utc": "2026-10-30T00:00:20.775936+00:00"
+}

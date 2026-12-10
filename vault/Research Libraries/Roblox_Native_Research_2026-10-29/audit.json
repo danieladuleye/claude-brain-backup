@@ -1,0 +1,23 @@
+{
+  "retrieved_utc": "2026-10-29T18:23:14.325833+00:00",
+  "surfaces": 19,
+  "chart_rows": 947,
+  "unique_indexed_games": 551,
+  "metadata_records": 551,
+  "manual_case_reviews": 44,
+  "new_playthroughs": 0,
+  "new_video_viewings": 0,
+  "failures": [],
+  "sampling": "All returned entries from 5 general and 14 genre surfaces. Unauthenticated public requests; region/device defaults unspecified. Metadata indexing is not manual review.",
+  "chart_selected_case_reviews": 35,
+  "targeted_neighbour_case_reviews": 9,
+  "native_search_queries": 3,
+  "new_external_game_references": 0,
+  "official_guidance_pages_reviewed": 2,
+  "limited_forum_page_excluded": 1,
+  "evidence": "Manual reviews compare complete creator descriptions, not gameplay quality, retention, monetization outcomes or solo functionality.",
+  "prior_counts": "Separate supplement; do not add to the original 918 resources without deduplication.",
+  "presentation_limit": "AFTERSHOCK appeared in a sponsored search slot; its placement is not organic-demand evidence.",
+  "targeted_neighbours_retrieved_utc": "2026-10-29T18:27:40.433757+00:00",
+  "disaster_neighbours_retrieved_utc": "2026-10-29T18:28:26.678704+00:00"
+}
