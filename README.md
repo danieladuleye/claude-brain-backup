@@ -1,0 +1,12 @@
+# claude-brain-backup
+
+This is a private backup of what Claude has learned while working with Daniel. If the laptop or the Claude setup is ever lost, restore from here.
+
+- `memory/` holds Claude Code's persistent memory files. `MEMORY.md` is the index. Restore them to `~/.claude/projects/C--Users-Eriol/memory/`.
+- `vault/` holds the Roblox Sauce Obsidian vault, Daniel's rulebook. Media over the GitHub size limit is left out.
+- `study/` holds the video-study pipeline, notes, the R6 animation research, the Krita animation scripts and the rhino design notes.
+- `CLAUDE.md` holds the global instructions.
+
+Skills live in a separate repo, `claude-skills-backup`.
+
+To update this backup, run `sync.ps1 "message"`. It mirrors everything here, commits and pushes. Claude runs it after every session where it learns something.
