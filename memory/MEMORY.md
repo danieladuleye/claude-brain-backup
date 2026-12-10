@@ -5,6 +5,7 @@
 - [Push skills to GitHub](push-skills-to-github.md) — every new/changed skill: commit + push ~/.claude/skills to danieladuleye/claude-skills-backup
 - [Learning list: 3D animation](learning-list-3d-animation.md) — Spider-Verse-style stylised 3D animation is queued to learn (after the pet pack)
 - [Pack pet design rules](pack-pet-design-rules.md) — custom animals: build on the closest PACK animal's construction + refs; petlib kit, texture/rig/anim rules
+- [Learning backlog](learning-backlog.md) — what to get properly good at (JJK-level 2D, R6 easing/joints, Figma UI kits, image→3D) + honest gap: videos weren't studied frame by frame
 - [Animation quality gate](animation-quality-gate.md) — rig anims: real reference + hand-keyed key poses + playback review; procedural sine R6 anims rejected 2026-12-10
 - [Study before building](study-before-building.md) — never build a style before studying the reference; say "not studied yet" instead (Kekuzav anime UI, 2026-12-09)
 
