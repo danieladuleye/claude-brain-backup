@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: e392b986-a88f-4781-92a7-e35ea23a36a7
-  modified: 2026-12-10T17:23:57.117Z
+  modified: 2026-12-10T17:34:03.381Z
 ---
 
 For CUSTOM animals (no source model), build on the construction of the closest pack animal, never invented proportions. Penguin v1-v3 (my own spindle/barrel shapes) were called "ugly trash"; v4 built on the pack owl/chicken grammar worked. Camel only worked after studying the pack llama up close.
@@ -28,6 +28,14 @@ Rhino v2 was called "ass up close": the fold bands were thin planks stuck onto t
 - Brows and eyes lie on the plane they sit on, angled with it, like the pack bull's brow slab and the gorilla's brow ledge.
 - Measure the real surface (BVH raycast of the built mesh) before placing features on a sloped head. My straight-line estimate missed the sloped head top, and the brow poked out above it.
 - Always render the closest pack heads close-up next to mine, and check my own model close-up from the front and three-quarter views, not just far away.
+
+## Carry lessons forward: mouths, one mass, references (Daniel, 2026-12-10, rhino v4-v5)
+- **Procedure is mandatory every time:** real photos, then stylised and low-poly models of the same animal, then close-up renders of the closest pack parts, then a written design file. Only then build. Skipping it made the rhino head read as a rat.
+- **Mouths:** the lower jaw follows the head silhouette and tapers to a chin, never a plain block. The upper lip or muzzle overhangs it (overbite), and the dark mouth is recessed between them, showing as a line along the front AND the sides (like the whale and the pack crocodile).
+- **Eyes:** white plate flush on a FLAT face with the pupil inset by an even border. NO catch-light or glint dot; the pack never has one. The pupil never reaches past the white.
+- **One mass:** neck humps and head blocks must be one hull, or sink deep into their neighbour. Separate blocks floated or left seam lines.
+- **Joins:** tails and other appendages run INTO their tuft or end piece. Ending flush at a flat face leaves a visible chip.
+- **Ears:** cupped, a thick rim leaf rooted wide in the skull with the pink bowl recessed into its face. Never a flat blade.
 
 ## Alternate pack and custom animals (Daniel, 2026-12-10)
 Interleave: after a pack animal, do one NOT in the pack (own design built on the closest pack animal's construction + real reference study), then a pack one, and so on. Don't neglect this; he won't keep reminding. Design changes must be real geometry changes (new parts, re-cut shapes, bent/segmented forms), never just a rotated or scaled existing piece - that reads as a bug, not a design.

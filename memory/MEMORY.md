@@ -1,6 +1,7 @@
 # Memory Index
 
 - [Blender MCP port conflict](blender-mcp-port-conflict.md) — timeouts on 9876 = two MCP add-ons on one port; `bpy.ops.mcp.stop_server()`; Studio "Export as .obj" = whole place
+- [Backup everything to GitHub](backup-everything-to-github.md) — after every session: skills repo + run claude-brain-backup\sync.ps1 (memory, vault, study notes)
 - [Push skills to GitHub](push-skills-to-github.md) — every new/changed skill: commit + push ~/.claude/skills to danieladuleye/claude-skills-backup
 - [Learning list: 3D animation](learning-list-3d-animation.md) — Spider-Verse-style stylised 3D animation is queued to learn (after the pet pack)
 - [Pack pet design rules](pack-pet-design-rules.md) — custom animals: build on the closest PACK animal's construction + refs; petlib kit, texture/rig/anim rules
