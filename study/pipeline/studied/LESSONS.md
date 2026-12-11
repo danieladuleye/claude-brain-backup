@@ -25,5 +25,30 @@
 21. **FX (dust, fire, smoke, explosions) are drawn straight ahead, frame by frame,** not generated from circles. Practise FX loops. (v8quCbt4C-c, JxgmJanVR2U)
 22. **Always turn on the onion skin and keep a fixed canvas** (registration) when drawing frames. (QJ6aXaCJu6c, 9ytf-Ujpr9g)
 
+## Drawing (tier0)
+23. **Three stages: construction, then refinement, then polish.** Never start with the contour. (4KfmA6cEpU0, qQ9LRsU8Mfs)
+24. **Body = head + chest egg (vest) + pelvis bowl (briefs),** counter-tilting, with the abdomen as the flexible gap; drumstick limbs; joint circles/boxes. Only 3 proportion rules: the crotch is the body's midpoint, the knee the leg's midpoint, the elbow the arm's midpoint. (4KfmA6cEpU0, 2DVbargQCaY)
+25. **Gesture first:** a line of action, then C, S and straight curves (not sticks), contrapposto shoulder/hip tilt, the weight leg under the head, a floor cross. (3oxYqRg9-Dk, zYeURjH_ytY, iNbrwNspDFE)
+26. **Force flows:** alternating offset curves into the ground, one unbroken force line from the planted foot to the striking hand, and the rear arm pulled back at impact. (t-crXRMju-Y)
+27. **Hands:**
+    - palm brick, knuckle row on an arc, every joint row on an arc;
+    - fingers in 3 equal segments drawn with 3 strokes, angular on top and padded underneath;
+    - webbing lower than the knuckles;
+    - the thumb is a big thenar wedge from the wrist;
+    - curled fingers converge to the thumb;
+    - foreshortening = overlapping joint spheres.
+    (vUSWfeY7xAs, Pj-sHRh8Ep4, BX0N3Aj3VCE, YcM5PHft0EQ)
+28. **Heads (Loomis):** a ball with the sides sliced (oval about 2/3), crosshairs on every plane, three equal facial steps, the ear behind the side plane; guide curvature follows the camera angle. (A6KMT4Potss, OUODCm4SMN8)
+29. **Silhouette first, then shapes, then detail.** Block in with straight segments, then curve them. (lCaf9RHEfpc, qQ9LRsU8Mfs)
+30. **Tapered strokes,** with complex curves built from overlapping short strokes; dot-to-dot ghosting for accuracy. (xZYpXKqY4iA, 38Mn_Unv4Uw)
+31. **Perspective:** the horizon is the camera height; boxes go to the vanishing points; a tilted horizon makes a dynamic camera. (g9ge4XBNRwA, BYlW8XC0MlI)
+32. **Anime eyes:** a thick upper lid that clips the iris, a thin lower lid; the expression lives in the lid angle. (7RDY3z3JxhM)
+
+## Body mechanics (tier2)
+33. **Walk:** contact, down (lowest), passing (free knee lifted), up (highest); arms opposite, widest at down. Use head/hip/feet guide lines; pre-mark footprints so the feet don't slide; animate in layers (bob, then legs, then arms). (tsDtF1IXPyQ, 2y6aVz0Acx0, cwX0Z1GB5rg)
+34. **Walk personality knobs:** timing (which pose holds longer), position (lean, arm height), offset (head or bounce lag). (2y6aVz0Acx0)
+35. **Wave principle:** flexible things bend in S-curves; the wave travels from the anchored root to the free tip with a growing amplitude. (kLPqW3g9yPs)
+36. **Quadruped walk:** BL, FL, BR, FR on a heartbeat rhythm; grounded feet move back the same distance every frame. (fzaSRNTbJX8)
+
 ## Why my earlier stickman work felt fake
 - Even spacing between code keys (smoothstep everywhere), no cushion drawings, everything on the same exposure, and no favours on hits. Lessons 3, 4 and 6 fix it directly.
