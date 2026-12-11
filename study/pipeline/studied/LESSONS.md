@@ -50,5 +50,61 @@
 35. **Wave principle:** flexible things bend in S-curves; the wave travels from the anchored root to the free tip with a growing amplitude. (kLPqW3g9yPs)
 36. **Quadruped walk:** BL, FL, BR, FR on a heartbeat rhythm; grounded feet move back the same distance every frame. (fzaSRNTbJX8)
 
+37. **Offset:** a child part (forearm, hand, prop, hair) lags its parent by 1-2 frames, then overshoots and settles at a stop. Flexible things bend back at a reversal; rigid ones don't. (vVg9fM0I2bA)
+38. **Never ship a rotoscoped pose.** Split the body into top, middle and bottom, and push one section toward the next action. Keep the silhouette clear, with the hands outside the body and the legs separated. (WWVD7pwDpJA)
+39. **Line of action recipe:** hip line, then the chest line tilted the opposite way, then the spine, then one C or S from head to toe, carried on through the reaching arm or weapon. Even standing poses curve. (3yh9zZHeRjA, x-EHFaGoMKI)
+40. **Foreshortening:**
+    - Overlap: a limb pointing at the camera collapses into circles.
+    - Proximity: things near the lens get huge.
+    - Draw a tapering envelope first: wide end at the camera, narrow at the head for a low angle and at the feet for a high angle.
+    - Five cross-section bands whose gaps shrink with distance.
+    (ZqIZZkATs1w, LXjSduaOXEk)
+41. **Rotate boxes, not drawings:**
+    - Every rotated form has its own vanishing points; characters never sit on the room grid.
+    - Box the head, chest and pelvis at separate tilts.
+    - Ellipse method: move the corners around the axis, and the vanishing points slide on a track perpendicular to the axis.
+    - Copying detail teaches nothing; boxing the form lets you redraw it in any pose.
+    (ddKwkqNG-Uc, MNA1oBmWRY4, qGs8-xBForM)
+42. **Shorthand ladder for rough passes:**
+    - a stick figure with shoulder and hip bars
+    - a skeleton with an S-shaped spine
+    - a flour-sack torso with noodle limbs
+    - sausage limbs (taper them to avoid flat parallel lines)
+    - loose continuous lines (energy; the proportions break, then get fixed at tie-down)
+    - building blocks
+    Priority: clarity first, then mechanics, then solid drawing. (EOb1BijMBjU, pUsTaB8iZg8)
+43. **Walk keys in order:** high, contact (furthest reach), then low (squash before the push).
+    - At about 16 frames a step on ones it reads smooth.
+    - Lean forward, swing the arms wide with the hands dragging, and bend the limbs softly.
+    - Draw the head-bounce curve first.
+    (5bUZc45wtXw, WZwp5y875ns)
+44. **Energy:**
+    - Isolate the load-up and release extremes first.
+    - Track separate arcs for the head and hand; the hand peaks 2-4 frames after the head.
+    - Act it out, or rehearse the stroke in the air.
+    (xNQUGUFtmpU)
+45. **Impact timing at 30 fps (pixel axe):**
+    - raise about 3 frames, wind about 3, strike 3-4 frames with big jumps
+    - then HOLD the impact for 10-14 frames
+    - add a secondary jolt on something nearby
+    (J1sFBDQt8J0)
+46. **Big jumps:** hold a long low crouch (about 27 frames at 30 fps), then explode into an extension and hold it. Locomotion carries attitude: joy means a lifted chest, high knees and airtime. (vkfXzY_KnJ4, 8vdmpBppo4M)
+47. **Pose checklist:**
+    - one line of action
+    - one side simple and the other complex
+    - a straight against a curve
+    - hips, chest and head counter-rotated
+    - the weight line over the support
+    - limb lines flowing into each other
+    - attitude readable with the face hidden
+    (mLNpqL8Q9Ao)
+48. **Squash and stretch keeps the volume.** Stretch makes it longer and thinner; squash makes it shorter and wider. Rigid materials deform less. (GQtQFWGr0m4)
+49. **Cloth:** folds radiate from the tension points.
+    - One support gives pipe folds; two give a diaper fold.
+    - A bend gives a half-lock; a twist gives a spiral.
+    - Hair and cloth flow opposite to the motion.
+    (S1eR1rcPlHc, 0hUJSdSmSCM)
+50. **Practice drills:** gestures in sequence (6-8 one-minute gestures of one action in a row); a mini model sheet before animating any character; rough passes held on 8s, thinking in shapes, not lines. (xGhYfLQWbp0, qO1DZCi27Xg, wnjet_kvkUo)
+
 ## Why my earlier stickman work felt fake
 - Even spacing between code keys (smoothstep everywhere), no cushion drawings, everything on the same exposure, and no favours on hits. Lessons 3, 4 and 6 fix it directly.
