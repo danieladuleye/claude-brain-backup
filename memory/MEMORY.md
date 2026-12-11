@@ -7,6 +7,7 @@
 - [Pack pet design rules](pack-pet-design-rules.md) — custom animals: build on the closest PACK animal's construction + refs; petlib kit, texture/rig/anim rules
 - [Learning backlog](learning-backlog.md) — what to get properly good at (JJK-level 2D, R6 easing/joints, Figma UI kits, image→3D) + honest gap: videos weren't studied frame by frame
 - [Animation quality gate](animation-quality-gate.md) — rig anims: real reference + hand-keyed key poses + playback review; procedural sine R6 anims rejected 2026-12-10
+- [Hand drawn = mouse](hand-drawn-means-mouse.md) — "hand drawn" means drawing stroke by stroke with the mouse via computer use in Krita, never code-generated shapes
 - [Study before building](study-before-building.md) — never build a style before studying the reference; say "not studied yet" instead (Kekuzav anime UI, 2026-12-09)
 
 - [Backlog 2026-11-28](backlog-2026-11-28.md) — READ FIRST: Daniel's queued work. Rodeo Royale rework next (Christmas), ~40…
