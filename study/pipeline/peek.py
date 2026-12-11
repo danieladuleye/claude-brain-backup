@@ -7,6 +7,18 @@ t = None
 for n in ('transcript.txt', 'transcript-clean.txt'):
     p = os.path.join(d, n)
     if os.path.exists(p): t = open(p, encoding='utf-8', errors='ignore').read(); break
+if not t:
+    v = glob.glob(os.path.join(d, '*.vtt'))
+    if v:   # youtube auto-subs: rebuild "[m:ss.s] text" lines, dropping the rolling duplicates
+        lines, last_txt, ts = [], None, None
+        for ln in open(v[0], encoding='utf-8', errors='ignore'):
+            ln = ln.strip()
+            mm = re.match(r'(\d+):(\d+):(\d+)\.\d+ -->', ln)
+            if mm: ts = int(mm.group(1)) * 3600 + int(mm.group(2)) * 60 + int(mm.group(3)); continue
+            ln = re.sub(r'<[^>]+>', '', ln)
+            if not ln or ln.startswith(('WEBVTT', 'Kind', 'Language')) or ln == last_txt or ts is None: continue
+            lines.append(f'[{ts // 60:02d}:{ts % 60:02d}.0] {ln}'); last_txt = ln
+        t = '\n'.join(lines)
 if not t: print('NO TRANSCRIPT'); sys.exit()
 out, last = [], -99
 for line in t.splitlines():
