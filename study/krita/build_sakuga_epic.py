@@ -79,11 +79,15 @@ def draw_smooth_impact(ops, cam, stage, focal, f, sc, sy, sc_scarf):
         ops.append(op_fill("Impact_Flash", [[0, 0], [1920, 0], [1920, 1080], [0, 1080]], "#070910"))
         draw_solved_fighter(ops, "Impact_Flash", cam, "#ef233c", "#9b1126", "#ff758f", sc, sc_scarf)
         draw_solved_fighter(ops, "Impact_Flash", cam, "#06d6e0", "#087f8c", "#a5f3fc", sy)
-        ops.append(op_stroke("Impact_Flash", [(fx, fy, 1.0), (fx + 2, fy + 2, 1.0)], "#ffffff", 310, opacity=0.90, preset="b) Airbrush Soft"))
+        ops.append(op_stroke("Impact_Flash", [(fx, fy, 1.0), (fx + 2, fy + 2, 1.0)], "#ffffff", 185, opacity=0.92, preset="b) Airbrush Soft"))
         bursts = []
-        for k in range(14):
-            a = math.radians(k * (360.0 / 14.0) + rng.uniform(-6, 6))
-            bursts.append(mk_stroke([[fx + 18 * math.cos(a), fy + 18 * math.sin(a)], [fx + 410 * math.cos(a), fy + 410 * math.sin(a)]], "#ffffff", 11, 0.1, 0.72, smoothing=1))
+        for k in range(18):
+            a = math.radians(k * (360.0 / 18.0) + rng.uniform(-5, 5))
+            r_in = 14
+            r_out = rng.uniform(320, 620) if k % 2 == 0 else rng.uniform(190, 340)
+            w = 18 if k % 3 == 0 else 9
+            bursts.append(mk_stroke([[fx + r_in * math.cos(a), fy + r_in * math.sin(a)], [fx + r_out * math.cos(a), fy + r_out * math.sin(a)]],
+                                    "#ffffff" if k % 3 != 1 else "#38bdf8", w, 0.08, 0.88, 0.96, smoothing=1))
         ops.append(op_ink_multi("Impact_Flash", bursts))
         return
 
@@ -127,8 +131,8 @@ def draw_smooth_impact(ops, cam, stage, focal, f, sc, sy, sc_scarf):
 
 def draw_ducvu_explosion(ops, cam, cx, ground_y, t_norm, f):
     expand = math.sin(min(1.0, t_norm * 1.1) * math.pi * 0.5)
-    rise = lerp(0, 245, t_norm ** 1.1)
-    smoke_fade = clamp(1.0 - max(0.0, t_norm - 0.52) / 0.52, 0.12, 1.0)
+    rise = lerp(0, 265, t_norm ** 1.05)
+    smoke_fade = clamp(1.0 - max(0.0, t_norm - 0.44) / 0.54, 0.08, 1.0)
     fire_fade = clamp(1.0 - max(0.0, t_norm - 0.14) / 0.45, 0.0, 1.0)
 
     for dir_s in (-1, 1):
@@ -205,9 +209,6 @@ def emit_frame(f, cam, cr_p, cy_p, bg_mode="arena", ground_y=800.0, wind=(-14.0,
             shadows.append((sy["hip"][0], sy["scale"]))
     draw_bg(fops, cam, ground_y, bg_mode, f, shadows=shadows, pitch_blend=pitch_blend)
 
-    if explosion is not None:
-        draw_ducvu_explosion(fops, cam, 1110, ground_y, explosion, f)
-
     for item in (vfx or []):
         if item[0] == "back_fill":
             fops.append(op_fill("Scene_FX", cam.xform_xy(item[1]), item[2], item[3]))
@@ -215,10 +216,15 @@ def emit_frame(f, cam, cr_p, cy_p, bg_mode="arena", ground_y=800.0, wind=(-14.0,
             cx_d, cy_d, rx_d, ry_d, sd_d, op_d = item[1:]
             fops.append(op_fill("Scene_FX", cam.xform_xy(organic_blob(cx_d, cy_d, rx_d, ry_d, seed=sd_d)), "#334155", opacity=op_d))
 
-    if sc:
-        draw_solved_fighter(fops, "Scene_FX", cam, "#ef233c", "#9b1126", "#ff758f", sc, sc_scarf, rim_col="#fda4af")
+    # Draw Cyan before crater explosion so the billowing blast naturally engulfs Cyan on impact!
     if sy:
         draw_solved_fighter(fops, "Scene_FX", cam, "#06d6e0", "#087f8c", "#a5f3fc", sy, rim_col="#a5f3fc")
+
+    if explosion is not None:
+        draw_ducvu_explosion(fops, cam, 1110, ground_y, explosion, f)
+
+    if sc:
+        draw_solved_fighter(fops, "Scene_FX", cam, "#ef233c", "#9b1126", "#ff758f", sc, sc_scarf, rim_col="#fda4af")
 
     ink_vfx = []
     for item in (vfx or []):
@@ -378,29 +384,35 @@ for f in range(240):
             lu = ease((f - 125) / 14.0, "io")
             cr_p = interp_pose_params(CR_AIR_HEEL, P((760, 310), 1, 125, 14, 6, 0.85, 34, 14, -125, 42, 22, 36, -22, 46, feet=False), lu, 0.18)
             emit_frame(f, cam, cr_p, cy_air(lerp(1210, 1140, lu), lerp(585, 675, lu), 230 + lu * 90), bg_mode="sky_orbit", wind=(-16, -22.0))
-    elif f <= 168:
-        # Act 4: Top-Down Bird's-Eye Foreshortened Meteor Dive!
-        u = ease((f - 140) / 28.0, "in")
-        cam = Cam(960, 560, lerp(0.96, 1.20, u), lerp(-4, 6, u))
-        cy_p = cy_air(lerp(1140, 995, u), lerp(640, 575, u), 320 + f * 8, scale=lerp(1.02, 0.44, u))
-        # up_vec(+142..+152) pitches head-first diagonally DOWN-RIGHT; arms reach down-right (+32, +10) ahead of spine!
+    elif f <= 165:
+        # Act 4: Top-Down Bird's-Eye Foreshortened Meteor Dive with dramatic depth zoom & edge tunnel streaks!
+        u = ease((f - 140) / 25.0, "in")
+        cam = Cam(960, 560, lerp(0.86, 1.42, u), lerp(-5, 8, u))
+        cy_p = cy_air(lerp(1110, 975, u), lerp(615, 565, u), 320 + f * 9, scale=lerp(1.06, 0.36, u))
         cr_p = interp_pose_params(
-            P((725, 355), 1, 134, 14, 6, 0.85, 34, 12, -135, 36, 18, 32, -22, 44, sc=1.54, aFl=1.24, feet=False),
-            P((905, 488), 1, 142, 16, 6, 0.90, 38,  8, -142, 30, 16, 28, -20, 42, sc=1.18, aFl=1.30, feet=False), u, 0.16)
+            P((670, 310), 1, 132, 16, 6, 0.85, 34, 12, -135, 38, 32, 54, -12, 62, sc=1.78, aFl=1.24, feet=False),
+            P((925, 505), 1, 144, 18, 6, 0.90, 38,  8, -142, 32, 24, 48, -18, 56, sc=0.82, aFl=1.32, feet=False), u, 0.16)
         fx = solve_pose(cr_p)["fistF"][:2]
-        pb = clamp((f - 160) / 8.0, 0.0, 0.65)
-        emit_frame(f, cam, cr_p, cy_p, bg_mode="birdseye", pitch_blend=pb, wind=(-8, -32.0),
-                   vfx=[("glow", [fx, (fx[0] + 2, fx[1] + 2)], "#ef233c", lerp(140, 235, u), 0.56),
-                        ("ink", [(cr_p["hip"][0] - 155, cr_p["hip"][1] - 210), fx], "#ffffff", 13, 0.92),
-                        ("ink", [(cr_p["hip"][0] - 195, cr_p["hip"][1] - 170), (fx[0] - 18, fx[1] + 18)], "#fda4af", 17, 0.84)])
+        pb = clamp((f - 157) / 8.0, 0.0, 0.72)
+        vfx = [("glow", [fx, (fx[0] + 2, fx[1] + 2)], "#ef233c", lerp(155, 245, u), 0.56),
+               ("ink", [(cr_p["hip"][0] - 155, cr_p["hip"][1] - 210), fx], "#ffffff", 13, 0.92),
+               ("ink", [(cr_p["hip"][0] - 195, cr_p["hip"][1] - 170), (fx[0] - 18, fx[1] + 18)], "#fda4af", 17, 0.84)]
+        for sp_i in range(6):
+            ang_s = math.radians(sp_i * 60 + (f % 4) * 9)
+            r1 = lerp(420, 290, u)
+            r2 = 980
+            vfx.append(("ink", [(960 + r1 * math.cos(ang_s), 560 + r1 * math.sin(ang_s)), (960 + r2 * math.cos(ang_s), 560 + r2 * math.sin(ang_s))], "#475569", 7, 0.52))
+        emit_frame(f, cam, cr_p, cy_p, bg_mode="birdseye", pitch_blend=pb, wind=(-8, -32.0), vfx=vfx)
     elif f <= 176:
-        # Seamless Plunge Entry onto Ground Arena (connects Bird's-Eye Dive into Crater Impact!)
-        u = ease((f - 169) / 7.0, "in")
-        dive_p = P((720, 120), 1, 110, 16, 6, 0.85, 36, 10, -142, 38, 28, 36, -24, 38, sc=1.08, aFl=1.22, feet=False)
+        # Wide Sky Plunge into Arena Crater! Both fighters drop steeply into frame and collide right on f177!
+        u = ease((f - 166) / 10.0, "in")
+        dive_p = P((560, 45), 1, 118, 16, 6, 0.85, 36, 12, -142, 38, 30, 46, -18, 52, sc=1.02, aFl=1.24, feet=False)
         cr_p = interp_pose_params(dive_p, CR_CRATER_STR, u)
-        cr_p["hip"] = (lerp(720, CR_CRATER_STR["hip"][0], u), lerp(120, CR_CRATER_STR["hip"][1], u))
-        emit_frame(f, Cam(960, 560, lerp(1.06, 1.22, u), -3.0), cr_p, cy_air(lerp(950, 1140, u), lerp(175, 765, u), 70),
-                   wind=(-12, -26.0), vfx=[("ink", [(840, 120), (1055, 725)], "#38bdf8", 16, 0.92), ("ink", [(720, 80), (960, 645)], "#ef233c", 20, 0.90)])
+        cr_p["hip"] = (lerp(560, CR_CRATER_STR["hip"][0], u), lerp(45, CR_CRATER_STR["hip"][1], u))
+        cy_y = lerp(110, 775, u)
+        emit_frame(f, Cam(960, 560, lerp(1.00, 1.24, u), lerp(-4.0, -3.0, u)), cr_p, cy_air(lerp(980, 1150, u), cy_y, 75),
+                   wind=(-12, -26.0), vfx=[("ink", [(840, max(40, cy_y - 260)), (1060, cy_y - 10)], "#38bdf8", 16, 0.92),
+                                           ("ink", [(cr_p["hip"][0] - 120, max(20, cr_p["hip"][1] - 240)), (cr_p["hip"][0] + 60, cr_p["hip"][1] + 40)], "#ef233c", 20, 0.90)])
     elif f <= 183:
         # Act 5.1: CRATER SLAM + 4-stage Impact Frame + Explosion ignition
         if f == 177:
