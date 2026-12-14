@@ -76,19 +76,21 @@ def draw_smooth_impact(ops, cam, stage, focal, f, sc, sy, sc_scarf):
     fx, fy = cam.xform(*focal)
     rng = random.Random(1000 + f * 29)
     if stage == "flare":
-        ops.append(op_fill("Impact_Flash", [[0, 0], [1920, 0], [1920, 1080], [0, 1080]], "#070910"))
+        ops.append(op_fill("Impact_Flash", [[0, 0], [1920, 0], [1920, 1080], [0, 1080]], "#05070e"))
         draw_solved_fighter(ops, "Impact_Flash", cam, "#ef233c", "#9b1126", "#ff758f", sc, sc_scarf)
         draw_solved_fighter(ops, "Impact_Flash", cam, "#06d6e0", "#087f8c", "#a5f3fc", sy)
-        ops.append(op_stroke("Impact_Flash", [(fx, fy, 1.0), (fx + 2, fy + 2, 1.0)], "#ffffff", 185, opacity=0.92, preset="b) Airbrush Soft"))
-        bursts = []
-        for k in range(18):
-            a = math.radians(k * (360.0 / 18.0) + rng.uniform(-5, 5))
-            r_in = 14
-            r_out = rng.uniform(320, 620) if k % 2 == 0 else rng.uniform(190, 340)
-            w = 18 if k % 3 == 0 else 9
-            bursts.append(mk_stroke([[fx + r_in * math.cos(a), fy + r_in * math.sin(a)], [fx + r_out * math.cos(a), fy + r_out * math.sin(a)]],
-                                    "#ffffff" if k % 3 != 1 else "#38bdf8", w, 0.08, 0.88, 0.96, smoothing=1))
-        ops.append(op_ink_multi("Impact_Flash", bursts))
+        ops.append(op_stroke("Impact_Flash", [(fx, fy, 1.0), (fx + 2, fy + 2, 1.0)], "#38bdf8", 210, opacity=0.65, preset="b) Airbrush Soft"))
+        # Crisp geometric radial starburst needles (filled wedges always render razor sharp at 24fps!)
+        n_rays = 18
+        star_pts = []
+        for k in range(n_rays * 2):
+            a = math.radians(k * (180.0 / n_rays) + (rng.uniform(-4, 4) if k % 2 == 0 else 0))
+            if k % 2 == 0:
+                r = rng.uniform(220, 440) if (k // 2) % 3 == 0 else rng.uniform(110, 210)
+            else:
+                r = rng.uniform(24, 42)
+            star_pts.append([round(fx + r * math.cos(a), 1), round(fy + r * math.sin(a), 1)])
+        ops.append(op_fill("Impact_Flash", star_pts, "#ffffff", opacity=0.96))
         return
 
     if stage in ("black", "white"):
@@ -96,25 +98,29 @@ def draw_smooth_impact(ops, cam, stage, focal, f, sc, sy, sc_scarf):
         fg_c = "#f8fafc" if stage == "black" else "#05070c"
         acc_c = "#fb7185" if stage == "black" else "#0284c7"
         ops.append(op_fill("Impact_Flash", [[0, 0], [1920, 0], [1920, 1080], [0, 1080]], bg_c))
+        # High-contrast radial manga speed wedges around the viewport aiming right at focal impact
+        for i in range(22):
+            a = math.radians(i * (360.0 / 22.0) + rng.uniform(-4.5, 4.5))
+            r_in = rng.uniform(230, 460) if stage == "black" else rng.uniform(190, 390)
+            r_out = 1350.0
+            half_w = rng.uniform(0.012, 0.036) if (i % 3 != 0) else rng.uniform(0.045, 0.075)
+            p_tip = [round(fx + r_in * math.cos(a), 1), round(fy + r_in * math.sin(a), 1)]
+            p_l = [round(fx + r_out * math.cos(a - half_w), 1), round(fy + r_out * math.sin(a - half_w), 1)]
+            p_r = [round(fx + r_out * math.cos(a + half_w), 1), round(fy + r_out * math.sin(a + half_w), 1)]
+            ops.append(op_fill("Impact_Flash", [p_tip, p_l, p_r], fg_c, opacity=0.95))
+
         strokes = []
-        # Asymmetric varied manga speed wedges + shockwave shards (per CtO_XE2Nrho & XWLX25o650c study)
-        for i in range(32):
-            a = math.radians(i * (360.0 / 32.0) + rng.uniform(-5, 5))
-            r_in = rng.uniform(190, 410) if stage == "black" else rng.uniform(150, 320)
-            r_out = 1380.0
-            w = rng.uniform(3, 15) if (i % 3 != 0) else rng.uniform(22, 42)
-            strokes.append(mk_stroke([[fx + r_in * math.cos(a), fy + r_in * math.sin(a)], [fx + r_out * math.cos(a), fy + r_out * math.sin(a)]], fg_c, w, 0.78, 0.05, smoothing=1))
-        # Broken kinetic shockwave ring arcs around focal impact
-        for arc_s, arc_e, rad in [(20, 110, 260), (140, 240, 290), (265, 345, 250)]:
+        # Broken kinetic shockwave ring arcs + jagged lightning cracks
+        for arc_s, arc_e, rad in [(15, 115, 240), (140, 245, 275), (270, 350, 235)]:
             arc_pts = [[fx + rad * math.cos(math.radians(a)), fy + rad * math.sin(math.radians(a))] for a in range(arc_s, arc_e, 14)]
-            strokes.append(mk_stroke(arc_pts, acc_c, 9, 0.35, 0.35, 0.92, 1))
+            strokes.append(mk_stroke(arc_pts, acc_c, 10, 0.25, 0.25, 0.94, 1))
         for _ in range(5):
             a0 = math.radians(rng.uniform(0, 360))
             pts = [[fx + 35 * math.cos(a0), fy + 35 * math.sin(a0)]]
             for st in range(1, 5):
                 r = 35 + st * rng.uniform(85, 145)
                 pts.append([fx + r * math.cos(a0 + rng.uniform(-0.22, 0.22)), fy + r * math.sin(a0 + rng.uniform(-0.22, 0.22))])
-            strokes.append(mk_stroke(pts, acc_c, rng.uniform(6, 12), 0.2, 0.6, smoothing=0))
+            strokes.append(mk_stroke(pts, acc_c, rng.uniform(6, 12), 0.15, 0.45, smoothing=0))
         ops.append(op_ink_multi("Impact_Flash", strokes))
         if sc:
             draw_solved_fighter(ops, "Impact_Flash", cam, fg_c, fg_c, fg_c, sc, sc_scarf)
@@ -232,7 +238,15 @@ def emit_frame(f, cam, cr_p, cy_p, bg_mode="arena", ground_y=800.0, wind=(-14.0,
         if k == "fill":
             fops.append(op_fill("Scene_FX", cam.xform_xy(item[1]), item[2], item[3]))
         elif k == "ink":
-            ink_vfx.append(mk_stroke(cam.xform_xy(item[1]), item[2], item[3] * cam.zoom, 0.35, 0.35, item[4], 1))
+            pts_raw = cam.xform_xy(item[1])
+            if len(pts_raw) == 2:
+                # 2-point ink strokes disappear under high taper; add a midpoint pressure peak for crisp tapered speed streaks
+                p0, p1 = pts_raw[0], pts_raw[1]
+                pts_p = [[p0[0], p0[1], 0.22], [round((p0[0]+p1[0])*0.5, 1), round((p0[1]+p1[1])*0.5, 1), 1.0], [p1[0], p1[1], 0.16]]
+                ink_vfx.append(mk_stroke(pts_p, item[2], item[3] * cam.zoom, 0.0, 0.0, item[4], 1))
+            else:
+                pts_p = [[p[0], p[1], 0.35 if idx in (0, len(pts_raw)-1) else 0.98] for idx, p in enumerate(pts_raw)]
+                ink_vfx.append(mk_stroke(pts_p, item[2], item[3] * cam.zoom, 0.0, 0.0, item[4], 1))
         elif k == "glow":
             pts = [(cam.xform(p[0], p[1])[0], cam.xform(p[0], p[1])[1], 1.0) for p in item[1]]
             fops.append(op_stroke("Scene_FX", pts, item[2], item[3] * cam.zoom, opacity=item[4], preset="b) Airbrush Soft"))
@@ -404,27 +418,28 @@ for f in range(240):
             vfx.append(("ink", [(960 + r1 * math.cos(ang_s), 560 + r1 * math.sin(ang_s)), (960 + r2 * math.cos(ang_s), 560 + r2 * math.sin(ang_s))], "#475569", 7, 0.52))
         emit_frame(f, cam, cr_p, cy_p, bg_mode="birdseye", pitch_blend=pb, wind=(-8, -32.0), vfx=vfx)
     elif f <= 176:
-        # Wide Sky Plunge into Arena Crater! Both fighters drop steeply into frame and collide right on f177!
+        # Wide Sky Plunge Follow-Cam into Arena Crater (keeps both diving fighters framed cleanly mid-screen!)
         u = ease((f - 166) / 10.0, "in")
-        dive_p = P((560, 45), 1, 118, 16, 6, 0.85, 36, 12, -142, 38, 30, 46, -18, 52, sc=1.02, aFl=1.24, feet=False)
+        dive_p = P((650, 145), 1, 118, 16, 6, 0.85, 36, 12, -142, 38, 30, 46, -18, 52, sc=1.04, aFl=1.24, feet=False)
         cr_p = interp_pose_params(dive_p, CR_CRATER_STR, u)
-        cr_p["hip"] = (lerp(560, CR_CRATER_STR["hip"][0], u), lerp(45, CR_CRATER_STR["hip"][1], u))
-        cy_y = lerp(110, 775, u)
-        emit_frame(f, Cam(960, 560, lerp(1.00, 1.24, u), lerp(-4.0, -3.0, u)), cr_p, cy_air(lerp(980, 1150, u), cy_y, 75),
-                   wind=(-12, -26.0), vfx=[("ink", [(840, max(40, cy_y - 260)), (1060, cy_y - 10)], "#38bdf8", 16, 0.92),
-                                           ("ink", [(cr_p["hip"][0] - 120, max(20, cr_p["hip"][1] - 240)), (cr_p["hip"][0] + 60, cr_p["hip"][1] + 40)], "#ef233c", 20, 0.90)])
+        cr_p["hip"] = (lerp(650, CR_CRATER_STR["hip"][0], u), lerp(145, CR_CRATER_STR["hip"][1], u))
+        cy_y = lerp(215, 775, u)
+        cam = Cam(960, lerp(310, 560, u), lerp(1.00, 1.24, u), lerp(-4.0, -3.0, u))
+        emit_frame(f, cam, cr_p, cy_air(lerp(990, 1150, u), cy_y, 75),
+                   wind=(-12, -26.0), vfx=[("ink", [(850, max(50, cy_y - 240)), (1060, cy_y - 10)], "#38bdf8", 16, 0.92),
+                                           ("ink", [(cr_p["hip"][0] - 115, max(30, cr_p["hip"][1] - 230)), (cr_p["hip"][0] + 60, cr_p["hip"][1] + 40)], "#ef233c", 20, 0.90)])
     elif f <= 183:
         # Act 5.1: CRATER SLAM + 4-stage Impact Frame + Explosion ignition
         if f == 177:
-            emit_frame(f, Cam(960, 560, 1.24, -4.0), CR_CRATER_STR, CY_DOWNED, vfx=[("glow", [(1095, 785), (1097, 785)], "#ffffff", 280, 0.85)])
+            emit_frame(f, Cam(960, 560, 1.24, -4.0), CR_CRATER_STR, CY_DOWNED, vfx=[("glow", [(1035, 760), (1037, 760)], "#ffffff", 220, 0.85)])
         elif f == 178:
-            emit_frame(f, Cam(965, 555, 1.28, -4.5), CR_CRATER_STR, CY_DOWNED, impact=("flare", (1095, 785)))
+            emit_frame(f, Cam(965, 555, 1.28, -4.5), CR_CRATER_STR, CY_DOWNED, impact=("flare", (1035, 760)))
         elif f == 179:
-            emit_frame(f, Cam(955, 568, 1.32, -5.0), CR_CRATER_STR, CY_DOWNED, impact=("black", (1095, 785)))
+            emit_frame(f, Cam(955, 568, 1.32, -5.0), CR_CRATER_STR, CY_DOWNED, impact=("black", (1035, 760)))
         elif f == 180:
-            emit_frame(f, Cam(968, 550, 1.35, 4.0), CR_CRATER_STR, CY_DOWNED, impact=("white", (1095, 785)))
+            emit_frame(f, Cam(968, 550, 1.35, 4.0), CR_CRATER_STR, CY_DOWNED, impact=("white", (1035, 760)))
         elif f == 181:
-            emit_frame(f, Cam(952, 570, 1.22, -3.0), CR_CRATER_STR, CY_DOWNED, impact=("rim", (1095, 785)), explosion=0.06)
+            emit_frame(f, Cam(952, 570, 1.22, -3.0), CR_CRATER_STR, CY_DOWNED, impact=("rim", (1035, 760)), explosion=0.06)
         else:
             emit_frame(f, Cam(972, 548, 1.16, 2.5), CR_CRATER_STR, CY_DOWNED, explosion=0.14)
     else:
