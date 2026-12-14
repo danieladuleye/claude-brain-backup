@@ -1,0 +1,18 @@
+STUDIED 2026-12-14
+
+# How to Animate in Clip Studio Paint 2025: Full Pipeline (Dong Chang, CSP v4) — `44:33, 24 fps, Dong Chang / CSP v4`
+
+## What the frames show
+- `00:00–07:25`: Sets up CSP v4 (`2005x1128` output inside **`2334x1658` 200dpi A4 overflow + `Y=8px` offset**), pastes/locks A4 peg-hole template, turns timeline thumbnails to **None**, enables **Palette Colors on Timeline Clips**, unbinds `B` cycling from Airbrush/Decoration, binds `1/2` to Prev/Next Cell, `Ctrl` modifier -> **Rotate** + `Ctrl+R` Reset Rotation, and installs `Toiden`'s custom animator pencil (`Animator Senyo...`, `3px`).
+- `08:54–17:49`: Explains Normal vs Animation Folders (`each root layer/folder = 1 cell`), builds BG ground plane + foldered `A1` starting pose, shows **CSP v4 Puppet Warp** (`Edit -> Transform -> Puppet Warp`, pin joints to tweak arm length/pose cleanly at `13:22`), then adds `A2` peace-sign pose (`onion skin` + `Ctrl+T` whole folder scale), `1A` crouched eyes-closed **Anticipation**, and **Overshoot** (`compressed hair/skirt`, `16:20`).
+- `17:49–28:13`: Runs **`Rename in Timeline Order`**, draws spacing charts (`1/2 + 3/4` between `A1-A2`, favoring `A3` and `A4`), blocks timing on **`3s` -> `2s` fast lift -> `3s` settle** using temporary in-between track labels (`19:18`), demonstrates an optional **Tie-Down pass** (`orange` under-skirt body guide lines at `21:40` not to be inked later), and adds red/blue `iro-wake` lines + color-coded rough shading (`green` hair shadow, `orange` skin, `yellow` highlights, `light blue` other shadows).
+- `29:42–43:54`: Cleans up (`A clean` folder) with **zero-AA `2px` Uniform G-Pen** (`no pressure/tilt`) + Curve Tool `U` + aliased Eraser (`29:42–32:40`), draws all inbetweens (`31:11–34:09`, noting `1/3` spacing bias toward green onion skin), flats `A color` via `Fill (G)` (`Refer Other Layers`, `Close Gap=0`, `Tolerance=0`, `AA=OFF`, toggling **`Set as Draft Layer`** on `iro-wake` ONLY for shadow/highlight fills, `37:07–38:36`), turns off white paper to spot gaps (`38:36`), then exports either **`Targa` cells** / PNG sequence OR records a **`Smoothing` Auto Action macro** (`Merge Selected Layers -> Filter -> Blur -> Smoothing -> Next Cell`) and exports MP4 (`41:35–43:54`).
+
+## Technique (my words)
+1. **CSP v4 `Puppet Warp` + whole-folder `Ctrl+T` cut rework time dramatically:** Pin joints to fix stiff rough limbs instead of redrawing, and resize the entire animation folder at once if framing runs off-edge.
+2. **Keep `2px` mechanical uniform lines + zero AA through `Douga` and `Shiage`, smooth *only* at final export:** Anti-aliasing breaks zero-tolerance bucket fills; recording a `Merge -> Blur Smoothing -> Next Cell` Auto Action automates the final studio finish in seconds.
+3. **Toggle `Draft Layer` dynamically on `iro-wake` during painting:** Keep it non-Draft while filling base local colors (so lines stop ink? wait: actually base local color stops at black outline; shadows stop at `iro-wake` when `Draft` is OFF, then turn `Draft` ON to paint over the red/blue `iro-wake` borders cleanly? Careful: in Dong's workflow at `37:44`, `Exclude Draft Layers` is checked, so `Draft` OFF means Fill *stops* at `iro-wake`, and `Draft` ON lets Fill *ignore & paint over* `iro-wake`!).
+
+## What I take / fix
+- Configure the exact CSP v4 ergonomics before starting any cut: `2005x1128` output in `2334x1658` overflow (`Y+8`), `B` exclusive to Brush, `1/2` cell-flipping, `Ctrl` rotate + `Ctrl+R` reset, and the 3-step `Smoothing` Auto Action macro.
+- When `Exclude Draft Layers` is active on CSP Fill `G`, turn `Draft Layer` **ON** specifically when flooding across your `iro-wake` shadow/highlight borders into finished shadow/highlight colors — double check polarity per fill subtool!
