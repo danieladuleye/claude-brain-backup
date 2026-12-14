@@ -57,7 +57,7 @@ class Cam:
 
 def op_stroke(layer, pts, color, size, opacity=1.0, preset="b) Basic-5 Size"):
     return {"tool": "brush_stroke", "args": {
-        "layer": layer, "preset": preset, "color": color, "size": round(max(1.5, size), 1),
+        "layer": layer, "preset": preset, "color": color, "size": round(min(990.0, max(1.5, size)), 1),
         "opacity": round(opacity, 3), "points": catmull_rom_p(pts, 6), "smooth": True
     }}
 
