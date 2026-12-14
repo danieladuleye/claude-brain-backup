@@ -39,18 +39,28 @@ async function main() {
   ];
 
   let curY = 0;
+  const placed = new Set();
   for (const sec of order) {
     const hdr = sec.header ? kids.find((k) => k.name === sec.header) : null;
     const frm = kids.find((k) => k.name === sec.frame);
     if (hdr) {
       await rpc("set_properties", { nodeId: hdr.id, x: 48, y: curY });
+      placed.add(hdr.id);
       curY += Math.ceil(hdr.height || 28) + 18;
     }
     if (frm) {
       await rpc("set_properties", { nodeId: frm.id, x: frm.name.startsWith("UGCBatch") ? 48 : 0, y: curY });
+      placed.add(frm.id);
       console.log(`Placed ${frm.name} at y=${curY} (h=${frm.height})`);
       curY += Math.ceil(frm.height || 600) + 140;
     }
+  }
+  // Place any additional top-level sections cleanly below with zero overlap
+  const rest = kids.filter((k) => !placed.has(k.id)).sort((a, b) => (a.y || 0) - (b.y || 0));
+  for (const node of rest) {
+    await rpc("set_properties", { nodeId: node.id, x: 48, y: curY });
+    console.log(`Placed ${node.name} at y=${curY} (h=${node.height})`);
+    curY += Math.ceil(node.height || 600) + 140;
   }
   console.log("ZERO_OVERLAP_LAYOUT_DONE next_free_y=", curY);
 }
