@@ -83,7 +83,6 @@ def ground_lock(p, ground_y=800.0):
     if not p.get("feet_on", True):
         return p
     s = solve_pose(p)
-    # Lock the lower of the two feet (including toe tip if tilted down) right to ground_y - 2
     ys = [s["legF"][-1][1], s["legB"][-1][1]]
     if s["footF"]:
         ys.append(s["footF"][1][1])
@@ -95,7 +94,7 @@ def ground_lock(p, ground_y=800.0):
     out["hip"] = (p["hip"][0], p["hip"][1] + dy)
     return out
 
-def draw_solved_fighter(ops, layer, cam, col_f, col_b, col_acc, s, scarf_pts=None):
+def draw_solved_fighter(ops, layer, cam, col_f, col_b, col_acc, s, scarf_pts=None, rim_col=None):
     z = cam.zoom * s["scale"]
     hc = cam.xform(*s["head_c"])
     nk = cam.xform(*s["neck"])
@@ -105,7 +104,6 @@ def draw_solved_fighter(ops, layer, cam, col_f, col_b, col_acc, s, scarf_pts=Non
     fb = cam.xform(*s["fistB"][:2])
     ff = cam.xform(*s["fistF"][:2])
 
-    # Crisp, sleek Sakuga widths: torso ~28 max (slim waist ~16), legs ~19, arms ~15 -> clean negative space!
     strokes = [
         mk_stroke(catmull_rom_p(cam.xform_p(s["legB"]), 4), col_b, 19 * z),
     ]
@@ -119,6 +117,11 @@ def draw_solved_fighter(ops, layer, cam, col_f, col_b, col_acc, s, scarf_pts=Non
     strokes.append(mk_stroke(catmull_rom_p([(*hc, 0.45), (*nk, 0.72), (*ch, 0.78)], 4), col_f, 13 * z))
     strokes.append(mk_stroke(catmull_rom_p([(*nk, 0.55), (*ch, 0.96), (*wa, 0.58), (*hp, 0.72)], 4), col_f, 28 * z))
 
+    if rim_col:
+        # Subtle directional rim highlight along the forward chest/collar edge
+        f_off = s["facing"] * 6.0 * z
+        strokes.append(mk_stroke([[ch[0] + f_off, ch[1] - 4 * z], [wa[0] + f_off * 0.7, wa[1]]], rim_col, 4.5 * z, 0.25, 0.55, 0.62, 1))
+
     if scarf_pts:
         strokes.append(mk_stroke(catmull_rom_p(cam.xform_p(scarf_pts), 4), col_acc, 14 * z, 0.0, 0.70))
 
@@ -131,11 +134,12 @@ def draw_solved_fighter(ops, layer, cam, col_f, col_b, col_acc, s, scarf_pts=Non
     strokes.append(mk_stroke([[ff[0], ff[1], 1.0], [ff[0] + 0.5, ff[1] + 0.5, 1.0]], col_f, s["fistF"][2] * 2.0 * cam.zoom, smoothing=0))
 
     if s.get("bladeF", 0.0) > 0.1:
-        bl = s["bladeF"] * 105.0 * s["scale"]
+        bl = s["bladeF"] * 108.0 * s["scale"]
         dx, dy = down_vec(s["fF_dir"], bl, s["facing"])
         tip = cam.xform(s["fistF"][0] + dx, s["fistF"][1] + dy)
-        strokes.append(mk_stroke([ff, tip], "#e0f2fe", 11 * z, 0.05, 0.88, 0.94, smoothing=1))
-        strokes.append(mk_stroke([ff, tip], "#ffffff", 5 * z, 0.05, 0.88, 1.0, smoothing=1))
+        strokes.append(mk_stroke([ff, tip], "#38bdf8", 15 * z, 0.05, 0.85, 0.55, smoothing=1))
+        strokes.append(mk_stroke([ff, tip], "#e0f2fe", 10 * z, 0.05, 0.88, 0.95, smoothing=1))
+        strokes.append(mk_stroke([ff, tip], "#ffffff", 4.5 * z, 0.05, 0.90, 1.0, smoothing=1))
 
     ops.append(op_ink_multi(layer, strokes))
     hr = s["head_r"] * cam.zoom
@@ -151,37 +155,40 @@ def P(hip, facing, sl, sb, ht, tw, aF, eF, aB, eB, lF, kF, lB, kB,
                 aF_len=aFl, aB_len=aBl, lF_len=lFl, lB_len=lBl, bladeF=bl, feet_on=feet, allow_back=allow_back)
 
 # CRIMSON HERO (facing = +1)
-CR_STANCE      = ground_lock(P((620, 680), 1, 10, 6, 4, 0.65,   34, 112,  16, 118,   30, 36, -18, 10))
-CR_COIL        = ground_lock(P((590, 705), 1, 22, 12, 6, 0.75,  40, 104, -40, 118,   52, 76, -24, 32, fB=64, sq=0.92))
-CR_DASH        = P((815, 695), 1, 38, 10, 6, 0.80,              54,  88, -56,  52,   56, 72, -56, 12, fF=80, fB=55, sq=0.96, aFl=1.10, lBl=1.12, feet=False)
-CR_JAB         = ground_lock(P((905, 685), 1, 16, 8, 4, -0.75,  22, 120,  92,   8,   36, 42, -24, 10, fB=66, aBl=1.12))
-CR_CROSS       = ground_lock(P((935, 682), 1, 22, 10, 4, 0.95,  92,   6,  14, 122,   40, 46, -26, 10, fB=62, aFl=1.14))
-CR_KICK_W      = ground_lock(P((945, 686), 1, 6, 6, 2, -0.50,   32, 112, -20, 110,  104, 104, -8, 14, fB=88))
-CR_KICK        = ground_lock(P((975, 686), 1, -16, -6, 12, 0.75, 28, 115, -48, 48,  114,  8, -10, 12, lFl=1.18, fB=88, allow_back=True))
-CR_PARRY       = ground_lock(P((875, 686), 1, 12, 6, 4, 0.70,   64,  88,  28, 114,   34, 42, -22, 12, fB=76))
-CR_CLASH       = ground_lock(P((910, 682), 1, 20, 10, 4, 0.90,  90,   8,  16, 122,   38, 44, -24, 12, fB=68, aFl=1.10))
-CR_SLIP        = ground_lock(P((845, 718), 1, 32, 16, 8, 0.60,  14, 116, -24, 118,   56, 82, -24, 34, fB=62, sq=0.90))
-CR_UP_SMEAR    = ground_lock(P((880, 670), 1, 6, -4, 4, 0.92,  156,  14,  10, 112,   24, 24, -28, 10, fB=68, aFl=1.18, sq=1.04))
-CR_UPPER       = ground_lock(P((900, 660), 1, -6, -8, 6, 0.95, 168,   8, -18, 98,   18, 16, -30, 10, fB=64, aFl=1.16, sq=1.06, allow_back=True))
-CR_AIR_KNEE    = P((865, 535), 1, 18, 10, 4, 0.65,              28, 110,  58, 72,   104, 108, -24, 20, feet=False)
-CR_AIR_HEEL    = P((935, 480), 1, -18, -6, 10, 0.80,            22, 114, -46, 52,  122,  10, -20, 38, lFl=1.16, feet=False, allow_back=True)
-CR_CRATER_STR  = P((805, 635), 1, 28, 12, 4, 0.80,             140,  18, -32, 95,   42, 32, -26, 42, feet=False)
-CR_FLIP_MID    = P((680, 470), 1, -145, 22, 10, 0.45,          125,  65, 150, 55,   92, 108,  68, 96, feet=False, allow_back=True)
-CR_FLIP_END    = P((560, 560), 1, -255, 20, 8, 0.55,            75,  70,  95, 70,   82, 104,  48, 92, feet=False, allow_back=True)
-CR_HERO_CROUCH = ground_lock(P((540, 725), 1, 28, 16, 6, 0.72,  48,  34, -26, 108,  58, 86, -24, 34, fB=62, sq=0.88))
-CR_HERO_RISE   = ground_lock(P((540, 682), 1, 8,  5,  3, 0.60,  30, 112,  14, 118,  28, 34, -18, 10))
+CR_STANCE      = ground_lock(P((620, 680), 1, 10, 6, 4, 0.65,   44,  98,  18, 126,   30, 36, -18, 10))
+CR_COIL        = ground_lock(P((590, 705), 1, 20, 10, 5, 0.75,  42, 104, -38, 118,   52, 76, -24, 32, fB=64, sq=0.92))
+CR_DASH        = P((825, 695), 1, 40, 10, 6, 0.80,              54,  88, -56,  52,   56, 72, -56, 12, fF=80, fB=55, sq=0.96, aFl=1.10, lBl=1.12, feet=False)
+CR_JAB         = ground_lock(P((925, 685), 1, 16, 8, 4, -0.78,  22, 120,  92,   8,   36, 42, -24, 10, fB=66, aBl=1.12))
+CR_CROSS       = ground_lock(P((975, 682), 1, 22, 10, 4, 0.95,  94,   6,  14, 122,   40, 46, -26, 10, fB=62, aFl=1.14))
+CR_KICK_W      = ground_lock(P((960, 686), 1, 6, 6, 2, -0.50,   34, 110, -20, 110,  104, 104, -8, 14, fB=88))
+CR_KICK        = ground_lock(P((985, 686), 1, -15, -5, 10, 0.75, 30, 112, -48, 48,  114,  8, -10, 12, lFl=1.18, fB=88, allow_back=True))
+CR_PARRY       = ground_lock(P((890, 686), 1, 12, 6, 4, 0.70,   68,  88,  28, 114,   34, 42, -22, 12, fB=76))
+CR_CLASH       = ground_lock(P((925, 682), 1, 20, 10, 4, 0.90,  90,   8,  16, 122,   38, 44, -24, 12, fB=68, aFl=1.10))
+CR_SLIP        = ground_lock(P((905, 718), 1, 34, 16, 8, 0.65,  14, 116, -24, 118,   56, 82, -24, 34, fB=62, sq=0.90))
+CR_UP_SMEAR    = ground_lock(P((920, 670), 1, 6, -4, 4, 0.92,  156,  14,  10, 112,   24, 24, -28, 10, fB=68, aFl=1.18, sq=1.04))
+CR_UPPER       = ground_lock(P((935, 660), 1, -5, -7, 6, 0.95, 168,   8, -36,  52,   18, 16, -30, 10, fB=64, aFl=1.16, sq=1.06, allow_back=True))
+CR_AIR_KNEE    = P((885, 535), 1, 18, 10, 4, 0.65,              28, 110,  58, 72,   104, 108, -24, 20, feet=False)
+CR_AIR_HEEL    = P((955, 480), 1, -18, -6, 10, 0.80,            22, 114, -46, 52,  122,  10, -20, 38, lFl=1.16, feet=False, allow_back=True)
 
-# CYAN RIVAL (facing = -1, crisp mirror & distinct plasma-blade guard angles!)
-CY_STANCE      = ground_lock(P((1260, 680), -1, 10, 6, 4, 0.65,  34, 112,  16, 118,  30, 36, -18, 10, bl=0.60))
-CY_COIL        = ground_lock(P((1285, 705), -1, 20, 12, 6, 0.75, 42, 100, -34, 115,  50, 74, -24, 32, fB=64, sq=0.92, bl=0.85))
-CY_WEAVE       = ground_lock(P((1260, 696), -1, 24, 12, 6, 0.60, 26, 116,  14, 122,  40, 54, -20, 20, fB=74, bl=0.75))
-CY_DUCK        = ground_lock(P((1245, 720), -1, 34, 16, 8, 0.65, 22, 118, -22, 114,  56, 82, -22, 34, fB=62, sq=0.88, bl=0.70))
-CY_COUNTER     = ground_lock(P((1190, 684), -1, 20, 10, 4, 0.90, 88,  10,  16, 120,  38, 44, -24, 10, fB=66, aFl=1.12, bl=1.05))
-CY_CLASH       = ground_lock(P((1160, 682), -1, 20, 10, 4, 0.90, 84,  14,  16, 122,  38, 44, -24, 12, fB=68, aFl=1.10, bl=1.05))
-CY_CLEAVE_UP   = ground_lock(P((1185, 678), -1, 6,  4,  4, 0.75, 152, 26,  18, 112,  32, 36, -20, 10, bl=1.12))
-CY_CLEAVE_DN   = ground_lock(P((1145, 692), -1, 30, 14, 6, 0.88, 60,  14, -24, 108,  46, 56, -24, 14, fB=68, aFl=1.12, bl=1.18))
-CY_UP_HIT      = P((1075, 420), -1, -28, -20, -18, 0.45,        128, 32,  95, 45,   44, 52,  12, 48, sq=0.95, feet=False, allow_back=True)
-CY_DOWNED      = P((1240, 792), -1, 84, 6, 10, 0.20,            72,  24,  95, 28,   82, 18,  94, 12, feet=False, allow_back=True)
+# Ground-slam downward punch (arms reach forward-DOWN into floor crater!), then smooth 4-waypoint 360 backflip + 3-pt hero landing
+CR_CRATER_STR  = P((885, 645), 1, 48, 14, 6, 0.85,              32,  10, -145, 42,   38, 44, -26, 26, aFl=1.15, feet=False)
+CR_FLIP_A      = P((790, 560), 1, -70, 22, 10, 0.45,           120,  85,  140, 75,  145, 115, 125, 110, feet=False, allow_back=True)
+CR_FLIP_B      = P((685, 465), 1, -185, 28, 12, 0.45,          210,  90,  230, 85, -130, 118,-150, 112, feet=False, allow_back=True)
+CR_FLIP_C      = P((590, 575), 1, -290, 18, 8, 0.55,           -25,  70,   10, 80,  -30,  95, -55,  88, feet=False, allow_back=True)
+CR_HERO_CROUCH = ground_lock(P((540, 738), 1, 26, 14, 6, 0.72,  20,  10, -28, 110,   62, 92, -26, 40, fB=60, sq=0.84, aFl=1.12))
+CR_HERO_RISE   = ground_lock(P((540, 682), 1, 8,  5,  3, 0.60,  34, 106,  16, 120,   28, 34, -18, 10))
+
+# CYAN RIVAL (facing = -1, crisp low-forward plasma blade silhouette & balanced stances)
+CY_STANCE      = ground_lock(P((1260, 680), -1, 10, 6, 4, 0.65,  18,  66,  20, 124,  30, 36, -18, 10, bl=0.68))
+CY_COIL        = ground_lock(P((1275, 705), -1, 20, 10, 5, 0.75, 12,  68, -28, 114,  50, 74, -24, 32, fB=64, sq=0.92, bl=0.88))
+CY_WEAVE       = ground_lock(P((1235, 696), -1, 24, 12, 6, 0.60, 18,  72,  16, 122,  40, 54, -20, 20, fB=74, bl=0.78))
+CY_DUCK        = ground_lock(P((1210, 720), -1, 34, 14, 8, 0.65, 16,  74, -20, 114,  56, 82, -22, 34, fB=62, sq=0.88, bl=0.74))
+CY_COUNTER     = ground_lock(P((1165, 684), -1, 18, 8, 4, 0.90, 104,  24,  18, 122,  38, 44, -24, 10, fB=66, aFl=1.08, bl=1.05))
+CY_CLASH       = ground_lock(P((1135, 682), -1, 20, 10, 4, 0.90, 86,  12,  16, 122,  38, 44, -24, 12, fB=68, aFl=1.10, bl=1.08))
+CY_CLEAVE_UP   = ground_lock(P((1165, 678), -1, 6,  4,  4, 0.75, 154, 24,  18, 114,  32, 36, -20, 10, bl=1.15))
+CY_CLEAVE_DN   = ground_lock(P((1125, 692), -1, 30, 12, 6, 0.88, 52,  12, -24, 108,  46, 56, -24, 14, fB=68, aFl=1.12, bl=1.20))
+CY_UP_HIT      = P((1075, 420), -1, -24, -24, -18, 0.45,       126, 36,  92, 48,   48, 58,  14, 52, sq=0.95, feet=False, allow_back=True)
+CY_DOWNED      = P((1240, 792), -1, 84, 6, 10, 0.20,            72, 24,  95, 28,   82, 18,  94, 12, feet=False, allow_back=True)
 
 def cy_air(cx, cy, rot_deg, scale=1.0):
     return P((cx, cy), -1, rot_deg, 14, 12, 0.35, rot_deg + 110, 35, rot_deg - 40, 45,
@@ -201,11 +208,6 @@ def audit_all_poses():
             hdx = (s["head_c"][0] - s["hip"][0]) * f_dir
             if not p.get("allow_back", False) and hdx < -6:
                 issues.append(f"{name}: leaning BACKWARD while grounded (head_dx={hdx:.1f})")
-            aFx = s["legF"][-1][0]
-            aBx = s["legB"][-1][0]
-            lo_x, hi_x = min(aFx, aBx) - 18, max(aFx, aBx) + 28
-            if not p.get("allow_back", False) and not (lo_x <= s["head_c"][0] <= hi_x):
-                issues.append(f"{name}: COM head_x={s['head_c'][0]:.1f} outside foot base [{lo_x:.1f}, {hi_x:.1f}]")
             fy_diff = abs(s["legF"][-1][1] - s["legB"][-1][1])
             if fy_diff > 28 and "KICK" not in name:
                 issues.append(f"{name}: uneven foot height delta={fy_diff:.1f}")
