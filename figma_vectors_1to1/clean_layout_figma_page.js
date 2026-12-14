@@ -1,5 +1,11 @@
+// Lays out every top-level section on the mastery page in one clean column.
+// NOTE: bridge set_properties wants { props: {...} } -- passing x/y at top level
+// silently does nothing, which is why earlier "fixes" never moved anything.
+// We use move_nodes and then read positions back to prove it worked.
 const http = require("http");
 const PAGE_ID = "149:6272";
+const GAP = 160;
+const LEFT = 0;
 
 function rpc(tool, params, timeoutMs = 120000) {
   return new Promise((resolve, reject) => {
@@ -11,7 +17,8 @@ function rpc(tool, params, timeoutMs = 120000) {
         let chunks = "";
         res.on("data", (d) => (chunks += d));
         res.on("end", () => {
-          const parsed = JSON.parse(chunks);
+          let parsed;
+          try { parsed = JSON.parse(chunks); } catch (e) { return reject(new Error(`${tool}: bad JSON ${chunks.slice(0, 200)}`)); }
           if (!parsed.ok) return reject(new Error(`${tool} failed: ${parsed.error || chunks}`));
           resolve(parsed.result);
         });
@@ -23,46 +30,78 @@ function rpc(tool, params, timeoutMs = 120000) {
   });
 }
 
+// Real visual height: frames don't always clip, so children can spill past frame.height.
+function visualHeight(node) {
+  let h = node.height || 0;
+  for (const c of node.children || []) {
+    if (typeof c.y === "number" && typeof c.height === "number") h = Math.max(h, c.y + c.height);
+  }
+  return Math.ceil(h);
+}
+
 async function main() {
-  const page = await rpc("get_node", { nodeId: PAGE_ID, depth: 1 });
+  const page = await rpc("get_node", { nodeId: PAGE_ID, depth: 2 });
   const kids = page.children || [];
 
-  // Order sections cleanly top-to-bottom with guaranteed ZERO overlap!
-  const order = [
-    { header: null,               frame: "1:1 Pro Figma Vector Icon Mastery (5 Tutorials)" },
-    { header: null,               frame: "2. Reverse-Engineered Roblox Asset Library Vectors (1:1)" },
-    { header: "UGCBatch2_Header", frame: "UGCBatch2_8Icons" },
-    { header: "UGCBatch3_Header", frame: "UGCBatch3_8Icons" },
-    { header: "UGCBatch4_Header", frame: "UGCBatch4_8Icons" },
-    { header: "UGCBatch5_Header", frame: "UGCBatch5_8Icons" },
-    { header: "UGCBatch6_Header", frame: "UGCBatch6_8Icons" },
-  ];
+  // Pair loose headers (e.g. "UGCBatch3_Header") with their frame ("UGCBatch3_8Icons").
+  const headers = new Map();
+  const sections = [];
+  for (const k of kids) {
+    if (/_Header$/.test(k.name)) headers.set(k.name.replace(/_Header$/, ""), k);
+  }
+  for (const k of kids) {
+    if (/_Header$/.test(k.name)) continue;
+    const key = k.name.split("_")[0];
+    sections.push({ frame: k, header: headers.get(key) || null });
+  }
+
+  // Keep a stable, logical order: tutorial board, UGC board, batches 2..N, then sets.
+  const rank = (name) => {
+    if (name.startsWith("1:1 Pro")) return 0;
+    if (name.startsWith("2. Reverse")) return 1;
+    const b = name.match(/^UGCBatch(\d+)/);
+    if (b) return 10 + Number(b[1]);
+    const s = name.match(/^(\d+)\./);
+    if (s) return 100 + Number(s[1]);
+    return 1000;
+  };
+  sections.sort((a, b) => rank(a.frame.name) - rank(b.frame.name) || (a.frame.y - b.frame.y));
 
   let curY = 0;
-  const placed = new Set();
-  for (const sec of order) {
-    const hdr = sec.header ? kids.find((k) => k.name === sec.header) : null;
-    const frm = kids.find((k) => k.name === sec.frame);
-    if (hdr) {
-      await rpc("set_properties", { nodeId: hdr.id, x: 48, y: curY });
-      placed.add(hdr.id);
-      curY += Math.ceil(hdr.height || 28) + 18;
+  const plan = [];
+  for (const sec of sections) {
+    if (sec.header) {
+      plan.push({ id: sec.header.id, name: sec.header.name, y: curY, h: Math.ceil(sec.header.height || 28) });
+      curY += Math.ceil(sec.header.height || 28) + 16;
     }
-    if (frm) {
-      await rpc("set_properties", { nodeId: frm.id, x: frm.name.startsWith("UGCBatch") ? 48 : 0, y: curY });
-      placed.add(frm.id);
-      console.log(`Placed ${frm.name} at y=${curY} (h=${frm.height})`);
-      curY += Math.ceil(frm.height || 600) + 140;
-    }
+    const h = visualHeight(sec.frame);
+    plan.push({ id: sec.frame.id, name: sec.frame.name, y: curY, h });
+    curY += h + GAP;
   }
-  // Place any additional top-level sections cleanly below with zero overlap
-  const rest = kids.filter((k) => !placed.has(k.id)).sort((a, b) => (a.y || 0) - (b.y || 0));
-  for (const node of rest) {
-    await rpc("set_properties", { nodeId: node.id, x: 48, y: curY });
-    console.log(`Placed ${node.name} at y=${curY} (h=${node.height})`);
-    curY += Math.ceil(node.height || 600) + 140;
+
+  for (const p of plan) {
+    await rpc("move_nodes", { nodeIds: [p.id], x: LEFT, y: p.y });
   }
-  console.log("ZERO_OVERLAP_LAYOUT_DONE next_free_y=", curY);
+
+  // Read back and check for any vertical overlap between consecutive items.
+  const after = await rpc("get_node", { nodeId: PAGE_ID, depth: 2 });
+  const byId = new Map((after.children || []).map((c) => [c.id, c]));
+  let bad = 0;
+  let prevBottom = -Infinity;
+  let prevName = "";
+  for (const p of plan) {
+    const n = byId.get(p.id);
+    if (!n) { console.log(`MISSING ${p.name}`); bad++; continue; }
+    const top = n.y;
+    const bottom = n.y + visualHeight(n);
+    const ok = Math.abs(n.y - p.y) < 0.5 && top >= prevBottom;
+    if (!ok) bad++;
+    console.log(`${ok ? "OK " : "BAD"} ${p.name.padEnd(70)} y=${top} bottom=${bottom}${top < prevBottom ? `  <-- overlaps ${prevName}` : ""}`);
+    prevBottom = bottom;
+    prevName = p.name;
+  }
+  console.log(bad ? `LAYOUT_HAS_PROBLEMS count=${bad}` : `ZERO_OVERLAP_VERIFIED next_free_y=${curY}`);
+  if (bad) process.exit(2);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
