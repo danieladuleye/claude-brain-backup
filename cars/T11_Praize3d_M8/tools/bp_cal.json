@@ -223,6 +223,186 @@
     810
    ],
    "file": "cand/F_1494.5.png"
+  },
+  "master": {
+   "score": 1.0,
+   "s": 1.0,
+   "op": "none",
+   "lx": 0,
+   "ly": 0,
+   "fbox": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "mbox": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "file": "bp/full_12.5.png"
+  },
+  "side2566": {
+   "score": 0.3091,
+   "s": 3.5699999999999985,
+   "op": "none",
+   "lx": 463,
+   "ly": 0,
+   "fbox": [
+    0,
+    160,
+    1515,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2566.5.png"
+  },
+  "side2549": {
+   "score": 0.6812,
+   "s": 4.999999999999983,
+   "op": "none",
+   "lx": 517,
+   "ly": 6,
+   "fbox": [
+    0,
+    70,
+    1515,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2549.5.png"
+  },
+  "top2627": {
+   "score": 0.2453,
+   "s": 3.151999999999999,
+   "op": "cw",
+   "lx": 489,
+   "ly": 310,
+   "fbox": [
+    0,
+    80,
+    805,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2627.5.png"
+  },
+  "top2623": {
+   "score": 0.3092,
+   "s": 2.0499999999999985,
+   "op": "cw",
+   "lx": 414,
+   "ly": 197,
+   "fbox": [
+    0,
+    40,
+    755,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2623.5.png"
+  },
+  "side2445": {
+   "score": 0.5713,
+   "s": 3.471999999999998,
+   "op": "none",
+   "lx": 521,
+   "ly": 49,
+   "fbox": [
+    0,
+    160,
+    1515,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2445.5.png"
+  },
+  "side2335": {
+   "score": 0.5666,
+   "s": 5.980000000000002,
+   "op": "none",
+   "lx": 713,
+   "ly": 53,
+   "fbox": [
+    0,
+    160,
+    1515,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2335.5.png"
+  },
+  "top2388": {
+   "score": 0.2911,
+   "s": 11.939999999999852,
+   "op": "cw",
+   "lx": 459,
+   "ly": 389,
+   "fbox": [
+    0,
+    30,
+    985,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2388.5.png"
+  },
+  "top2650": {
+   "score": 0.3543,
+   "s": 2.9559999999999986,
+   "op": "cw",
+   "lx": 680,
+   "ly": 305,
+   "fbox": [
+    0,
+    40,
+    770,
+    965
+   ],
+   "mbox": [
+    180,
+    245,
+    1195,
+    810
+   ],
+   "file": "D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/02_ext2\\full\\f_2650.5.png"
   }
  },
  "direct": {
@@ -246,6 +426,13 @@
    "y0": 797,
    "ka": 2.258,
    "kb": -2.258
+  },
+  "side2566": {
+   "view": "side",
+   "x0": 694.5,
+   "y0": 888.1,
+   "ka": 2.3231,
+   "kb": -2.3231
   }
  }
 }

@@ -20,7 +20,11 @@ def polyline_sample(pts, n):
     return out
 
 class Sheet:
-    def __init__(self): self.v, self.f, self.key = [], [], {}
+    def __init__(self): self.v, self.f, self.key, self.sharp = [], [], {}, []
+    def mark(self, ids):
+        """mark the chain of vertex indices as sharp edges (his Edge > Mark Sharp on character lines)"""
+        for a, b in zip(ids, ids[1:]):
+            if a != b: self.sharp.append((a, b))
     def add(self, p, key=None):
         if key is not None and key in self.key: return self.key[key]
         self.v.append(tuple(float(c) for c in p)); i = len(self.v) - 1
@@ -103,7 +107,7 @@ def bumper_top():
     return [(925.0, -2150.0, 625.0), (945.0, -2080.0, 645.0), (945.0, -2015.0, 652.0), (945.0, -1940.0, 662.0),
             arch_point(40)]
 
-def build():
+def build(ep=1):
     P = {}
     # ---------------- roof + A-pillar (one sheet: the A-pillar is extruded from the roof's front rail corner)
     roof = Sheet()
@@ -193,24 +197,39 @@ def build():
     botc = [L[0]] + [fen.add(p, ('btop', i)) for i, p in enumerate(bt[:-1][::-1])]
     fen.strip(topc, botc)
     fen.f.append((C[k0], M[0], L[0]))                   # close the corner between the side grid and the front panel
-    # rear panel: 3 columns (arch side, middle, door line) x 5 rows, bottom at Z 251 like his
-    door = [(907, -822, 844), (935, -845, 730), (945, -870, 600), (935, -895, 420), (915, -928, 251)]
-    last = len(side_angs) - 1
-    arch_rear = [fen.v[C[ci[last]]], fen.v[M[last]], fen.v[L[last]], arch_point(-80), (905, -1124, 251)]
-    col0 = [C[ci[last]], M[last], L[last], fen.add(arch_rear[3], ('lip', 8)), fen.add(arch_rear[4], ('lip', 9))]
-    col2 = [fen.add(p, ('door', i)) for i, p in enumerate(door)]
-    col2[0] = C[0]
-    col1 = [C[1]] + [fen.add(lerp(fen.v[col0[i]], fen.v[col2[i]], 0.5)[:1] and
-                     (max(fen.v[col0[i]][0], fen.v[col2[i]][0]) + 5,) + lerp(fen.v[col0[i]], fen.v[col2[i]], 0.5)[1:],
-                     ('pmid', i)) for i in range(1, 5)]
-    fen.strip(col0, col1); fen.strip(col1, col2)
+    # episode 2 sharp lines on the hood and fender (0:29-1:02): hood crease pair, fender crest, shoulder line
+    if ep >= 2:
+        roof.mark([roof_ids[r][1] for r in range(len(roof_ids))]); roof.mark([roof_ids[r][2] for r in range(len(roof_ids))])
+        roof.mark([roof_ids[r][4] for r in range(len(roof_ids))]); roof.mark([roof_ids[r][6] for r in range(len(roof_ids))])
+        hood.mark([hood_ids[r][2] for r in range(n_rows)]); hood.mark([hood_ids[r][3] for r in range(n_rows)])
+        fen.mark(B); fen.mark(C)
+        roof.ids = roof_ids                      # the C-pillar extension (m8_ep2.extend_roof) continues these columns
+        import m8_ep2
+        m8_ep2.fender_rear(fen, C, M, L, ci, side_angs)
+        P['fender'] = fen
+    # rear panel (episode 1): 3 columns (arch side, middle, door line) x 5 rows, bottom at Z 251 like his
+    if ep < 2:
+        door = [(907, -822, 844), (935, -845, 730), (945, -870, 600), (935, -895, 420), (915, -928, 251)]
+        last = len(side_angs) - 1
+        arch_rear = [fen.v[C[ci[last]]], fen.v[M[last]], fen.v[L[last]], arch_point(-80), (905, -1124, 251)]
+        col0 = [C[ci[last]], M[last], L[last], fen.add(arch_rear[3], ('lip', 8)), fen.add(arch_rear[4], ('lip', 9))]
+        col2 = [fen.add(p, ('door', i)) for i, p in enumerate(door)]
+        col2[0] = C[0]
+        col1 = [C[1]] + [fen.add(lerp(fen.v[col0[i]], fen.v[col2[i]], 0.5)[:1] and
+                         (max(fen.v[col0[i]][0], fen.v[col2[i]][0]) + 5,) + lerp(fen.v[col0[i]], fen.v[col2[i]], 0.5)[1:],
+                         ('pmid', i)) for i in range(1, 5)]
+        fen.strip(col0, col1); fen.strip(col1, col2)
     P['fender'] = fen
     # ---------------- arch band: one-quad flange round the wheel opening (27:48), down to the sill (28:18)
     band = Sheet()
     # in front of the wheel the band hangs from the bumper's rear edge (37:25: the band runs down to the bumper bottom)
     front = arch_front_chain()[:-1]                     # bottom -> 62 deg (the 40 deg point is L[0])
-    lip_pts = front + [fen.v[i] for i in L] + [arch_point(-80), (905, -1124, 251), (889, -1123, 141)]
-    angs_all = [None, None, None, 81.5, 62] + side_angs + [-80, None, None]
+    if ep >= 2:   # episode 2 frame strip behind the wheel adds a lip vertex at -92 deg (shared with the fender)
+        lip_pts = front + [fen.v[i] for i in L] + [arch_point(-80), arch_point(-92), (905, -1124, 251), (889, -1123, 141)]
+        angs_all = [None, None, None, 81.5, 62] + side_angs + [-80, -92, None, None]
+    else:
+        lip_pts = front + [fen.v[i] for i in L] + [arch_point(-80), (905, -1124, 251), (889, -1123, 141)]
+        angs_all = [None, None, None, 81.5, 62] + side_angs + [-80, None, None]
     inner = [band.add(p, ('in', i)) for i, p in enumerate(lip_pts)]
     outer = []
     for i, p in enumerate(lip_pts):
