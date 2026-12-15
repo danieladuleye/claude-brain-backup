@@ -1,5 +1,7 @@
 # T10 Kestrel: our own drivable sedan with an interior (2026-12-15)
 
+> **REJECTED by Daniel (2026-12-15), not used.** The panel gaps were drawn as black grooves on one boolean solid instead of being real separate panels, and the body shape came out irregular. See `../reverse_engineer/trace_car18/README.md` for how the lot cars are really built.
+
 This is the first car built from the Studio-lot reverse engineering (`cars/reverse_engineer/`). It is our own design: no lot meshes, textures, badges or names are reused. It is one joined body split by colour role, as the lot cars are, with a full interior and parts that are ready to drive.
 
 ![vs lot](renders/kestrel_vs_lot.png)

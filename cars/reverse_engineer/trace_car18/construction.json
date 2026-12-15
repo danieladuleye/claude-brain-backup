@@ -1,0 +1,1846 @@
+{
+ "parts": {
+  "Arm": [
+   {
+    "obj": "Arm1",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 0.31,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -2.82,
+     4.53,
+     1.6
+    ],
+    "max": [
+     -2.42,
+     4.73,
+     1.8
+    ]
+   },
+   {
+    "obj": "Arm2",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 0.31,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     2.42,
+     4.53,
+     1.6
+    ],
+    "max": [
+     2.82,
+     4.73,
+     1.8
+    ]
+   }
+  ],
+  "Bumperback": [
+   {
+    "obj": "Bumperback1",
+    "tris": 730,
+    "quads_after_join": 176,
+    "tris_after_join": 378,
+    "area": 38.76,
+    "main_normal": [
+     -0.0,
+     -0.97,
+     0.25
+    ],
+    "flatness": 0.53,
+    "boundary_loops": [
+     120,
+     18,
+     21,
+     18,
+     21
+    ],
+    "lip_faces": 93,
+    "lip_depth_med": 0.34,
+    "min": [
+     -4.22,
+     -10.26,
+     1.05
+    ],
+    "max": [
+     4.22,
+     -4.03,
+     4.7
+    ]
+   }
+  ],
+  "Bumperfront": [
+   {
+    "obj": "Bumperfront1",
+    "tris": 536,
+    "quads_after_join": 111,
+    "tris_after_join": 314,
+    "area": 23.16,
+    "main_normal": [
+     0.0,
+     0.9,
+     0.44
+    ],
+    "flatness": 0.267,
+    "boundary_loops": [
+     144,
+     17,
+     17
+    ],
+    "lip_faces": 100,
+    "lip_depth_med": 0.322,
+    "min": [
+     -3.96,
+     3.5,
+     1.05
+    ],
+    "max": [
+     3.96,
+     10.22,
+     4.16
+    ]
+   }
+  ],
+  "Bumperglass": [
+   {
+    "obj": "Bumperglass1",
+    "tris": 52,
+    "quads_after_join": 2,
+    "tris_after_join": 48,
+    "area": 2.88,
+    "main_normal": [
+     -0.0,
+     -1.0,
+     0.06
+    ],
+    "flatness": 0.65,
+    "boundary_loops": [
+     18,
+     18
+    ],
+    "lip_faces": 12,
+    "lip_depth_med": 0.446,
+    "min": [
+     -3.83,
+     -9.8,
+     3.81
+    ],
+    "max": [
+     3.83,
+     -7.69,
+     4.49
+    ]
+   }
+  ],
+  "Floorpanel": [
+   {
+    "obj": "Floorpanel1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 101.56,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -2.0,
+     -5.95,
+     1.51
+    ],
+    "max": [
+     2.0,
+     5.95,
+     1.71
+    ]
+   }
+  ],
+  "Glass": [
+   {
+    "obj": "Glass8",
+    "tris": 100,
+    "quads_after_join": 42,
+    "tris_after_join": 16,
+    "area": 38.53,
+    "main_normal": [
+     0.0,
+     0.09,
+     1.0
+    ],
+    "flatness": 0.937,
+    "boundary_loops": [
+     24,
+     24
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -2.93,
+     -8.76,
+     4.44
+    ],
+    "max": [
+     2.92,
+     4.38,
+     6.05
+    ]
+   }
+  ],
+  "Grill": [
+   {
+    "obj": "Grill2",
+    "tris": 130,
+    "quads_after_join": 30,
+    "tris_after_join": 70,
+    "area": 6.1,
+    "main_normal": [
+     0.0,
+     0.97,
+     0.23
+    ],
+    "flatness": 0.858,
+    "boundary_loops": [
+     38,
+     14,
+     16
+    ],
+    "lip_faces": 6,
+    "lip_depth_med": 0.191,
+    "min": [
+     -2.02,
+     9.48,
+     1.47
+    ],
+    "max": [
+     2.02,
+     10.17,
+     3.19
+    ]
+   }
+  ],
+  "Interior": [
+   {
+    "obj": "Interior12",
+    "tris": 1528,
+    "quads_after_join": 529,
+    "tris_after_join": 470,
+    "area": 270.1,
+    "main_normal": [
+     0.0,
+     0.09,
+     1.0
+    ],
+    "flatness": 0.252,
+    "boundary_loops": [
+     101,
+     6,
+     20,
+     24,
+     93,
+     22,
+     6,
+     10,
+     12,
+     4,
+     4,
+     12
+    ],
+    "lip_faces": 227,
+    "lip_depth_med": 0.279,
+    "min": [
+     -4.19,
+     -8.76,
+     1.19
+    ],
+    "max": [
+     4.18,
+     4.38,
+     6.11
+    ]
+   }
+  ],
+  "Lfdoor": [
+   {
+    "obj": "Lfdoor1",
+    "tris": 128,
+    "quads_after_join": 26,
+    "tris_after_join": 76,
+    "area": 16.54,
+    "main_normal": [
+     -0.99,
+     0.01,
+     0.13
+    ],
+    "flatness": 0.917,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -3.9,
+     -1.13,
+     1.19
+    ],
+    "max": [
+     -3.32,
+     3.48,
+     4.51
+    ]
+   }
+  ],
+  "Lfdoorglass": [
+   {
+    "obj": "Lfdoorglass1",
+    "tris": 43,
+    "quads_after_join": 14,
+    "tris_after_join": 15,
+    "area": 4.91,
+    "main_normal": [
+     0.91,
+     -0.01,
+     -0.41
+    ],
+    "flatness": 0.998,
+    "boundary_loops": [
+     21
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -3.32,
+     -1.26,
+     4.38
+    ],
+    "max": [
+     -2.65,
+     3.52,
+     5.93
+    ]
+   }
+  ],
+  "Lfdoorint": [
+   {
+    "obj": "Lfdoorint1",
+    "tris": 327,
+    "quads_after_join": 92,
+    "tris_after_join": 143,
+    "area": 21.85,
+    "main_normal": [
+     0.99,
+     0.0,
+     -0.13
+    ],
+    "flatness": 0.688,
+    "boundary_loops": [
+     15,
+     8,
+     38
+    ],
+    "lip_faces": 55,
+    "lip_depth_med": 0.27,
+    "min": [
+     -4.29,
+     -1.13,
+     1.19
+    ],
+    "max": [
+     -3.04,
+     3.5,
+     4.83
+    ]
+   }
+  ],
+  "Lfdoormirror": [
+   {
+    "obj": "Lfdoormirror1",
+    "tris": 14,
+    "quads_after_join": 3,
+    "tris_after_join": 8,
+    "area": 0.26,
+    "main_normal": [
+     0.43,
+     -0.9,
+     0.0
+    ],
+    "flatness": 1.0,
+    "boundary_loops": [
+     16
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -4.27,
+     2.55,
+     4.37
+    ],
+    "max": [
+     -3.53,
+     2.9,
+     4.8
+    ]
+   }
+  ],
+  "Lfwheel": [
+   {
+    "obj": "Lfwheel1",
+    "tris": 160,
+    "quads_after_join": 80,
+    "tris_after_join": 0,
+    "area": 7.11,
+    "main_normal": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "flatness": 0.068,
+    "boundary_loops": [
+     20,
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.438,
+    "min": [
+     -3.95,
+     5.07,
+     0.34
+    ],
+    "max": [
+     -2.95,
+     7.38,
+     2.66
+    ]
+   }
+  ],
+  "Lfwheeltrim": [
+   {
+    "obj": "Lfwheeltrim1",
+    "tris": 906,
+    "quads_after_join": 199,
+    "tris_after_join": 508,
+    "area": 6.75,
+    "main_normal": [
+     -1.0,
+     -0.0,
+     0.0
+    ],
+    "flatness": 0.821,
+    "boundary_loops": [
+     6,
+     6,
+     6,
+     240,
+     6,
+     6,
+     4,
+     20
+    ],
+    "lip_faces": 140,
+    "lip_depth_med": 0.078,
+    "min": [
+     -3.96,
+     5.14,
+     0.41
+    ],
+    "max": [
+     -2.9,
+     7.32,
+     2.59
+    ]
+   }
+  ],
+  "Lightdark": [
+   {
+    "obj": "Lightdark1",
+    "tris": 104,
+    "quads_after_join": 38,
+    "tris_after_join": 28,
+    "area": 6.99,
+    "main_normal": [
+     -0.0,
+     -1.0,
+     0.06
+    ],
+    "flatness": 0.268,
+    "boundary_loops": [
+     18,
+     18
+    ],
+    "lip_faces": 32,
+    "lip_depth_med": 0.418,
+    "min": [
+     -3.83,
+     -9.8,
+     3.81
+    ],
+    "max": [
+     3.83,
+     -7.69,
+     4.49
+    ]
+   }
+  ],
+  "Lightred": [
+   {
+    "obj": "Lightred1",
+    "tris": 310,
+    "quads_after_join": 109,
+    "tris_after_join": 92,
+    "area": 4.67,
+    "main_normal": [
+     0.0,
+     -0.98,
+     0.21
+    ],
+    "flatness": 0.109,
+    "boundary_loops": [
+     32,
+     32,
+     21,
+     21
+    ],
+    "lip_faces": 98,
+    "lip_depth_med": 0.18,
+    "min": [
+     -3.8,
+     -9.74,
+     3.82
+    ],
+    "max": [
+     3.8,
+     -7.66,
+     4.47
+    ]
+   }
+  ],
+  "Lightwhite": [
+   {
+    "obj": "Lightwhite1",
+    "tris": 722,
+    "quads_after_join": 282,
+    "tris_after_join": 158,
+    "area": 3.35,
+    "main_normal": [
+     -0.0,
+     0.92,
+     0.4
+    ],
+    "flatness": 0.07,
+    "boundary_loops": [
+     25,
+     8,
+     8,
+     8,
+     21,
+     8,
+     8,
+     6,
+     8,
+     8,
+     8,
+     21,
+     8,
+     8,
+     12,
+     12,
+     25,
+     8,
+     8,
+     6,
+     8,
+     8,
+     13,
+     13
+    ],
+    "lip_faces": 234,
+    "lip_depth_med": 0.064,
+    "min": [
+     -3.71,
+     -9.75,
+     1.28
+    ],
+    "max": [
+     3.71,
+     9.81,
+     4.38
+    ]
+   }
+  ],
+  "Lrdoor": [
+   {
+    "obj": "Lrdoor1",
+    "tris": 104,
+    "quads_after_join": 19,
+    "tris_after_join": 66,
+    "area": 12.7,
+    "main_normal": [
+     -0.97,
+     0.1,
+     0.23
+    ],
+    "flatness": 0.917,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 2,
+    "lip_depth_med": 0.276,
+    "min": [
+     -4.18,
+     -5.19,
+     1.19
+    ],
+    "max": [
+     -2.88,
+     -1.16,
+     5.32
+    ]
+   }
+  ],
+  "Lrdoorglass": [
+   {
+    "obj": "Lrdoorglass1",
+    "tris": 32,
+    "quads_after_join": 13,
+    "tris_after_join": 6,
+    "area": 4.95,
+    "main_normal": [
+     0.9,
+     0.02,
+     -0.43
+    ],
+    "flatness": 0.999,
+    "boundary_loops": [
+     16
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -3.32,
+     -5.23,
+     4.51
+    ],
+    "max": [
+     -2.65,
+     -1.21,
+     5.93
+    ]
+   }
+  ],
+  "Lrdoorint": [
+   {
+    "obj": "Lrdoorint1",
+    "tris": 118,
+    "quads_after_join": 35,
+    "tris_after_join": 48,
+    "area": 17.51,
+    "main_normal": [
+     0.97,
+     -0.1,
+     -0.23
+    ],
+    "flatness": 0.666,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 38,
+    "lip_depth_med": 0.307,
+    "min": [
+     -4.18,
+     -5.19,
+     1.19
+    ],
+    "max": [
+     -2.56,
+     -1.16,
+     5.32
+    ]
+   }
+  ],
+  "Lrwheel": [
+   {
+    "obj": "Lrwheel1",
+    "tris": 160,
+    "quads_after_join": 80,
+    "tris_after_join": 0,
+    "area": 7.12,
+    "main_normal": [
+     -1.0,
+     0.0,
+     -0.0
+    ],
+    "flatness": 0.068,
+    "boundary_loops": [
+     20,
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.438,
+    "min": [
+     -4.23,
+     -7.29,
+     0.34
+    ],
+    "max": [
+     -3.23,
+     -4.98,
+     2.66
+    ]
+   }
+  ],
+  "Lrwheeltrim": [
+   {
+    "obj": "Lrwheeltrim1",
+    "tris": 906,
+    "quads_after_join": 212,
+    "tris_after_join": 482,
+    "area": 6.76,
+    "main_normal": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "flatness": 0.821,
+    "boundary_loops": [
+     6,
+     6,
+     6,
+     240,
+     6,
+     6,
+     20
+    ],
+    "lip_faces": 136,
+    "lip_depth_med": 0.078,
+    "min": [
+     -4.25,
+     -7.22,
+     0.41
+    ],
+    "max": [
+     -3.19,
+     -5.05,
+     2.59
+    ]
+   }
+  ],
+  "Redressmount": [
+   {
+    "obj": "Redressmount1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 0.24,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -0.09,
+     -0.95,
+     2.1
+    ],
+    "max": [
+     0.11,
+     -0.75,
+     2.3
+    ]
+   }
+  ],
+  "Rfdoor": [
+   {
+    "obj": "Rfdoor1",
+    "tris": 128,
+    "quads_after_join": 25,
+    "tris_after_join": 78,
+    "area": 16.53,
+    "main_normal": [
+     0.99,
+     0.01,
+     0.13
+    ],
+    "flatness": 0.917,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     3.32,
+     -1.13,
+     1.19
+    ],
+    "max": [
+     3.9,
+     3.48,
+     4.51
+    ]
+   }
+  ],
+  "Rfdoorglass": [
+   {
+    "obj": "Rfdoorglass1",
+    "tris": 43,
+    "quads_after_join": 14,
+    "tris_after_join": 15,
+    "area": 4.91,
+    "main_normal": [
+     0.91,
+     0.01,
+     0.41
+    ],
+    "flatness": 0.998,
+    "boundary_loops": [
+     21
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     2.65,
+     -1.26,
+     4.38
+    ],
+    "max": [
+     3.32,
+     3.52,
+     5.93
+    ]
+   }
+  ],
+  "Rfdoorint": [
+   {
+    "obj": "Rfdoorint1",
+    "tris": 327,
+    "quads_after_join": 98,
+    "tris_after_join": 131,
+    "area": 21.85,
+    "main_normal": [
+     -0.99,
+     0.0,
+     -0.13
+    ],
+    "flatness": 0.688,
+    "boundary_loops": [
+     8,
+     15,
+     38,
+     4
+    ],
+    "lip_faces": 59,
+    "lip_depth_med": 0.27,
+    "min": [
+     3.04,
+     -1.13,
+     1.19
+    ],
+    "max": [
+     4.29,
+     3.5,
+     4.83
+    ]
+   }
+  ],
+  "Rfdoormirror": [
+   {
+    "obj": "Rfdoormirror1",
+    "tris": 14,
+    "quads_after_join": 3,
+    "tris_after_join": 8,
+    "area": 0.26,
+    "main_normal": [
+     -0.43,
+     -0.9,
+     0.0
+    ],
+    "flatness": 1.0,
+    "boundary_loops": [
+     16
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     3.53,
+     2.55,
+     4.37
+    ],
+    "max": [
+     4.27,
+     2.9,
+     4.8
+    ]
+   }
+  ],
+  "Rfwheel": [
+   {
+    "obj": "Rfwheel1",
+    "tris": 160,
+    "quads_after_join": 80,
+    "tris_after_join": 0,
+    "area": 7.11,
+    "main_normal": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "flatness": 0.068,
+    "boundary_loops": [
+     20,
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.438,
+    "min": [
+     2.95,
+     5.07,
+     0.34
+    ],
+    "max": [
+     3.95,
+     7.38,
+     2.66
+    ]
+   }
+  ],
+  "Rfwheeltrim": [
+   {
+    "obj": "Rfwheeltrim1",
+    "tris": 906,
+    "quads_after_join": 197,
+    "tris_after_join": 512,
+    "area": 6.75,
+    "main_normal": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "flatness": 0.821,
+    "boundary_loops": [
+     240,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     6,
+     20,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "lip_faces": 143,
+    "lip_depth_med": 0.078,
+    "min": [
+     2.9,
+     5.14,
+     0.41
+    ],
+    "max": [
+     3.96,
+     7.32,
+     2.59
+    ]
+   }
+  ],
+  "Roofhood": [
+   {
+    "obj": "Roofhood1",
+    "tris": 704,
+    "quads_after_join": 172,
+    "tris_after_join": 360,
+    "area": 97.82,
+    "main_normal": [
+     0.0,
+     0.08,
+     1.0
+    ],
+    "flatness": 0.92,
+    "boundary_loops": [
+     15,
+     150,
+     21,
+     15,
+     20,
+     21
+    ],
+    "lip_faces": 46,
+    "lip_depth_med": 0.176,
+    "min": [
+     -4.18,
+     -9.96,
+     1.05
+    ],
+    "max": [
+     4.18,
+     10.0,
+     6.22
+    ]
+   }
+  ],
+  "Rrdoor": [
+   {
+    "obj": "Rrdoor1",
+    "tris": 104,
+    "quads_after_join": 20,
+    "tris_after_join": 64,
+    "area": 12.71,
+    "main_normal": [
+     0.97,
+     0.1,
+     0.23
+    ],
+    "flatness": 0.917,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 2,
+    "lip_depth_med": 0.276,
+    "min": [
+     2.88,
+     -5.19,
+     1.19
+    ],
+    "max": [
+     4.18,
+     -1.16,
+     5.32
+    ]
+   }
+  ],
+  "Rrdoorglass": [
+   {
+    "obj": "Rrdoorglass1",
+    "tris": 32,
+    "quads_after_join": 13,
+    "tris_after_join": 6,
+    "area": 4.95,
+    "main_normal": [
+     0.9,
+     -0.02,
+     0.43
+    ],
+    "flatness": 0.999,
+    "boundary_loops": [
+     16
+    ],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     2.65,
+     -5.23,
+     4.51
+    ],
+    "max": [
+     3.32,
+     -1.21,
+     5.93
+    ]
+   }
+  ],
+  "Rrdoorint": [
+   {
+    "obj": "Rrdoorint1",
+    "tris": 118,
+    "quads_after_join": 35,
+    "tris_after_join": 48,
+    "area": 17.51,
+    "main_normal": [
+     -0.97,
+     -0.1,
+     -0.23
+    ],
+    "flatness": 0.665,
+    "boundary_loops": [
+     38
+    ],
+    "lip_faces": 38,
+    "lip_depth_med": 0.307,
+    "min": [
+     2.56,
+     -5.19,
+     1.19
+    ],
+    "max": [
+     4.18,
+     -1.16,
+     5.32
+    ]
+   }
+  ],
+  "Rrwheel": [
+   {
+    "obj": "Rrwheel1",
+    "tris": 160,
+    "quads_after_join": 80,
+    "tris_after_join": 0,
+    "area": 7.12,
+    "main_normal": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "flatness": 0.068,
+    "boundary_loops": [
+     20,
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.438,
+    "min": [
+     3.23,
+     -7.29,
+     0.34
+    ],
+    "max": [
+     4.23,
+     -4.98,
+     2.66
+    ]
+   }
+  ],
+  "Rrwheeltrim": [
+   {
+    "obj": "Rrwheeltrim1",
+    "tris": 906,
+    "quads_after_join": 211,
+    "tris_after_join": 484,
+    "area": 6.76,
+    "main_normal": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "flatness": 0.821,
+    "boundary_loops": [
+     298,
+     8,
+     6,
+     20,
+     6,
+     6,
+     6,
+     6,
+     6,
+     12,
+     12
+    ],
+    "lip_faces": 167,
+    "lip_depth_med": 0.087,
+    "min": [
+     3.19,
+     -7.22,
+     0.41
+    ],
+    "max": [
+     4.25,
+     -5.05,
+     2.59
+    ]
+   }
+  ],
+  "Steeringknucklearm": [
+   {
+    "obj": "Steeringknucklearm1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 3.52,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -3.02,
+     4.53,
+     1.5
+    ],
+    "max": [
+     -2.62,
+     6.53,
+     1.9
+    ]
+   },
+   {
+    "obj": "Steeringknucklearm2",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 3.52,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     2.62,
+     4.53,
+     1.5
+    ],
+    "max": [
+     3.02,
+     6.53,
+     1.9
+    ]
+   }
+  ],
+  "Steeringrack": [
+   {
+    "obj": "Steeringrack1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 1.92,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -0.5,
+     4.43,
+     1.51
+    ],
+    "max": [
+     0.5,
+     4.83,
+     1.91
+    ]
+   }
+  ],
+  "Steeringrackmount": [
+   {
+    "obj": "Steeringrackmount1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 0.96,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -0.2,
+     4.83,
+     1.53
+    ],
+    "max": [
+     0.2,
+     5.23,
+     1.93
+    ]
+   }
+  ],
+  "Strutmount": [
+   {
+    "obj": "Strutmount1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 1.92,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     2.7,
+     -6.63,
+     3.73
+    ],
+    "max": [
+     3.1,
+     -5.63,
+     4.13
+    ]
+   }
+  ],
+  "Tire": [
+   {
+    "obj": "Tire21",
+    "tris": 260,
+    "quads_after_join": 120,
+    "tris_after_join": 20,
+    "area": 20.83,
+    "main_normal": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "flatness": 0.194,
+    "boundary_loops": [
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.042,
+    "min": [
+     3.01,
+     -7.63,
+     0.0
+    ],
+    "max": [
+     4.25,
+     -4.63,
+     3.0
+    ]
+   },
+   {
+    "obj": "Tire22",
+    "tris": 260,
+    "quads_after_join": 120,
+    "tris_after_join": 20,
+    "area": 20.83,
+    "main_normal": [
+     -1.0,
+     -0.0,
+     0.0
+    ],
+    "flatness": 0.194,
+    "boundary_loops": [
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.042,
+    "min": [
+     2.72,
+     4.73,
+     -0.0
+    ],
+    "max": [
+     3.97,
+     7.73,
+     3.0
+    ]
+   },
+   {
+    "obj": "Tire23",
+    "tris": 260,
+    "quads_after_join": 120,
+    "tris_after_join": 20,
+    "area": 20.83,
+    "main_normal": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "flatness": 0.194,
+    "boundary_loops": [
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.042,
+    "min": [
+     -4.25,
+     -7.63,
+     0.0
+    ],
+    "max": [
+     -3.01,
+     -4.63,
+     3.0
+    ]
+   },
+   {
+    "obj": "Tire24",
+    "tris": 260,
+    "quads_after_join": 120,
+    "tris_after_join": 20,
+    "area": 20.82,
+    "main_normal": [
+     1.0,
+     0.0,
+     -0.0
+    ],
+    "flatness": 0.194,
+    "boundary_loops": [
+     20
+    ],
+    "lip_faces": 20,
+    "lip_depth_med": 0.041,
+    "min": [
+     -3.97,
+     4.73,
+     0.0
+    ],
+    "max": [
+     -2.72,
+     7.73,
+     3.0
+    ]
+   }
+  ],
+  "Torsionbar": [
+   {
+    "obj": "Torsionbar1",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 3.38,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -1.25,
+     -5.34,
+     2.61
+    ],
+    "max": [
+     1.25,
+     -4.94,
+     3.01
+    ]
+   },
+   {
+    "obj": "Torsionbar2",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 1.31,
+    "main_normal": [
+     0.62,
+     0.68,
+     0.39
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     0.97,
+     -6.72,
+     2.71
+    ],
+    "max": [
+     2.53,
+     -5.16,
+     2.91
+    ]
+   },
+   {
+    "obj": "Torsionbar3",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 1.31,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -2.53,
+     -6.72,
+     2.71
+    ],
+    "max": [
+     -0.97,
+     -5.16,
+     2.91
+    ]
+   },
+   {
+    "obj": "Torsionbar4",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 3.38,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -1.25,
+     5.03,
+     2.61
+    ],
+    "max": [
+     1.25,
+     5.43,
+     3.01
+    ]
+   },
+   {
+    "obj": "Torsionbar5",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 1.31,
+    "main_normal": [
+     -0.09,
+     0.03,
+     -1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     0.97,
+     5.25,
+     2.71
+    ],
+    "max": [
+     2.53,
+     6.8,
+     2.91
+    ]
+   },
+   {
+    "obj": "Torsionbar6",
+    "tris": 96,
+    "quads_after_join": 24,
+    "tris_after_join": 48,
+    "area": 1.31,
+    "main_normal": [
+     0.67,
+     0.74,
+     -0.03
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -2.53,
+     5.25,
+     2.71
+    ],
+    "max": [
+     -0.97,
+     6.8,
+     2.91
+    ]
+   }
+  ],
+  "Torsionbarmount": [
+   {
+    "obj": "Torsionbarmount1",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 2.08,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -0.2,
+     -5.33,
+     1.73
+    ],
+    "max": [
+     0.2,
+     -4.93,
+     2.83
+    ]
+   },
+   {
+    "obj": "Torsionbarmount2",
+    "tris": 12,
+    "quads_after_join": 6,
+    "tris_after_join": 0,
+    "area": 2.08,
+    "main_normal": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "flatness": 0.0,
+    "boundary_loops": [],
+    "lip_faces": 0,
+    "lip_depth_med": 0,
+    "min": [
+     -0.2,
+     5.03,
+     1.73
+    ],
+    "max": [
+     0.2,
+     5.43,
+     2.83
+    ]
+   }
+  ],
+  "Trimblack": [
+   {
+    "obj": "Trimblack1",
+    "tris": 482,
+    "quads_after_join": 124,
+    "tris_after_join": 234,
+    "area": 203.95,
+    "main_normal": [
+     -0.0,
+     0.0,
+     -1.0
+    ],
+    "flatness": 0.716,
+    "boundary_loops": [
+     15,
+     22,
+     15,
+     22,
+     26,
+     26,
+     40,
+     13,
+     13
+    ],
+    "lip_faces": 76,
+    "lip_depth_med": 0.25,
+    "min": [
+     -4.22,
+     -9.37,
+     0.97
+    ],
+    "max": [
+     4.22,
+     10.18,
+     3.59
+    ]
+   }
+  ],
+  "Trimgrey": [
+   {
+    "obj": "Trimgrey1",
+    "tris": 412,
+    "quads_after_join": 80,
+    "tris_after_join": 252,
+    "area": 15.62,
+    "main_normal": [
+     0.0,
+     -0.55,
+     -0.84
+    ],
+    "flatness": 0.435,
+    "boundary_loops": [
+     17,
+     28,
+     34,
+     20,
+     17,
+     20,
+     5,
+     7,
+     5,
+     7
+    ],
+    "lip_faces": 110,
+    "lip_depth_med": 0.189,
+    "min": [
+     -4.22,
+     -10.29,
+     0.97
+    ],
+    "max": [
+     4.22,
+     10.29,
+     2.72
+    ]
+   }
+  ],
+  "Trimgreylight": [
+   {
+    "obj": "Trimgreylight1",
+    "tris": 774,
+    "quads_after_join": 301,
+    "tris_after_join": 172,
+    "area": 12.95,
+    "main_normal": [
+     0.0,
+     0.36,
+     -0.93
+    ],
+    "flatness": 0.067,
+    "boundary_loops": [
+     12,
+     12,
+     4,
+     12,
+     6,
+     12,
+     34,
+     28,
+     6,
+     4,
+     4
+    ],
+    "lip_faces": 84,
+    "lip_depth_med": 0.313,
+    "min": [
+     -3.05,
+     -10.07,
+     1.19
+    ],
+    "max": [
+     3.05,
+     10.15,
+     3.25
+    ]
+   }
+  ],
+  "Trimsilver": [
+   {
+    "obj": "Trimsilver1",
+    "tris": 88,
+    "quads_after_join": 18,
+    "tris_after_join": 52,
+    "area": 1.85,
+    "main_normal": [
+     -0.0,
+     0.99,
+     -0.17
+    ],
+    "flatness": 0.432,
+    "boundary_loops": [
+     20,
+     22
+    ],
+    "lip_faces": 18,
+    "lip_depth_med": 0.193,
+    "min": [
+     -2.02,
+     9.48,
+     1.49
+    ],
+    "max": [
+     2.02,
+     10.18,
+     3.19
+    ]
+   }
+  ]
+ },
+ "gaps_to_nearest_panel_edge": {
+  "Roofhood": {
+   "n": 163,
+   "p10": 0.0,
+   "med": 0.001,
+   "p90": 0.182
+  },
+  "Lfdoor": {
+   "n": 36,
+   "p10": 0.0,
+   "med": 0.036,
+   "p90": 0.053
+  },
+  "Rfdoor": {
+   "n": 36,
+   "p10": 0.0,
+   "med": 0.036,
+   "p90": 0.053
+  },
+  "Lrdoor": {
+   "n": 35,
+   "p10": 0.001,
+   "med": 0.033,
+   "p90": 0.036
+  },
+  "Rrdoor": {
+   "n": 35,
+   "p10": 0.001,
+   "med": 0.032,
+   "p90": 0.036
+  },
+  "Bumperfront": {
+   "n": 68,
+   "p10": 0.0,
+   "med": 0.001,
+   "p90": 0.313
+  },
+  "Bumperback": {
+   "n": 91,
+   "p10": 0.0,
+   "med": 0.028,
+   "p90": 0.333
+  }
+ },
+ "behind_front_door": {
+  "Lfdoorint": {
+   "n": 33,
+   "med_depth": 0.25
+  },
+  "Interior": {
+   "n": 8,
+   "med_depth": 0.52
+  },
+  "Floorpanel": {
+   "n": 2,
+   "med_depth": 1.61
+  }
+ },
+ "door_mirror_err": 0.0014
+}
