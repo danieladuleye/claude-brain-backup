@@ -1,0 +1,2742 @@
+{
+ "car_22": [
+  {
+   "n": "Car1",
+   "tris": 594,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 42,
+   "dim": [
+    9.41,
+    6.57,
+    20.05
+   ],
+   "mat": [
+    "Car1Mtl"
+   ]
+  }
+ ],
+ "car_20": [
+  {
+   "n": "Meshpart119",
+   "tris": 3215,
+   "quadfrac": 0.0,
+   "islands": 39,
+   "open": 391,
+   "dim": [
+    7.42,
+    5.08,
+    19.47
+   ],
+   "mat": [
+    "Meshpart119Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart120",
+   "tris": 494,
+   "quadfrac": 0.0,
+   "islands": 14,
+   "open": 140,
+   "dim": [
+    0.99,
+    2.74,
+    2.74
+   ],
+   "mat": [
+    "Meshpart120Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart121",
+   "tris": 494,
+   "quadfrac": 0.0,
+   "islands": 14,
+   "open": 140,
+   "dim": [
+    0.99,
+    2.74,
+    2.74
+   ],
+   "mat": [
+    "Meshpart120Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart122",
+   "tris": 494,
+   "quadfrac": 0.0,
+   "islands": 14,
+   "open": 140,
+   "dim": [
+    0.99,
+    2.74,
+    2.74
+   ],
+   "mat": [
+    "Meshpart120Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart123",
+   "tris": 494,
+   "quadfrac": 0.0,
+   "islands": 14,
+   "open": 140,
+   "dim": [
+    0.99,
+    2.74,
+    2.74
+   ],
+   "mat": [
+    "Meshpart120Mtl"
+   ]
+  }
+ ],
+ "car_21": [
+  {
+   "n": "Secondinterior1",
+   "tris": 830,
+   "quadfrac": 0.0,
+   "islands": 13,
+   "open": 160,
+   "dim": [
+    5.61,
+    3.89,
+    8.79
+   ],
+   "mat": [
+    "Secondinterior1Mtl"
+   ]
+  },
+  {
+   "n": "Interior9",
+   "tris": 828,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 320,
+   "dim": [
+    7.22,
+    4.47,
+    12.67
+   ],
+   "mat": [
+    "BumperSpoiler1Mtl"
+   ]
+  },
+  {
+   "n": "Secondbody1",
+   "tris": 646,
+   "quadfrac": 0.0,
+   "islands": 9,
+   "open": 230,
+   "dim": [
+    7.67,
+    4.28,
+    18.85
+   ],
+   "mat": [
+    "BumperSpoiler1Mtl"
+   ]
+  },
+  {
+   "n": "Body2",
+   "tris": 622,
+   "quadfrac": 0.0,
+   "islands": 11,
+   "open": 340,
+   "dim": [
+    7.72,
+    4.55,
+    18.8
+   ],
+   "mat": [
+    "Bodyl1Mtl"
+   ]
+  },
+  {
+   "n": "Steeringwheel2",
+   "tris": 224,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 0,
+   "dim": [
+    1.7,
+    1.7,
+    1.7
+   ],
+   "mat": [
+    "Driverseat1Mtl"
+   ]
+  },
+  {
+   "n": "Wheel6",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 24,
+   "dim": [
+    1.03,
+    2.78,
+    2.78
+   ],
+   "mat": [
+    "Wheel6Mtl"
+   ]
+  },
+  {
+   "n": "Wheel7",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 24,
+   "dim": [
+    1.03,
+    2.78,
+    2.78
+   ],
+   "mat": [
+    "Wheel6Mtl"
+   ]
+  },
+  {
+   "n": "Wheel8",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 24,
+   "dim": [
+    1.03,
+    2.78,
+    2.78
+   ],
+   "mat": [
+    "Wheel6Mtl"
+   ]
+  },
+  {
+   "n": "Wheel9",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 24,
+   "dim": [
+    1.03,
+    2.78,
+    2.78
+   ],
+   "mat": [
+    "Wheel6Mtl"
+   ]
+  },
+  {
+   "n": "Rim1",
+   "tris": 176,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.28,
+    2.17,
+    2.17
+   ],
+   "mat": [
+    "Rim1Mtl"
+   ]
+  },
+  {
+   "n": "Rim2",
+   "tris": 176,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.28,
+    2.17,
+    2.17
+   ],
+   "mat": [
+    "Rim1Mtl"
+   ]
+  },
+  {
+   "n": "Rim3",
+   "tris": 176,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.28,
+    2.17,
+    2.17
+   ],
+   "mat": [
+    "Rim1Mtl"
+   ]
+  },
+  {
+   "n": "Rim4",
+   "tris": 176,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.28,
+    2.17,
+    2.17
+   ],
+   "mat": [
+    "Rim1Mtl"
+   ]
+  },
+  {
+   "n": "Topglass1",
+   "tris": 82,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 46,
+   "dim": [
+    4.72,
+    1.46,
+    9.99
+   ],
+   "mat": [
+    "Topglass1Mtl"
+   ]
+  },
+  {
+   "n": "Doorblack1",
+   "tris": 75,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 23,
+   "dim": [
+    1.16,
+    3.2,
+    6.46
+   ],
+   "mat": [
+    "BumperSpoiler1Mtl"
+   ]
+  },
+  {
+   "n": "Doorblack2",
+   "tris": 75,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 23,
+   "dim": [
+    1.17,
+    3.21,
+    6.46
+   ],
+   "mat": [
+    "BumperSpoiler1Mtl"
+   ]
+  },
+  {
+   "n": "Bodyl1",
+   "tris": 52,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 26,
+   "dim": [
+    0.85,
+    1.95,
+    6.36
+   ],
+   "mat": [
+    "Bodyl1Mtl"
+   ]
+  },
+  {
+   "n": "Bodyr1",
+   "tris": 52,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 26,
+   "dim": [
+    0.85,
+    1.97,
+    6.36
+   ],
+   "mat": [
+    "Bodyl1Mtl"
+   ]
+  },
+  {
+   "n": "Windows3",
+   "tris": 34,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 42,
+   "dim": [
+    6.21,
+    1.41,
+    12.32
+   ],
+   "mat": [
+    "Window8Mtl"
+   ]
+  },
+  {
+   "n": "R1",
+   "tris": 20,
+   "quadfrac": 0.0,
+   "islands": 5,
+   "open": 30,
+   "dim": [
+    6.05,
+    1.08,
+    1.56
+   ],
+   "mat": [
+    "R1Mtl"
+   ]
+  },
+  {
+   "n": "Screens1",
+   "tris": 16,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 20,
+   "dim": [
+    4.93,
+    0.43,
+    0.31
+   ],
+   "mat": [
+    "Screens1Mtl"
+   ]
+  },
+  {
+   "n": "Light1",
+   "tris": 14,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 18,
+   "dim": [
+    6.95,
+    0.64,
+    1.26
+   ],
+   "mat": [
+    "Light1Mtl"
+   ]
+  },
+  {
+   "n": "Fakeheadlight1",
+   "tris": 6,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 10,
+   "dim": [
+    6.95,
+    0.53,
+    1.16
+   ],
+   "mat": [
+    "Union11Mtl"
+   ]
+  },
+  {
+   "n": "Window8",
+   "tris": 4,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 6,
+   "dim": [
+    0.71,
+    1.3,
+    5.56
+   ],
+   "mat": [
+    "Window8Mtl"
+   ]
+  },
+  {
+   "n": "Window9",
+   "tris": 4,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 6,
+   "dim": [
+    0.72,
+    1.29,
+    5.56
+   ],
+   "mat": [
+    "Window8Mtl"
+   ]
+  }
+ ],
+ "car_18": [
+  {
+   "n": "Interior12",
+   "tris": 1528,
+   "quadfrac": 0.0,
+   "islands": 9,
+   "open": 314,
+   "dim": [
+    8.37,
+    4.92,
+    13.14
+   ],
+   "mat": [
+    "Interior12Mtl"
+   ]
+  },
+  {
+   "n": "Lfwheeltrim1",
+   "tris": 906,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 294,
+   "dim": [
+    1.06,
+    2.17,
+    2.18
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Lrwheeltrim1",
+   "tris": 906,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 290,
+   "dim": [
+    1.06,
+    2.17,
+    2.18
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Rfwheeltrim1",
+   "tris": 906,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 332,
+   "dim": [
+    1.06,
+    2.17,
+    2.18
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Rrwheeltrim1",
+   "tris": 906,
+   "quadfrac": 0.0,
+   "islands": 11,
+   "open": 386,
+   "dim": [
+    1.06,
+    2.17,
+    2.18
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Trimgreylight1",
+   "tris": 774,
+   "quadfrac": 0.0,
+   "islands": 5,
+   "open": 134,
+   "dim": [
+    6.1,
+    2.07,
+    20.22
+   ],
+   "mat": [
+    "Trimgreylight1Mtl"
+   ]
+  },
+  {
+   "n": "Bumperback1",
+   "tris": 730,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 198,
+   "dim": [
+    8.43,
+    3.65,
+    6.24
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Lightwhite1",
+   "tris": 722,
+   "quadfrac": 0.0,
+   "islands": 24,
+   "open": 266,
+   "dim": [
+    7.42,
+    3.1,
+    19.57
+   ],
+   "mat": [
+    "Lightwhite1Mtl"
+   ]
+  },
+  {
+   "n": "Roofhood1",
+   "tris": 704,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 242,
+   "dim": [
+    8.36,
+    5.17,
+    19.96
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Bumperfront1",
+   "tris": 536,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 178,
+   "dim": [
+    7.91,
+    3.11,
+    6.71
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Trimblack1",
+   "tris": 482,
+   "quadfrac": 0.0,
+   "islands": 9,
+   "open": 192,
+   "dim": [
+    8.43,
+    2.62,
+    19.56
+   ],
+   "mat": [
+    "Trimblack1Mtl"
+   ]
+  },
+  {
+   "n": "Trimgrey1",
+   "tris": 412,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 160,
+   "dim": [
+    8.43,
+    1.75,
+    20.57
+   ],
+   "mat": [
+    "Trimgrey1Mtl"
+   ]
+  },
+  {
+   "n": "Lfdoorint1",
+   "tris": 327,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 61,
+   "dim": [
+    1.25,
+    3.65,
+    4.63
+   ],
+   "mat": [
+    "Rrdoorint1Mtl"
+   ]
+  },
+  {
+   "n": "Rfdoorint1",
+   "tris": 327,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 65,
+   "dim": [
+    1.25,
+    3.65,
+    4.63
+   ],
+   "mat": [
+    "Rrdoorint1Mtl"
+   ]
+  },
+  {
+   "n": "Lightred1",
+   "tris": 310,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 106,
+   "dim": [
+    7.6,
+    0.65,
+    2.08
+   ],
+   "mat": [
+    "Lightred1Mtl"
+   ]
+  },
+  {
+   "n": "Tire21",
+   "tris": 260,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    1.24,
+    3.0,
+    3.0
+   ],
+   "mat": [
+    "Tire21Mtl"
+   ]
+  },
+  {
+   "n": "Tire22",
+   "tris": 260,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    1.24,
+    3.0,
+    3.0
+   ],
+   "mat": [
+    "Tire22Mtl"
+   ]
+  },
+  {
+   "n": "Tire23",
+   "tris": 260,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    1.24,
+    3.0,
+    3.0
+   ],
+   "mat": [
+    "Tire23Mtl"
+   ]
+  },
+  {
+   "n": "Tire24",
+   "tris": 260,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    1.24,
+    3.0,
+    3.0
+   ],
+   "mat": [
+    "Tire24Mtl"
+   ]
+  },
+  {
+   "n": "Lfwheel1",
+   "tris": 160,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 40,
+   "dim": [
+    1.0,
+    2.31,
+    2.31
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Lrwheel1",
+   "tris": 160,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 40,
+   "dim": [
+    1.0,
+    2.31,
+    2.31
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Rfwheel1",
+   "tris": 160,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 40,
+   "dim": [
+    1.0,
+    2.31,
+    2.31
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Rrwheel1",
+   "tris": 160,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 40,
+   "dim": [
+    1.0,
+    2.31,
+    2.31
+   ],
+   "mat": [
+    "Rrwheeltrim1Mtl"
+   ]
+  },
+  {
+   "n": "Grill2",
+   "tris": 130,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 68,
+   "dim": [
+    4.04,
+    1.73,
+    0.7
+   ],
+   "mat": [
+    "Grill2Mtl"
+   ]
+  },
+  {
+   "n": "Lfdoor1",
+   "tris": 128,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 38,
+   "dim": [
+    0.59,
+    3.32,
+    4.6
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Rfdoor1",
+   "tris": 128,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 38,
+   "dim": [
+    0.59,
+    3.32,
+    4.6
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Lrdoorint1",
+   "tris": 118,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 38,
+   "dim": [
+    1.62,
+    4.13,
+    4.03
+   ],
+   "mat": [
+    "Rrdoorint1Mtl"
+   ]
+  },
+  {
+   "n": "Rrdoorint1",
+   "tris": 118,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 38,
+   "dim": [
+    1.62,
+    4.13,
+    4.03
+   ],
+   "mat": [
+    "Rrdoorint1Mtl"
+   ]
+  },
+  {
+   "n": "Lightdark1",
+   "tris": 104,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 36,
+   "dim": [
+    7.67,
+    0.69,
+    2.11
+   ],
+   "mat": [
+    "Lightdark1Mtl"
+   ]
+  },
+  {
+   "n": "Lrdoor1",
+   "tris": 104,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 38,
+   "dim": [
+    1.3,
+    4.13,
+    4.03
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Rrdoor1",
+   "tris": 104,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 38,
+   "dim": [
+    1.31,
+    4.13,
+    4.03
+   ],
+   "mat": [
+    "Rrdoor1Mtl"
+   ]
+  },
+  {
+   "n": "Glass8",
+   "tris": 100,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 48,
+   "dim": [
+    5.85,
+    1.61,
+    13.14
+   ],
+   "mat": [
+    "Rrdoorglass1Mtl"
+   ]
+  },
+  {
+   "n": "Arm1",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "mat": [
+    "Arm1Mtl"
+   ]
+  },
+  {
+   "n": "Arm2",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.2,
+    0.2
+   ],
+   "mat": [
+    "Arm1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar1",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    2.5,
+    0.4,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar2",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.56,
+    0.2,
+    1.56
+   ],
+   "mat": [
+    "Torsionbar2Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar3",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.56,
+    0.2,
+    1.56
+   ],
+   "mat": [
+    "Torsionbar2Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar4",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    2.5,
+    0.4,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar5",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.56,
+    0.2,
+    1.55
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbar6",
+   "tris": 96,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.56,
+    0.2,
+    1.55
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Trimsilver1",
+   "tris": 88,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 42,
+   "dim": [
+    4.04,
+    1.71,
+    0.7
+   ],
+   "mat": [
+    "Trimsilver1Mtl"
+   ]
+  },
+  {
+   "n": "Bumperglass1",
+   "tris": 52,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 36,
+   "dim": [
+    7.67,
+    0.69,
+    2.11
+   ],
+   "mat": [
+    "Bumperglass1Mtl"
+   ]
+  },
+  {
+   "n": "Lfdoorglass1",
+   "tris": 43,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 21,
+   "dim": [
+    0.67,
+    1.55,
+    4.78
+   ],
+   "mat": [
+    "Rrdoorglass1Mtl"
+   ]
+  },
+  {
+   "n": "Rfdoorglass1",
+   "tris": 43,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 21,
+   "dim": [
+    0.67,
+    1.55,
+    4.78
+   ],
+   "mat": [
+    "Rrdoorglass1Mtl"
+   ]
+  },
+  {
+   "n": "Lrdoorglass1",
+   "tris": 32,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 16,
+   "dim": [
+    0.67,
+    1.42,
+    4.02
+   ],
+   "mat": [
+    "Rrdoorglass1Mtl"
+   ]
+  },
+  {
+   "n": "Rrdoorglass1",
+   "tris": 32,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 16,
+   "dim": [
+    0.67,
+    1.42,
+    4.02
+   ],
+   "mat": [
+    "Rrdoorglass1Mtl"
+   ]
+  },
+  {
+   "n": "Lfdoormirror1",
+   "tris": 14,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 16,
+   "dim": [
+    0.74,
+    0.43,
+    0.35
+   ],
+   "mat": [
+    "Seatdriverfabric1Mtl"
+   ]
+  },
+  {
+   "n": "Rfdoormirror1",
+   "tris": 14,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 16,
+   "dim": [
+    0.74,
+    0.43,
+    0.35
+   ],
+   "mat": [
+    "Seatdriverfabric1Mtl"
+   ]
+  },
+  {
+   "n": "Floorpanel1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    4.0,
+    0.2,
+    11.9
+   ],
+   "mat": [
+    "Floorpanel1Mtl"
+   ]
+  },
+  {
+   "n": "Redressmount1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "mat": [
+    "Seatdriverfabric1Mtl"
+   ]
+  },
+  {
+   "n": "Steeringknucklearm1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.4,
+    2.0
+   ],
+   "mat": [
+    "Strutmount1Mtl"
+   ]
+  },
+  {
+   "n": "Steeringknucklearm2",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.4,
+    2.0
+   ],
+   "mat": [
+    "Strutmount1Mtl"
+   ]
+  },
+  {
+   "n": "Steeringrack1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.0,
+    0.4,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Steeringrackmount1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Strutmount1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    0.4,
+    1.0
+   ],
+   "mat": [
+    "Strutmount1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbarmount1",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    1.1,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  },
+  {
+   "n": "Torsionbarmount2",
+   "tris": 12,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.4,
+    1.1,
+    0.4
+   ],
+   "mat": [
+    "Torsionbarmount1Mtl"
+   ]
+  }
+ ],
+ "car_12": [
+  {
+   "n": "BrideLowMax1",
+   "tris": 3151,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 321,
+   "dim": [
+    2.57,
+    3.75,
+    3.61
+   ],
+   "mat": [
+    "BrideLowMax1Mtl"
+   ]
+  },
+  {
+   "n": "BrideLowMax2",
+   "tris": 3151,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 321,
+   "dim": [
+    2.57,
+    3.75,
+    3.61
+   ],
+   "mat": [
+    "BrideLowMax1Mtl"
+   ]
+  },
+  {
+   "n": "LSideMirror1",
+   "tris": 2541,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 137,
+   "dim": [
+    1.02,
+    0.65,
+    1.24
+   ],
+   "mat": [
+    "TaillightCover1Mtl"
+   ]
+  },
+  {
+   "n": "RSideMirror1",
+   "tris": 2541,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 139,
+   "dim": [
+    1.02,
+    0.65,
+    1.24
+   ],
+   "mat": [
+    "TaillightCover1Mtl"
+   ]
+  },
+  {
+   "n": "FrontBumper1",
+   "tris": 1526,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 286,
+   "dim": [
+    6.94,
+    2.12,
+    2.79
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "L8",
+   "tris": 1460,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 624,
+   "dim": [
+    5.92,
+    0.78,
+    0.45
+   ],
+   "mat": [
+    "L8Mtl"
+   ]
+  },
+  {
+   "n": "RearBumper1",
+   "tris": 1333,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 163,
+   "dim": [
+    6.95,
+    2.15,
+    2.8
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "Crkai1",
+   "tris": 1330,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 240,
+   "dim": [
+    1.08,
+    2.65,
+    2.65
+   ],
+   "mat": [
+    "Crkai1Mtl"
+   ]
+  },
+  {
+   "n": "Crkai2",
+   "tris": 1330,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 240,
+   "dim": [
+    1.31,
+    2.61,
+    2.61
+   ],
+   "mat": [
+    "Crkai1Mtl"
+   ]
+  },
+  {
+   "n": "Crkai3",
+   "tris": 1330,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 240,
+   "dim": [
+    1.31,
+    2.61,
+    2.61
+   ],
+   "mat": [
+    "Crkai1Mtl"
+   ]
+  },
+  {
+   "n": "Crkai4",
+   "tris": 1330,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 240,
+   "dim": [
+    1.08,
+    2.65,
+    2.65
+   ],
+   "mat": [
+    "Crkai1Mtl"
+   ]
+  },
+  {
+   "n": "BigBoreTitaniumExhaust1",
+   "tris": 1184,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.98,
+    1.21,
+    3.08
+   ],
+   "mat": [
+    "BigBoreTitaniumExhaust1Mtl"
+   ]
+  },
+  {
+   "n": "BumperSpoiler1",
+   "tris": 1166,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 194,
+   "dim": [
+    7.42,
+    0.47,
+    2.56
+   ],
+   "mat": [
+    "BumperSpoiler1Mtl"
+   ]
+  },
+  {
+   "n": "Trim21",
+   "tris": 1120,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 360,
+   "dim": [
+    6.04,
+    1.6,
+    9.48
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "Glass1",
+   "tris": 1114,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 102,
+   "dim": [
+    6.02,
+    0.57,
+    1.07
+   ],
+   "mat": [
+    "Glass1Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart8",
+   "tris": 1006,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    0.26,
+    0.41,
+    0.27
+   ],
+   "mat": [
+    "Meshpart8Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart2",
+   "tris": 960,
+   "quadfrac": 0.0,
+   "islands": 10,
+   "open": 0,
+   "dim": [
+    3.94,
+    1.14,
+    1.23
+   ],
+   "mat": [
+    "Meshpart2Mtl"
+   ]
+  },
+  {
+   "n": "Center1",
+   "tris": 879,
+   "quadfrac": 0.0,
+   "islands": 9,
+   "open": 69,
+   "dim": [
+    1.28,
+    0.78,
+    0.57
+   ],
+   "mat": [
+    "Center1Mtl"
+   ]
+  },
+  {
+   "n": "TaillightCover1",
+   "tris": 840,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 244,
+   "dim": [
+    6.47,
+    1.11,
+    0.71
+   ],
+   "mat": [
+    "TaillightCover1Mtl"
+   ]
+  },
+  {
+   "n": "JuuzouIsNotATrap1",
+   "tris": 772,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 0,
+   "dim": [
+    7.38,
+    1.38,
+    2.49
+   ],
+   "mat": [
+    "Meshpart5Mtl"
+   ]
+  },
+  {
+   "n": "Leather1",
+   "tris": 740,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 0,
+   "dim": [
+    1.48,
+    1.41,
+    0.55
+   ],
+   "mat": [
+    "Leather1Mtl"
+   ]
+  },
+  {
+   "n": "Interior1",
+   "tris": 652,
+   "quadfrac": 0.0,
+   "islands": 16,
+   "open": 278,
+   "dim": [
+    6.09,
+    4.25,
+    10.27
+   ],
+   "mat": [
+    "Interior1Mtl"
+   ]
+  },
+  {
+   "n": "Wipers1",
+   "tris": 648,
+   "quadfrac": 0.0,
+   "islands": 18,
+   "open": 32,
+   "dim": [
+    4.81,
+    0.33,
+    0.78
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart7",
+   "tris": 620,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 20,
+   "dim": [
+    3.55,
+    1.94,
+    2.38
+   ],
+   "mat": [
+    "Meshpart5Mtl"
+   ]
+  },
+  {
+   "n": "BumperSpoiler2",
+   "tris": 532,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 194,
+   "dim": [
+    7.28,
+    0.44,
+    2.57
+   ],
+   "mat": [
+    "BumperSpoiler2Mtl"
+   ]
+  },
+  {
+   "n": "Rb26dett1",
+   "tris": 502,
+   "quadfrac": 0.0,
+   "islands": 28,
+   "open": 266,
+   "dim": [
+    5.86,
+    1.16,
+    5.67
+   ],
+   "mat": [
+    "Rb26dett1Mtl"
+   ]
+  },
+  {
+   "n": "Trunk2",
+   "tris": 491,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 97,
+   "dim": [
+    5.44,
+    1.11,
+    2.83
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart6",
+   "tris": 448,
+   "quadfrac": 0.0,
+   "islands": 16,
+   "open": 0,
+   "dim": [
+    3.78,
+    0.56,
+    1.84
+   ],
+   "mat": [
+    "Meshpart6Mtl"
+   ]
+  },
+  {
+   "n": "RearFenders1",
+   "tris": 436,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 108,
+   "dim": [
+    6.97,
+    2.33,
+    6.04
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "SideSkirts1",
+   "tris": 424,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 54,
+   "dim": [
+    6.91,
+    1.01,
+    7.6
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "LTrim1",
+   "tris": 416,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 104,
+   "dim": [
+    0.66,
+    0.47,
+    0.51
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "RTrim1",
+   "tris": 416,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 104,
+   "dim": [
+    0.66,
+    0.47,
+    0.51
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "InteriorTrim1",
+   "tris": 412,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 298,
+   "dim": [
+    5.97,
+    1.52,
+    10.32
+   ],
+   "mat": [
+    "Trim11Mtl"
+   ]
+  },
+  {
+   "n": "Trim11",
+   "tris": 412,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 298,
+   "dim": [
+    5.97,
+    1.52,
+    10.32
+   ],
+   "mat": [
+    "Trim11Mtl"
+   ]
+  },
+  {
+   "n": "FrontFenders1",
+   "tris": 322,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 90,
+   "dim": [
+    6.87,
+    2.15,
+    5.06
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "LightBase1",
+   "tris": 319,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 123,
+   "dim": [
+    5.92,
+    0.53,
+    0.96
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "Brakes1",
+   "tris": 290,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 44,
+   "dim": [
+    0.19,
+    1.2,
+    0.35
+   ],
+   "mat": [
+    "Brakes1Mtl"
+   ]
+  },
+  {
+   "n": "Brakes3",
+   "tris": 290,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 44,
+   "dim": [
+    0.19,
+    1.2,
+    0.35
+   ],
+   "mat": [
+    "Brakes1Mtl"
+   ]
+  },
+  {
+   "n": "Brakes6",
+   "tris": 290,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 44,
+   "dim": [
+    0.19,
+    1.2,
+    0.35
+   ],
+   "mat": [
+    "Brakes1Mtl"
+   ]
+  },
+  {
+   "n": "Brakes7",
+   "tris": 290,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 44,
+   "dim": [
+    0.19,
+    1.2,
+    0.35
+   ],
+   "mat": [
+    "Brakes1Mtl"
+   ]
+  },
+  {
+   "n": "L5",
+   "tris": 288,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 288,
+   "dim": [
+    5.86,
+    0.72,
+    0.24
+   ],
+   "mat": [
+    "L1Mtl"
+   ]
+  },
+  {
+   "n": "Hood1",
+   "tris": 272,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 68,
+   "dim": [
+    5.63,
+    1.04,
+    5.66
+   ],
+   "mat": [
+    "TaillightCover1Mtl"
+   ]
+  },
+  {
+   "n": "BumperSpoiler3",
+   "tris": 248,
+   "quadfrac": 0.0,
+   "islands": 29,
+   "open": 236,
+   "dim": [
+    7.42,
+    0.48,
+    1.64
+   ],
+   "mat": [
+    "BumperSpoiler2Mtl"
+   ]
+  },
+  {
+   "n": "BumperSpoiler4",
+   "tris": 248,
+   "quadfrac": 0.0,
+   "islands": 29,
+   "open": 236,
+   "dim": [
+    7.42,
+    0.48,
+    1.64
+   ],
+   "mat": [
+    "BumperSpoiler2Mtl"
+   ]
+  },
+  {
+   "n": "WheelTubs1",
+   "tris": 248,
+   "quadfrac": 0.0,
+   "islands": 4,
+   "open": 96,
+   "dim": [
+    6.88,
+    2.18,
+    13.47
+   ],
+   "mat": [
+    "Meshpart3Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart1",
+   "tris": 247,
+   "quadfrac": 0.0,
+   "islands": 18,
+   "open": 0,
+   "dim": [
+    6.2,
+    2.08,
+    1.84
+   ],
+   "mat": [
+    "Meshpart1Mtl"
+   ]
+  },
+  {
+   "n": "Roof1",
+   "tris": 242,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 90,
+   "dim": [
+    5.91,
+    1.72,
+    8.93
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "L2",
+   "tris": 226,
+   "quadfrac": 0.0,
+   "islands": 12,
+   "open": 102,
+   "dim": [
+    5.77,
+    0.46,
+    0.62
+   ],
+   "mat": [
+    "L2Mtl"
+   ]
+  },
+  {
+   "n": "L4",
+   "tris": 226,
+   "quadfrac": 0.0,
+   "islands": 12,
+   "open": 102,
+   "dim": [
+    5.77,
+    0.46,
+    0.62
+   ],
+   "mat": [
+    "L2Mtl"
+   ]
+  },
+  {
+   "n": "FrontLip1",
+   "tris": 214,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 90,
+   "dim": [
+    6.73,
+    0.18,
+    2.28
+   ],
+   "mat": [
+    "FrontLip1Mtl"
+   ]
+  },
+  {
+   "n": "Trim1",
+   "tris": 212,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 212,
+   "dim": [
+    6.06,
+    0.6,
+    1.16
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "FootPedal1",
+   "tris": 196,
+   "quadfrac": 0.0,
+   "islands": 6,
+   "open": 24,
+   "dim": [
+    1.58,
+    1.25,
+    0.42
+   ],
+   "mat": [
+    "FootPedal1Mtl"
+   ]
+  },
+  {
+   "n": "L7",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 192,
+   "dim": [
+    4.16,
+    0.54,
+    0.14
+   ],
+   "mat": [
+    "L1Mtl"
+   ]
+  },
+  {
+   "n": "NissanLogo1",
+   "tris": 192,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 14,
+   "dim": [
+    0.25,
+    0.22,
+    0.05
+   ],
+   "mat": [
+    "NissanLogo1Mtl"
+   ]
+  },
+  {
+   "n": "Trunk1",
+   "tris": 185,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 57,
+   "dim": [
+    5.6,
+    1.71,
+    3.07
+   ],
+   "mat": [
+    "Trunk1Mtl"
+   ]
+  },
+  {
+   "n": "Metal1",
+   "tris": 184,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 0,
+   "dim": [
+    5.47,
+    1.6,
+    0.06
+   ],
+   "mat": [
+    "L3Mtl"
+   ]
+  },
+  {
+   "n": "Paint1",
+   "tris": 184,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 0,
+   "dim": [
+    5.51,
+    0.9,
+    0.09
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "L12",
+   "tris": 174,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 48,
+   "dim": [
+    0.34,
+    0.34,
+    0.12
+   ],
+   "mat": [
+    "L6Mtl"
+   ]
+  },
+  {
+   "n": "L6",
+   "tris": 174,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 48,
+   "dim": [
+    0.34,
+    0.34,
+    0.12
+   ],
+   "mat": [
+    "L6Mtl"
+   ]
+  },
+  {
+   "n": "FrontrearWindshield1",
+   "tris": 168,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 78,
+   "dim": [
+    5.16,
+    1.33,
+    9.64
+   ],
+   "mat": [
+    "RSideWindow1Mtl"
+   ]
+  },
+  {
+   "n": "LDoor1",
+   "tris": 145,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 45,
+   "dim": [
+    0.38,
+    2.45,
+    5.32
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "RDoor1",
+   "tris": 145,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 45,
+   "dim": [
+    0.38,
+    2.45,
+    5.32
+   ],
+   "mat": [
+    "RDoor1Mtl"
+   ]
+  },
+  {
+   "n": "Brakes2",
+   "tris": 140,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.24,
+    1.56,
+    1.56
+   ],
+   "mat": [
+    "Brakes2Mtl"
+   ]
+  },
+  {
+   "n": "Brakes4",
+   "tris": 140,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.24,
+    1.56,
+    1.56
+   ],
+   "mat": [
+    "Brakes2Mtl"
+   ]
+  },
+  {
+   "n": "Brakes5",
+   "tris": 140,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.24,
+    1.56,
+    1.56
+   ],
+   "mat": [
+    "Brakes2Mtl"
+   ]
+  },
+  {
+   "n": "Brakes8",
+   "tris": 140,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.24,
+    1.56,
+    1.56
+   ],
+   "mat": [
+    "Brakes2Mtl"
+   ]
+  },
+  {
+   "n": "GtrBadge1",
+   "tris": 136,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 46,
+   "dim": [
+    0.29,
+    0.25,
+    0.08
+   ],
+   "mat": [
+    "GtrBadge1Mtl"
+   ]
+  },
+  {
+   "n": "GtrBadge2",
+   "tris": 136,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 46,
+   "dim": [
+    0.23,
+    0.19,
+    0.08
+   ],
+   "mat": [
+    "GtrBadge1Mtl"
+   ]
+  },
+  {
+   "n": "DashScreen1",
+   "tris": 122,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 22,
+   "dim": [
+    0.84,
+    0.31,
+    0.11
+   ],
+   "mat": [
+    "DashScreen1Mtl"
+   ]
+  },
+  {
+   "n": "BumperSpoiler5",
+   "tris": 112,
+   "quadfrac": 0.0,
+   "islands": 3,
+   "open": 118,
+   "dim": [
+    7.2,
+    0.42,
+    1.67
+   ],
+   "mat": [
+    "BumperSpoiler2Mtl"
+   ]
+  },
+  {
+   "n": "FrontShadow1",
+   "tris": 112,
+   "quadfrac": 0.0,
+   "islands": 9,
+   "open": 130,
+   "dim": [
+    6.65,
+    1.87,
+    2.13
+   ],
+   "mat": [
+    "FrontShadow1Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart4",
+   "tris": 104,
+   "quadfrac": 0.0,
+   "islands": 10,
+   "open": 0,
+   "dim": [
+    3.9,
+    1.25,
+    1.39
+   ],
+   "mat": [
+    "Meshpart2Mtl"
+   ]
+  },
+  {
+   "n": "AirDucts1",
+   "tris": 86,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 24,
+   "dim": [
+    0.49,
+    0.16,
+    0.85
+   ],
+   "mat": [
+    "Meshpart3Mtl"
+   ]
+  },
+  {
+   "n": "Base1",
+   "tris": 74,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 42,
+   "dim": [
+    6.05,
+    0.56,
+    1.12
+   ],
+   "mat": [
+    "Meshpart3Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart3",
+   "tris": 72,
+   "quadfrac": 0.0,
+   "islands": 7,
+   "open": 0,
+   "dim": [
+    3.93,
+    0.31,
+    1.14
+   ],
+   "mat": [
+    "Meshpart3Mtl"
+   ]
+  },
+  {
+   "n": "RearLightsTrim1",
+   "tris": 72,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 72,
+   "dim": [
+    2.71,
+    0.32,
+    0.27
+   ],
+   "mat": [
+    "Wipers1Mtl"
+   ]
+  },
+  {
+   "n": "Color1",
+   "tris": 67,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 21,
+   "dim": [
+    0.97,
+    0.42,
+    0.73
+   ],
+   "mat": [
+    "Color1Mtl"
+   ]
+  },
+  {
+   "n": "NissanLogo2",
+   "tris": 62,
+   "quadfrac": 0.0,
+   "islands": 18,
+   "open": 98,
+   "dim": [
+    0.25,
+    0.21,
+    0.05
+   ],
+   "mat": [
+    "NissanLogo2Mtl"
+   ]
+  },
+  {
+   "n": "LGlass1",
+   "tris": 50,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 52,
+   "dim": [
+    0.61,
+    0.43,
+    0.45
+   ],
+   "mat": [
+    "RGlass1Mtl"
+   ]
+  },
+  {
+   "n": "RGlass1",
+   "tris": 50,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 52,
+   "dim": [
+    0.61,
+    0.43,
+    0.45
+   ],
+   "mat": [
+    "RGlass1Mtl"
+   ]
+  },
+  {
+   "n": "LSideWindow1",
+   "tris": 42,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 42,
+   "dim": [
+    0.78,
+    1.43,
+    5.5
+   ],
+   "mat": [
+    "RSideWindow1Mtl"
+   ]
+  },
+  {
+   "n": "RSideWindow1",
+   "tris": 42,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 42,
+   "dim": [
+    0.78,
+    1.43,
+    5.5
+   ],
+   "mat": [
+    "RSideWindow1Mtl"
+   ]
+  },
+  {
+   "n": "Part1",
+   "tris": 40,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 8,
+   "dim": [
+    0.65,
+    0.77,
+    0.66
+   ],
+   "mat": [
+    "Part1Mtl"
+   ]
+  },
+  {
+   "n": "ExhaustHole1",
+   "tris": 34,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 36,
+   "dim": [
+    0.91,
+    0.28,
+    1.03
+   ],
+   "mat": [
+    "Meshpart3Mtl"
+   ]
+  },
+  {
+   "n": "Lock1",
+   "tris": 34,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 12,
+   "dim": [
+    0.14,
+    0.15,
+    0.07
+   ],
+   "mat": [
+    "Lock1Mtl"
+   ]
+  },
+  {
+   "n": "Meshpart5",
+   "tris": 24,
+   "quadfrac": 0.0,
+   "islands": 2,
+   "open": 0,
+   "dim": [
+    7.06,
+    0.05,
+    2.28
+   ],
+   "mat": [
+    "Meshpart5Mtl"
+   ]
+  },
+  {
+   "n": "L11",
+   "tris": 18,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.57,
+    0.27,
+    0.23
+   ],
+   "mat": [
+    "L11Mtl"
+   ]
+  },
+  {
+   "n": "L3",
+   "tris": 18,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 20,
+   "dim": [
+    0.57,
+    0.27,
+    0.23
+   ],
+   "mat": [
+    "L3Mtl"
+   ]
+  },
+  {
+   "n": "Handbrake1",
+   "tris": 14,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 8,
+   "dim": [
+    0.07,
+    0.43,
+    1.14
+   ],
+   "mat": [
+    "Handbrake1Mtl"
+   ]
+  },
+  {
+   "n": "L1",
+   "tris": 14,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 16,
+   "dim": [
+    0.67,
+    0.09,
+    0.04
+   ],
+   "mat": [
+    "L1Mtl"
+   ]
+  },
+  {
+   "n": "Idk1",
+   "tris": 11,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 13,
+   "dim": [
+    0.4,
+    0.25,
+    0.21
+   ],
+   "mat": [
+    "Idk1Mtl"
+   ]
+  },
+  {
+   "n": "Idk2",
+   "tris": 11,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 13,
+   "dim": [
+    0.4,
+    0.25,
+    0.21
+   ],
+   "mat": [
+    "Idk1Mtl"
+   ]
+  },
+  {
+   "n": "L10",
+   "tris": 11,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 13,
+   "dim": [
+    0.4,
+    0.25,
+    0.21
+   ],
+   "mat": [
+    "L9Mtl"
+   ]
+  },
+  {
+   "n": "L9",
+   "tris": 11,
+   "quadfrac": 0.0,
+   "islands": 1,
+   "open": 13,
+   "dim": [
+    0.4,
+    0.25,
+    0.21
+   ],
+   "mat": [
+    "L9Mtl"
+   ]
+  }
+ ]
+}
