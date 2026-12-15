@@ -2,8 +2,10 @@
 #   one object per asset (365), named and numbered like CATALOG.md, origin at its base,
 #   in one collection per family, textures linked from D:, plus a "00 Work in progress"
 #   collection where each reverse-engineered asset sits beside its original.
-# blender --background --factory-startup --python organize_showcase.py -- export.obj clusters.json out.blend [R01.obj ...]
+# blender --background --factory-startup --python organize_showcase.py -- export.obj clusters.json out.blend [Family:N=rebuild.obj ...]
 import bpy, sys, os, re, json, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import roblox_mtl
 from mathutils import Vector, Matrix
 
 argv = sys.argv[sys.argv.index("--") + 1:]
@@ -38,7 +40,7 @@ for o in list(bpy.data.objects):
     bpy.data.objects.remove(o)
 bpy.ops.wm.obj_import(filepath=SRC, use_split_groups=True, use_split_objects=True)
 by_name = {o.name: o for o in bpy.context.scene.objects if o.type == 'MESH'}
-print("IMPORTED", len(by_name))
+print("IMPORTED", len(by_name), "tinted", roblox_mtl.fix_materials())
 
 clusters = json.load(open(CLUSTERS))
 fam = collections.defaultdict(list)
@@ -105,25 +107,27 @@ allpts = [o.location for o in placed.values()]
 wx = max(p.x for p in allpts) + 60
 work = bpy.data.collections.new("00 Work in progress")
 scene.collection.children.link(work)
-for k, path in enumerate(WORK):
-    tag = os.path.basename(os.path.dirname(os.path.dirname(path)))       # e.g. R01_StylizedRock68
-    num = int(re.match(r'R(\d+)', tag).group(1))
-    orig = placed[("Rocks", num)] if num <= len(fam["Rocks"]) else None
+for k, spec in enumerate(WORK):
+    key, path = spec.split("=", 1)                                   # e.g. Trees:1=...\R02_Tree01\rebuild\SM_Tree01.obj
+    fname, num = key.rsplit(":", 1)
+    tag = os.path.basename(os.path.dirname(os.path.dirname(path)))  # e.g. R02_Tree01
+    orig = placed.get((fname, int(num)))
     before = set(bpy.data.objects)
     bpy.ops.wm.obj_import(filepath=path)
     new = [o for o in bpy.data.objects if o not in before]
-    y = k * 20
+    roblox_mtl.fix_materials([s for o in new for s in o.data.materials])
+    y = k * 30
     for o in new:
         for uc in list(o.users_collection):
             uc.objects.unlink(o)
         work.objects.link(o)
-        o.name = f"{tag}_rebuild"
-        o.location = (wx + 5, y, 0)
+        o.name = f"{tag}_rebuild" + ("" if len(new) == 1 else "_" + o.name.split("_")[-1])
+        o.location = (wx + 10, y, 0)
     if orig:
         ref = orig.copy()                  # linked duplicate: same mesh, so it can't drift
         ref.name = f"{tag}_original"
         work.objects.link(ref)
-        ref.location = (wx - 5, y, 0)
+        ref.location = (wx - 10, y, 0)
 
 # images: report anything not found, keep Roblox-like bilinear filtering
 missing_img = [im.filepath for im in bpy.data.images if im.source == 'FILE' and not os.path.exists(bpy.path.abspath(im.filepath))]
@@ -133,8 +137,8 @@ for scr in bpy.data.screens:
     for a in scr.areas:
         if a.type == 'VIEW_3D':
             sp = a.spaces.active
-            sp.shading.type = 'SOLID'
-            sp.shading.color_type = 'TEXTURE'
+            sp.shading.type = 'MATERIAL'          # texture x part colour, like Studio
+            sp.shading.color_type = 'MATERIAL'    # if you flip to Solid: flat part colours
             sp.clip_end = 20000
             sp.clip_start = 0.1
             r3 = sp.region_3d

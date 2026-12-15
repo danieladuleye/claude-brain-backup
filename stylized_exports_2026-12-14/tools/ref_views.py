@@ -2,6 +2,8 @@
 # so the reference and my rebuild can be compared view for view.
 # blender --background --factory-startup --python ref_views.py -- in.obj out_dir tag [frame_size]
 import bpy, sys, os, math, bmesh
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import roblox_mtl
 from mathutils import Vector
 
 argv = sys.argv[sys.argv.index("--") + 1:]
@@ -33,21 +35,27 @@ dims = mx - mn
 frame = size or max(dims) * 1.25
 
 sc = bpy.context.scene
-sc.render.engine = 'BLENDER_WORKBENCH'
-sc.display.shading.light = 'STUDIO'
-sc.display.shading.color_type = 'TEXTURE'
-sc.display.shading.show_cavity = False
+# EEVEE, so the Studio-style colour x texture tint shows (Workbench would show the raw texture)
+roblox_mtl.fix_materials()
+sc.render.engine = 'BLENDER_EEVEE'
+sc.eevee.taa_render_samples = 16
+sun = bpy.data.objects.new("sun", bpy.data.lights.new("sun", 'SUN'))
+sun.data.energy = 3.0; sun.rotation_euler = (math.radians(50), 0, math.radians(35))
+sc.collection.objects.link(sun)
+sc.view_settings.view_transform = 'Standard'
 sc.render.resolution_x = sc.render.resolution_y = 640
 sc.render.film_transparent = False
 sc.world = bpy.data.worlds.new("w") if not sc.world else sc.world
-sc.world.color = (0.18, 0.19, 0.21)
+sc.world.use_nodes = True
+bg = sc.world.node_tree.nodes.get("Background")
+bg.inputs[0].default_value = (0.45, 0.47, 0.5, 1); bg.inputs[1].default_value = 0.9
 for img in bpy.data.images:
     img.reload()
-for m in bpy.data.materials:            # pixel textures stay crisp
+for m in bpy.data.materials:            # match Studio's filtering
     if m.node_tree:
         for n in m.node_tree.nodes:
             if n.type == 'TEX_IMAGE':
-                n.interpolation = 'Closest'
+                n.interpolation = 'Linear'   # Roblox filters bilinearly
 
 cam_d = bpy.data.cameras.new("c")
 cam_d.type = 'ORTHO'
@@ -79,6 +87,8 @@ for name, (loc, tgt) in views.items():
     bpy.ops.render.render(write_still=True)
 
 # wireframe on the 3/4 view: flat grey + wire overlay via a wireframe modifier copy
+sc.render.engine = 'BLENDER_WORKBENCH'
+sc.display.shading.light = 'STUDIO'
 sc.display.shading.color_type = 'SINGLE'
 sc.display.shading.single_color = (0.6, 0.6, 0.62)
 for o in obs:

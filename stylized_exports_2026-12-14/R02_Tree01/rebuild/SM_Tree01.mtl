@@ -1,0 +1,25 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl M_Tree01_Leaf
+Ka 0.170138 0.511398 0.108711
+Kd 0.170138 0.511398 0.108711
+Ks 0.010675 0.032088 0.006821
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd T_Tree01_Leaf_diff.png
+map_Bump -bm 1.000000 T_Tree01_Leaf_nmap.png
+
+newmtl M_Tree01_Trunk
+Ka 0.288816 0.186989 0.108711
+Kd 0.288816 0.186989 0.108711
+Ks 0.114394 0.074062 0.043058
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd T_Tree01_Trunk_diff.png

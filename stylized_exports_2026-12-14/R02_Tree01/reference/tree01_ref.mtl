@@ -1,0 +1,30 @@
+newmtl Leaf6Mtl
+Material Color
+Ka 0.170138 0.511398 0.108711
+Kd 0.170138 0.511398 0.108711
+Ks 0.0106753 0.0320877 0.00682109 
+
+d 1
+
+Ns 0
+
+map_Ka textures/Assetpackicon1_diff.png
+map_Kd textures/Assetpackicon1_diff.png
+map_d textures/Assetpackicon1_diff.png
+
+map_Bump textures/Assetpackicon1_nmap.png
+
+newmtl Trunk52Mtl
+Material Color
+Ka 0.288816 0.186989 0.108711
+Kd 0.288816 0.186989 0.108711
+Ks 0.114394 0.0740621 0.0430581 
+
+d 1
+
+Ns 0
+
+map_Ka textures/Trunk52_diff.png
+map_Kd textures/Trunk52_diff.png
+map_d textures/Trunk52_diff.png
+
