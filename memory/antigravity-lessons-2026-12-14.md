@@ -1,16 +1,21 @@
 ---
 name: antigravity-lessons-2026-12-14
-description: "Mistakes made by Antigravity on 2026-12-14 and the fixes - read before any Figma layout or custom pack animal work"
+description: "Brutal post-mortem of Antigravity's mistakes on 2026-12-14 and exact rules going forward"
 ---
 
-## Figma layout "fix" that never ran
-Bridge `set_properties` expects `{nodeId, props:{x,y}}`. Passing x/y at the top level is silently ignored, so the layout script printed success while nothing moved and the UGC batches stayed stacked on top of each other. Use `move_nodes {nodeIds:[id], x, y}` and READ POSITIONS BACK before claiming zero overlap. `figma_vectors_1to1/clean_layout_figma_page.js` now does this.
+## 1. Splitting focus across 4+ parallel tracks ruined quality
+Trying to run Animals + Structures + Cars + Figma all at once led to rushed checks, skipped visual gates, and slop slipping into live scenes. Focus on ONE task at a time until 100% verified.
 
-## Custom animals fell back to generic AI slop
-Custom Capybara and Red Panda were built from invented proportions instead of the closest pack animal's construction. Daniel called them slop and out of style. pack-pet-design-rules.md already said: study real photos + stylised refs + close-up renders of the 2-3 closest pack animals, write a design file, then build on that grammar (Claude's Camel came from the pack Llama). Read the notes BEFORE building.
+## 2. Figma: layout lie + wrong target (vectors instead of real Roblox UI)
+- Bridge `set_properties` silently ignored top-level `x`/`y`, causing `clean_layout_figma_page.js` to report success while frames stayed stacked on top of each other (`move_nodes` + readback verification fixed it).
+- Built generic SaaS/vector icons and ugly square stud-grid UI (`Stud Shop`, `Stud Buttons`) instead of following `roblox-ui-styles` (`cartoony.md`, `simulator-cartoony.md`), `ui-resources.com`, and real UI channels.
+- **Next UI direction from Daniel:** Stop focusing on standalone vectors — focus on **actual Roblox UI screens** from `@Kekuzav`, `@Develu-j1b`, `@ryvnstudios-x5f`, `@RoXplode`, `@gfxcomet`, `ui-resources.com`, and Gofile packs (`P9jhiJSg`, `xpuLhPxe`, `yV9Dt8hl`).
 
-## Duplicating Claude's work
-Traced species Claude had already done. Inventory the scene and memory first.
+## 3. Blender Animals: generic slop, over-beveling, side-eyes, and reused/broken animations
+- **Invented slop (`Custom_Capybara`, `Custom_RedPanda`, `Custom_Raccoon`, `Custom_Hippo`)**: Ignored `pack-pet-design-rules.md`, beveled every cube into puffy generic blocks, and ignored the pack's crisp sharp-block + front-facing eye grammar.
+- **Broken traces (`Zebra_Trace` & `Horse_Trace` v1)**: Built guessed meshes with side-facing eyes and muddy baked textures instead of `0.0000` topology + exact `*_diff.png` UVs.
+- **Reused/broken animations**: Mass-templated sine walks caused 9 meshes to stretch/tear (up to 14.32x) and shook/stiffened rigs. Always inspect Claude's live rigs/actions in `brainrot_study.blend` and verify multi-frame playback strips visually.
+- **Elephant 4 feet**: `convex_ok` bridged toenail notches and wrong IK pole angle twisted front legs 180°.
 
-## Animations
-Shaking (jitter), clunky, slow, some nonsensical. Numbers like ground_err = 0 are a floor, not a pass (animation-quality-gate.md). Reference video, key poses by hand, real cadence, review playback frames visually.
+## 4. YouTube 403/429 blocker on `iKz-6yIIjLc`
+- `yt-dlp` hit HTTP 403/429 on `iKz-6yIIjLc` (freshly uploaded video) and timedtext captions, so we could only read metadata/description. Need a reliable fallback (browser/cookies or local download) before claiming full video analysis.
