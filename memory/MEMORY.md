@@ -152,3 +152,4 @@
 - [Stylized means stylized, 1:1](stylized-means-stylized-1to1.md) — photo PBR = realistic, rejected; one asset at a time, iterate to 1:1 from all views; reverse engineer his Studio exports easiest→hardest
 - [Antigravity lessons 2026-12-14](antigravity-lessons-2026-12-14.md) — its post-mortem: one track at a time, crisp unbevelled pets, Figma = real Roblox UI, check animations frame by frame
 - [Pet rebuild rejected 2026-12-15](pet-rebuild-rejected-2026-12-15.md) — fennec/platypus + anim redo called ass: skipped the study procedure; build from the closest pack animal, check close-up
+- [Local transcription workaround](local-transcription-workaround.md) — YouTube captions 429 → faster-whisper venv + transcribe.py
