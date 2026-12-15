@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tools/voice.py:*)",
+      "Bash(python tools/align.py:*)",
+      "Bash(python tools/shotlist.py:*)",
+      "Bash(python tools/sync.py:*)",
+      "Bash(python tools/stills.py:*)",
+      "Bash(python tools/record.py:*)",
+      "Bash(python tools/post.py:*)",
+      "Bash(python tools/faces.py:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)",
+      "mcp__Roblox_Studio__list_roblox_studios",
+      "mcp__Roblox_Studio__get_studio_state",
+      "mcp__Roblox_Studio__execute_luau",
+      "mcp__Roblox_Studio__screen_capture",
+      "Bash(py tools/voice.py:*)",
+      "Bash(py tools/align.py:*)",
+      "Bash(py tools/shotlist.py:*)",
+      "Bash(py tools/sync.py:*)",
+      "Bash(py tools/stills.py:*)",
+      "Bash(py tools/record.py:*)",
+      "Bash(py tools/post.py:*)",
+      "Bash(py tools/faces.py:*)",
+      "Bash(py tools/rbxm.py:*)",
+      "Bash(python tools/rbxm.py:*)",
+      "Bash(py tools/make_zip.py:*)",
+      "Bash(python tools/make_zip.py:*)",
+      "Bash(py setup/check.py:*)",
+      "Bash(python setup/check.py:*)",
+      "PowerShell(py tools/*)",
+      "PowerShell(py setup/check.py*)"
+    ]
+  }
+}

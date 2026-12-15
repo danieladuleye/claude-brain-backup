@@ -1,0 +1,36 @@
+{
+  "faces": {
+    "angry": "rbxassetid://72136773669088",
+    "cry": "rbxassetid://71264785180749",
+    "deadpan": "rbxassetid://87419374123426",
+    "dizzy": "rbxassetid://120297191764899",
+    "glare": "rbxassetid://112363398415228",
+    "goofy": "rbxassetid://116957107098758",
+    "grin": "rbxassetid://102920098285819",
+    "happy": "rbxassetid://99269715066808",
+    "laugh": "rbxassetid://130426740442088",
+    "neutral": "rbxassetid://90939797256697",
+    "relieved": "rbxassetid://124497486136058",
+    "scream": "rbxassetid://107577197057949",
+    "shocked": "rbxassetid://132584945989293",
+    "smug": "rbxassetid://88542194569730",
+    "sneeze": "rbxassetid://134688196937883",
+    "sneeze_windup": "rbxassetid://70565098306552",
+    "suspicious": "rbxassetid://126423879004688",
+    "terrified": "rbxassetid://116385134514260",
+    "yell": "rbxassetid://101459465883140"
+  },
+  "fx": {
+    "anger": "rbxassetid://88754031707813",
+    "bubble": "rbxassetid://84853075086842",
+    "crack": "rbxassetid://107501780768018",
+    "glint": "rbxassetid://138853051948967",
+    "hoodie": "rbxassetid://82927616612034",
+    "star": "rbxassetid://93276865868657",
+    "wisp": "rbxassetid://87210067613108",
+    "abs": "rbxassetid://94997503635661",
+    "abs_back": "rbxassetid://106313849487093",
+    "stripes": "rbxassetid://133929750926332",
+    "spiral": "rbxassetid://111106500388672"
+  }
+}

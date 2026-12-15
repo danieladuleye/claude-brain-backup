@@ -1,0 +1,10 @@
+# voices: narrator=en-US-AnaNeural rate=+55% pitch=+0Hz
+A burglar broke into our house at 3 AM.
+He tiptoed past the TV, past the fridge, and grabbed my dad's protein shake.
+I said, bro. Anything but that.
+He laughed.
+Then he heard slurping behind him.
+Dad was drinking the shake.
+The burglar turned around, slowly.
+Dad didn't say a word.
+The burglar ran so fast, he broke back into jail.

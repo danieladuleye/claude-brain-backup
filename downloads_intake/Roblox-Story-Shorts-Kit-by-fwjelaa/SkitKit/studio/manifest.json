@@ -1,0 +1,84 @@
+{
+ "files": [
+  {
+   "path": "SkitKit/Cam.luau",
+   "name": "Cam",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Cast.luau",
+   "name": "Cast",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Faces.luau",
+   "name": "Faces",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Fx.luau",
+   "name": "Fx",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Kit.luau",
+   "name": "Kit",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Player.luau",
+   "name": "Player",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Poses.luau",
+   "name": "Poses",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Rig.luau",
+   "name": "Rig",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/SetLib.luau",
+   "name": "SetLib",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Sets.luau",
+   "name": "Sets",
+   "folder": null
+  },
+  {
+   "path": "SkitKit/Util.luau",
+   "name": "Util",
+   "folder": null
+  },
+  {
+   "path": "films/banana.luau",
+   "name": "banana",
+   "folder": "Films"
+  },
+  {
+   "path": "films/burglar.luau",
+   "name": "burglar",
+   "folder": "Films"
+  },
+  {
+   "path": "films/slipper.luau",
+   "name": "slipper",
+   "folder": "Films"
+  },
+  {
+   "path": "films/snail.luau",
+   "name": "snail",
+   "folder": "Films"
+  },
+  {
+   "path": "rigs/xenos_twin.luau",
+   "name": "xenos_twin",
+   "folder": "Rigs"
+  }
+ ]
+}
