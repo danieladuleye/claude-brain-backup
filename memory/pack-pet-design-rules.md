@@ -43,3 +43,9 @@ Rhino v2 was called "ass up close": the fold bands were thin planks stuck onto t
 
 ## Alternate pack and custom animals (Daniel, 2026-12-10)
 Interleave: after a pack animal, do one NOT in the pack (own design built on the closest pack animal's construction + real reference study), then a pack one, and so on. Don't neglect this; he won't keep reminding. Design changes must be real geometry changes (new parts, re-cut shapes, bent/segmented forms), never just a rotated or scaled existing piece - that reads as a bug, not a design.
+
+## Rhino remake done (2026-12-15, v7)
+- v6's side eyes were the "soulless" problem. EVERY pack face puts the eyes on the FRONT of the head block, under a brow, above a protruding muzzle block. This holds for long-headed animals too (bull, cow, horse).
+- Nostrils are tall dark slots on the muzzle front (bull). With eyes above them they read as nostrils.
+- The jaw sits under an overhanging lip, with a dark (not red) recessed mouth line showing on the front and both sides.
+- Build: `examples/rhino_v7_build.py`. Paint: `scripts/packpaint.py`; use size 1024 for many-faced pets, because at 512 the tiny UV islands bleed into blotches.
