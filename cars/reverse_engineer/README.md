@@ -86,3 +86,56 @@
   - trim and lights as one mesh per colour
 - Keep the body low-poly and faceted, at about 2–3k tris of paint. Our subsurf-and-crease 'Cuda was 8k tris and still looked lumpy. Shape matters, polygon count doesn't.
 - Hit the proportion bands above before any detail.
+
+## Round 2 fixes (2026-12-15, after Daniel's review)
+
+**car_01 was two F1 cars.** Their boxes sat 1.6 studs apart, close enough for the 1.0-stud union-find gap plus a bridging part. `split_plane.py car_01.obj 0 0.2 car_01a.obj car_01b.obj` cut them by part centre. The lot is 24 cars: `car_01a` and `car_01b` replace `car_01`, which is kept as is.
+
+**Why some cars looked untextured.** It was my renderer, not the models.
+- Roblox draws a part's texture *over* its Color. Where the texture's alpha is low, the part Color shows through (SurfaceAppearance "overlay"; the MTL tags this `rbx_alphamode overlay`).
+- Blender's OBJ importer wires texture alpha to transparency, so the F1 cars and the buggy came out ghostly.
+- My earlier "drop textures shared by more than 2 materials" rule also removed real ones (Rollbar1, Tire5, Frame1).
+- `roblox_mats.py` now rebuilds every material as `mix(Kd, tex.rgb, tex.alpha)`. Transparency comes only from MTL `d < 1` or `rbx_alphamode transparent`, and emission only from `map_Ke`. The only textures it ignores are opaque, near-uniform placeholders shared by 20 or more materials (`Meshpart2_diff`, `RDoor1_diff`).
+- `all_cars.png` is re-rendered with this fix. The F1 cars' grey is the real Kd (Roblox default Medium stone grey), so their colour presumably came from a property the exporter dropped. That cause is inferred, not confirmed.
+
+## Interiors (for drivable cars): `interiors_cutaway.png`
+
+Orthographic top view with the near clip slicing off the roof (`cutaway.py`).
+
+| Interior | Cars |
+|---|---|
+| Full: seats, wheel, dash, console, door cards | 00, 03 (roll cage, engine bay), 09, 10, 11, 12, 13, 14, 19, 21 |
+| Basic: seat blocks, dash slab | 07, 15, 17, 18, 20 |
+| None: closed or hollow shell | 05, 06, 08, 22 |
+| Open cockpit | F1 01a, 01b, 02, 04; buggy 16 |
+
+What the full interiors share (seen in the cutaways):
+- two front seats, each a separate mesh, plus a rear bench on sedans
+- a steering wheel as its own part, so it can be rotated by script
+- a dash slab with a gauge decal
+- a centre console
+- door cards on the inside of each door
+
+They're all low-poly and dark-toned, so they read through tinted glass without costing much. In a driveable Roblox car the seat is a VehicleSeat and the wheel is a separate part spun from the steer input. That's engine knowledge, not seen in these files.
+
+`cabin.py` (parts fully inside the cabin box) undercounts: many cars merge the interior into big meshes. Trust the cutaways over it.
+
+## Bikes (Poly Pizza study set, `bikes/`)
+
+There are 13 free low-poly models (licences and authors in `bikes/SOURCES.md`): sport, naked, cruiser, bobber, dirt, military, cartoony, scooters, a moped and a bicycle. `bike_study.py` imports each one, measures it and renders a side and a 3/4 view.
+
+| Measure | Range across bikes where wheels were detected |
+|---|---|
+| Wheel diameter / length | 0.22–0.30 (motorbikes 0.27–0.30) |
+| Wheelbase / length | 0.63–0.73 |
+| Height / length | 0.47–0.73 (sport 0.53, scooter 0.69) |
+| Width / length | 0.31–0.48 |
+| Tris | 680–6,400 (one outlier at 32k) |
+
+Construction:
+- all triangles, flat-shaded, 1–12 materials
+- wheels are 8–16-sided discs, tyre and rim as separate colour parts
+- frame as thin prisms
+- tank, seat and fairing as separate faceted blocks, one colour each
+
+That's the same colour-role panel rule as the cars. Bikes need: a seat at about 0.45–0.55 of height, bars at about 0.7–0.8, a front fork as its own part so it can steer, and wheels as separate parts so they can spin.

@@ -1,0 +1,122 @@
+{
+ "car_00": {
+  "cabin_parts": 24,
+  "cabin_tris": 26116,
+  "total_tris": 287155
+ },
+ "car_01a": {
+  "cabin_parts": 11,
+  "cabin_tris": 20596,
+  "total_tris": 135737
+ },
+ "car_01b": {
+  "cabin_parts": 14,
+  "cabin_tris": 29962,
+  "total_tris": 115249
+ },
+ "car_02": {
+  "cabin_parts": 23,
+  "cabin_tris": 18309,
+  "total_tris": 200502
+ },
+ "car_03": {
+  "cabin_parts": 278,
+  "cabin_tris": 50016,
+  "total_tris": 132212
+ },
+ "car_04": {
+  "cabin_parts": 10,
+  "cabin_tris": 17254,
+  "total_tris": 121032
+ },
+ "car_05": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 105137
+ },
+ "car_06": {
+  "cabin_parts": 1,
+  "cabin_tris": 214,
+  "total_tris": 102226
+ },
+ "car_07": {
+  "cabin_parts": 4,
+  "cabin_tris": 484,
+  "total_tris": 73985
+ },
+ "car_08": {
+  "cabin_parts": 6,
+  "cabin_tris": 1968,
+  "total_tris": 67427
+ },
+ "car_09": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 65623
+ },
+ "car_10": {
+  "cabin_parts": 20,
+  "cabin_tris": 3298,
+  "total_tris": 63150
+ },
+ "car_11": {
+  "cabin_parts": 2,
+  "cabin_tris": 1570,
+  "total_tris": 49717
+ },
+ "car_12": {
+  "cabin_parts": 12,
+  "cabin_tris": 4206,
+  "total_tris": 46742
+ },
+ "car_13": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 38500
+ },
+ "car_14": {
+  "cabin_parts": 26,
+  "cabin_tris": 17776,
+  "total_tris": 35793
+ },
+ "car_15": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 26003
+ },
+ "car_16": {
+  "cabin_parts": 7,
+  "cabin_tris": 4137,
+  "total_tris": 22154
+ },
+ "car_17": {
+  "cabin_parts": 1,
+  "cabin_tris": 40,
+  "total_tris": 15443
+ },
+ "car_18": {
+  "cabin_parts": 10,
+  "cabin_tris": 456,
+  "total_tris": 14636
+ },
+ "car_19": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 12380
+ },
+ "car_20": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 5191
+ },
+ "car_21": {
+  "cabin_parts": 2,
+  "cabin_tris": 240,
+  "total_tris": 5056
+ },
+ "car_22": {
+  "cabin_parts": 0,
+  "cabin_tris": 0,
+  "total_tris": 594
+ }
+}

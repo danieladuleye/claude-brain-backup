@@ -1,0 +1,569 @@
+{
+ "0lBe-ApqJs4": {
+  "tris": 2092,
+  "quad_faces": 0,
+  "loose_parts": 905,
+  "materials": 6,
+  "tris_per_material": {
+   "455A64": 1218,
+   "1A1A1A": 716,
+   "FFEB3B": 72,
+   "F44336": 48,
+   "039BE5": 26,
+   "CFD8DC": 12
+  },
+  "colors": {
+   "1A1A1A": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "455A64": [
+    0.06,
+    0.1,
+    0.13
+   ],
+   "039BE5": [
+    0.0,
+    0.33,
+    0.79
+   ],
+   "FFEB3B": [
+    1.0,
+    0.84,
+    0.04
+   ],
+   "CFD8DC": [
+    0.63,
+    0.69,
+    0.72
+   ],
+   "F44336": [
+    0.91,
+    0.05,
+    0.03
+   ]
+  },
+  "size_LWH": [
+   15.787,
+   5.682,
+   9.944
+  ],
+  "wheel_dia/L": 0.275,
+  "wheelbase/L": 0.711,
+  "H/L": 0.63,
+  "W/L": 0.36,
+  "wheel_dia/H": 0.437,
+  "front_rear_dia": [
+   0.275,
+   0.275
+  ]
+ },
+ "1yfyze7uGxS": {
+  "tris": 684,
+  "quad_faces": 0,
+  "loose_parts": 259,
+  "materials": 3,
+  "tris_per_material": {
+   "Black": 476,
+   "Blue": 148,
+   "Silver": 60
+  },
+  "colors": {
+   "Black": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "Silver": [
+    0.58,
+    0.58,
+    0.58
+   ],
+   "Blue": [
+    0.07,
+    0.14,
+    0.25
+   ]
+  },
+  "size_LWH": [
+   9.362,
+   3.566,
+   5.29
+  ]
+ },
+ "5_MTCnqfUTr": {
+  "tris": 3294,
+  "quad_faces": 0,
+  "loose_parts": 1647,
+  "materials": 1,
+  "tris_per_material": {
+   "blinn1SG": 3294
+  },
+  "colors": {
+   "blinn1SG": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "size_LWH": [
+   14.512,
+   6.857,
+   9.445
+  ]
+ },
+ "9SwnIlPjNv": {
+  "tris": 2868,
+  "quad_faces": 0,
+  "loose_parts": 1317,
+  "materials": 5,
+  "tris_per_material": {
+   "Green_Motor": 1324,
+   "Black_Motor": 1108,
+   "Silver_Motor": 422,
+   "Yellow_Motor": 8,
+   "Red_Motor": 6
+  },
+  "colors": {
+   "Green_Motor": [
+    0.07,
+    0.1,
+    0.01
+   ],
+   "Black_Motor": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "Silver_Motor": [
+    0.27,
+    0.27,
+    0.27
+   ],
+   "Yellow_Motor": [
+    0.94,
+    0.77,
+    0.02
+   ],
+   "Red_Motor": [
+    0.39,
+    0.02,
+    0.0
+   ]
+  },
+  "size_LWH": [
+   5.21,
+   2.077,
+   2.206
+  ]
+ },
+ "DN6DCPopeH": {
+  "tris": 1962,
+  "quad_faces": 0,
+  "loose_parts": 329,
+  "materials": 1,
+  "tris_per_material": {
+   "Uddated": 1962
+  },
+  "colors": {
+   "Uddated": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "size_LWH": [
+   10.88,
+   5.164,
+   7.464
+  ],
+  "wheel_dia/L": 0.25,
+  "wheelbase/L": 0.629,
+  "H/L": 0.686,
+  "W/L": 0.475,
+  "wheel_dia/H": 0.365,
+  "front_rear_dia": [
+   0.205,
+   0.25
+  ]
+ },
+ "NHjJnFYYCc": {
+  "tris": 2320,
+  "quad_faces": 0,
+  "loose_parts": 1054,
+  "materials": 4,
+  "tris_per_material": {
+   "Black_Bike": 1084,
+   "Silver_Bike": 748,
+   "Green_Bike": 480,
+   "Yellow_Bike": 8
+  },
+  "colors": {
+   "Silver_Bike": [
+    0.27,
+    0.27,
+    0.27
+   ],
+   "Black_Bike": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "Green_Bike": [
+    0.02,
+    0.07,
+    0.01
+   ],
+   "Yellow_Bike": [
+    0.74,
+    0.47,
+    0.0
+   ]
+  },
+  "size_LWH": [
+   4.828,
+   1.678,
+   2.792
+  ]
+ },
+ "awXCP7LUcz6": {
+  "tris": 1122,
+  "quad_faces": 0,
+  "loose_parts": 35,
+  "materials": 12,
+  "tris_per_material": {
+   "black": 308,
+   "HARDwhite": 294,
+   "gray": 184,
+   "HARDblue": 98,
+   "BROWN": 80,
+   "Material.001": 51,
+   "white": 35,
+   "antacite": 32,
+   "BLUE": 18,
+   "Material": 12,
+   "HARDorange": 6,
+   "HARDred": 4
+  },
+  "colors": {
+   "BROWN": [
+    0.1,
+    0.06,
+    0.04
+   ],
+   "BLUE": [
+    0.0,
+    0.03,
+    0.64
+   ],
+   "HARDred": [
+    0.34,
+    0.02,
+    0.0
+   ],
+   "gray": [
+    0.24,
+    0.24,
+    0.24
+   ],
+   "antacite": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "HARDorange": [
+    0.64,
+    0.12,
+    0.0
+   ],
+   "HARDblue": [
+    0.25,
+    0.45,
+    0.64
+   ],
+   "white": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "black": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "HARDwhite": [
+    0.64,
+    0.64,
+    0.64
+   ],
+   "Material.001": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "Material": [
+    0.64,
+    0.64,
+    0.64
+   ]
+  },
+  "size_LWH": [
+   196.94,
+   68.791,
+   122.766
+  ],
+  "wheel_dia/L": 0.269,
+  "wheelbase/L": 0.731,
+  "H/L": 0.623,
+  "W/L": 0.349,
+  "wheel_dia/H": 0.431,
+  "front_rear_dia": [
+   0.269,
+   0.269
+  ]
+ },
+ "bBbozwADWnS": {
+  "tris": 32294,
+  "quad_faces": 0,
+  "loose_parts": 15603,
+  "materials": 2,
+  "tris_per_material": {
+   "mat13": 27522,
+   "mat17": 4772
+  },
+  "colors": {
+   "mat13": [
+    1.0,
+    0.6,
+    0.0
+   ],
+   "mat17": [
+    0.27,
+    0.35,
+    0.39
+   ]
+  },
+  "size_LWH": [
+   5.798,
+   3.001,
+   3.356
+  ]
+ },
+ "blGLclvvdEM": {
+  "tris": 1665,
+  "quad_faces": 0,
+  "loose_parts": 725,
+  "materials": 5,
+  "tris_per_material": {
+   "Material.001": 641,
+   "Material.002": 636,
+   "Material.003": 368,
+   "Material.005": 12,
+   "Material.004": 8
+  },
+  "colors": {
+   "Material.001": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "Material.002": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "Material.003": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "Material.004": [
+    0.8,
+    0.64,
+    0.35
+   ],
+   "Material.005": [
+    0.64,
+    0.64,
+    0.64
+   ]
+  },
+  "size_LWH": [
+   4.378,
+   1.648,
+   3.195
+  ],
+  "wheel_dia/L": 0.217,
+  "wheelbase/L": 0.684,
+  "H/L": 0.73,
+  "W/L": 0.376,
+  "wheel_dia/H": 0.297,
+  "front_rear_dia": [
+   0.217,
+   0.217
+  ]
+ },
+ "cFvmALDjMKw": {
+  "tris": 5636,
+  "quad_faces": 0,
+  "loose_parts": 1003,
+  "materials": 6,
+  "tris_per_material": {
+   "19___Default": 2552,
+   "13___Default": 2192,
+   "01___Default": 676,
+   "08___Default": 104,
+   "21___Default": 76,
+   "02___Default": 36
+  },
+  "colors": {
+   "19___Default": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "01___Default": [
+    0.76,
+    0.35,
+    0.01
+   ],
+   "21___Default": [
+    0.4,
+    0.04,
+    0.04
+   ],
+   "13___Default": [
+    0.09,
+    0.09,
+    0.09
+   ],
+   "08___Default": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "02___Default": [
+    0.03,
+    0.11,
+    0.45
+   ]
+  },
+  "size_LWH": [
+   49.968,
+   15.755,
+   23.705
+  ],
+  "wheel_dia/L": 0.298,
+  "wheelbase/L": 0.702,
+  "H/L": 0.474,
+  "W/L": 0.315,
+  "wheel_dia/H": 0.629,
+  "front_rear_dia": [
+   0.298,
+   0.298
+  ]
+ },
+ "dse64pqMKAR": {
+  "tris": 6360,
+  "quad_faces": 0,
+  "loose_parts": 47,
+  "materials": 1,
+  "tris_per_material": {
+   "Mat": 6360
+  },
+  "colors": {
+   "Mat": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "size_LWH": [
+   127.488,
+   42.858,
+   67.179
+  ],
+  "wheel_dia/L": 0.286,
+  "wheelbase/L": 0.711,
+  "H/L": 0.527,
+  "W/L": 0.336,
+  "wheel_dia/H": 0.543,
+  "front_rear_dia": [
+   0.286,
+   0.286
+  ]
+ },
+ "eHdEFPwUfCt": {
+  "tris": 1496,
+  "quad_faces": 0,
+  "loose_parts": 16,
+  "materials": 1,
+  "tris_per_material": {
+   "Mat": 1496
+  },
+  "colors": {
+   "Mat": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  },
+  "size_LWH": [
+   120.101,
+   42.386,
+   82.91
+  ],
+  "wheel_dia/L": 0.274,
+  "wheelbase/L": 0.725,
+  "H/L": 0.69,
+  "W/L": 0.353,
+  "wheel_dia/H": 0.397,
+  "front_rear_dia": [
+   0.274,
+   0.274
+  ]
+ },
+ "j20srJUjpB": {
+  "tris": 1500,
+  "quad_faces": 0,
+  "loose_parts": 527,
+  "materials": 3,
+  "tris_per_material": {
+   "DarkPurple": 886,
+   "LightPurple": 608,
+   "Yellow": 6
+  },
+  "colors": {
+   "DarkPurple": [
+    0.1,
+    0.06,
+    0.14
+   ],
+   "LightPurple": [
+    0.23,
+    0.25,
+    0.65
+   ],
+   "Yellow": [
+    0.94,
+    0.58,
+    0.14
+   ]
+  },
+  "size_LWH": [
+   1.039,
+   0.208,
+   0.488
+  ],
+  "wheel_dia/L": 0.269,
+  "wheelbase/L": 0.675,
+  "H/L": 0.469,
+  "W/L": 0.2,
+  "wheel_dia/H": 0.574,
+  "front_rear_dia": [
+   0.269,
+   0.269
+  ]
+ }
+}
