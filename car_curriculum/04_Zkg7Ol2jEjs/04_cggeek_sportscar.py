@@ -422,6 +422,104 @@ def build_cggeek_sportscar(col=None, stage=4):
             o_cp.data.materials.append(mat_paint)
             link_obj(o_cp, col)
 
+        # =====================================================================
+        # STAGE 4 BONUS: REAL VEHICLE DRIVING RIG & ANIMATION (Frames 1-60)
+        #   - CGG_Rig_Root: master vehicle root (keeps car planted at its X offset)
+        #   - CGG_Body_Suspension: all body/trim/mirror parts parented here ->
+        #       engine idle micro-vibe + acceleration squat + S-turn body roll + brake dive
+        #   - CGG_Steer_FL / CGG_Steer_FR: front steering knuckles (Z-axis yaw +-24 deg)
+        #   - CGG_Wheel_FL/FR/RL/RR: continuous X-axis forward wheel spin (2 full rotations / 60f)
+        # =====================================================================
+        if stage == 4:
+            root = bpy.data.objects.new("CGG_Rig_Root", None)
+            root.empty_display_type = 'ARROWS'
+            root.empty_display_size = 0.6
+            link_obj(root, col)
+
+            body_rig = bpy.data.objects.new("CGG_Body_Suspension", None)
+            body_rig.empty_display_type = 'PLAIN_AXES'
+            body_rig.empty_display_size = 0.4
+            body_rig.location = Vector((0.0, 0.0, 0.42))
+            body_rig.parent = root
+            link_obj(body_rig, col)
+
+            wheel_names = {"CGG_Wheel_FL", "CGG_Wheel_FR", "CGG_Wheel_RL", "CGG_Wheel_RR"}
+            wheels = {}
+            for o in list(col.objects):
+                if o in (root, body_rig):
+                    continue
+                if o.name in wheel_names:
+                    wheels[o.name] = o
+                else:
+                    # Parent body, trim, lights, pillars, mirrors to suspension pivot keeping world transform
+                    o.parent = body_rig
+                    o.location = o.location - body_rig.location
+
+            # Front steering knuckles + wheel parenting
+            steer_pivots = {}
+            for wname, wobj in wheels.items():
+                if wname in ("CGG_Wheel_FL", "CGG_Wheel_FR"):
+                    sp = bpy.data.objects.new(wname.replace("Wheel", "Steer"), None)
+                    sp.empty_display_type = 'SINGLE_ARROW'
+                    sp.empty_display_size = 0.35
+                    sp.location = wobj.location.copy()
+                    sp.parent = root
+                    link_obj(sp, col)
+                    wobj.parent = sp
+                    wobj.location = Vector((0.0, 0.0, 0.0))
+                    steer_pivots[wname] = sp
+                else:
+                    wobj.parent = root
+
+            # Keyframe 60-frame looping driving showcase (24 fps):
+            # 1-15: Launch (rear squat pitch +2.5 deg) -> 15-30: Left turn (steer +22 deg, body roll right +3.5 deg)
+            # -> 30-45: Right turn (steer -22 deg, body roll left -3.5 deg) -> 45-55: Brake dive (pitch -3.0 deg) -> 60: settle
+            scene = bpy.context.scene
+            scene.frame_start = 1
+            scene.frame_end = 60
+
+            # 1. Continuous wheel spin (negative X rotation rolls forward toward -Y)
+            for wobj in wheels.values():
+                wobj.rotation_mode = 'XYZ'
+                wobj.rotation_euler.x = 0.0
+                wobj.keyframe_insert(data_path="rotation_euler", index=0, frame=1)
+                wobj.rotation_euler.x = -math.radians(720.0)
+                wobj.keyframe_insert(data_path="rotation_euler", index=0, frame=61)
+                if wobj.animation_data and wobj.animation_data.action:
+                    for fc in wobj.animation_data.action.fcurves:
+                        for kp in fc.keyframe_points:
+                            kp.interpolation = 'LINEAR'
+
+            # 2. Front steering S-curve
+            steer_keys = [(1, 0.0), (14, 0.0), (24, 22.0), (38, -22.0), (50, 0.0), (60, 0.0)]
+            for sp in steer_pivots.values():
+                sp.rotation_mode = 'XYZ'
+                for fnum, deg in steer_keys:
+                    sp.rotation_euler.z = math.radians(deg)
+                    sp.keyframe_insert(data_path="rotation_euler", index=2, frame=fnum)
+
+            # 3. Suspension pitch (X), body roll (Y), and vertical road bounce (Z)
+            body_rig.rotation_mode = 'XYZ'
+            susp_keys = [
+                # (frame, dz,   pitch_deg, roll_deg)
+                (1,   0.000,  0.0,   0.0),
+                (8,  -0.015,  2.6,   0.0),   # launch squat
+                (15,  0.008,  0.4,   0.0),   # rebound
+                (24, -0.010,  0.2,  -3.6),   # left turn -> body leans right
+                (31,  0.005,  0.0,   0.0),   # transition
+                (38, -0.010,  0.2,   3.6),   # right turn -> body leans left
+                (50, -0.022, -3.2,   0.0),   # hard brake nose dive
+                (56,  0.010,  0.8,   0.0),   # brake rebound
+                (60,  0.000,  0.0,   0.0),   # clean loop
+            ]
+            for fnum, dz, pitch, roll in susp_keys:
+                body_rig.location.z = 0.42 + dz
+                body_rig.rotation_euler.x = math.radians(pitch)
+                body_rig.rotation_euler.y = math.radians(roll)
+                body_rig.keyframe_insert(data_path="location", index=2, frame=fnum)
+                body_rig.keyframe_insert(data_path="rotation_euler", index=0, frame=fnum)
+                body_rig.keyframe_insert(data_path="rotation_euler", index=1, frame=fnum)
+
 
 def render_progressive_verification():
     import os
