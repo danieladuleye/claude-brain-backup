@@ -331,3 +331,52 @@ The narration is sparse; most of the video is music. The text that is narrated:
 6. **Arch band:** a one-quad flange ring around the wheel opening on the body; the bumper side panel wraps to meet it.
 7. **Density:** the whole front half of the car (body plus bumper, mirrored) is about 834 tris. The bumper half is about 81 verts / 56 faces before the last third of the work; final bumper is roughly 120 verts per half.
 8. **Flat shading** stays on: Shade Smooth is only a temporary preview to read forms.
+
+## Episode 1 rebuild (step 4, study only, never shipped)
+Code:
+- `build/m8_body.py`: roof, A-pillar, hood, fender, arch band.
+- `build/m8_bumper.py`: the separate bumper.
+- `build/m8_all.py`.
+- `build/blender_ep1.py`: headless Blender build.
+- `build/overlay.py` and `build/ov_bump.sh`: draw my mesh over his calibrated frames.
+- `build/review.sh`: asset-QA review sheets plus the QA json.
+
+The blend and renders are in `D:/Assets/05 Guides and Research/Car Tutorials/T11_Praize3d_M8/build/`.
+
+**Method**
+- His vertex positions come from his own edit-mode frames:
+  - `tools/dots.py` finds the vertex dots.
+  - Each frame is calibrated to the blueprint in mm by hand: pin the X = 0 mirror line, read the scale off a crisp blueprint feature (the centre-intake mesh rows), then confirm with `tools/cal_check.py`, which paints the mm canvas back over the frame in red.
+  - Template-matching registration failed on zoomed frames (score 0.16–0.21): his mesh covers the lines and the blueprint is pixelated at that zoom.
+- The front and side views he toggles between share one zoom (0.756 mm/px at 54:56). Use the same scale for both and anchor each on a known vertex (the hood nose corner). A two-point fit from a blurry blueprint line was 10% off in height.
+- I build structured panels, not his triangle fans. Rows and columns copy his loop counts, and his verts are the anchors.
+- Fixed seams come from shared chains, `bumper_top()` and `arch_front_chain()`, used by the fender, the bumper and the band. That gives no gap, no overlap and no T-junction. The arch vertex at 62° needed an extra vertex in the bumper's rear column.
+- Front-facing bumper verts take their depth from `Y = nose + plan setback(X) + profile setback(Z) + inset`:
+  - The plan curve comes from the top view and the profile from the side view.
+  - Recessed parts (blade, intake ring) get a 20–35 mm inset.
+  - Side-panel verts are read in side view and take X from the front view.
+- Normals: each sheet is flipped if its area-weighted normals point toward an inside point. This replaces his Shift+N.
+
+**Result vs his 59:00 frame**
+
+| | Verts | Faces | Tris |
+|---|---|---|---|
+| Mine, scene with mirror | 599 | 430 | 846 |
+| His episode 1 final | 532 | 428 | 834 |
+
+- My half counts: roof 54 v, hood 56 v, fender 76 v, arch band 30 v, bumper 93 v / 126 tris. His bumper at 54:57 was 99 v / 136 tris.
+- QA (render profile): pass with 0 errors. No z-fighting, floating parts, inverted islands, degenerate faces or duplicate verts.
+- Warnings: no UVs, and the lowest point is 0.141 m because the wheels come in a later episode.
+
+**Lessons**
+1. Calibrate each zoomed tutorial frame on its own; never trust one global registration.
+2. Seams between separate panels must be one shared chain of points in code, not two chains that look alike.
+3. A bumper at this level is about 90–100 verts per half:
+   - cheek (2 rows)
+   - grille lip
+   - blade (2 × 4)
+   - one-quad intake ring
+   - 4 × 4 side panel
+   - shelf (2 rows)
+   - a splitter that sticks out 30–40 mm
+4. The arch band continues in front of the wheel as a vertical flange down to the bumper bottom. The bumper's rear edge is that flange's edge.
