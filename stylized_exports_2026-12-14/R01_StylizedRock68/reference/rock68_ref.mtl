@@ -1,0 +1,18 @@
+newmtl Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.029509 0.029509 0.029509 
+
+d 1
+
+Ns 0
+
+map_Ka textures/Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701_diff.png
+map_Kd textures/Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701_diff.png
+map_d textures/Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701_diff.png
+
+map_Bump textures/Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701_nmap.png
+
+map_Ns textures/Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701_spec.png
+
