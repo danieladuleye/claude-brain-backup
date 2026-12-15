@@ -180,6 +180,12 @@ def index(root):
 
 def main():
     ap = argparse.ArgumentParser()
+    if len(sys.argv) > 1 and sys.argv[1] == 'runall':
+        # scheduled-task entry: run every queue root listed in roots.txt next to this script, one after another
+        roots = [l.strip() for l in open(os.path.join(HERE, 'roots.txt'), encoding='utf-8') if l.strip() and not l.startswith('#')]
+        for r in roots:
+            subprocess.run([sys.executable, '-I', os.path.abspath(__file__), 'run', r] + sys.argv[2:])
+        return
     ap.add_argument('cmd', choices=['add', 'run', 'status']); ap.add_argument('root'); ap.add_argument('urls', nargs='*')
     ap.add_argument('--tag', default=''); ap.add_argument('--min-free-gb', type=float, default=6.0)
     ap.add_argument('--height', type=int, default=1080)
