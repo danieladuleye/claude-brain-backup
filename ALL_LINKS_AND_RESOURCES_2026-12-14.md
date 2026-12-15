@@ -5,13 +5,13 @@
 
 ---
 
-## 1. Brand-New YouTube Links Just Added (QUEUED FOR STUDY)
+## 1. Brand-New YouTube Links Just Added (STUDIED → `study_pipeline/studied/misc_2026_12_14_4videos.md`)
 | Video ID | Duration | Channel | Title | URL | Status |
 |---|---|---|---|---|---|
-| `oEu-pVEZcX4` | 12:44 | Jad M.H \| AI Automation | I Trained ChatGPT on the Most Addictive Editing Style! (And It Worked) | https://www.youtube.com/watch?v=oEu-pVEZcX4 | QUEUED |
-| `iECZ5Uj00oM` | 5:59 | Gimble Productions | This FREE Animation Tool Is INSANE (FULL TUTORIAL) | https://www.youtube.com/watch?v=iECZ5Uj00oM | QUEUED |
-| `FeUXqyK_Rv8` | 11:18 | K.D.Wilson | How to Make AI Anime That Doesn't Look Generic | https://www.youtube.com/watch?v=FeUXqyK_Rv8 | QUEUED |
-| `_1MNcFr3ZcA` | 1:13 | The Math Sorcerer | How to Get Better at Math, Physics, CS, or ANYTHING in Life | https://www.youtube.com/watch?v=_1MNcFr3ZcA (user pasted `_1MNcFr3ZcAa`) | QUEUED |
+| `oEu-pVEZcX4` | 12:44 | Jad M.H \| AI Automation | I Trained ChatGPT on the Most Addictive Editing Style! (And It Worked) | https://www.youtube.com/watch?v=oEu-pVEZcX4 | **STUDIED** |
+| `iECZ5Uj00oM` | 5:59 | Gimble Productions | This FREE Animation Tool Is INSANE (FULL TUTORIAL) (`toyxyz_RGBMocap`) | https://www.youtube.com/watch?v=iECZ5Uj00oM | **STUDIED** |
+| `FeUXqyK_Rv8` | 11:18 | K.D.Wilson | How to Make AI Anime That Doesn't Look Generic | https://www.youtube.com/watch?v=FeUXqyK_Rv8 | **STUDIED** |
+| `_1MNcFr3ZcA` | 1:13 | The Math Sorcerer | How to Get Better at Math, Physics, CS, or ANYTHING in Life | https://www.youtube.com/watch?v=_1MNcFr3ZcA (user pasted `_1MNcFr3ZcAa`) | **STUDIED** |
 
 ---
 
