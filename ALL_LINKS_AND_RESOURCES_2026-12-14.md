@@ -12,6 +12,7 @@
 | `iECZ5Uj00oM` | 5:59 | Gimble Productions | This FREE Animation Tool Is INSANE (FULL TUTORIAL) (`toyxyz_RGBMocap`) | https://www.youtube.com/watch?v=iECZ5Uj00oM | **STUDIED** |
 | `FeUXqyK_Rv8` | 11:18 | K.D.Wilson | How to Make AI Anime That Doesn't Look Generic | https://www.youtube.com/watch?v=FeUXqyK_Rv8 | **STUDIED** |
 | `_1MNcFr3ZcA` | 1:13 | The Math Sorcerer | How to Get Better at Math, Physics, CS, or ANYTHING in Life | https://www.youtube.com/watch?v=_1MNcFr3ZcA (user pasted `_1MNcFr3ZcAa`) | **STUDIED** |
+| `DL50w7GJ5uY` | 13:45 | Nafay 3D | How I Make Viral Roblox Games With Antigravity and Earn Money (No Coding) (ForgeGUI) | https://www.youtube.com/watch?v=DL50w7GJ5uY | **STUDIED** (`study_pipeline/studied/misc_DL50w7GJ5uY_forgegui.md`) |
 
 ---
 

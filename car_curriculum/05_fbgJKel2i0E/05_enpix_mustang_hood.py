@@ -23,11 +23,18 @@ def hood_point(i, j):
     x = half_w * s
     # side profile: nose is low, hood rises to the cowl with a soft bump in the middle
     z_centre = 0.60 + 0.34 * (t ** 0.9) + 0.025 * math.sin(t * math.pi)
+    # Mustang raised centre power bulge (j=0..1 ridge)
+    bulge = 0.032 * max(0.0, 1.0 - (s / 0.42) ** 2) * math.sin(t * math.pi) ** 0.7
     # crown across the width, edges sit lower than the centre line
-    z = z_centre - 0.055 * (s ** 2) - 0.02 * (1 - t) * (s ** 2)
+    z = z_centre + bulge - 0.055 * (s ** 2) - 0.02 * (1 - t) * (s ** 2)
     # nose rounds off toward the grille
-    if t < 0.12:
-        z -= (0.12 - t) * 0.35
+    if t < 0.14:
+        z -= (0.14 - t) * 0.38
+    # headlight-corner fender wrap-down (outer edge curves down at the front corner)
+    if j == COLS - 1 and t < 0.45:
+        wrap = (1.0 - t / 0.45) ** 1.4
+        z -= 0.055 * wrap
+        x += 0.025 * wrap
     return Vector((x, y, z))
 
 
@@ -49,18 +56,22 @@ def make_mats():
 def build_hood(col, stage=3):
     clay, dark = make_mats()
     bm = bmesh.new()
-    grid = [[bm.verts.new(hood_point(i, j)) for j in range(COLS)] for i in range(ROWS)]
 
     if stage == 1:
-        # just the vertex lines the video places first: centre line and the hood edge
+        # Only place the outline + centre line vertices (matching the video's first 4 minutes)
+        pts_map = {}
+        for i in range(ROWS):
+            for j in range(COLS):
+                if j in (0, COLS - 1) or i in (0, ROWS - 1):
+                    pts_map[(i, j)] = bm.verts.new(hood_point(i, j))
         for j in (0, COLS - 1):
             for i in range(ROWS - 1):
-                bm.edges.new((grid[i][j], grid[i + 1][j]))
-        # nose and cowl cross lines
+                bm.edges.new((pts_map[(i, j)], pts_map[(i + 1, j)]))
         for i in (0, ROWS - 1):
             for j in range(COLS - 1):
-                bm.edges.new((grid[i][j], grid[i][j + 1]))
+                bm.edges.new((pts_map[(i, j)], pts_map[(i, j + 1)]))
     else:
+        grid = [[bm.verts.new(hood_point(i, j)) for j in range(COLS)] for i in range(ROWS)]
         for i in range(ROWS - 1):
             for j in range(COLS - 1):
                 f = bm.faces.new((grid[i][j], grid[i][j + 1], grid[i + 1][j + 1], grid[i + 1][j]))
@@ -99,10 +110,6 @@ def build_hood(col, stage=3):
         # (a mesh with no faces doesn't render). Done on both halves to match the mirror modifier.
         o.modifiers.clear()
         o.hide_render = True
-        for sx in (1, -1):
-            for v in m.vertices:
-                b = bpy.data.objects.new("pt", None)
-        pts = []
         for sx in (1, -1):
             for e in m.edges:
                 a = m.vertices[e.vertices[0]].co.copy(); c = m.vertices[e.vertices[1]].co.copy()
