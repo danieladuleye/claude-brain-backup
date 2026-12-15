@@ -69,11 +69,11 @@ H = {}
 # zebra: looks around, drops to graze (chewing), ear flicks, rests a hind hoof, tail swish at a fly
 H["ZB"] = (180, [
     (0, {}), (20, {"head": {"yaw": 18}, "neck": {"yaw": 6}}), (45, {"head": {"yaw": 18}, "neck": {"yaw": 6}}),
-    (65, {"neck": {"pitch": -38}, "head": {"pitch": -15}}), (130, {"neck": {"pitch": -38}, "head": {"pitch": -15}, "bleg_R": {"pitch": 6}, "bshin_R": {"pitch": -14}}),
+    (65, {"neck": {"pitch": -28}, "head": {"pitch": -34}}), (130, {"neck": {"pitch": -28}, "head": {"pitch": -34}, "bleg_R": {"pitch": 6}, "bshin_R": {"pitch": -14}}),
     (155, {"neck": {"pitch": 4}, "head": {"yaw": -10}}), (180, {})],
     both(chew("head", 9, 4, 70, 128), flicks([30, 100, 150], "ear_L", "yaw", 25), flicks([60, 140], "ear_R", "yaw", -25), flicks([110], "tail", "yaw", 30, 10)))
 H["HR"] = (180, [
-    (0, {}), (25, {"neck": {"pitch": -40}, "head": {"pitch": -12}}), (95, {"neck": {"pitch": -40}, "head": {"pitch": -12}}),
+    (0, {}), (25, {"neck": {"pitch": -28}, "head": {"pitch": -34}}), (95, {"neck": {"pitch": -28}, "head": {"pitch": -34}}),
     (110, {"neck": {"pitch": 10}, "head": {"pitch": 8, "yaw": 15}}), (135, {"neck": {"pitch": 10}, "head": {"pitch": 8, "yaw": 15}}),   # head up: heard something
     (160, {"bleg_L": {"pitch": 6}, "bshin_L": {"pitch": -14}}), (180, {})],
     both(chew("head", 9, 4, 30, 92), flicks([108], "ear_L", "yaw", 30, 8), flicks([108], "ear_R", "yaw", -30, 8), flicks([60, 150], "tail", "yaw", 25, 10)))
@@ -127,13 +127,27 @@ FAN = {"tail_UL": {"yaw": 22, "pitch": 15}, "tail_LL": {"yaw": 14, "pitch": -5},
 H["KT"] = (180, [(0, {}), (35, {"head": {"roll": 10}}), (60, FAN), (100, dict(FAN, head={"pitch": 8})), (130, {}), (180, {})],
     both(lambda g, f, t: [g.rotate(b, f, 4 * math.sin(PI2 * (2 * t - 0.15 * i)), "yaw") for i, b in enumerate(["tail_UL", "tail_LL", "tail_C", "tail_LR", "tail_UR"])],
          flicks([20, 140], "ear_L", "yaw", 18), flicks([28, 146], "ear_R", "yaw", -18)))
-# fennec: listens - satellite ears swivel to sounds, head tilts, little pounce-ready crouch
-H["FF"] = (180, [
-    (0, {}), (20, {"ear_L": {"yaw": 25}, "ear_R": {"yaw": 25}, "head": {"yaw": 12}}), (50, {"ear_L": {"yaw": 25}, "ear_R": {"yaw": 25}, "head": {"yaw": 12, "roll": 14}}),
-    (75, {"ear_L": {"yaw": -25}, "ear_R": {"yaw": -25}, "head": {"yaw": -10}}), (105, {"ear_L": {"yaw": -25}, "ear_R": {"yaw": -25}, "head": {"yaw": -10}}),
-    (125, {"body": {"pitch": -6}, "fleg_L": {"pitch": -8}, "fleg_R": {"pitch": -8}, "neck": {"pitch": -6}}), (145, {"body": {"pitch": -6}, "fleg_L": {"pitch": -8}, "fleg_R": {"pitch": -8}, "neck": {"pitch": -6}}),
-    (160, {}), (180, {})],
-    lambda g, f, t: (g.rotate("tail_1", f, 8 * math.sin(PI2 * t), "yaw"), g.rotate("tail_2", f, 12 * math.sin(PI2 * t - 0.8), "yaw")))
+# fennec (v4 design): LISTENS. each satellite ear swivels on its own toward a sound, the head follows the second one with a
+# curious tilt, then it sniffs the ground in quick little nods and flicks the tail. ears lead, head lags (overlap).
+EARS_R = {"ear_R": {"yaw": -32, "roll": -6}}
+EARS_L = {"ear_L": {"yaw": 32, "roll": 6}}
+H["FF"] = (200, [
+    (0, {}),
+    (10, EARS_R), (34, EARS_R),                                                     # right ear snaps toward a sound, holds
+    (44, dict(EARS_L, ear_R={"yaw": -8})),                                          # left ear catches something else
+    (56, dict(EARS_L, head={"yaw": 14}, neck={"yaw": 6})),                          # head follows the left ear (lags it)
+    (70, dict(EARS_L, head={"yaw": 16, "roll": 15}, neck={"yaw": 6})),              # curious tilt
+    (96, dict(EARS_L, head={"yaw": 16, "roll": 15}, neck={"yaw": 6})),
+    (108, {"ear_L": {"pitch": -6}, "ear_R": {"pitch": -6}}),                      # back to centre, ears relax forward
+    (122, {"neck": {"pitch": -16}, "head": {"pitch": -18}, "body": {"pitch": -3}, "ear_L": {"pitch": 26, "yaw": 8}, "ear_R": {"pitch": 26, "yaw": -8}}),
+    (150, {"neck": {"pitch": -16}, "head": {"pitch": -18}, "body": {"pitch": -3}, "ear_L": {"pitch": 26, "yaw": 8}, "ear_R": {"pitch": 26, "yaw": -8}}),
+    (164, {"ear_L": {"yaw": 10}, "ear_R": {"yaw": -10}}),                           # head up, ears perk wide
+    (200, {})],
+    both(lambda g, f, t: (g.rotate("tail_1", f, 6 * math.sin(PI2 * t), "yaw"), g.rotate("tail_2", f, 9 * math.sin(PI2 * t - 0.8), "yaw")),
+         lambda g, f, t: g.rotate("head", f, 4 * max(0.0, math.sin(PI2 * f / 6)) if 126 <= f <= 148 else 0, "pitch"),   # sniff nods
+         lambda g, f, t: g.rotate("jaw", f, -3 * max(0.0, math.sin(PI2 * f / 6)) if 126 <= f <= 148 else 0, "pitch"),
+         flicks([172], "tail_2", "yaw", 22, dur=8), flicks([175], "tail_1", "yaw", 10, dur=8),
+         flicks([22], "ear_R", "roll", -10, dur=4), flicks([62], "ear_L", "roll", 10, dur=4)))      # ear twitches mid-listen
 # crocodile: basks with the jaw gaping, snaps shut, tail sweeps
 H["CR"] = (210, [
     (0, {}), (40, {"head": {"pitch": 10}, "jaw": {"pitch": -28}}), (130, {"head": {"pitch": 10}, "jaw": {"pitch": -28}}), (134, {"head": {"pitch": 4}}),
@@ -149,16 +163,16 @@ H["GP"] = (150, [(0, {}), (20, {"head": {"pitch": 8, "yaw": 10}}), (45, {"head":
                  (80, {"body": {"pitch": -6}}), (88, {"body": {"pitch": 10, "roll": 18}, "head": {"yaw": 20}}), (98, {"body": {"roll": -6}}), (110, {}), (150, {})],
     lambda g, f, t: (g.rotate("head", f, 2 * math.sin(PI2 * f / 5) if f < 60 else 0, "pitch"), g.rotate("ear_L", f, 20 * gp_air(t), "pitch"), g.rotate("ear_R", f, 20 * gp_air(t), "pitch")))
 # gorilla: chest beat (arms up, alternating), then sits back heavy
-UP_L = {"fleg_L": {"pitch": 75, "roll": 25}, "fshin_L": {"pitch": 40}}; UP_R = {"fleg_R": {"pitch": 75, "roll": -25}, "fshin_R": {"pitch": 40}}
+UP_L = {"fleg_L": {"pitch": 34, "roll": 30}, "fshin_L": {"pitch": 85}}; UP_R = {"fleg_R": {"pitch": 34, "roll": -30}, "fshin_R": {"pitch": 85}}   # fists to the CHEST, elbows out (v1 raised them over the face)
 def gr_beat(g, f, t):
     if 60 <= f <= 110:
         k = math.sin(PI2 * (f - 60) / 8)
         g.rotate("fleg_L", f, 12 * k, "roll"); g.rotate("fleg_R", f, 12 * k, "roll")
-H["GR"] = (180, [(0, {}), (40, {"body": {"pitch": 20}}), (60, dict({"body": {"pitch": 28}}, **UP_L, **UP_R)), (110, dict({"body": {"pitch": 28}}, **UP_L, **UP_R)),
+H["GR"] = (180, [(0, {}), (40, {"body": {"pitch": 20}}), (60, dict({"body": {"pitch": 22}, "head": {"pitch": -16}}, **UP_L, **UP_R)), (110, dict({"body": {"pitch": 22}, "head": {"pitch": -16}}, **UP_L, **UP_R)),
                  (135, {"body": {"pitch": 4, "roll": 4}}), (180, {})], gr_beat)
 # ostrich: pecks at the ground twice, then a bobbing look around
-PECK = {"neck": {"pitch": -55}, "head": {"pitch": 40}}
-H["OS"] = (180, [(0, {}), (25, PECK), (30, {"neck": {"pitch": -40}, "head": {"pitch": 30}}), (35, PECK), (55, {}), (80, {"head": {"yaw": 35}}), (110, {"head": {"yaw": -35}}), (140, {}), (180, {})],
+PECK = {"body": {"pitch": -24}, "leg_L": {"pitch": 24}, "leg_R": {"pitch": 24}, "tail": {"pitch": 20}, "neck": {"pitch": -112}, "head": {"pitch": 74}}   # v2: reaches the ground (v1 stopped mid-air)
+H["OS"] = (180, [(0, {}), (25, PECK), (30, {"body": {"pitch": -20}, "leg_L": {"pitch": 20}, "leg_R": {"pitch": 20}, "tail": {"pitch": 16}, "neck": {"pitch": -92}, "head": {"pitch": 60}}), (35, PECK), (55, {}), (80, {"head": {"yaw": 35}}), (110, {"head": {"yaw": -35}}), (140, {}), (180, {})],
     lambda g, f, t: g.rotate("wing_L", f, 10 * max(0, math.sin(PI2 * (f - 150) / 20)) if 150 <= f <= 170 else 0, "roll") or g.rotate("wing_R", f, -10 * max(0, math.sin(PI2 * (f - 150) / 20)) if 150 <= f <= 170 else 0, "roll"))
 # owl: snaps its head round almost backwards and holds, tufts twitch
 H["OW"] = (180, [(0, {}), (18, {"head": {"yaw": 110}}), (60, {"head": {"yaw": 110}}), (72, {"head": {"yaw": 110, "roll": 20}}), (90, {"head": {"yaw": 110, "roll": 20}}),
