@@ -1,0 +1,10763 @@
+[
+ {
+  "parts": 2,
+  "faces": 14,
+  "size": [
+   157.4,
+   145.0,
+   8.3
+  ],
+  "center": [
+   487.2,
+   222.6,
+   379.4
+  ],
+  "top_names": [
+   [
+    "Assetpackicon",
+    2
+   ]
+  ],
+  "members": [
+   "Assetpackicon1",
+   "Assetpackicon2"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 26,
+  "size": [
+   172.7,
+   87.2,
+   4.7
+  ],
+  "center": [
+   214.6,
+   150.8,
+   376.8
+  ],
+  "top_names": [
+   [
+    "Textpart",
+    2
+   ],
+   [
+    "Neonedge",
+    1
+   ]
+  ],
+  "members": [
+   "Textpart1",
+   "Textpart2",
+   "Neonedge1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 30,
+  "size": [
+   1.2,
+   2.0,
+   1.6
+  ],
+  "center": [
+   -646.6,
+   38.2,
+   179.1
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 34,
+  "size": [
+   6.0,
+   1.2,
+   5.6
+  ],
+  "center": [
+   -594.7,
+   39.2,
+   518.3
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock68stylizedrock68stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock68stylizedrock68stylizedrock681"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 36,
+  "size": [
+   3.5,
+   7.2,
+   3.0
+  ],
+  "center": [
+   -158.2,
+   39.1,
+   92.7
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks111"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 36,
+  "size": [
+   1.7,
+   3.1,
+   1.8
+  ],
+  "center": [
+   -171.0,
+   37.1,
+   85.9
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks101"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 50,
+  "size": [
+   2.0,
+   2.4,
+   2.1
+  ],
+  "center": [
+   -643.1,
+   38.4,
+   179.1
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 54,
+  "size": [
+   5.6,
+   9.8,
+   3.6
+  ],
+  "center": [
+   -176.2,
+   40.4,
+   102.8
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks081"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 56,
+  "size": [
+   2.8,
+   2.4,
+   3.6
+  ],
+  "center": [
+   -177.1,
+   36.7,
+   81.8
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks061"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 60,
+  "size": [
+   1.8,
+   2.8,
+   2.1
+  ],
+  "center": [
+   -639.8,
+   38.6,
+   179.1
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass34"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 62,
+  "size": [
+   4.0,
+   1.1,
+   3.9
+  ],
+  "center": [
+   -596.3,
+   39.2,
+   548.5
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock44stylizedrock44stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock44stylizedrock44stylizedrock441"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 68,
+  "size": [
+   8.8,
+   15.9,
+   7.4
+  ],
+  "center": [
+   -144.7,
+   43.5,
+   104.1
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks091"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 70,
+  "size": [
+   4.3,
+   6.9,
+   4.3
+  ],
+  "center": [
+   -596.0,
+   39.2,
+   531.7
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock61stylizedrock61stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock61stylizedrock61stylizedrock611"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 78,
+  "size": [
+   18.3,
+   33.4,
+   18.1
+  ],
+  "center": [
+   -628.4,
+   53.9,
+   41.9
+  ],
+  "top_names": [
+   [
+    "Largerock",
+    1
+   ]
+  ],
+  "members": [
+   "Largerock12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 80,
+  "size": [
+   17.9,
+   29.0,
+   17.9
+  ],
+  "center": [
+   -655.6,
+   51.7,
+   42.0
+  ],
+  "top_names": [
+   [
+    "Largerock",
+    1
+   ]
+  ],
+  "members": [
+   "Largerock11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 100,
+  "size": [
+   5.2,
+   4.5,
+   4.8
+  ],
+  "center": [
+   -569.8,
+   39.2,
+   546.2
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock53stylizedrock53stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock53stylizedrock53stylizedrock531"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 100,
+  "size": [
+   11.4,
+   31.3,
+   10.3
+  ],
+  "center": [
+   -610.0,
+   52.9,
+   165.6
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf9",
+   "Trunk52"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 104,
+  "size": [
+   17.0,
+   29.4,
+   17.6
+  ],
+  "center": [
+   -602.0,
+   51.9,
+   42.4
+  ],
+  "top_names": [
+   [
+    "Largerock",
+    1
+   ]
+  ],
+  "members": [
+   "Largerock21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 158,
+  "size": [
+   17.0,
+   42.0,
+   15.6
+  ],
+  "center": [
+   -577.3,
+   58.2,
+   42.5
+  ],
+  "top_names": [
+   [
+    "Largerock",
+    1
+   ]
+  ],
+  "members": [
+   "Largerock31"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 166,
+  "size": [
+   7.0,
+   2.7,
+   2.8
+  ],
+  "center": [
+   -467.1,
+   36.8,
+   129.7
+  ],
+  "top_names": [
+   [
+    "Wood",
+    1
+   ]
+  ],
+  "members": [
+   "Wood2"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 168,
+  "size": [
+   3.0,
+   6.0,
+   3.0
+  ],
+  "center": [
+   -665.4,
+   40.2,
+   188.0
+  ],
+  "top_names": [
+   [
+    "Largestem",
+    1
+   ],
+   [
+    "Largestop",
+    1
+   ]
+  ],
+  "members": [
+   "Largestem1",
+   "Largestop1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 192,
+  "size": [
+   6.6,
+   3.2,
+   10.5
+  ],
+  "center": [
+   -594.8,
+   39.2,
+   540.2
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock57stylizedrock57stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock50stylizedrock50stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock57stylizedrock57stylizedrock571",
+   "Meshes70StylizedRocksstylizedrock50stylizedrock50stylizedrock501"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 216,
+  "size": [
+   10.8,
+   35.5,
+   9.2
+  ],
+  "center": [
+   -555.4,
+   54.9,
+   165.2
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf6",
+   "Trunk49"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 218,
+  "size": [
+   3.4,
+   2.3,
+   2.6
+  ],
+  "center": [
+   -5.7,
+   43.2,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock32mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock32mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 218,
+  "size": [
+   3.4,
+   2.3,
+   2.6
+  ],
+  "center": [
+   -5.7,
+   43.2,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock32msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock32msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 218,
+  "size": [
+   3.4,
+   2.3,
+   2.6
+  ],
+  "center": [
+   -5.7,
+   43.2,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock32mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock32mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 218,
+  "size": [
+   3.4,
+   2.3,
+   2.6
+  ],
+  "center": [
+   -5.7,
+   43.2,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock32mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock32mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 222,
+  "size": [
+   13.0,
+   34.7,
+   9.8
+  ],
+  "center": [
+   -591.7,
+   54.6,
+   164.2
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf8",
+   "Trunk51"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 240,
+  "size": [
+   6.1,
+   9.5,
+   2.5
+  ],
+  "center": [
+   -655.6,
+   40.2,
+   157.5
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass31"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 240,
+  "size": [
+   6.1,
+   9.5,
+   2.5
+  ],
+  "center": [
+   -677.9,
+   41.9,
+   178.9
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass32"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 244,
+  "size": [
+   13.8,
+   2.0,
+   4.2
+  ],
+  "center": [
+   -622.5,
+   36.5,
+   177.2
+  ],
+  "top_names": [
+   [
+    "Uni",
+    4
+   ]
+  ],
+  "members": [
+   "Uni00452",
+   "Uni00453",
+   "Uni00521",
+   "Uni00461"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 252,
+  "size": [
+   3.3,
+   2.9,
+   2.6
+  ],
+  "center": [
+   23.4,
+   43.5,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock27mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock27mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 252,
+  "size": [
+   3.3,
+   2.9,
+   2.6
+  ],
+  "center": [
+   23.4,
+   43.5,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock27msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock27msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 252,
+  "size": [
+   3.3,
+   2.9,
+   2.6
+  ],
+  "center": [
+   23.4,
+   43.5,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock27mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock27mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 252,
+  "size": [
+   3.3,
+   2.9,
+   2.6
+  ],
+  "center": [
+   23.4,
+   43.5,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock27mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock27mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 254,
+  "size": [
+   3.0,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.0,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock26mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock26mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 254,
+  "size": [
+   3.0,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.0,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock26msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock26msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 254,
+  "size": [
+   3.0,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.0,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock26mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock26mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 254,
+  "size": [
+   3.0,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.0,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock26mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock26mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 264,
+  "size": [
+   11.0,
+   5.7,
+   11.4
+  ],
+  "center": [
+   -173.7,
+   38.5,
+   566.1
+  ],
+  "top_names": [
+   [
+    "Meshespalmtree5palmtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespalmtree5palmtree50011",
+   "Meshespalmtree5palmtree51"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 266,
+  "size": [
+   9.8,
+   4.1,
+   11.8
+  ],
+  "center": [
+   -163.3,
+   37.5,
+   88.3
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    2
+   ]
+  ],
+  "members": [
+   "Smrocks071",
+   "Smrocks011"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 268,
+  "size": [
+   1.5,
+   1.3,
+   1.4
+  ],
+  "center": [
+   -457.1,
+   36.3,
+   113.7
+  ],
+  "top_names": [
+   [
+    "Flowers",
+    1
+   ]
+  ],
+  "members": [
+   "Flowers3"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 276,
+  "size": [
+   7.0,
+   2.0,
+   5.4
+  ],
+  "center": [
+   -626.4,
+   36.5,
+   185.2
+  ],
+  "top_names": [
+   [
+    "Uni",
+    2
+   ]
+  ],
+  "members": [
+   "Uni00791",
+   "Uni00421"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 276,
+  "size": [
+   2.5,
+   1.3,
+   2.5
+  ],
+  "center": [
+   -652.7,
+   37.8,
+   178.7
+  ],
+  "top_names": [
+   [
+    "Fern",
+    1
+   ]
+  ],
+  "members": [
+   "Fern31"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 286,
+  "size": [
+   3.1,
+   2.0,
+   4.0
+  ],
+  "center": [
+   11.8,
+   43.1,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock21mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock21mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 286,
+  "size": [
+   3.1,
+   2.0,
+   4.0
+  ],
+  "center": [
+   11.8,
+   43.1,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock21msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock21msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 286,
+  "size": [
+   3.1,
+   2.0,
+   4.0
+  ],
+  "center": [
+   11.8,
+   43.1,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock21mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock21mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 286,
+  "size": [
+   3.1,
+   2.0,
+   4.0
+  ],
+  "center": [
+   11.8,
+   43.1,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock21mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock21mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.1,
+   2.9,
+   3.4
+  ],
+  "center": [
+   0.1,
+   43.3,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock31mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock31mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.0,
+   3.2,
+   3.2
+  ],
+  "center": [
+   11.8,
+   43.7,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock29mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock29mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.1,
+   2.9,
+   3.4
+  ],
+  "center": [
+   0.1,
+   43.3,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock31msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock31msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.0,
+   3.2,
+   3.2
+  ],
+  "center": [
+   11.8,
+   43.7,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock29msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock29msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.1,
+   2.9,
+   3.4
+  ],
+  "center": [
+   0.1,
+   43.3,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock31mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock31mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.0,
+   3.2,
+   3.2
+  ],
+  "center": [
+   11.8,
+   43.7,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock29mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock29mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.1,
+   2.9,
+   3.4
+  ],
+  "center": [
+   0.1,
+   43.3,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock31mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock31mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 290,
+  "size": [
+   3.0,
+   3.2,
+   3.2
+  ],
+  "center": [
+   11.8,
+   43.7,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock29mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock29mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 294,
+  "size": [
+   3.1,
+   2.4,
+   3.5
+  ],
+  "center": [
+   35.1,
+   43.3,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock25mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock25mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 294,
+  "size": [
+   3.1,
+   2.4,
+   3.5
+  ],
+  "center": [
+   35.1,
+   43.3,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock25msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock25msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 294,
+  "size": [
+   3.1,
+   2.4,
+   3.5
+  ],
+  "center": [
+   35.1,
+   43.3,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock25mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock25mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 294,
+  "size": [
+   3.1,
+   2.4,
+   3.5
+  ],
+  "center": [
+   35.1,
+   43.3,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock25mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock25mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 300,
+  "size": [
+   2.1,
+   2.0,
+   1.1
+  ],
+  "center": [
+   -443.5,
+   36.5,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ]
+  ],
+  "members": [
+   "Grass1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 304,
+  "size": [
+   4.1,
+   1.7,
+   3.7
+  ],
+  "center": [
+   0.1,
+   42.9,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock23mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock23mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 304,
+  "size": [
+   4.1,
+   1.7,
+   3.7
+  ],
+  "center": [
+   0.1,
+   42.9,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock23msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock23msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 304,
+  "size": [
+   4.1,
+   1.7,
+   3.7
+  ],
+  "center": [
+   0.1,
+   42.9,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock23mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock23mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 304,
+  "size": [
+   4.1,
+   1.7,
+   3.7
+  ],
+  "center": [
+   0.1,
+   42.9,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock23mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock23mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   3.9,
+   1.6,
+   3.9
+  ],
+  "center": [
+   -5.7,
+   42.8,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock24mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock24mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   4.4,
+   1.7,
+   3.4
+  ],
+  "center": [
+   5.9,
+   42.9,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock22mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock22mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   3.9,
+   1.6,
+   3.9
+  ],
+  "center": [
+   -5.7,
+   42.8,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock24msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock24msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   4.4,
+   1.7,
+   3.4
+  ],
+  "center": [
+   5.9,
+   42.9,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock22msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock22msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   3.9,
+   1.6,
+   3.9
+  ],
+  "center": [
+   -5.7,
+   42.8,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock24mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock24mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   4.4,
+   1.7,
+   3.4
+  ],
+  "center": [
+   5.9,
+   42.9,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock22mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock22mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   3.9,
+   1.6,
+   3.9
+  ],
+  "center": [
+   -5.7,
+   42.8,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock24mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock24mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 308,
+  "size": [
+   4.4,
+   1.7,
+   3.4
+  ],
+  "center": [
+   5.9,
+   42.9,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock22mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock22mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 310,
+  "size": [
+   2.9,
+   3.3,
+   2.9
+  ],
+  "center": [
+   5.9,
+   43.5,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock30mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock30mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 310,
+  "size": [
+   2.9,
+   3.3,
+   2.9
+  ],
+  "center": [
+   5.9,
+   43.5,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock30msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock30msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 310,
+  "size": [
+   2.9,
+   3.3,
+   2.9
+  ],
+  "center": [
+   5.9,
+   43.5,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock30mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock30mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 310,
+  "size": [
+   2.9,
+   3.3,
+   2.9
+  ],
+  "center": [
+   5.9,
+   43.5,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock30mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock30mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 316,
+  "size": [
+   9.0,
+   11.4,
+   9.0
+  ],
+  "center": [
+   -183.8,
+   41.2,
+   95.3
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    1
+   ]
+  ],
+  "members": [
+   "Smrocks051"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 320,
+  "size": [
+   3.5,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.1,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock18mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock18mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 320,
+  "size": [
+   3.5,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.1,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock18msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock18msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 320,
+  "size": [
+   3.5,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.1,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock18mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock18mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 320,
+  "size": [
+   3.5,
+   2.0,
+   3.5
+  ],
+  "center": [
+   29.3,
+   43.1,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock18mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock18mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 330,
+  "size": [
+   1.3,
+   2.1,
+   1.6
+  ],
+  "center": [
+   -658.9,
+   36.5,
+   184.4
+  ],
+  "top_names": [
+   [
+    "Tip",
+    1
+   ],
+   [
+    "Stem",
+    1
+   ]
+  ],
+  "members": [
+   "Tip2",
+   "Stem12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 344,
+  "size": [
+   4.5,
+   2.1,
+   2.9
+  ],
+  "center": [
+   35.1,
+   43.2,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock17mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock17mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 344,
+  "size": [
+   4.5,
+   2.1,
+   2.9
+  ],
+  "center": [
+   35.1,
+   43.2,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock17msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock17msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 344,
+  "size": [
+   4.5,
+   2.1,
+   2.9
+  ],
+  "center": [
+   35.1,
+   43.2,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock17mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock17mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 344,
+  "size": [
+   4.5,
+   2.1,
+   2.9
+  ],
+  "center": [
+   35.1,
+   43.2,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock17mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock17mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 350,
+  "size": [
+   16.7,
+   37.3,
+   10.0
+  ],
+  "center": [
+   -573.3,
+   55.8,
+   165.1
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf7",
+   "Trunk50"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 356,
+  "size": [
+   27.0,
+   33.8,
+   24.3
+  ],
+  "center": [
+   -341.3,
+   52.4,
+   54.4
+  ],
+  "top_names": [
+   [
+    "Union",
+    1
+   ]
+  ],
+  "members": [
+   "Union1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 358,
+  "size": [
+   3.8,
+   2.0,
+   3.1
+  ],
+  "center": [
+   23.4,
+   43.0,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock19mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock19mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 358,
+  "size": [
+   3.8,
+   2.0,
+   3.1
+  ],
+  "center": [
+   23.4,
+   43.0,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock19msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock19msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 358,
+  "size": [
+   3.8,
+   2.0,
+   3.1
+  ],
+  "center": [
+   23.4,
+   43.0,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock19mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock19mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 358,
+  "size": [
+   3.8,
+   2.0,
+   3.1
+  ],
+  "center": [
+   23.4,
+   43.0,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock19mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock19mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 368,
+  "size": [
+   3.1,
+   4.0,
+   3.7
+  ],
+  "center": [
+   17.6,
+   44.1,
+   -34.6
+  ],
+  "top_names": [
+   [
+    "Desertrock28mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock28mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 368,
+  "size": [
+   3.1,
+   4.0,
+   3.7
+  ],
+  "center": [
+   17.6,
+   44.1,
+   -11.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock28msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock28msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 368,
+  "size": [
+   3.1,
+   4.0,
+   3.7
+  ],
+  "center": [
+   17.6,
+   44.1,
+   12.0
+  ],
+  "top_names": [
+   [
+    "Mossyrock28mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock28mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 368,
+  "size": [
+   3.1,
+   4.0,
+   3.7
+  ],
+  "center": [
+   17.6,
+   44.1,
+   35.3
+  ],
+  "top_names": [
+   [
+    "Plainrock28mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock28mplainrock01"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 372,
+  "size": [
+   3.9,
+   0.7,
+   2.5
+  ],
+  "center": [
+   -651.9,
+   37.5,
+   186.4
+  ],
+  "top_names": [
+   [
+    "Stick",
+    2
+   ],
+   [
+    "Stickcluster",
+    1
+   ]
+  ],
+  "members": [
+   "Stickcluster1",
+   "Stick11",
+   "Stick21"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 390,
+  "size": [
+   2.0,
+   2.1,
+   5.5
+  ],
+  "center": [
+   -670.0,
+   38.2,
+   187.4
+  ],
+  "top_names": [
+   [
+    "Hallowlogsmall",
+    3
+   ]
+  ],
+  "members": [
+   "Hallowlogsmall1",
+   "Hallowlogsmall2",
+   "Hallowlogsmall3"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 398,
+  "size": [
+   4.1,
+   3.2,
+   3.2
+  ],
+  "center": [
+   -5.7,
+   43.7,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock16mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock16mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 398,
+  "size": [
+   4.1,
+   3.2,
+   3.2
+  ],
+  "center": [
+   -5.7,
+   43.7,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock16msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock16msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 398,
+  "size": [
+   4.1,
+   3.2,
+   3.2
+  ],
+  "center": [
+   -5.7,
+   43.7,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock16mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock16mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 398,
+  "size": [
+   4.1,
+   3.2,
+   3.2
+  ],
+  "center": [
+   -5.7,
+   43.7,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock16mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock16mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 402,
+  "size": [
+   3.1,
+   4.3,
+   3.3
+  ],
+  "center": [
+   17.6,
+   44.2,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock4mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock4mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 402,
+  "size": [
+   3.1,
+   4.3,
+   3.3
+  ],
+  "center": [
+   17.6,
+   44.2,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock4msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock4msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 402,
+  "size": [
+   3.1,
+   4.3,
+   3.3
+  ],
+  "center": [
+   17.6,
+   44.2,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock4mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock4mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 402,
+  "size": [
+   3.1,
+   4.3,
+   3.3
+  ],
+  "center": [
+   17.6,
+   44.2,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock4mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock4mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 404,
+  "size": [
+   3.6,
+   4.2,
+   2.7
+  ],
+  "center": [
+   29.3,
+   44.2,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock10mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock10mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 404,
+  "size": [
+   3.6,
+   4.2,
+   2.7
+  ],
+  "center": [
+   29.3,
+   44.2,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock10msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock10msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 404,
+  "size": [
+   3.6,
+   4.2,
+   2.7
+  ],
+  "center": [
+   29.3,
+   44.2,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock10mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock10mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 404,
+  "size": [
+   3.6,
+   4.2,
+   2.7
+  ],
+  "center": [
+   29.3,
+   44.2,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock10mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock10mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 406,
+  "size": [
+   3.3,
+   5.3,
+   2.0
+  ],
+  "center": [
+   23.4,
+   44.8,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock11mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock11mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 406,
+  "size": [
+   3.3,
+   5.3,
+   2.0
+  ],
+  "center": [
+   23.4,
+   44.8,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock11msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock11msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 406,
+  "size": [
+   3.3,
+   5.3,
+   2.0
+  ],
+  "center": [
+   23.4,
+   44.8,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock11mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock11mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 406,
+  "size": [
+   3.3,
+   5.3,
+   2.0
+  ],
+  "center": [
+   23.4,
+   44.8,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock11mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock11mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 408,
+  "size": [
+   4.0,
+   2.5,
+   4.0
+  ],
+  "center": [
+   17.6,
+   43.2,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrock20mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock20mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 408,
+  "size": [
+   4.0,
+   2.5,
+   4.0
+  ],
+  "center": [
+   17.6,
+   43.2,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrock20msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock20msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 408,
+  "size": [
+   4.0,
+   2.5,
+   4.0
+  ],
+  "center": [
+   17.6,
+   43.2,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrock20mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock20mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 408,
+  "size": [
+   4.0,
+   2.5,
+   4.0
+  ],
+  "center": [
+   17.6,
+   43.2,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrock20mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock20mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 412,
+  "size": [
+   3.3,
+   4.8,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.5,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock13mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock13mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 412,
+  "size": [
+   3.3,
+   4.8,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.5,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock13msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock13msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 412,
+  "size": [
+   3.3,
+   4.8,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.5,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock13mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock13mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 412,
+  "size": [
+   3.3,
+   4.8,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.5,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock13mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock13mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 428,
+  "size": [
+   3.1,
+   5.2,
+   2.1
+  ],
+  "center": [
+   23.4,
+   44.7,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock3mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock3mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 428,
+  "size": [
+   3.1,
+   5.2,
+   2.1
+  ],
+  "center": [
+   23.4,
+   44.7,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock3msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock3msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 428,
+  "size": [
+   3.1,
+   5.2,
+   2.1
+  ],
+  "center": [
+   23.4,
+   44.7,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock3mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock3mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 428,
+  "size": [
+   3.1,
+   5.2,
+   2.1
+  ],
+  "center": [
+   23.4,
+   44.7,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock3mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock3mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 428,
+  "size": [
+   10.8,
+   19.0,
+   8.0
+  ],
+  "center": [
+   -352.5,
+   45.0,
+   141.9
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk44"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 434,
+  "size": [
+   3.3,
+   4.9,
+   3.0
+  ],
+  "center": [
+   5.9,
+   44.6,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock6mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock6mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 434,
+  "size": [
+   3.3,
+   4.9,
+   3.0
+  ],
+  "center": [
+   5.9,
+   44.6,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock6msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock6msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 434,
+  "size": [
+   3.3,
+   4.9,
+   3.0
+  ],
+  "center": [
+   5.9,
+   44.6,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock6mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock6mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 434,
+  "size": [
+   3.3,
+   4.9,
+   3.0
+  ],
+  "center": [
+   5.9,
+   44.6,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock6mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock6mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 470,
+  "size": [
+   3.0,
+   5.2,
+   2.7
+  ],
+  "center": [
+   35.1,
+   44.7,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock1mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock1mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 470,
+  "size": [
+   3.0,
+   5.2,
+   2.7
+  ],
+  "center": [
+   35.1,
+   44.7,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock1msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock1msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 470,
+  "size": [
+   3.0,
+   5.2,
+   2.7
+  ],
+  "center": [
+   35.1,
+   44.7,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock1mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock1mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 470,
+  "size": [
+   3.0,
+   5.2,
+   2.7
+  ],
+  "center": [
+   35.1,
+   44.7,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock1mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock1mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 472,
+  "size": [
+   11.0,
+   8.4,
+   11.4
+  ],
+  "center": [
+   -225.4,
+   39.9,
+   566.8
+  ],
+  "top_names": [
+   [
+    "Meshespalmtree4palmtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespalmtree4palmtree40011",
+   "Meshespalmtree4palmtree41"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 490,
+  "size": [
+   1.4,
+   1.7,
+   1.3
+  ],
+  "center": [
+   -661.9,
+   37.9,
+   187.7
+  ],
+  "top_names": [
+   [
+    "Tip",
+    1
+   ],
+   [
+    "Stem",
+    1
+   ]
+  ],
+  "members": [
+   "Tip1",
+   "Stem11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 554,
+  "size": [
+   3.6,
+   4.1,
+   2.8
+  ],
+  "center": [
+   5.9,
+   44.2,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock14mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock14mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 554,
+  "size": [
+   3.6,
+   4.1,
+   2.8
+  ],
+  "center": [
+   5.9,
+   44.2,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock14msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock14msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 554,
+  "size": [
+   3.6,
+   4.1,
+   2.8
+  ],
+  "center": [
+   5.9,
+   44.2,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock14mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock14mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 554,
+  "size": [
+   3.6,
+   4.1,
+   2.8
+  ],
+  "center": [
+   5.9,
+   44.2,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock14mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock14mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 566,
+  "size": [
+   3.8,
+   5.0,
+   2.5
+  ],
+  "center": [
+   29.3,
+   44.6,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock2mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock2mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 566,
+  "size": [
+   3.8,
+   5.0,
+   2.5
+  ],
+  "center": [
+   29.3,
+   44.6,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock2msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock2msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 566,
+  "size": [
+   3.8,
+   5.0,
+   2.5
+  ],
+  "center": [
+   29.3,
+   44.6,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock2mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock2mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 566,
+  "size": [
+   3.8,
+   5.0,
+   2.5
+  ],
+  "center": [
+   29.3,
+   44.6,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock2mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock2mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 588,
+  "size": [
+   6.2,
+   2.8,
+   5.3
+  ],
+  "center": [
+   -658.6,
+   38.6,
+   179.1
+  ],
+  "top_names": [
+   [
+    "Fern",
+    1
+   ]
+  ],
+  "members": [
+   "Fern21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 600,
+  "size": [
+   3.5,
+   2.9,
+   3.4
+  ],
+  "center": [
+   -434.6,
+   36.9,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Bodygeom",
+    1
+   ]
+  ],
+  "members": [
+   "Bodygeom1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 601,
+  "size": [
+   11.6,
+   35.8,
+   11.5
+  ],
+  "center": [
+   -563.9,
+   55.1,
+   118.5
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf24",
+   "Trunk63"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 601,
+  "size": [
+   11.6,
+   28.9,
+   11.5
+  ],
+  "center": [
+   -563.9,
+   51.6,
+   139.4
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf28",
+   "Trunk67"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 615,
+  "size": [
+   12.7,
+   27.7,
+   12.1
+  ],
+  "center": [
+   -548.9,
+   51.0,
+   138.2
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk58",
+   "Leaf15"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 626,
+  "size": [
+   3.5,
+   5.9,
+   2.7
+  ],
+  "center": [
+   17.6,
+   45.0,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock12mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock12mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 626,
+  "size": [
+   3.5,
+   5.9,
+   2.7
+  ],
+  "center": [
+   17.6,
+   45.0,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock12msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock12msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 626,
+  "size": [
+   3.5,
+   5.9,
+   2.7
+  ],
+  "center": [
+   17.6,
+   45.0,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock12mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock12mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 626,
+  "size": [
+   3.5,
+   5.9,
+   2.7
+  ],
+  "center": [
+   17.6,
+   45.0,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock12mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock12mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 643,
+  "size": [
+   14.5,
+   38.5,
+   13.8
+  ],
+  "center": [
+   -580.9,
+   56.4,
+   120.6
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk66",
+   "Leaf27"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 643,
+  "size": [
+   14.5,
+   32.9,
+   13.8
+  ],
+  "center": [
+   -580.1,
+   53.6,
+   141.5
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk70",
+   "Leaf32"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 650,
+  "size": [
+   4.3,
+   4.3,
+   4.4
+  ],
+  "center": [
+   0.1,
+   44.3,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock15mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock15mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 650,
+  "size": [
+   4.3,
+   4.3,
+   4.4
+  ],
+  "center": [
+   0.1,
+   44.3,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock15msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock15msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 650,
+  "size": [
+   4.3,
+   4.3,
+   4.4
+  ],
+  "center": [
+   0.1,
+   44.3,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock15mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock15mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 650,
+  "size": [
+   4.3,
+   4.3,
+   4.4
+  ],
+  "center": [
+   0.1,
+   44.3,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock15mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock15mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 654,
+  "size": [
+   4.0,
+   5.3,
+   3.3
+  ],
+  "center": [
+   35.1,
+   44.8,
+   -23.0
+  ],
+  "top_names": [
+   [
+    "Desertrock9mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock9mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 654,
+  "size": [
+   4.0,
+   5.3,
+   3.3
+  ],
+  "center": [
+   35.1,
+   44.8,
+   0.3
+  ],
+  "top_names": [
+   [
+    "Snowyrock9msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock9msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 654,
+  "size": [
+   4.0,
+   5.3,
+   3.3
+  ],
+  "center": [
+   35.1,
+   44.8,
+   23.6
+  ],
+  "top_names": [
+   [
+    "Mossyrock9mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock9mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 654,
+  "size": [
+   4.0,
+   5.3,
+   3.3
+  ],
+  "center": [
+   35.1,
+   44.8,
+   46.9
+  ],
+  "top_names": [
+   [
+    "Plainrock9mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock9mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 668,
+  "size": [
+   3.6,
+   5.1,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.7,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock5mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock5mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 668,
+  "size": [
+   3.6,
+   5.1,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.7,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock5msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock5msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 668,
+  "size": [
+   3.6,
+   5.1,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.7,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock5mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock5mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 668,
+  "size": [
+   3.6,
+   5.1,
+   3.0
+  ],
+  "center": [
+   11.8,
+   44.7,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock5mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock5mplainrock01"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 694,
+  "size": [
+   4.1,
+   0.7,
+   3.0
+  ],
+  "center": [
+   -175.1,
+   35.9,
+   508.6
+  ],
+  "top_names": [
+   [
+    "Meshespetals",
+    4
+   ],
+   [
+    "Meshesplant",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesplant21",
+   "Meshesplant11",
+   "Meshespetals41",
+   "Meshespetals31",
+   "Meshespetals21",
+   "Meshespetals11"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 748,
+  "size": [
+   10.0,
+   8.7,
+   4.8
+  ],
+  "center": [
+   -668.1,
+   41.6,
+   178.6
+  ],
+  "top_names": [
+   [
+    "Grass",
+    1
+   ],
+   [
+    "Fern",
+    1
+   ]
+  ],
+  "members": [
+   "Grass33",
+   "Fern11"
+  ]
+ },
+ {
+  "parts": 10,
+  "faces": 750,
+  "size": [
+   31.6,
+   7.6,
+   12.9
+  ],
+  "center": [
+   -361.1,
+   39.3,
+   -16.2
+  ],
+  "top_names": [
+   [
+    "Rock",
+    10
+   ]
+  ],
+  "members": [
+   "Rock21",
+   "Rock61",
+   "Rock101",
+   "Rock91",
+   "Rock31",
+   "Rock41",
+   "Rock81",
+   "Rock51",
+   "Rock11",
+   "Rock71"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 774,
+  "size": [
+   3.3,
+   6.2,
+   2.9
+  ],
+  "center": [
+   0.1,
+   45.2,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock7mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock7mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 774,
+  "size": [
+   3.3,
+   6.2,
+   2.9
+  ],
+  "center": [
+   0.1,
+   45.2,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock7msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock7msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 774,
+  "size": [
+   3.3,
+   6.2,
+   2.9
+  ],
+  "center": [
+   0.1,
+   45.2,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock7mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock7mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 774,
+  "size": [
+   3.3,
+   6.2,
+   2.9
+  ],
+  "center": [
+   0.1,
+   45.2,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock7mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock7mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 792,
+  "size": [
+   6.2,
+   4.5,
+   6.2
+  ],
+  "center": [
+   -398.3,
+   37.8,
+   113.2
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage9"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 792,
+  "size": [
+   6.2,
+   4.5,
+   6.2
+  ],
+  "center": [
+   -413.7,
+   37.8,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage11"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 800,
+  "size": [
+   37.5,
+   30.0,
+   37.3
+  ],
+  "center": [
+   -484.2,
+   50.5,
+   217.5
+  ],
+  "top_names": [
+   [
+    "Snowgeom",
+    1
+   ],
+   [
+    "Rockgeom",
+    1
+   ]
+  ],
+  "members": [
+   "Snowgeom1",
+   "Rockgeom1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 838,
+  "size": [
+   9.4,
+   12.2,
+   9.3
+  ],
+  "center": [
+   -174.0,
+   41.7,
+   552.0
+  ],
+  "top_names": [
+   [
+    "Meshespinetree5pinetree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespinetree5pinetree51",
+   "Meshespinetree5pinetree50011"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 878,
+  "size": [
+   4.1,
+   6.0,
+   4.7
+  ],
+  "center": [
+   -5.7,
+   45.1,
+   -17.2
+  ],
+  "top_names": [
+   [
+    "Desertrock8mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrock8mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 878,
+  "size": [
+   4.1,
+   6.0,
+   4.7
+  ],
+  "center": [
+   -5.7,
+   45.1,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrock8msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrock8msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 878,
+  "size": [
+   4.1,
+   6.0,
+   4.7
+  ],
+  "center": [
+   -5.7,
+   45.1,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrock8mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrock8mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 878,
+  "size": [
+   4.1,
+   6.0,
+   4.7
+  ],
+  "center": [
+   -5.7,
+   45.1,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrock8mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrock8mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 884,
+  "size": [
+   31.0,
+   58.8,
+   30.9
+  ],
+  "center": [
+   -644.1,
+   66.4,
+   79.1
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk47",
+   "Leaf4"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 912,
+  "size": [
+   23.3,
+   2.0,
+   4.4
+  ],
+  "center": [
+   -602.2,
+   36.5,
+   177.2
+  ],
+  "top_names": [
+   [
+    "Uni",
+    6
+   ]
+  ],
+  "members": [
+   "Uni00531",
+   "Uni00541",
+   "Uni00451",
+   "Uni00532",
+   "Uni00533",
+   "Uni00411"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 996,
+  "size": [
+   16.8,
+   22.7,
+   15.7
+  ],
+  "center": [
+   -684.9,
+   48.5,
+   131.2
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk57",
+   "Leaf14"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 1000,
+  "size": [
+   3.3,
+   1.8,
+   2.6
+  ],
+  "center": [
+   -452.5,
+   36.4,
+   112.9
+  ],
+  "top_names": [
+   [
+    "Flowers",
+    2
+   ],
+   [
+    "Leaves",
+    2
+   ]
+  ],
+  "members": [
+   "Flowers2",
+   "Leaves36",
+   "Leaves37",
+   "Flowers4"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1150,
+  "size": [
+   11.6,
+   29.4,
+   11.5
+  ],
+  "center": [
+   -560.5,
+   51.9,
+   92.7
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf18",
+   "Leaf19",
+   "Trunk60"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1150,
+  "size": [
+   11.6,
+   36.4,
+   11.5
+  ],
+  "center": [
+   -560.5,
+   55.4,
+   71.9
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf29",
+   "Leaf30",
+   "Trunk68"
+  ]
+ },
+ {
+  "parts": 9,
+  "faces": 1156,
+  "size": [
+   32.2,
+   2.0,
+   4.3
+  ],
+  "center": [
+   -605.2,
+   36.5,
+   184.7
+  ],
+  "top_names": [
+   [
+    "Uni",
+    9
+   ]
+  ],
+  "members": [
+   "Uni00761",
+   "Uni00651",
+   "Uni00441",
+   "Uni00731",
+   "Uni00751",
+   "Uni00641",
+   "Uni00652",
+   "Uni00781",
+   "Uni00454"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1174,
+  "size": [
+   3.1,
+   3.0,
+   3.1
+  ],
+  "center": [
+   -412.7,
+   37.0,
+   129.7
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1174,
+  "size": [
+   3.1,
+   3.0,
+   3.1
+  ],
+  "center": [
+   -391.9,
+   37.0,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock2"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1174,
+  "size": [
+   2.7,
+   3.0,
+   2.7
+  ],
+  "center": [
+   -380.9,
+   37.0,
+   176.1
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock53"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1174,
+  "size": [
+   7.1,
+   7.5,
+   7.4
+  ],
+  "center": [
+   -373.8,
+   39.2,
+   181.1
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock13"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1174,
+  "size": [
+   4.5,
+   4.8,
+   4.7
+  ],
+  "center": [
+   -381.4,
+   37.9,
+   185.7
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock33"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1178,
+  "size": [
+   12.7,
+   28.3,
+   12.1
+  ],
+  "center": [
+   -545.5,
+   51.3,
+   91.5
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf20",
+   "Trunk61",
+   "Leaf21"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1178,
+  "size": [
+   12.7,
+   35.1,
+   12.1
+  ],
+  "center": [
+   -546.2,
+   54.7,
+   70.7
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf33",
+   "Trunk71",
+   "Leaf34"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 1184,
+  "size": [
+   34.2,
+   11.6,
+   11.6
+  ],
+  "center": [
+   -201.7,
+   41.4,
+   567.0
+  ],
+  "top_names": [
+   [
+    "Meshespalmtree3palmtree",
+    2
+   ],
+   [
+    "Meshespalmtree2palmtree",
+    2
+   ],
+   [
+    "Meshespalmtree1palmtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespalmtree3palmtree30011",
+   "Meshespalmtree3palmtree31",
+   "Meshespalmtree2palmtree20011",
+   "Meshespalmtree2palmtree21",
+   "Meshespalmtree1palmtree10011",
+   "Meshespalmtree1palmtree11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1198,
+  "size": [
+   5.2,
+   4.5,
+   5.2
+  ],
+  "center": [
+   -411.3,
+   37.8,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage3"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1198,
+  "size": [
+   4.2,
+   4.0,
+   4.2
+  ],
+  "center": [
+   -370.9,
+   37.5,
+   173.7
+  ],
+  "top_names": [
+   [
+    "Rock",
+    1
+   ]
+  ],
+  "members": [
+   "Rock43"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1200,
+  "size": [
+   5.0,
+   4.5,
+   5.0
+  ],
+  "center": [
+   -423.7,
+   37.8,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage2"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1200,
+  "size": [
+   5.0,
+   4.5,
+   5.0
+  ],
+  "center": [
+   -425.3,
+   37.8,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage7"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1206,
+  "size": [
+   14.5,
+   39.1,
+   13.8
+  ],
+  "center": [
+   -577.6,
+   56.7,
+   73.9
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf16",
+   "Trunk59",
+   "Leaf17"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1206,
+  "size": [
+   14.5,
+   33.4,
+   13.8
+  ],
+  "center": [
+   -576.7,
+   53.9,
+   94.8
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    2
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Leaf22",
+   "Trunk62",
+   "Leaf23"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 1230,
+  "size": [
+   12.7,
+   34.5,
+   12.1
+  ],
+  "center": [
+   -549.5,
+   54.4,
+   117.3
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    2
+   ],
+   [
+    "Leaf",
+    2
+   ]
+  ],
+  "members": [
+   "Trunk64",
+   "Leaf25",
+   "Trunk73",
+   "Leaf37"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 1230,
+  "size": [
+   22.4,
+   48.8,
+   42.3
+  ],
+  "center": [
+   -600.5,
+   61.5,
+   130.1
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    2
+   ],
+   [
+    "Leaf",
+    2
+   ]
+  ],
+  "members": [
+   "Trunk65",
+   "Leaf26",
+   "Trunk69",
+   "Leaf31"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1245,
+  "size": [
+   1.9,
+   3.6,
+   2.1
+  ],
+  "center": [
+   -656.6,
+   39.0,
+   187.8
+  ],
+  "top_names": [
+   [
+    "Tip",
+    1
+   ],
+   [
+    "Stem",
+    1
+   ]
+  ],
+  "members": [
+   "Tip3",
+   "Stem21"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1256,
+  "size": [
+   8.4,
+   10.9,
+   7.4
+  ],
+  "center": [
+   -221.9,
+   41.0,
+   539.1
+  ],
+  "top_names": [
+   [
+    "Meshesmapletree4mapletree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesmapletree4mapletree40011",
+   "Meshesmapletree4mapletree41"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 1370,
+  "size": [
+   96.0,
+   10.0,
+   32.0
+  ],
+  "center": [
+   -399.5,
+   53.0,
+   418.0
+  ],
+  "top_names": [
+   [
+    "Part8eec",
+    2
+   ],
+   [
+    "Partf3ce",
+    2
+   ],
+   [
+    "Part82ec",
+    2
+   ],
+   [
+    "Part979c",
+    2
+   ],
+   [
+    "Object",
+    2
+   ],
+   [
+    "Part192d",
+    1
+   ]
+  ],
+  "members": [
+   "Part192d1",
+   "Part8eec1",
+   "Part8eec2",
+   "Partf3ce1",
+   "Partf3ce2",
+   "Part82ec1",
+   "Part82ec2",
+   "Part979c1",
+   "Part979c2",
+   "Object13051",
+   "Object13052",
+   "Part86eb1",
+   "Parte9961",
+   "Object8fe31",
+   "Parte7a31",
+   "Object5c601",
+   "Part75fe1",
+   "Part52a31",
+   "Object835d1",
+   "Part9d5b1",
+   "Object0e531",
+   "Part4fb01",
+   "Object65c11",
+   "Partcd581",
+   "Object35a81",
+   "Part98191",
+   "Partfb7a1",
+   "Object6d891",
+   "Part6a2a1",
+   "Object16db1"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 1370,
+  "size": [
+   96.0,
+   10.0,
+   32.0
+  ],
+  "center": [
+   45.4,
+   53.0,
+   255.7
+  ],
+  "top_names": [
+   [
+    "Labeldark",
+    9
+   ],
+   [
+    "Platformdark",
+    6
+   ],
+   [
+    "Labelgreen",
+    5
+   ],
+   [
+    "Demosurfaceappearance",
+    5
+   ],
+   [
+    "Platformlight",
+    4
+   ],
+   [
+    "Platformbase",
+    1
+   ]
+  ],
+  "members": [
+   "Platformbase4",
+   "Platformlight27",
+   "Platformlight28",
+   "Platformlight29",
+   "Platformlight30",
+   "Platformdark25",
+   "Platformdark26",
+   "Platformdark27",
+   "Platformdark28",
+   "Platformdark29",
+   "Platformdark30",
+   "Labeldark0247",
+   "Labeldark0149",
+   "Labeldark0248",
+   "Labeldark0150",
+   "Labelgreen0114",
+   "Labelgreen0115",
+   "Labelgreen0214",
+   "Labelgreen0116",
+   "Labelgreen0215",
+   "Labeldark0249",
+   "Labeldark0250",
+   "Labeldark0151",
+   "Labeldark0251",
+   "Labeldark0152",
+   "Demosurfaceappearance1",
+   "Demosurfaceappearance2",
+   "Demosurfaceappearance3",
+   "Demosurfaceappearance4",
+   "Demosurfaceappearance5"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1466,
+  "size": [
+   5.2,
+   4.5,
+   5.0
+  ],
+  "center": [
+   -423.5,
+   37.8,
+   129.7
+  ],
+  "top_names": [
+   [
+    "Body",
+    1
+   ]
+  ],
+  "members": [
+   "Body1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1466,
+  "size": [
+   5.2,
+   4.5,
+   5.0
+  ],
+  "center": [
+   -402.0,
+   37.8,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Body",
+    1
+   ]
+  ],
+  "members": [
+   "Body2"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 1498,
+  "size": [
+   4.2,
+   3.4,
+   4.2
+  ],
+  "center": [
+   -455.0,
+   37.2,
+   129.7
+  ],
+  "top_names": [
+   [
+    "Wood",
+    1
+   ]
+  ],
+  "members": [
+   "Wood1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1500,
+  "size": [
+   2.8,
+   1.1,
+   4.0
+  ],
+  "center": [
+   -475.0,
+   36.0,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Flower",
+    1
+   ],
+   [
+    "Lilypad",
+    1
+   ]
+  ],
+  "members": [
+   "Flower1",
+   "Lilypad1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1500,
+  "size": [
+   12.0,
+   18.0,
+   12.1
+  ],
+  "center": [
+   -453.4,
+   44.5,
+   217.5
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage6",
+   "Trunk39"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1500,
+  "size": [
+   12.0,
+   18.0,
+   12.1
+  ],
+  "center": [
+   -462.4,
+   44.5,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage10",
+   "Trunk42"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 1500,
+  "size": [
+   12.0,
+   18.0,
+   12.1
+  ],
+  "center": [
+   -503.0,
+   44.5,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk43",
+   "Foliage12"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 1818,
+  "size": [
+   116.0,
+   16.7,
+   33.0
+  ],
+  "center": [
+   -225.5,
+   56.4,
+   385.5
+  ],
+  "top_names": [
+   [
+    "Part",
+    3
+   ],
+   [
+    "Object",
+    2
+   ],
+   [
+    "Partb62a",
+    2
+   ],
+   [
+    "Part232e",
+    2
+   ],
+   [
+    "Objectd",
+    2
+   ],
+   [
+    "Part6b",
+    2
+   ]
+  ],
+  "members": [
+   "Object84761",
+   "Object4f621",
+   "Part68001",
+   "Object37791",
+   "Partc05e1",
+   "Object1dac1",
+   "Objectaa4a1",
+   "Part055a1",
+   "Object36c61",
+   "Part2fa61",
+   "Objectf3bb1",
+   "Objecta8d61",
+   "Objectb1831",
+   "Objectb91d1",
+   "Partb62a1",
+   "Partb62a2",
+   "Part232e1",
+   "Part232e2",
+   "Objectd8191",
+   "Objectd8192",
+   "Part6b221",
+   "Part6b222",
+   "Part09841",
+   "Part09842",
+   "Objectf3721",
+   "Part99eb1",
+   "Part30cc1",
+   "Object0b471",
+   "Part5bf91",
+   "Object31a91"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 1818,
+  "size": [
+   116.0,
+   16.7,
+   33.0
+  ],
+  "center": [
+   219.4,
+   56.4,
+   223.2
+  ],
+  "top_names": [
+   [
+    "Labeldark",
+    9
+   ],
+   [
+    "Platformlight",
+    6
+   ],
+   [
+    "Labelgreen",
+    4
+   ],
+   [
+    "Platformdark",
+    4
+   ],
+   [
+    "Leavespile",
+    2
+   ],
+   [
+    "Leavesshape",
+    2
+   ]
+  ],
+  "members": [
+   "Labeldark021",
+   "Labeldark011",
+   "Labeldark012",
+   "Labeldark013",
+   "Labelgreen021",
+   "Labelgreen022",
+   "Labelgreen011",
+   "Labelyellow011",
+   "Labelgreen012",
+   "Labeldark022",
+   "Labeldark014",
+   "Labeldark023",
+   "Labeldark015",
+   "Labeldark024",
+   "Platformlight1",
+   "Platformlight2",
+   "Platformlight3",
+   "Platformlight4",
+   "Platformlight5",
+   "Platformlight6",
+   "Platformdark1",
+   "Platformdark2",
+   "Platformdark3",
+   "Platformdark4",
+   "Platformbase1",
+   "Stylizedleaves021",
+   "Leavespile011",
+   "Leavespile021",
+   "Leavesshape031",
+   "Leavesshape011"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 1998,
+  "size": [
+   2.9,
+   4.5,
+   1.4
+  ],
+  "center": [
+   -465.6,
+   37.8,
+   113.0
+  ],
+  "top_names": [
+   [
+    "Flowerhead",
+    1
+   ],
+   [
+    "Leaves",
+    1
+   ],
+   [
+    "Stem",
+    1
+   ]
+  ],
+  "members": [
+   "Flowerhead1",
+   "Leaves34",
+   "Stem1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2000,
+  "size": [
+   16.5,
+   16.0,
+   16.5
+  ],
+  "center": [
+   -411.2,
+   43.5,
+   217.5
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk32",
+   "Foliage1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2000,
+  "size": [
+   16.5,
+   16.0,
+   16.5
+  ],
+  "center": [
+   -482.7,
+   43.5,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Foliage",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk34",
+   "Foliage4"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2000,
+  "size": [
+   16.5,
+   16.0,
+   16.5
+  ],
+  "center": [
+   -433.1,
+   43.5,
+   217.5
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage5",
+   "Trunk37"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2000,
+  "size": [
+   16.5,
+   16.0,
+   16.5
+  ],
+  "center": [
+   -442.1,
+   43.5,
+   179.9
+  ],
+  "top_names": [
+   [
+    "Foliage",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Foliage8",
+   "Trunk41"
+  ]
+ },
+ {
+  "parts": 27,
+  "faces": 2018,
+  "size": [
+   112.0,
+   11.5,
+   52.0
+  ],
+  "center": [
+   -507.5,
+   53.7,
+   396.0
+  ],
+  "top_names": [
+   [
+    "Object",
+    3
+   ],
+   [
+    "Partdd",
+    2
+   ],
+   [
+    "Object4b",
+    2
+   ],
+   [
+    "Part39f",
+    2
+   ],
+   [
+    "Part4f5e",
+    2
+   ],
+   [
+    "Objectc0b",
+    1
+   ]
+  ],
+  "members": [
+   "Objectc0b91",
+   "Part83cd1",
+   "Partdd851",
+   "Objectb92c1",
+   "Part88801",
+   "Object44451",
+   "Object4b771",
+   "Object4b772",
+   "Part39f61",
+   "Part39f62",
+   "Part4f5e1",
+   "Part4f5e2",
+   "Part352e1",
+   "Object790d1",
+   "Object6af51",
+   "Part41b51",
+   "Part823a1",
+   "Partd2dc1",
+   "Part6c8d1",
+   "Objectcd551",
+   "Object87571",
+   "Object39131",
+   "Partef0f1",
+   "Partcd2b1",
+   "Object3baf1",
+   "Partdd481",
+   "Partd4eb1"
+  ]
+ },
+ {
+  "parts": 27,
+  "faces": 2018,
+  "size": [
+   112.0,
+   11.5,
+   52.0
+  ],
+  "center": [
+   -62.6,
+   53.7,
+   233.7
+  ],
+  "top_names": [
+   [
+    "Labeldark",
+    11
+   ],
+   [
+    "Platformdark",
+    4
+   ],
+   [
+    "Bushtrunk",
+    3
+   ],
+   [
+    "Bushcanopy",
+    3
+   ],
+   [
+    "Labelgreen",
+    3
+   ],
+   [
+    "Platformlight",
+    2
+   ]
+  ],
+  "members": [
+   "Bushtrunk031",
+   "Bushcanopy031",
+   "Bushcanopy021",
+   "Bushtrunk021",
+   "Bushtrunk011",
+   "Bushcanopy011",
+   "Platformlight31",
+   "Platformlight32",
+   "Platformdark31",
+   "Platformdark32",
+   "Platformdark33",
+   "Platformdark34",
+   "Platformbase5",
+   "Labeldark0153",
+   "Labeldark0252",
+   "Labeldark0154",
+   "Labeldark0253",
+   "Labeldark0155",
+   "Labeldark0254",
+   "Labeldark0255",
+   "Labeldark0156",
+   "Labelgreen0117",
+   "Labelgreen0118",
+   "Labelgreen0216",
+   "Labeldark0256",
+   "Labeldark0257",
+   "Labeldark0157"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2084,
+  "size": [
+   57.9,
+   55.6,
+   48.8
+  ],
+  "center": [
+   -385.0,
+   63.3,
+   68.7
+  ],
+  "top_names": [
+   [
+    "Mesheslargetree",
+    1
+   ],
+   [
+    "Meshes1plane",
+    1
+   ]
+  ],
+  "members": [
+   "Mesheslargetree1",
+   "Meshes1plane0931"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2110,
+  "size": [
+   8.5,
+   5.2,
+   7.0
+  ],
+  "center": [
+   -40.4,
+   44.5,
+   -28.7
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup10mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup10mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2110,
+  "size": [
+   8.5,
+   5.2,
+   7.0
+  ],
+  "center": [
+   -40.4,
+   44.5,
+   -5.4
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup10msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup10msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2110,
+  "size": [
+   8.5,
+   5.2,
+   7.0
+  ],
+  "center": [
+   -40.4,
+   44.5,
+   17.9
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup10mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup10mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2110,
+  "size": [
+   8.5,
+   5.2,
+   7.0
+  ],
+  "center": [
+   -40.4,
+   44.5,
+   41.2
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup10mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup10mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2128,
+  "size": [
+   8.1,
+   12.2,
+   8.2
+  ],
+  "center": [
+   -187.4,
+   41.7,
+   551.9
+  ],
+  "top_names": [
+   [
+    "Meshespinetree1pinetree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespinetree1pinetree10011",
+   "Meshespinetree1pinetree11"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2182,
+  "size": [
+   10.9,
+   10.6,
+   9.1
+  ],
+  "center": [
+   -173.8,
+   40.9,
+   581.5
+  ],
+  "top_names": [
+   [
+    "Meshesnormaltree5normaltree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesnormaltree5normaltree50471",
+   "Meshesnormaltree5normaltree50061"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 2198,
+  "size": [
+   19.5,
+   22.9,
+   20.5
+  ],
+  "center": [
+   -673.3,
+   48.6,
+   163.2
+  ],
+  "top_names": [
+   [
+    "Coconut",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaf",
+    1
+   ]
+  ],
+  "members": [
+   "Coconut1",
+   "Trunk46",
+   "Leaf3"
+  ]
+ },
+ {
+  "parts": 5,
+  "faces": 2230,
+  "size": [
+   6.6,
+   2.2,
+   1.3
+  ],
+  "center": [
+   -176.4,
+   36.6,
+   511.7
+  ],
+  "top_names": [
+   [
+    "Meshesrock",
+    5
+   ]
+  ],
+  "members": [
+   "Meshesrock51",
+   "Meshesrock41",
+   "Meshesrock31",
+   "Meshesrock21",
+   "Meshesrock11"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 2244,
+  "size": [
+   44.2,
+   17.0,
+   31.8
+  ],
+  "center": [
+   -154.4,
+   44.0,
+   97.6
+  ],
+  "top_names": [
+   [
+    "Smrocks",
+    3
+   ]
+  ],
+  "members": [
+   "Smrocks041",
+   "Smrocks031",
+   "Smrocks021"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2284,
+  "size": [
+   9.1,
+   3.7,
+   9.2
+  ],
+  "center": [
+   -28.9,
+   43.8,
+   -28.9
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup9mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup9mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2284,
+  "size": [
+   9.1,
+   3.7,
+   9.2
+  ],
+  "center": [
+   -28.9,
+   43.8,
+   -5.6
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup9msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup9msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2284,
+  "size": [
+   9.1,
+   3.7,
+   9.2
+  ],
+  "center": [
+   -28.9,
+   43.8,
+   17.7
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup9mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup9mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2284,
+  "size": [
+   9.1,
+   3.7,
+   9.2
+  ],
+  "center": [
+   -28.9,
+   43.8,
+   41.0
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup9mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup9mplainrock01"
+  ]
+ },
+ {
+  "parts": 299,
+  "faces": 2308,
+  "size": [
+   160.0,
+   2.0,
+   28.0
+  ],
+  "center": [
+   -367.5,
+   49.0,
+   384.0
+  ],
+  "top_names": [
+   [
+    "Object",
+    29
+   ],
+   [
+    "Part",
+    20
+   ],
+   [
+    "Parta",
+    6
+   ],
+   [
+    "Objectfa",
+    4
+   ],
+   [
+    "Parte",
+    4
+   ],
+   [
+    "Object0d",
+    4
+   ]
+  ],
+  "members": [
+   "Part130b1",
+   "Part6dfb1",
+   "Partbb6b1",
+   "Object9da81",
+   "Objectc4391",
+   "Part12a51",
+   "Part31f81",
+   "Object59251",
+   "Object1d511",
+   "Object88361",
+   "Part65031",
+   "Object23541",
+   "Objectfd941",
+   "Part6c941",
+   "Objectd96e1",
+   "Part394e1",
+   "Object61311",
+   "Object47c11",
+   "Part52cd1",
+   "Objecta90e1",
+   "Part45e41",
+   "Object2a621",
+   "Part05a81",
+   "Part312a1",
+   "Objectc1911",
+   "Part9eca1",
+   "Object5a921",
+   "Part540e1",
+   "Part48761",
+   "Object3e401",
+   "Partaea41",
+   "Objectbccd1",
+   "Object48611",
+   "Object6b0c1",
+   "Part332e1",
+   "Object8fff1",
+   "Partc0f71",
+   "Part1fd11",
+   "Part7ec81",
+   "Objectfd441",
+   "Object5e6a1",
+   "Partc2881",
+   "Part60f11",
+   "Object88621",
+   "Object88622",
+   "Part10fc1",
+   "Part10fc2",
+   "Part8dc11",
+   "Part8dc12",
+   "Partac6e1",
+   "Partac6e2",
+   "Partec451",
+   "Partec452",
+   "Object20da1",
+   "Object20da2",
+   "Part40b91",
+   "Part40b92",
+   "Partf4051",
+   "Partf4052",
+   "Part04ed1",
+   "Part04ed2",
+   "Part7f151",
+   "Part7f152",
+   "Object82ae1",
+   "Object82ae2",
+   "Objectfa071",
+   "Objectfa072",
+   "Object2bf51",
+   "Object2bf52",
+   "Objecte6aa1",
+   "Objecte6aa2",
+   "Object144f1",
+   "Object144f2",
+   "Objectb5541",
+   "Objectb5542",
+   "Partabae1",
+   "Partabae2",
+   "Object05f81",
+   "Object05f82",
+   "Parte6e01",
+   "Parte6e02",
+   "Partb8611",
+   "Partb8612",
+   "Object4a4b1",
+   "Object4a4b2",
+   "Objectb37c1",
+   "Objectb37c2",
+   "Object28d21",
+   "Object28d22",
+   "Object9e741",
+   "Object9e742",
+   "Part94b21",
+   "Part94b22",
+   "Objectfac61",
+   "Objectfac62",
+   "Part27411",
+   "Part27412",
+   "Object6be51",
+   "Object6be52",
+   "Object66071",
+   "Object66072",
+   "Objectb0dc1",
+   "Objectb0dc2",
+   "Objectfa521",
+   "Objectfa522",
+   "Object4aa21",
+   "Object4aa22",
+   "Partbf1f1",
+   "Partbf1f2",
+   "Objecte2d61",
+   "Objecte2d62",
+   "Objecte8311",
+   "Objecte8312",
+   "Objecta0a01",
+   "Objecta0a02",
+   "Part82301",
+   "Part82302",
+   "Part5e171",
+   "Part5e172",
+   "Object03181",
+   "Object03182",
+   "Partb8e21",
+   "Partb8e22",
+   "Parte8691",
+   "Parte8692",
+   "Object0d851",
+   "Object0d852",
+   "Objecta52a1",
+   "Objecta52a2",
+   "Part75011",
+   "Part75012",
+   "Object7ee71",
+   "Object7ee72",
+   "Objectb88c1",
+   "Objectb88c2",
+   "Part008f1",
+   "Part008f2",
+   "Object9b811",
+   "Object9b812",
+   "Object2f551",
+   "Object2f552",
+   "Object58681",
+   "Object58682",
+   "Objectd3411",
+   "Objectd3412",
+   "Part73581",
+   "Part73582",
+   "Object09791",
+   "Object09792",
+   "Object05e21",
+   "Object05e22",
+   "Part221a1",
+   "Part221a2",
+   "Partb5be1",
+   "Partb5be2",
+   "Object34091",
+   "Object34092",
+   "Object9e7d1",
+   "Object9e7d2",
+   "Object9a4f1",
+   "Object9a4f2",
+   "Objectf7e91",
+   "Objectf7e92",
+   "Part11781",
+   "Part11782",
+   "Partdafe1",
+   "Partdafe2",
+   "Object1ccd1",
+   "Object1ccd2",
+   "Part2cc21",
+   "Part2cc22",
+   "Partf3a11",
+   "Partf3a12",
+   "Object05981",
+   "Object05982",
+   "Object5f591",
+   "Object5f592",
+   "Part97fb1",
+   "Part97fb2",
+   "Partbf521",
+   "Partbf522",
+   "Part59461",
+   "Part59462",
+   "Part3c221",
+   "Part3c222",
+   "Part8bde1",
+   "Part8bde2",
+   "Object1d941",
+   "Object1d942",
+   "Part0f671",
+   "Part0f672",
+   "Object19d41",
+   "Object19d42",
+   "Part983e1",
+   "Part983e2",
+   "Object07321",
+   "Object07322",
+   "Object82c41",
+   "Object82c42",
+   "Objectdbe01",
+   "Objectdbe02",
+   "Objectea111",
+   "Objectea112",
+   "Objecta5a81",
+   "Objecta5a82",
+   "Object7fbe1",
+   "Object7fbe2",
+   "Part9be51",
+   "Part9be52",
+   "Object57fd1",
+   "Object57fd2",
+   "Objectfcdc1",
+   "Objectfcdc2",
+   "Part39371",
+   "Part39372",
+   "Partdd721",
+   "Partdd722",
+   "Part1a941",
+   "Part1a942",
+   "Part349b1",
+   "Part349b2",
+   "Objecte9ea1",
+   "Objecte9ea2",
+   "Part37641",
+   "Part37642",
+   "Part283b1",
+   "Part283b2",
+   "Object9d021",
+   "Object9d022",
+   "Object50971",
+   "Object50972",
+   "Object0f821",
+   "Object0f822",
+   "Partbf8f1",
+   "Partbf8f2",
+   "Parte4591",
+   "Parte4592",
+   "Part52b51",
+   "Part52b52",
+   "Part14771",
+   "Part14772",
+   "Object54f41",
+   "Object54f42",
+   "Part28bd1",
+   "Part28bd2",
+   "Object41601",
+   "Object41602",
+   "Partf6f41",
+   "Partf6f42",
+   "Object2e771",
+   "Object2e772",
+   "Parta9271",
+   "Parta9272",
+   "Objectc8cf1",
+   "Objectc8cf2",
+   "Object138f1",
+   "Object138f2",
+   "Object19571",
+   "Object19572",
+   "Objectbb801",
+   "Objectbb802",
+   "Object20341",
+   "Object20342",
+   "Object8f431",
+   "Object8f432",
+   "Parte30f1",
+   "Parte30f2",
+   "Part703f1",
+   "Part703f2",
+   "Partdfae1",
+   "Partdfae2",
+   "Object76f91",
+   "Object76f92",
+   "Partff2b1",
+   "Partff2b2",
+   "Partfb301",
+   "Partfb302",
+   "Objectc5e61",
+   "Objectc5e62",
+   "Parta2931",
+   "Parta2932",
+   "Object9b161",
+   "Object9b162",
+   "Object0d631",
+   "Object0d632",
+   "Part4df91",
+   "Part4df92",
+   "Object682a1",
+   "Object682a2",
+   "Partd82d1",
+   "Partd82d2",
+   "Parta7061",
+   "Parta7062",
+   "Object3afb1",
+   "Object3afb2",
+   "Object884d1",
+   "Object884d2",
+   "Object1fbc1",
+   "Object1fbc2"
+  ]
+ },
+ {
+  "parts": 299,
+  "faces": 2308,
+  "size": [
+   160.0,
+   2.0,
+   28.0
+  ],
+  "center": [
+   77.4,
+   49.0,
+   221.7
+  ],
+  "top_names": [
+   [
+    "Demotexturedensity",
+    256
+   ],
+   [
+    "Labeldark",
+    40
+   ],
+   [
+    "Labelgreen",
+    2
+   ],
+   [
+    "Platformbase",
+    1
+   ]
+  ],
+  "members": [
+   "Labelgreen013",
+   "Labelgreen023",
+   "Labeldark025",
+   "Labeldark016",
+   "Labeldark026",
+   "Labeldark027",
+   "Labeldark017",
+   "Labeldark028",
+   "Labeldark018",
+   "Labeldark029",
+   "Labeldark019",
+   "Labeldark0210",
+   "Labeldark0110",
+   "Labeldark0211",
+   "Labeldark0111",
+   "Labeldark0212",
+   "Labeldark0112",
+   "Labeldark0213",
+   "Labeldark0113",
+   "Labeldark0214",
+   "Labeldark0114",
+   "Labeldark0215",
+   "Labeldark0115",
+   "Labeldark0116",
+   "Labeldark0216",
+   "Labeldark0117",
+   "Labeldark0217",
+   "Labeldark0118",
+   "Labeldark0218",
+   "Labeldark0219",
+   "Labeldark0119",
+   "Labeldark0220",
+   "Labeldark0120",
+   "Labeldark0221",
+   "Labeldark0121",
+   "Labeldark0222",
+   "Labeldark0122",
+   "Labeldark0223",
+   "Labeldark0123",
+   "Labeldark0224",
+   "Labeldark0124",
+   "Labeldark0125",
+   "Platformbase2",
+   "Demotexturedensity11",
+   "Demotexturedensity12",
+   "Demotexturedensity21",
+   "Demotexturedensity22",
+   "Demotexturedensity31",
+   "Demotexturedensity32",
+   "Demotexturedensity41",
+   "Demotexturedensity42",
+   "Demotexturedensity13",
+   "Demotexturedensity14",
+   "Demotexturedensity23",
+   "Demotexturedensity24",
+   "Demotexturedensity33",
+   "Demotexturedensity34",
+   "Demotexturedensity43",
+   "Demotexturedensity44",
+   "Demotexturedensity15",
+   "Demotexturedensity16",
+   "Demotexturedensity25",
+   "Demotexturedensity26",
+   "Demotexturedensity35",
+   "Demotexturedensity36",
+   "Demotexturedensity45",
+   "Demotexturedensity46",
+   "Demotexturedensity17",
+   "Demotexturedensity18",
+   "Demotexturedensity27",
+   "Demotexturedensity28",
+   "Demotexturedensity37",
+   "Demotexturedensity38",
+   "Demotexturedensity47",
+   "Demotexturedensity48",
+   "Demotexturedensity19",
+   "Demotexturedensity110",
+   "Demotexturedensity29",
+   "Demotexturedensity210",
+   "Demotexturedensity39",
+   "Demotexturedensity310",
+   "Demotexturedensity49",
+   "Demotexturedensity410",
+   "Demotexturedensity111",
+   "Demotexturedensity112",
+   "Demotexturedensity211",
+   "Demotexturedensity212",
+   "Demotexturedensity311",
+   "Demotexturedensity312",
+   "Demotexturedensity411",
+   "Demotexturedensity412",
+   "Demotexturedensity113",
+   "Demotexturedensity114",
+   "Demotexturedensity213",
+   "Demotexturedensity214",
+   "Demotexturedensity313",
+   "Demotexturedensity314",
+   "Demotexturedensity413",
+   "Demotexturedensity414",
+   "Demotexturedensity115",
+   "Demotexturedensity116",
+   "Demotexturedensity315",
+   "Demotexturedensity316",
+   "Demotexturedensity215",
+   "Demotexturedensity216",
+   "Demotexturedensity415",
+   "Demotexturedensity416",
+   "Demotexturedensity117",
+   "Demotexturedensity118",
+   "Demotexturedensity217",
+   "Demotexturedensity218",
+   "Demotexturedensity317",
+   "Demotexturedensity318",
+   "Demotexturedensity417",
+   "Demotexturedensity418",
+   "Demotexturedensity119",
+   "Demotexturedensity120",
+   "Demotexturedensity219",
+   "Demotexturedensity220",
+   "Demotexturedensity319",
+   "Demotexturedensity320",
+   "Demotexturedensity419",
+   "Demotexturedensity420",
+   "Demotexturedensity121",
+   "Demotexturedensity122",
+   "Demotexturedensity221",
+   "Demotexturedensity222",
+   "Demotexturedensity321",
+   "Demotexturedensity322",
+   "Demotexturedensity421",
+   "Demotexturedensity422",
+   "Demotexturedensity123",
+   "Demotexturedensity124",
+   "Demotexturedensity223",
+   "Demotexturedensity224",
+   "Demotexturedensity323",
+   "Demotexturedensity324",
+   "Demotexturedensity423",
+   "Demotexturedensity424",
+   "Demotexturedensity125",
+   "Demotexturedensity126",
+   "Demotexturedensity225",
+   "Demotexturedensity226",
+   "Demotexturedensity325",
+   "Demotexturedensity326",
+   "Demotexturedensity425",
+   "Demotexturedensity426",
+   "Demotexturedensity127",
+   "Demotexturedensity128",
+   "Demotexturedensity227",
+   "Demotexturedensity228",
+   "Demotexturedensity327",
+   "Demotexturedensity328",
+   "Demotexturedensity427",
+   "Demotexturedensity428",
+   "Demotexturedensity229",
+   "Demotexturedensity230",
+   "Demotexturedensity129",
+   "Demotexturedensity130",
+   "Demotexturedensity329",
+   "Demotexturedensity330",
+   "Demotexturedensity429",
+   "Demotexturedensity430",
+   "Demotexturedensity131",
+   "Demotexturedensity132",
+   "Demotexturedensity231",
+   "Demotexturedensity232",
+   "Demotexturedensity431",
+   "Demotexturedensity432",
+   "Demotexturedensity331",
+   "Demotexturedensity332",
+   "Demotexturedensity133",
+   "Demotexturedensity134",
+   "Demotexturedensity233",
+   "Demotexturedensity234",
+   "Demotexturedensity333",
+   "Demotexturedensity334",
+   "Demotexturedensity433",
+   "Demotexturedensity434",
+   "Demotexturedensity135",
+   "Demotexturedensity136",
+   "Demotexturedensity235",
+   "Demotexturedensity236",
+   "Demotexturedensity335",
+   "Demotexturedensity336",
+   "Demotexturedensity435",
+   "Demotexturedensity436",
+   "Demotexturedensity137",
+   "Demotexturedensity138",
+   "Demotexturedensity237",
+   "Demotexturedensity238",
+   "Demotexturedensity337",
+   "Demotexturedensity338",
+   "Demotexturedensity437",
+   "Demotexturedensity438",
+   "Demotexturedensity139",
+   "Demotexturedensity140",
+   "Demotexturedensity239",
+   "Demotexturedensity240",
+   "Demotexturedensity339",
+   "Demotexturedensity340",
+   "Demotexturedensity439",
+   "Demotexturedensity440",
+   "Demotexturedensity141",
+   "Demotexturedensity142",
+   "Demotexturedensity241",
+   "Demotexturedensity242",
+   "Demotexturedensity341",
+   "Demotexturedensity342",
+   "Demotexturedensity441",
+   "Demotexturedensity442",
+   "Demotexturedensity143",
+   "Demotexturedensity144",
+   "Demotexturedensity243",
+   "Demotexturedensity244",
+   "Demotexturedensity343",
+   "Demotexturedensity344",
+   "Demotexturedensity443",
+   "Demotexturedensity444",
+   "Demotexturedensity145",
+   "Demotexturedensity146",
+   "Demotexturedensity245",
+   "Demotexturedensity246",
+   "Demotexturedensity345",
+   "Demotexturedensity346",
+   "Demotexturedensity445",
+   "Demotexturedensity446",
+   "Demotexturedensity147",
+   "Demotexturedensity148",
+   "Demotexturedensity247",
+   "Demotexturedensity248",
+   "Demotexturedensity347",
+   "Demotexturedensity348",
+   "Demotexturedensity447",
+   "Demotexturedensity448",
+   "Demotexturedensity149",
+   "Demotexturedensity150",
+   "Demotexturedensity249",
+   "Demotexturedensity250",
+   "Demotexturedensity349",
+   "Demotexturedensity350",
+   "Demotexturedensity449",
+   "Demotexturedensity450",
+   "Demotexturedensity151",
+   "Demotexturedensity152",
+   "Demotexturedensity251",
+   "Demotexturedensity252",
+   "Demotexturedensity351",
+   "Demotexturedensity352",
+   "Demotexturedensity451",
+   "Demotexturedensity452",
+   "Demotexturedensity153",
+   "Demotexturedensity154",
+   "Demotexturedensity253",
+   "Demotexturedensity254",
+   "Demotexturedensity353",
+   "Demotexturedensity354",
+   "Demotexturedensity453",
+   "Demotexturedensity454",
+   "Demotexturedensity155",
+   "Demotexturedensity156",
+   "Demotexturedensity255",
+   "Demotexturedensity256",
+   "Demotexturedensity355",
+   "Demotexturedensity356",
+   "Demotexturedensity455",
+   "Demotexturedensity456",
+   "Demotexturedensity157",
+   "Demotexturedensity158",
+   "Demotexturedensity257",
+   "Demotexturedensity258",
+   "Demotexturedensity357",
+   "Demotexturedensity358",
+   "Demotexturedensity457",
+   "Demotexturedensity458",
+   "Demotexturedensity159",
+   "Demotexturedensity160",
+   "Demotexturedensity259",
+   "Demotexturedensity260",
+   "Demotexturedensity359",
+   "Demotexturedensity360",
+   "Demotexturedensity459",
+   "Demotexturedensity460",
+   "Demotexturedensity161",
+   "Demotexturedensity162",
+   "Demotexturedensity261",
+   "Demotexturedensity262",
+   "Demotexturedensity361",
+   "Demotexturedensity362",
+   "Demotexturedensity461",
+   "Demotexturedensity462",
+   "Demotexturedensity163",
+   "Demotexturedensity164",
+   "Demotexturedensity263",
+   "Demotexturedensity264",
+   "Demotexturedensity363",
+   "Demotexturedensity364",
+   "Demotexturedensity463",
+   "Demotexturedensity464"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 2328,
+  "size": [
+   22.4,
+   49.3,
+   42.3
+  ],
+  "center": [
+   -597.2,
+   61.8,
+   83.4
+  ],
+  "top_names": [
+   [
+    "Leaf",
+    4
+   ],
+   [
+    "Trunk",
+    2
+   ]
+  ],
+  "members": [
+   "Leaf1",
+   "Trunk45",
+   "Leaf2",
+   "Leaf35",
+   "Trunk72",
+   "Leaf36"
+  ]
+ },
+ {
+  "parts": 11,
+  "faces": 2372,
+  "size": [
+   20.9,
+   3.2,
+   4.4
+  ],
+  "center": [
+   -184.1,
+   37.2,
+   516.0
+  ],
+  "top_names": [
+   [
+    "Meshesflower",
+    2
+   ],
+   [
+    "Meshesgrasssmall",
+    1
+   ],
+   [
+    "Meshesgrasslargeextruded",
+    1
+   ],
+   [
+    "Meshesgrasslarge",
+    1
+   ],
+   [
+    "Meshesplantflowers",
+    1
+   ],
+   [
+    "Meshesflower5clump",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesgrasssmall1",
+   "Meshesgrasslargeextruded1",
+   "Meshesgrasslarge1",
+   "Meshesplantflowers1",
+   "Meshesflower5clump1",
+   "Meshesflower4clump1",
+   "Meshesflower3clump1",
+   "Meshesflower2clump1",
+   "Meshesflower21",
+   "Meshesflower1clump1",
+   "Meshesflower11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2428,
+  "size": [
+   8.2,
+   4.6,
+   8.7
+  ],
+  "center": [
+   -17.6,
+   44.4,
+   -28.5
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup8mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup8mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2428,
+  "size": [
+   8.2,
+   4.6,
+   8.7
+  ],
+  "center": [
+   -17.6,
+   44.4,
+   -5.2
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup8msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup8msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2428,
+  "size": [
+   8.2,
+   4.6,
+   8.7
+  ],
+  "center": [
+   -17.6,
+   44.4,
+   18.1
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup8mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup8mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2428,
+  "size": [
+   8.2,
+   4.6,
+   8.7
+  ],
+  "center": [
+   -17.6,
+   44.4,
+   41.4
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup8mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup8mplainrock01"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 2466,
+  "size": [
+   176.0,
+   20.9,
+   48.0
+  ],
+  "center": [
+   -655.5,
+   48.7,
+   394.0
+  ],
+  "top_names": [
+   [
+    "Part",
+    5
+   ],
+   [
+    "Part95d",
+    2
+   ],
+   [
+    "Parta05c",
+    2
+   ],
+   [
+    "Objectfb",
+    2
+   ],
+   [
+    "Object4fd",
+    2
+   ],
+   [
+    "Objectcfde",
+    1
+   ]
+  ],
+  "members": [
+   "Part95d21",
+   "Part95d22",
+   "Parta05c1",
+   "Parta05c2",
+   "Objectfb991",
+   "Objectfb992",
+   "Object4fd81",
+   "Object4fd82",
+   "Part06951",
+   "Part06952",
+   "Objectcfde1",
+   "Part67761",
+   "Part3c491",
+   "Objecte85d1",
+   "Objectee791",
+   "Partd60c1",
+   "Object063b1",
+   "Object6fa91",
+   "Object654a1",
+   "Part57601",
+   "Object657f1",
+   "Object034b1",
+   "Partd1551",
+   "Part2cb21",
+   "Part905b1",
+   "Part119a1",
+   "Objectdd6e1",
+   "Part27631",
+   "Objectf79e1",
+   "Parta38e1"
+  ]
+ },
+ {
+  "parts": 30,
+  "faces": 2466,
+  "size": [
+   176.0,
+   20.9,
+   48.0
+  ],
+  "center": [
+   -210.6,
+   48.7,
+   231.7
+  ],
+  "top_names": [
+   [
+    "Labeldark",
+    9
+   ],
+   [
+    "Platformdark",
+    6
+   ],
+   [
+    "Labelgreen",
+    5
+   ],
+   [
+    "Platformlight",
+    4
+   ],
+   [
+    "Rootssmall",
+    3
+   ],
+   [
+    "Rootslarge",
+    2
+   ]
+  ],
+  "members": [
+   "Platformlight33",
+   "Platformlight34",
+   "Platformlight35",
+   "Platformlight36",
+   "Platformdark35",
+   "Platformdark36",
+   "Platformdark37",
+   "Platformdark38",
+   "Platformdark39",
+   "Platformdark40",
+   "Platformbase6",
+   "Labeldark0158",
+   "Labeldark0159",
+   "Labeldark0258",
+   "Labeldark0160",
+   "Labeldark0259",
+   "Labeldark0161",
+   "Labeldark0260",
+   "Labeldark0261",
+   "Labeldark0262",
+   "Labelgreen0119",
+   "Labelgreen0120",
+   "Labelgreen0217",
+   "Labelgreen0121",
+   "Labelgreen0218",
+   "Rootssmall031",
+   "Rootssmall021",
+   "Rootssmall011",
+   "Rootslarge021",
+   "Rootslarge011"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2500,
+  "size": [
+   5.1,
+   3.2,
+   5.1
+  ],
+  "center": [
+   -398.8,
+   37.1,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Leaves",
+    1
+   ],
+   [
+    "Twigs",
+    1
+   ]
+  ],
+  "members": [
+   "Leaves35",
+   "Twigs1"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2542,
+  "size": [
+   8.4,
+   4.8,
+   8.3
+  ],
+  "center": [
+   -52.6,
+   44.5,
+   -28.6
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup11mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup11mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2542,
+  "size": [
+   8.4,
+   4.8,
+   8.3
+  ],
+  "center": [
+   -52.6,
+   44.5,
+   -5.3
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup11msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup11msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2542,
+  "size": [
+   8.4,
+   4.8,
+   8.3
+  ],
+  "center": [
+   -52.6,
+   44.5,
+   18.0
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup11mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup11mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 2542,
+  "size": [
+   8.4,
+   4.8,
+   8.3
+  ],
+  "center": [
+   -52.6,
+   44.5,
+   41.3
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup11mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup11mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2978,
+  "size": [
+   4.6,
+   8.0,
+   2.3
+  ],
+  "center": [
+   -431.4,
+   39.5,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Arms",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Arms2",
+   "Trunk38"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2998,
+  "size": [
+   9.5,
+   12.0,
+   9.4
+  ],
+  "center": [
+   -445.2,
+   41.5,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Leaves",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk33",
+   "Leaves33"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 2998,
+  "size": [
+   10.4,
+   15.0,
+   10.0
+  ],
+  "center": [
+   -390.2,
+   43.0,
+   217.5
+  ],
+  "top_names": [
+   [
+    "Canopy",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Canopy1",
+   "Trunk36"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3000,
+  "size": [
+   4.4,
+   3.5,
+   4.3
+  ],
+  "center": [
+   -410.5,
+   37.2,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Branches",
+    1
+   ]
+  ],
+  "members": [
+   "Branches1"
+  ]
+ },
+ {
+  "parts": 5,
+  "faces": 3358,
+  "size": [
+   14.3,
+   13.6,
+   14.2
+  ],
+  "center": [
+   -466.0,
+   42.3,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Coconut",
+    3
+   ],
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Fronds",
+    1
+   ]
+  ],
+  "members": [
+   "Coconut21",
+   "Trunk40",
+   "Coconut11",
+   "Coconut31",
+   "Fronds1"
+  ]
+ },
+ {
+  "parts": 3,
+  "faces": 3444,
+  "size": [
+   4.0,
+   4.4,
+   2.0
+  ],
+  "center": [
+   -420.8,
+   37.7,
+   151.7
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Flowers",
+    1
+   ],
+   [
+    "Arms",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk35",
+   "Flowers1",
+   "Arms1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 3562,
+  "size": [
+   5.2,
+   7.8,
+   3.4
+  ],
+  "center": [
+   -193.2,
+   39.5,
+   529.8
+  ],
+  "top_names": [
+   [
+    "Meshesbirchtree4birchtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesbirchtree4birchtree42781",
+   "Meshesbirchtree4birchtree40011"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3578,
+  "size": [
+   8.8,
+   9.4,
+   8.7
+  ],
+  "center": [
+   -87.5,
+   46.5,
+   -28.8
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup14mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup14mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3578,
+  "size": [
+   8.8,
+   9.4,
+   8.7
+  ],
+  "center": [
+   -87.5,
+   46.5,
+   -5.5
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup14msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup14msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3578,
+  "size": [
+   8.8,
+   9.4,
+   8.7
+  ],
+  "center": [
+   -87.5,
+   46.5,
+   17.8
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup14mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup14mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3578,
+  "size": [
+   8.8,
+   9.4,
+   8.7
+  ],
+  "center": [
+   -87.5,
+   46.5,
+   41.1
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup14mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup14mplainrock01"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 3655,
+  "size": [
+   30.9,
+   39.0,
+   69.0
+  ],
+  "center": [
+   -396.2,
+   127.4,
+   -166.6
+  ],
+  "top_names": [
+   [
+    "Leaves",
+    4
+   ],
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Trunks",
+    1
+   ]
+  ],
+  "members": [
+   "Leaves29",
+   "Leaves30",
+   "Trunk30",
+   "Leaves31",
+   "Trunks1",
+   "Leaves32"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3866,
+  "size": [
+   7.0,
+   7.9,
+   7.0
+  ],
+  "center": [
+   -63.6,
+   45.6,
+   -28.4
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup12mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup12mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3866,
+  "size": [
+   7.0,
+   7.9,
+   7.0
+  ],
+  "center": [
+   -63.6,
+   45.6,
+   -5.1
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup12msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup12msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3866,
+  "size": [
+   7.0,
+   7.9,
+   7.0
+  ],
+  "center": [
+   -63.6,
+   45.6,
+   18.2
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup12mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup12mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 3866,
+  "size": [
+   7.0,
+   7.9,
+   7.0
+  ],
+  "center": [
+   -63.6,
+   45.6,
+   41.5
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup12mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup12mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 4228,
+  "size": [
+   9.7,
+   9.1,
+   9.6
+  ],
+  "center": [
+   -75.6,
+   46.1,
+   -28.6
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup13mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup13mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 4228,
+  "size": [
+   9.7,
+   9.1,
+   9.6
+  ],
+  "center": [
+   -75.6,
+   46.1,
+   -5.3
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup13msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup13msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 4228,
+  "size": [
+   9.7,
+   9.1,
+   9.6
+  ],
+  "center": [
+   -75.6,
+   46.1,
+   18.0
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup13mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup13mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 4228,
+  "size": [
+   9.7,
+   9.1,
+   9.6
+  ],
+  "center": [
+   -75.5,
+   46.1,
+   41.3
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup13mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup13mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 4504,
+  "size": [
+   10.5,
+   10.9,
+   7.6
+  ],
+  "center": [
+   -175.0,
+   41.1,
+   538.6
+  ],
+  "top_names": [
+   [
+    "Meshesmapletree5mapletree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesmapletree5mapletree50011",
+   "Meshesmapletree5mapletree51"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 4520,
+  "size": [
+   5.1,
+   7.8,
+   5.0
+  ],
+  "center": [
+   -175.6,
+   39.5,
+   529.9
+  ],
+  "top_names": [
+   [
+    "Meshesbirchtree5birchtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesbirchtree5birchtree50011",
+   "Meshesbirchtree5birchtree50031"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 4744,
+  "size": [
+   13.5,
+   3.4,
+   4.5
+  ],
+  "center": [
+   -439.4,
+   37.2,
+   129.8
+  ],
+  "top_names": [
+   [
+    "Stone",
+    4
+   ]
+  ],
+  "members": [
+   "Stone11",
+   "Stone31",
+   "Stone21",
+   "Stone41"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5126,
+  "size": [
+   8.2,
+   6.2,
+   7.6
+  ],
+  "center": [
+   -17.4,
+   44.8,
+   -17.6
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup1mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup1mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5126,
+  "size": [
+   8.2,
+   6.2,
+   7.6
+  ],
+  "center": [
+   -17.4,
+   44.8,
+   5.7
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup1msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup1msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5126,
+  "size": [
+   8.2,
+   6.2,
+   7.6
+  ],
+  "center": [
+   -17.4,
+   44.8,
+   29.0
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup1mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup1mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5126,
+  "size": [
+   8.2,
+   6.2,
+   7.6
+  ],
+  "center": [
+   -17.4,
+   44.8,
+   52.3
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup1mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup1mplainrock01"
+  ]
+ },
+ {
+  "parts": 64,
+  "faces": 5170,
+  "size": [
+   31.1,
+   7.3,
+   59.9
+  ],
+  "center": [
+   -582.5,
+   39.2,
+   545.9
+  ],
+  "top_names": [
+   [
+    "Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock69stylizedrock69stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock67stylizedrock67stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock66stylizedrock66stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock65stylizedrock65stylizedrock",
+    1
+   ],
+   [
+    "Meshes70StylizedRocksstylizedrock64stylizedrock64stylizedrock",
+    1
+   ]
+  ],
+  "members": [
+   "Meshes70StylizedRocksstylizedrock70stylizedrock70stylizedrock701",
+   "Meshes70StylizedRocksstylizedrock69stylizedrock69stylizedrock691",
+   "Meshes70StylizedRocksstylizedrock67stylizedrock67stylizedrock671",
+   "Meshes70StylizedRocksstylizedrock66stylizedrock66stylizedrock661",
+   "Meshes70StylizedRocksstylizedrock65stylizedrock65stylizedrock651",
+   "Meshes70StylizedRocksstylizedrock64stylizedrock64stylizedrock641",
+   "Meshes70StylizedRocksstylizedrock63stylizedrock63stylizedrock631",
+   "Meshes70StylizedRocksstylizedrock62stylizedrock62stylizedrock621",
+   "Meshes70StylizedRocksstylizedrock60stylizedrock60stylizedrock601",
+   "Meshes70StylizedRocksstylizedrock59stylizedrock59stylizedrock591",
+   "Meshes70StylizedRocksstylizedrock58stylizedrock58stylizedrock581",
+   "Meshes70StylizedRocksstylizedrock56stylizedrock56stylizedrock561",
+   "Meshes70StylizedRocksstylizedrock55stylizedrock55stylizedrock551",
+   "Meshes70StylizedRocksstylizedrock54stylizedrock54stylizedrock541",
+   "Meshes70StylizedRocksstylizedrock52stylizedrock52stylizedrock521",
+   "Meshes70StylizedRocksstylizedrock51stylizedrock51stylizedrock511",
+   "Meshes70StylizedRocksstylizedrock49stylizedrock49stylizedrock491",
+   "Meshes70StylizedRocksstylizedrock48stylizedrock48stylizedrock481",
+   "Meshes70StylizedRocksstylizedrock47stylizedrock47stylizedrock471",
+   "Meshes70StylizedRocksstylizedrock46stylizedrock46stylizedrock461",
+   "Meshes70StylizedRocksstylizedrock45stylizedrock45stylizedrock451",
+   "Meshes70StylizedRocksstylizedrock43stylizedrock43stylizedrock431",
+   "Meshes70StylizedRocksstylizedrock42stylizedrock42stylizedrock421",
+   "Meshes70StylizedRocksstylizedrock41stylizedrock41stylizedrock411",
+   "Meshes70StylizedRocksstylizedrock40stylizedrock40stylizedrock401",
+   "Meshes70StylizedRocksstylizedrock39stylizedrock39stylizedrock391",
+   "Meshes70StylizedRocksstylizedrock38stylizedrock38stylizedrock381",
+   "Meshes70StylizedRocksstylizedrock37stylizedrock37stylizedrock371",
+   "Meshes70StylizedRocksstylizedrock36stylizedrock36stylizedrock361",
+   "Meshes70StylizedRocksstylizedrock35stylizedrock35stylizedrock351",
+   "Meshes70StylizedRocksstylizedrock34stylizedrock34stylizedrock341",
+   "Meshes70StylizedRocksstylizedrock33stylizedrock33stylizedrock331",
+   "Meshes70StylizedRocksstylizedrock32stylizedrock32stylizedrock321",
+   "Meshes70StylizedRocksstylizedrock31stylizedrock31stylizedrock311",
+   "Meshes70StylizedRocksstylizedrock30stylizedrock30stylizedrock301",
+   "Meshes70StylizedRocksstylizedrock29stylizedrock29stylizedrock291",
+   "Meshes70StylizedRocksstylizedrock28stylizedrock28stylizedrock281",
+   "Meshes70StylizedRocksstylizedrock27stylizedrock27stylizedrock271",
+   "Meshes70StylizedRocksstylizedrock26stylizedrock26stylizedrock261",
+   "Meshes70StylizedRocksstylizedrock25stylizedrock25stylizedrock251",
+   "Meshes70StylizedRocksstylizedrock24stylizedrock24stylizedrock241",
+   "Meshes70StylizedRocksstylizedrock23stylizedrock23stylizedrock231",
+   "Meshes70StylizedRocksstylizedrock22stylizedrock22stylizedrock221",
+   "Meshes70StylizedRocksstylizedrock21stylizedrock21stylizedrock211",
+   "Meshes70StylizedRocksstylizedrock20stylizedrock20stylizedrock201",
+   "Meshes70StylizedRocksstylizedrock19stylizedrock19stylizedrock191",
+   "Meshes70StylizedRocksstylizedrock18stylizedrock18stylizedrock181",
+   "Meshes70StylizedRocksstylizedrock17stylizedrock17stylizedrock171",
+   "Meshes70StylizedRocksstylizedrock16stylizedrock16stylizedrock161",
+   "Meshes70StylizedRocksstylizedrock15stylizedrock15stylizedrock151",
+   "Meshes70StylizedRocksstylizedrock14stylizedrock14stylizedrock141",
+   "Meshes70StylizedRocksstylizedrock13stylizedrock13stylizedrock131",
+   "Meshes70StylizedRocksstylizedrock12stylizedrock12stylizedrock121",
+   "Meshes70StylizedRocksstylizedrock11stylizedrock11stylizedrock111",
+   "Meshes70StylizedRocksstylizedrock10stylizedrock10stylizedrock101",
+   "Meshes70StylizedRocksstylizedrock09stylizedrock09stylizedrock091",
+   "Meshes70StylizedRocksstylizedrock08stylizedrock08stylizedrock081",
+   "Meshes70StylizedRocksstylizedrock07stylizedrock07stylizedrock071",
+   "Meshes70StylizedRocksstylizedrock06stylizedrock06stylizedrock061",
+   "Meshes70StylizedRocksstylizedrock05stylizedrock05stylizedrock051",
+   "Meshes70StylizedRocksstylizedrock04stylizedrock04stylizedrock041",
+   "Meshes70StylizedRocksstylizedrock03stylizedrock03stylizedrock031",
+   "Meshes70StylizedRocksstylizedrock02stylizedrock02stylizedrock021",
+   "Meshes70StylizedRocksstylizedrock01stylizedrock01stylizedrock011"
+  ]
+ },
+ {
+  "parts": 16,
+  "faces": 5228,
+  "size": [
+   7.3,
+   10.1,
+   5.7
+  ],
+  "center": [
+   -338.3,
+   40.5,
+   22.8
+  ],
+  "top_names": [
+   [
+    "Columnbranch",
+    4
+   ],
+   [
+    "Column",
+    2
+   ],
+   [
+    "Rooftilesgroup",
+    2
+   ],
+   [
+    "Roofrim",
+    2
+   ],
+   [
+    "Wellbase",
+    1
+   ],
+   [
+    "Rope",
+    1
+   ]
+  ],
+  "members": [
+   "Wellbase1",
+   "Rope1",
+   "Crankhandhilt1",
+   "Crankropehilt1",
+   "Crank1",
+   "Columnbranch31",
+   "Columnbranch21",
+   "Columnbranch11",
+   "Columnbranch1",
+   "Column11",
+   "Column1",
+   "Rooftilesgroup11",
+   "Rooftilesgroup1",
+   "Rooftoprim1",
+   "Roofrim11",
+   "Roofrim1"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 5402,
+  "size": [
+   18.9,
+   12.3,
+   8.2
+  ],
+  "center": [
+   -203.1,
+   41.7,
+   550.8
+  ],
+  "top_names": [
+   [
+    "Meshespinetree2pinetree",
+    2
+   ],
+   [
+    "Meshespinetree4pinetree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshespinetree2pinetree20011",
+   "Meshespinetree2pinetree21",
+   "Meshespinetree4pinetree40011",
+   "Meshespinetree4pinetree41"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5590,
+  "size": [
+   9.0,
+   7.6,
+   8.5
+  ],
+  "center": [
+   -28.8,
+   45.3,
+   -17.1
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup2mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup2mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5590,
+  "size": [
+   9.0,
+   7.6,
+   8.5
+  ],
+  "center": [
+   -28.8,
+   45.3,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup2msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup2msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5590,
+  "size": [
+   9.0,
+   7.6,
+   8.5
+  ],
+  "center": [
+   -28.8,
+   45.3,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup2mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup2mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5590,
+  "size": [
+   9.0,
+   7.6,
+   8.5
+  ],
+  "center": [
+   -28.8,
+   45.3,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup2mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup2mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 5840,
+  "size": [
+   41.9,
+   31.8,
+   50.0
+  ],
+  "center": [
+   -484.0,
+   123.8,
+   -236.8
+  ],
+  "top_names": [
+   [
+    "Granit",
+    1
+   ]
+  ],
+  "members": [
+   "Granit1"
+  ]
+ },
+ {
+  "parts": 5,
+  "faces": 5918,
+  "size": [
+   4.3,
+   1.5,
+   3.3
+  ],
+  "center": [
+   -402.4,
+   36.2,
+   129.7
+  ],
+  "top_names": [
+   [
+    "Rock",
+    5
+   ]
+  ],
+  "members": [
+   "Rock12",
+   "Rock22",
+   "Rock32",
+   "Rock52",
+   "Rock42"
+  ]
+ },
+ {
+  "parts": 10,
+  "faces": 6238,
+  "size": [
+   67.7,
+   67.2,
+   79.3
+  ],
+  "center": [
+   -657.6,
+   70.2,
+   106.4
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    5
+   ],
+   [
+    "Leaf",
+    5
+   ]
+  ],
+  "members": [
+   "Trunk48",
+   "Leaf5",
+   "Trunk53",
+   "Leaf10",
+   "Trunk54",
+   "Leaf11",
+   "Trunk55",
+   "Leaf12",
+   "Leaf13",
+   "Trunk56"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 6338,
+  "size": [
+   10.9,
+   9.8,
+   4.6
+  ],
+  "center": [
+   -221.9,
+   40.6,
+   581.8
+  ],
+  "top_names": [
+   [
+    "Meshesnormaltree4normaltree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesnormaltree4normaltree40011",
+   "Meshesnormaltree4normaltree41"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 7096,
+  "size": [
+   10.4,
+   10.9,
+   6.0
+  ],
+  "center": [
+   -207.0,
+   41.1,
+   581.4
+  ],
+  "top_names": [
+   [
+    "Meshesnormaltree3normaltree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesnormaltree3normaltree31091",
+   "Meshesnormaltree3normaltree30011"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7150,
+  "size": [
+   8.6,
+   8.6,
+   9.0
+  ],
+  "center": [
+   -40.4,
+   45.9,
+   -16.5
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup3mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup3mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7150,
+  "size": [
+   8.6,
+   8.6,
+   9.0
+  ],
+  "center": [
+   -40.4,
+   45.9,
+   6.8
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup3msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup3msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7150,
+  "size": [
+   8.6,
+   8.6,
+   9.0
+  ],
+  "center": [
+   -40.4,
+   45.9,
+   30.1
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup3mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup3mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7150,
+  "size": [
+   8.6,
+   8.6,
+   9.0
+  ],
+  "center": [
+   -40.4,
+   45.9,
+   53.4
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup3mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup3mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7176,
+  "size": [
+   26.8,
+   5.1,
+   50.0
+  ],
+  "center": [
+   -612.0,
+   110.5,
+   -122.4
+  ],
+  "top_names": [
+   [
+    "Meshestkhtchufalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkhtchufalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7276,
+  "size": [
+   50.0,
+   19.7,
+   26.6
+  ],
+  "center": [
+   -486.1,
+   117.7,
+   -62.9
+  ],
+  "top_names": [
+   [
+    "Meshestksucdtdalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestksucdtdalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7316,
+  "size": [
+   9.0,
+   11.2,
+   9.8
+  ],
+  "center": [
+   -75.4,
+   47.1,
+   -16.9
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup6mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup6mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7316,
+  "size": [
+   9.0,
+   11.2,
+   9.8
+  ],
+  "center": [
+   -75.4,
+   47.1,
+   6.4
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup6msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup6msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7316,
+  "size": [
+   9.0,
+   11.2,
+   9.8
+  ],
+  "center": [
+   -75.4,
+   47.1,
+   29.7
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup6mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup6mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7316,
+  "size": [
+   9.0,
+   11.2,
+   9.8
+  ],
+  "center": [
+   -75.4,
+   47.1,
+   53.0
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup6mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup6mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7356,
+  "size": [
+   8.6,
+   12.8,
+   9.1
+  ],
+  "center": [
+   -52.2,
+   47.8,
+   -17.0
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup4mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup4mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7356,
+  "size": [
+   8.6,
+   12.8,
+   9.1
+  ],
+  "center": [
+   -52.2,
+   47.8,
+   6.3
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup4msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup4msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7356,
+  "size": [
+   8.6,
+   12.8,
+   9.1
+  ],
+  "center": [
+   -52.2,
+   47.8,
+   29.6
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup4mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup4mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7356,
+  "size": [
+   8.6,
+   12.8,
+   9.1
+  ],
+  "center": [
+   -52.2,
+   47.8,
+   52.9
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup4mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup4mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7362,
+  "size": [
+   24.8,
+   4.0,
+   50.0
+  ],
+  "center": [
+   -484.0,
+   109.9,
+   -112.4
+  ],
+  "top_names": [
+   [
+    "Meshestkhhdhefalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkhhdhefalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7362,
+  "size": [
+   50.0,
+   4.0,
+   24.8
+  ],
+  "center": [
+   -362.5,
+   44.7,
+   -258.3
+  ],
+  "top_names": [
+   [
+    "Meshestkhhdhefalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkhhdhefalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7440,
+  "size": [
+   47.9,
+   36.8,
+   50.0
+  ],
+  "center": [
+   -393.9,
+   126.3,
+   -69.3
+  ],
+  "top_names": [
+   [
+    "Meshestjjxbgodalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestjjxbgodalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7706,
+  "size": [
+   31.2,
+   4.1,
+   62.2
+  ],
+  "center": [
+   -649.3,
+   110.0,
+   -186.9
+  ],
+  "top_names": [
+   [
+    "Meshestkwvec1falod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkwvec1falod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7706,
+  "size": [
+   31.2,
+   4.1,
+   62.2
+  ],
+  "center": [
+   -392.4,
+   37.5,
+   -365.7
+  ],
+  "top_names": [
+   [
+    "Meshestkwvec1falod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkwvec1falod02"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7825,
+  "size": [
+   36.0,
+   6.6,
+   50.0
+  ],
+  "center": [
+   -571.1,
+   111.3,
+   -119.2
+  ],
+  "top_names": [
+   [
+    "Meshestkkodbhfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkkodbhfalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7825,
+  "size": [
+   36.0,
+   6.6,
+   50.0
+  ],
+  "center": [
+   -314.2,
+   38.8,
+   -298.1
+  ],
+  "top_names": [
+   [
+    "Meshestkkodbhfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkkodbhfalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7964,
+  "size": [
+   11.5,
+   17.2,
+   12.0
+  ],
+  "center": [
+   -87.6,
+   49.6,
+   -17.4
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup7mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup7mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7964,
+  "size": [
+   11.5,
+   17.2,
+   12.0
+  ],
+  "center": [
+   -87.6,
+   49.6,
+   5.9
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup7msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup7msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7964,
+  "size": [
+   11.5,
+   17.2,
+   12.0
+  ],
+  "center": [
+   -87.6,
+   49.6,
+   29.2
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup7mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup7mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 7964,
+  "size": [
+   11.5,
+   17.2,
+   12.0
+  ],
+  "center": [
+   -87.6,
+   49.6,
+   52.5
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup7mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup7mplainrock01"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 8084,
+  "size": [
+   7.6,
+   10.9,
+   4.7
+  ],
+  "center": [
+   -195.8,
+   41.1,
+   581.5
+  ],
+  "top_names": [
+   [
+    "Meshesnormaltree2normaltree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesnormaltree2normaltree20031",
+   "Meshesnormaltree2normaltree23621"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8323,
+  "size": [
+   41.0,
+   37.5,
+   50.0
+  ],
+  "center": [
+   -442.2,
+   126.6,
+   -181.8
+  ],
+  "top_names": [
+   [
+    "Meshesasetrockgranitemradadlod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesasetrockgranitemradadlod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8347,
+  "size": [
+   17.2,
+   8.1,
+   50.0
+  ],
+  "center": [
+   -575.9,
+   112.0,
+   -178.8
+  ],
+  "top_names": [
+   [
+    "Meshestkvtbebfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkvtbebfalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8347,
+  "size": [
+   17.2,
+   8.1,
+   50.0
+  ],
+  "center": [
+   -319.0,
+   39.5,
+   -357.7
+  ],
+  "top_names": [
+   [
+    "Meshestkvtbebfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkvtbebfalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8366,
+  "size": [
+   20.4,
+   50.0,
+   24.2
+  ],
+  "center": [
+   -524.6,
+   132.9,
+   -173.5
+  ],
+  "top_names": [
+   [
+    "Meshestk3tbeidalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestk3tbeidalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8377,
+  "size": [
+   34.9,
+   4.2,
+   50.0
+  ],
+  "center": [
+   -698.0,
+   110.1,
+   -247.8
+  ],
+  "top_names": [
+   [
+    "Meshestkqvabmfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkqvabmfalod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8377,
+  "size": [
+   34.9,
+   4.2,
+   50.0
+  ],
+  "center": [
+   -441.1,
+   37.6,
+   -426.7
+  ],
+  "top_names": [
+   [
+    "Meshestkqvabmfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkqvabmfalod02"
+  ]
+ },
+ {
+  "parts": 128,
+  "faces": 8386,
+  "size": [
+   74.0,
+   56.0,
+   79.3
+  ],
+  "center": [
+   -549.6,
+   63.5,
+   -27.4
+  ],
+  "top_names": [
+   [
+    "Part",
+    3
+   ],
+   [
+    "Plane022material",
+    1
+   ],
+   [
+    "Plane021material",
+    1
+   ],
+   [
+    "Plane020material",
+    1
+   ],
+   [
+    "Plane019material",
+    1
+   ],
+   [
+    "Plane018material",
+    1
+   ]
+  ],
+  "members": [
+   "Part1",
+   "Part2",
+   "Part3",
+   "Plane022material1",
+   "Plane021material1",
+   "Plane020material1",
+   "Plane019material1",
+   "Plane018material0211",
+   "Plane017material0211",
+   "Plane016material0221",
+   "Plane015material0221",
+   "Plane014material0221",
+   "Plane013material0211",
+   "Plane012material1",
+   "Plane011material1",
+   "Plane010material0221",
+   "Plane009material0221",
+   "Plane008material0211",
+   "Plane007material1",
+   "Plane006material1",
+   "Plane005material0221",
+   "Plane004material0221",
+   "Plane003material0221",
+   "Cylinder041material0211",
+   "Cube147material0231",
+   "Cube146material0231",
+   "Cube145material0231",
+   "Cube144material0231",
+   "Cube143material0231",
+   "Cube142material0231",
+   "Cube141material0231",
+   "Cube140material0231",
+   "Cube139material0231",
+   "Cube138material0231",
+   "Cube137material0231",
+   "Cube136material0231",
+   "Cube135material0231",
+   "Cube134material0231",
+   "Cube133material0231",
+   "Cube132material0231",
+   "Cube131material0231",
+   "Cube130material0231",
+   "Cube129material0231",
+   "Cube128material0231",
+   "Cube127material0231",
+   "Cube126material0231",
+   "Cube125material0231",
+   "Cube124material0231",
+   "Cube123material0231",
+   "Cube122material0231",
+   "Cube121material0231",
+   "Cube120material0231",
+   "Cube119material0231",
+   "Cube118material0231",
+   "Cube117material0231",
+   "Cube116material0231",
+   "Cube115material0231",
+   "Cube114material0231",
+   "Cube113material0231",
+   "Cube112material0231",
+   "Cube111material0231",
+   "Cube110material0231",
+   "Cube109material0231",
+   "Cube108material0231",
+   "Cube107material0231",
+   "Cube106material0231",
+   "Cube105material0231",
+   "Cube104material0231",
+   "Cube103material0231",
+   "Cube102material0231",
+   "Cube101material0231",
+   "Cube100material0231",
+   "Cube099material0231",
+   "Cube098material0231",
+   "Cube097material0231",
+   "Cube096material0231",
+   "Cube095material0231",
+   "Cube094material0231",
+   "Cube093material0231",
+   "Cube092material0231",
+   "Cube091material0231",
+   "Cube090material0231",
+   "Cube089material0231",
+   "Cube088material0231",
+   "Cube087material0231",
+   "Cube086material0231",
+   "Cube085material0231",
+   "Cube084material0231",
+   "Cube083material0231",
+   "Cube082material0231",
+   "Cube081material0231",
+   "Cube080material0231",
+   "Cube079material0231",
+   "Cube078material0231",
+   "Cube077material0231",
+   "Cube076material0231",
+   "Cube075material0231",
+   "Cube074material0231",
+   "Cube073material0231",
+   "Cube072material0231",
+   "Cube071material0231",
+   "Cube070material0231",
+   "Cube069material0231",
+   "Cube068material0231",
+   "Cube067material0231",
+   "Cube066material0231",
+   "Cube065material0231",
+   "Cube064material0231",
+   "Cube063material0231",
+   "Cube062material0231",
+   "Cube061material0231",
+   "Cube060material0231",
+   "Cube059material0231",
+   "Cube058material0231",
+   "Cube057material0231",
+   "Cube056material0231",
+   "Cube055material0231",
+   "Cube054material0231",
+   "Cube053material0231",
+   "Cube052material0231",
+   "Cube051material0231",
+   "Cube050material0231",
+   "Cube049material0231",
+   "Cube048material0231",
+   "Cube047material0231",
+   "Cube046material0231",
+   "Cube045material0231",
+   "Cube044material0231"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8401,
+  "size": [
+   50.0,
+   12.0,
+   28.5
+  ],
+  "center": [
+   -483.5,
+   113.9,
+   -6.9
+  ],
+  "top_names": [
+   [
+    "Meshestlnvecpfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestlnvecpfalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8401,
+  "size": [
+   28.5,
+   12.0,
+   50.0
+  ],
+  "center": [
+   -578.0,
+   113.9,
+   -255.6
+  ],
+  "top_names": [
+   [
+    "Meshestlnvecpfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestlnvecpfalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8401,
+  "size": [
+   28.5,
+   12.0,
+   50.0
+  ],
+  "center": [
+   -321.1,
+   41.5,
+   -434.5
+  ],
+  "top_names": [
+   [
+    "Meshestlnvecpfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestlnvecpfalod13"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8493,
+  "size": [
+   32.7,
+   3.5,
+   50.0
+  ],
+  "center": [
+   -655.5,
+   109.7,
+   -122.0
+  ],
+  "top_names": [
+   [
+    "Meshestletcalfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestletcalfalod11"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 8520,
+  "size": [
+   6.5,
+   10.9,
+   4.4
+  ],
+  "center": [
+   -185.5,
+   41.1,
+   581.8
+  ],
+  "top_names": [
+   [
+    "Meshesnormaltree1normaltree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesnormaltree1normaltree116241",
+   "Meshesnormaltree1normaltree10171"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8768,
+  "size": [
+   28.3,
+   4.1,
+   50.0
+  ],
+  "center": [
+   -698.9,
+   110.0,
+   -131.3
+  ],
+  "top_names": [
+   [
+    "Meshesti1fbiifalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesti1fbiifalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8768,
+  "size": [
+   28.3,
+   4.1,
+   50.0
+  ],
+  "center": [
+   -442.0,
+   37.6,
+   -310.2
+  ],
+  "top_names": [
+   [
+    "Meshesti1fbiifalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesti1fbiifalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 8966,
+  "size": [
+   50.0,
+   22.1,
+   43.9
+  ],
+  "center": [
+   -434.4,
+   118.9,
+   -250.5
+  ],
+  "top_names": [
+   [
+    "Meshesasetrockvolcanicmqjmvtlod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesasetrockvolcanicmqjmvtlod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9044,
+  "size": [
+   8.9,
+   13.3,
+   9.2
+  ],
+  "center": [
+   -63.9,
+   48.2,
+   -17.1
+  ],
+  "top_names": [
+   [
+    "Desertrockgroup5mdesertrock",
+    1
+   ]
+  ],
+  "members": [
+   "Desertrockgroup5mdesertrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9044,
+  "size": [
+   8.9,
+   13.3,
+   9.2
+  ],
+  "center": [
+   -63.9,
+   48.2,
+   6.2
+  ],
+  "top_names": [
+   [
+    "Snowyrockgroup5msnowyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Snowyrockgroup5msnowyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9044,
+  "size": [
+   8.9,
+   13.3,
+   9.2
+  ],
+  "center": [
+   -63.9,
+   48.2,
+   29.5
+  ],
+  "top_names": [
+   [
+    "Mossyrockgroup5mmossyrock",
+    1
+   ]
+  ],
+  "members": [
+   "Mossyrockgroup5mmossyrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9044,
+  "size": [
+   8.9,
+   13.3,
+   9.2
+  ],
+  "center": [
+   -63.9,
+   48.2,
+   52.8
+  ],
+  "top_names": [
+   [
+    "Plainrockgroup5mplainrock",
+    1
+   ]
+  ],
+  "members": [
+   "Plainrockgroup5mplainrock01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9189,
+  "size": [
+   22.7,
+   3.4,
+   50.0
+  ],
+  "center": [
+   -612.8,
+   109.7,
+   -184.1
+  ],
+  "top_names": [
+   [
+    "Meshestkjpfjlfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkjpfjlfalod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9194,
+  "size": [
+   27.5,
+   3.1,
+   50.0
+  ],
+  "center": [
+   -483.9,
+   109.4,
+   -176.3
+  ],
+  "top_names": [
+   [
+    "Meshesti1lejbfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesti1lejbfalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9268,
+  "size": [
+   32.5,
+   4.4,
+   50.0
+  ],
+  "center": [
+   -700.9,
+   110.2,
+   -184.7
+  ],
+  "top_names": [
+   [
+    "Meshestjrsfbddalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestjrsfbddalod21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9268,
+  "size": [
+   32.5,
+   4.4,
+   50.0
+  ],
+  "center": [
+   -444.0,
+   37.7,
+   -363.6
+  ],
+  "top_names": [
+   [
+    "Meshestjrsfbddalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestjrsfbddalod22"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9313,
+  "size": [
+   19.3,
+   5.7,
+   50.0
+  ],
+  "center": [
+   -612.6,
+   110.8,
+   -248.9
+  ],
+  "top_names": [
+   [
+    "Meshestkknaeyfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkknaeyfalod11"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9313,
+  "size": [
+   19.3,
+   5.7,
+   50.0
+  ],
+  "center": [
+   -355.7,
+   38.4,
+   -427.8
+  ],
+  "top_names": [
+   [
+    "Meshestkknaeyfalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkknaeyfalod12"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9361,
+  "size": [
+   50.0,
+   8.9,
+   39.2
+  ],
+  "center": [
+   -403.9,
+   112.3,
+   -3.3
+  ],
+  "top_names": [
+   [
+    "Meshestkvsei1falod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkvsei1falod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9421,
+  "size": [
+   32.8,
+   5.2,
+   50.0
+  ],
+  "center": [
+   -438.8,
+   110.5,
+   -112.4
+  ],
+  "top_names": [
+   [
+    "Meshestkehde2dalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkehde2dalod21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9767,
+  "size": [
+   26.2,
+   44.7,
+   50.0
+  ],
+  "center": [
+   -529.9,
+   130.3,
+   -123.0
+  ],
+  "top_names": [
+   [
+    "Meshestlhveh0falod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestlhveh0falod01"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9779,
+  "size": [
+   48.5,
+   4.8,
+   49.0
+  ],
+  "center": [
+   -652.6,
+   110.3,
+   -249.8
+  ],
+  "top_names": [
+   [
+    "Meshestkwqbbofalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkwqbbofalod21"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 9779,
+  "size": [
+   48.5,
+   4.8,
+   49.0
+  ],
+  "center": [
+   -395.7,
+   37.9,
+   -428.6
+  ],
+  "top_names": [
+   [
+    "Meshestkwqbbofalod",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestkwqbbofalod22"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 10178,
+  "size": [
+   25.2,
+   12.5,
+   6.8
+  ],
+  "center": [
+   -304.2,
+   41.8,
+   50.9
+  ],
+  "top_names": [
+   [
+    "Sttrashcan",
+    1
+   ],
+   [
+    "Ststreetlamp",
+    1
+   ],
+   [
+    "Sttrafficlight",
+    1
+   ],
+   [
+    "Stbusstop",
+    1
+   ]
+  ],
+  "members": [
+   "Sttrashcan1",
+   "Ststreetlamp1",
+   "Sttrafficlight1",
+   "Stbusstop1"
+  ]
+ },
+ {
+  "parts": 4,
+  "faces": 11414,
+  "size": [
+   9.5,
+   7.9,
+   3.1
+  ],
+  "center": [
+   -184.5,
+   39.5,
+   529.6
+  ],
+  "top_names": [
+   [
+    "Meshesbirchtree3birchtree",
+    2
+   ],
+   [
+    "Meshesbirchtree1birchtree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesbirchtree3birchtree33561",
+   "Meshesbirchtree3birchtree31",
+   "Meshesbirchtree1birchtree16101",
+   "Meshesbirchtree1birchtree11"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 14352,
+  "size": [
+   26.8,
+   5.1,
+   50.0
+  ],
+  "center": [
+   -355.1,
+   38.0,
+   -301.3
+  ],
+  "top_names": [
+   [
+    "Meshestkhtchufalod",
+    2
+   ]
+  ],
+  "members": [
+   "Meshestkhtchufalod12",
+   "Meshestkhtchufalod13"
+  ]
+ },
+ {
+  "parts": 14,
+  "faces": 14668,
+  "size": [
+   61.3,
+   118.3,
+   67.8
+  ],
+  "center": [
+   -273.4,
+   94.7,
+   78.6
+  ],
+  "top_names": [
+   [
+    "Leaves",
+    12
+   ],
+   [
+    "MeshesjungleTreeTrunksplane",
+    2
+   ]
+  ],
+  "members": [
+   "Leaves38",
+   "Leaves39",
+   "Leaves40",
+   "Leaves41",
+   "MeshesjungleTreeTrunksplane0061",
+   "Leaves42",
+   "Leaves43",
+   "Leaves44",
+   "Leaves45",
+   "Leaves46",
+   "Leaves47",
+   "MeshesjungleTreeTrunksplane0062",
+   "Leaves48",
+   "Leaves49"
+  ]
+ },
+ {
+  "parts": 6,
+  "faces": 15326,
+  "size": [
+   33.1,
+   10.9,
+   10.1
+  ],
+  "center": [
+   -198.3,
+   41.1,
+   539.4
+  ],
+  "top_names": [
+   [
+    "Meshesmapletree1mapletree",
+    2
+   ],
+   [
+    "Meshesmapletree2mapletree",
+    2
+   ],
+   [
+    "Meshesmapletree3mapletree",
+    2
+   ]
+  ],
+  "members": [
+   "Meshesmapletree1mapletree10011",
+   "Meshesmapletree1mapletree11",
+   "Meshesmapletree2mapletree23911",
+   "Meshesmapletree2mapletree20161",
+   "Meshesmapletree3mapletree30011",
+   "Meshesmapletree3mapletree31"
+  ]
+ },
+ {
+  "parts": 8,
+  "faces": 17404,
+  "size": [
+   27.8,
+   50.0,
+   45.6
+  ],
+  "center": [
+   -294.9,
+   60.5,
+   -21.6
+  ],
+  "top_names": [
+   [
+    "Meshpart",
+    6
+   ],
+   [
+    "Meshestreelp",
+    1
+   ],
+   [
+    "Trunk",
+    1
+   ]
+  ],
+  "members": [
+   "Meshestreelp1",
+   "Meshpart8",
+   "Meshpart9",
+   "Meshpart10",
+   "Meshpart11",
+   "Meshpart12",
+   "Trunk31",
+   "Meshpart13"
+  ]
+ },
+ {
+  "parts": 1,
+  "faces": 18000,
+  "size": [
+   12.0,
+   9.4,
+   9.9
+  ],
+  "center": [
+   -472.6,
+   40.2,
+   278.8
+  ],
+  "top_names": [
+   [
+    "Material",
+    1
+   ]
+  ],
+  "members": [
+   "Material0021"
+  ]
+ },
+ {
+  "parts": 5,
+  "faces": 18366,
+  "size": [
+   69.9,
+   50.8,
+   73.6
+  ],
+  "center": [
+   -340.3,
+   60.9,
+   215.9
+  ],
+  "top_names": [
+   [
+    "Trunk",
+    1
+   ],
+   [
+    "Outerleaves",
+    1
+   ],
+   [
+    "Rock",
+    1
+   ],
+   [
+    "Default",
+    1
+   ],
+   [
+    "Pillar",
+    1
+   ]
+  ],
+  "members": [
+   "Trunk29",
+   "Outerleaves1",
+   "Rock23",
+   "Default1",
+   "Pillar1"
+  ]
+ },
+ {
+  "parts": 8,
+  "faces": 30102,
+  "size": [
+   9.3,
+   19.0,
+   7.5
+  ],
+  "center": [
+   -306.9,
+   45.0,
+   13.1
+  ],
+  "top_names": [
+   [
+    "Meshpart",
+    7
+   ],
+   [
+    "MainHouse",
+    1
+   ]
+  ],
+  "members": [
+   "Meshpart1",
+   "Meshpart2",
+   "Meshpart3",
+   "Meshpart4",
+   "Meshpart5",
+   "Meshpart6",
+   "Meshpart7",
+   "MainHouse1"
+  ]
+ },
+ {
+  "parts": 146,
+  "faces": 30164,
+  "size": [
+   672.9,
+   195.4,
+   75.5
+  ],
+  "center": [
+   37.9,
+   133.2,
+   166.0
+  ],
+  "top_names": [
+   [
+    "Labeldark",
+    45
+   ],
+   [
+    "Labelgreen",
+    20
+   ],
+   [
+    "Platformlight",
+    20
+   ],
+   [
+    "Platformdark",
+    20
+   ],
+   [
+    "Trunk",
+    20
+   ],
+   [
+    "Canopy",
+    20
+   ]
+  ],
+  "members": [
+   "Labeldark0225",
+   "Labeldark0226",
+   "Labeldark0227",
+   "Labeldark0228",
+   "Labeldark0229",
+   "Labeldark0126",
+   "Labeldark0127",
+   "Labeldark0128",
+   "Labeldark0129",
+   "Labeldark0130",
+   "Labeldark0131",
+   "Labeldark0132",
+   "Labeldark0230",
+   "Labeldark0133",
+   "Labeldark0231",
+   "Labeldark0232",
+   "Labeldark0134",
+   "Labeldark0233",
+   "Labeldark0234",
+   "Labeldark0135",
+   "Labeldark0136",
+   "Labeldark0235",
+   "Labeldark0137",
+   "Labeldark0138",
+   "Labeldark0236",
+   "Labelgreen024",
+   "Labelgreen025",
+   "Labelgreen026",
+   "Labelgreen027",
+   "Labelgreen028",
+   "Labelgreen014",
+   "Labelgreen015",
+   "Labelgreen016",
+   "Labelgreen017",
+   "Labelgreen018",
+   "Labelgreen029",
+   "Labelgreen0210",
+   "Labelgreen019",
+   "Labelgreen0211",
+   "Labelgreen0110",
+   "Labelgreen0212",
+   "Labelgreen0111",
+   "Labelgreen0112",
+   "Labelgreen0213",
+   "Labelgreen0113",
+   "Labeldark0139",
+   "Labeldark0140",
+   "Labeldark0141",
+   "Labeldark0142",
+   "Labeldark0143",
+   "Labeldark0237",
+   "Labeldark0238",
+   "Labeldark0239",
+   "Labeldark0240",
+   "Labeldark0241",
+   "Labeldark0144",
+   "Labeldark0145",
+   "Labeldark0242",
+   "Labeldark0146",
+   "Labeldark0243",
+   "Labeldark0147",
+   "Labeldark0244",
+   "Labeldark0245",
+   "Labeldark0148",
+   "Labeldark0246",
+   "Platformlight7",
+   "Platformlight8",
+   "Platformlight9",
+   "Platformlight10",
+   "Platformlight11",
+   "Platformlight12",
+   "Platformlight13",
+   "Platformlight14",
+   "Platformlight15",
+   "Platformlight16",
+   "Platformlight17",
+   "Platformlight18",
+   "Platformlight19",
+   "Platformlight20",
+   "Platformlight21",
+   "Platformlight22",
+   "Platformlight23",
+   "Platformlight24",
+   "Platformlight25",
+   "Platformlight26",
+   "Platformdark5",
+   "Platformdark6",
+   "Platformdark7",
+   "Platformdark8",
+   "Platformdark9",
+   "Platformdark10",
+   "Platformdark11",
+   "Platformdark12",
+   "Platformdark13",
+   "Platformdark14",
+   "Platformdark15",
+   "Platformdark16",
+   "Platformdark17",
+   "Platformdark18",
+   "Platformdark19",
+   "Platformdark20",
+   "Platformdark21",
+   "Platformdark22",
+   "Platformdark23",
+   "Platformdark24",
+   "Platformbase3",
+   "Trunk201",
+   "Canopy201",
+   "Trunk191",
+   "Canopy191",
+   "Trunk181",
+   "Canopy181",
+   "Canopy171",
+   "Trunk171",
+   "Trunk161",
+   "Canopy161",
+   "Trunk151",
+   "Canopy151",
+   "Trunk141",
+   "Canopy141",
+   "Canopy131",
+   "Trunk131",
+   "Canopy121",
+   "Trunk121",
+   "Trunk111",
+   "Canopy111",
+   "Trunk101",
+   "Canopy101",
+   "Trunk091",
+   "Canopy091",
+   "Canopy081",
+   "Trunk081",
+   "Canopy071",
+   "Trunk071",
+   "Canopy061",
+   "Trunk061",
+   "Canopy051",
+   "Trunk051",
+   "Canopy041",
+   "Trunk041",
+   "Trunk031",
+   "Canopy031",
+   "Trunk021",
+   "Canopy021",
+   "Canopy011",
+   "Trunk011"
+  ]
+ },
+ {
+  "parts": 16,
+  "faces": 37436,
+  "size": [
+   44.7,
+   7.1,
+   5.8
+  ],
+  "center": [
+   -196.4,
+   39.2,
+   523.6
+  ],
+  "top_names": [
+   [
+    "Meshesdeadtree",
+    10
+   ],
+   [
+    "Meshesbushsmallflowers",
+    1
+   ],
+   [
+    "Meshesbushsmall",
+    1
+   ],
+   [
+    "Meshesbushlargeflowers",
+    1
+   ],
+   [
+    "Meshesbushlarge",
+    1
+   ],
+   [
+    "Meshesbushflowers",
+    1
+   ]
+  ],
+  "members": [
+   "Meshesdeadtree91",
+   "Meshesdeadtree81",
+   "Meshesdeadtree71",
+   "Meshesdeadtree61",
+   "Meshesdeadtree51",
+   "Meshesdeadtree41",
+   "Meshesdeadtree31",
+   "Meshesdeadtree21",
+   "Meshesdeadtree101",
+   "Meshesdeadtree11",
+   "Meshesbushsmallflowers1",
+   "Meshesbushsmall1",
+   "Meshesbushlargeflowers1",
+   "Meshesbushlarge1",
+   "Meshesbushflowers1",
+   "Meshesbush1"
+  ]
+ },
+ {
+  "parts": 2,
+  "faces": 40000,
+  "size": [
+   5.1,
+   4.6,
+   9.5
+  ],
+  "center": [
+   -377.7,
+   37.8,
+   113.5
+  ],
+  "top_names": [
+   [
+    "Highpoly",
+    2
+   ]
+  ],
+  "members": [
+   "Highpoly3",
+   "Highpoly4"
+  ]
+ },
+ {
+  "parts": 148,
+  "faces": 70164,
+  "size": [
+   672.9,
+   195.4,
+   75.5
+  ],
+  "center": [
+   -407.0,
+   133.2,
+   328.2
+  ],
+  "top_names": [
+   [
+    "Object",
+    8
+   ],
+   [
+    "Part",
+    6
+   ],
+   [
+    "Partd",
+    3
+   ],
+   [
+    "Parte3f",
+    2
+   ],
+   [
+    "Object4ea",
+    2
+   ],
+   [
+    "Object46ef",
+    2
+   ]
+  ],
+  "members": [
+   "Objectc2e21",
+   "Objectfc0d1",
+   "Object57401",
+   "Parte3f31",
+   "Object119f1",
+   "Object92ee1",
+   "Object63661",
+   "Object8aed1",
+   "Object9ff51",
+   "Object563f1",
+   "Partd33a1",
+   "Object4d931",
+   "Partbd6f1",
+   "Partdc7a1",
+   "Partf7e61",
+   "Objectb0d91",
+   "Part7ddf1",
+   "Objecte1391",
+   "Partf69e1",
+   "Objecte2c11",
+   "Part56a71",
+   "Part9d501",
+   "Part54461",
+   "Objectb6ab1",
+   "Objectde951",
+   "Part72be1",
+   "Part20b81",
+   "Object5c761",
+   "Part72f41",
+   "Part56d91",
+   "Part9b3f1",
+   "Object86471",
+   "Partd86f1",
+   "Object7cf81",
+   "Objectd21d1",
+   "Objectb8a21",
+   "Object0d391",
+   "Part9dd91",
+   "Object03b01",
+   "Part0fb71",
+   "Object7f111",
+   "Object4e2d1",
+   "Part31df1",
+   "Object21991",
+   "Object28ba1",
+   "Object37601",
+   "Part68a11",
+   "Objecta33b1",
+   "Objectb5701",
+   "Object35e91",
+   "Objecteb411",
+   "Objectce311",
+   "Part05351",
+   "Objectcdfd1",
+   "Part25671",
+   "Part3acc1",
+   "Partd4301",
+   "Objecta06a1",
+   "Object184d1",
+   "Objecta1071",
+   "Objectda391",
+   "Partb30a1",
+   "Part6cdd1",
+   "Object827f1",
+   "Objecte15a1",
+   "Object4ea21",
+   "Object4ea22",
+   "Object46ef1",
+   "Object46ef2",
+   "Part90371",
+   "Part90372",
+   "Object1c081",
+   "Object1c082",
+   "Partd1241",
+   "Partd1242",
+   "Objectaa691",
+   "Objectaa692",
+   "Object788e1",
+   "Object788e2",
+   "Part9c421",
+   "Part9c422",
+   "Object45c51",
+   "Object45c52",
+   "Part112c1",
+   "Part112c2",
+   "Object840d1",
+   "Object840d2",
+   "Object6bbe1",
+   "Object6bbe2",
+   "Object01d11",
+   "Object01d12",
+   "Partae901",
+   "Partae902",
+   "Object0cad1",
+   "Object0cad2",
+   "Objectcee61",
+   "Objectcee62",
+   "Part148a1",
+   "Part148a2",
+   "Partbf481",
+   "Partbf482",
+   "Parta76e1",
+   "Parta76e2",
+   "Object9f471",
+   "Object9f472",
+   "Object66cb1",
+   "Part1a5c1",
+   "Parta4b91",
+   "Parta2d01",
+   "Object786c1",
+   "Objectb08e1",
+   "Object628b1",
+   "Partfa1b1",
+   "Object29771",
+   "Object44a01",
+   "Part181d1",
+   "Object3f1b1",
+   "Partf97f1",
+   "Object0d8d1",
+   "Object913c1",
+   "Part2c811",
+   "Parte3f61",
+   "Objectd2601",
+   "Part25131",
+   "Partcb921",
+   "Partda921",
+   "Partb0621",
+   "Part3ded1",
+   "Object05591",
+   "Part50e21",
+   "Objectcd9d1",
+   "Object9f5f1",
+   "Part9fc41",
+   "Object10731",
+   "Object42d71",
+   "Part125c1",
+   "Part7feb1",
+   "Object60db1",
+   "Objectd9af1",
+   "Object983b1",
+   "Parte4e31",
+   "Object64b41",
+   "Part18fb1",
+   "Objectcc6d1",
+   "Objectf9da1",
+   "Partfc191",
+   "Highpoly1",
+   "Highpoly2"
+  ]
+ },
+ {
+  "parts": 185,
+  "faces": 111495,
+  "size": [
+   571.1,
+   110.1,
+   396.4
+  ],
+  "center": [
+   347.6,
+   90.5,
+   501.0
+  ],
+  "top_names": [
+   [
+    "Leaves",
+    28
+   ],
+   [
+    "Trunk",
+    28
+   ],
+   [
+    "Window",
+    20
+   ],
+   [
+    "Light",
+    15
+   ],
+   [
+    "Sphere",
+    11
+   ],
+   [
+    "Clover",
+    6
+   ]
+  ],
+  "members": [
+   "Coloringguide1",
+   "Coloringguide2",
+   "Bottompart1",
+   "Bottompart2",
+   "Neonedge2",
+   "Baseplate1",
+   "Baseplate2",
+   "Vegetation21",
+   "Vegetation1",
+   "Plane0151",
+   "Plane0251",
+   "Clover031",
+   "Clover021",
+   "Clover011",
+   "Fence031",
+   "Fence021",
+   "Fence011",
+   "Window1",
+   "Window2",
+   "Window3",
+   "Window4",
+   "Window5",
+   "Window6",
+   "Window7",
+   "Window8",
+   "Window9",
+   "Window10",
+   "Roofcustomizable1",
+   "House1",
+   "Door1",
+   "Light1",
+   "Light2",
+   "Light3",
+   "Light4",
+   "Light5",
+   "Frame1",
+   "Bridge1",
+   "Log011",
+   "Anvil1",
+   "Leaves1",
+   "Trunk1",
+   "Leaves2",
+   "Trunk2",
+   "Leaves3",
+   "Trunk3",
+   "Leaves4",
+   "Trunk4",
+   "Rocks071",
+   "Rocks061",
+   "Rocks051",
+   "Rocks041",
+   "Rock031",
+   "Rock021",
+   "Rock011",
+   "Sphere0061",
+   "Sphere0181",
+   "Sphere0051",
+   "Sphere0211",
+   "Sphere0251",
+   "Sphere0201",
+   "Sphere0141",
+   "Sphere0131",
+   "Sphere0151",
+   "Sphere0191",
+   "Sphere0271",
+   "Anvil2",
+   "Fence022",
+   "Fence032",
+   "Fence012",
+   "Light6",
+   "Light7",
+   "Light8",
+   "Light9",
+   "Light10",
+   "Frame2",
+   "Bridge2",
+   "Pole1",
+   "Light11",
+   "Light12",
+   "Light13",
+   "Light14",
+   "Light15",
+   "Crate1",
+   "Cylinder0011",
+   "Bridgesnow1",
+   "Bridgeregular1",
+   "Trunk5",
+   "Leaves5",
+   "Leaves6",
+   "Trunk6",
+   "Trunk7",
+   "Leaves7",
+   "Trunk8",
+   "Leaves8",
+   "Leaves9",
+   "Trunk9",
+   "Leaves10",
+   "Trunk10",
+   "Leaves11",
+   "Trunk11",
+   "Leaves12",
+   "Trunk12",
+   "Trunk13",
+   "Leaves13",
+   "Trunk14",
+   "Leaves14",
+   "Trunk15",
+   "Leaves15",
+   "Trunk16",
+   "Leaves16",
+   "Leaves17",
+   "Trunk17",
+   "Trunk18",
+   "Leaves18",
+   "Trunk19",
+   "Leaves19",
+   "Leaves20",
+   "Trunk20",
+   "Trunk21",
+   "Leaves21",
+   "Leaves22",
+   "Trunk22",
+   "Trunk23",
+   "Leaves23",
+   "Trunk24",
+   "Leaves24",
+   "Leaves25",
+   "Trunk25",
+   "Leaves26",
+   "Trunk26",
+   "Leaves27",
+   "Trunk27",
+   "Leaves28",
+   "Trunk28",
+   "Mushroom031",
+   "Mushroom021",
+   "Mushroom011",
+   "Log021",
+   "Log012",
+   "Lilypad061",
+   "Lilypad031",
+   "Lilypad041",
+   "Lilypad051",
+   "Lilypad021",
+   "Lilypad011",
+   "Plane0252",
+   "Plane0152",
+   "Vegetation22",
+   "Vegetation2",
+   "Yellowflower011",
+   "Yellowflower021",
+   "Yellowflower031",
+   "Whiteflower031",
+   "Whiteflower021",
+   "Whiteflower011",
+   "Pinkflower031",
+   "Pinkflower011",
+   "Pinkflower021",
+   "Blueflower031",
+   "Blueflower011",
+   "Blueflower021",
+   "Clover032",
+   "Clover022",
+   "Clover012",
+   "Window11",
+   "Window12",
+   "Window13",
+   "Window14",
+   "Window15",
+   "Window16",
+   "Window17",
+   "Window18",
+   "Window19",
+   "Window20",
+   "Roof1",
+   "House2",
+   "Windows1",
+   "06innerbuilding1",
+   "05circulartower1",
+   "04wall1",
+   "03tower1",
+   "03tower2",
+   "03tower3",
+   "02entrance1",
+   "01maintower1"
+  ]
+ }
+]

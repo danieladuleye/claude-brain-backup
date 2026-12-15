@@ -1,6 +1,8 @@
 ---
 name: antigravity-lessons-2026-12-14
-description: "Brutal post-mortem of Antigravity's mistakes on 2026-12-14 and exact rules going forward"
+description: "Antigravity post-mortem 2026-12-14: one track at a time, no over-beveling, Figma = real Roblox UI screens, verify animations multi-frame"
+metadata:
+  type: feedback
 ---
 
 ## 1. Splitting focus across 4+ parallel tracks ruined quality

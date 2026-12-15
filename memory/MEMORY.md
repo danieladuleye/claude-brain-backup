@@ -149,3 +149,5 @@
 - [TrendWatch tool](trendwatch-tool.md) — free zero-usage chart + news monitor, every 6h; read today.md before idea research.
 - [Strategy shift 2026-12-04](strategy-shift-2026-12-04.md) — churn-and-grow: ship fast front-page EXPLODE games, profit each, fund the next.
 - [Video study index](video-study-index.md) — ALL 393 study videos in Videos\VIDEO_STUDY_INDEX.md; processed, none studied yet; do on his go-ahead
+- [Stylized means stylized, 1:1](stylized-means-stylized-1to1.md) — photo PBR = realistic, rejected; one asset at a time, iterate to 1:1 from all views; reverse engineer his Studio exports easiest→hardest
+- [Antigravity lessons 2026-12-14](antigravity-lessons-2026-12-14.md) — its post-mortem: one track at a time, crisp unbevelled pets, Figma = real Roblox UI, check animations frame by frame
