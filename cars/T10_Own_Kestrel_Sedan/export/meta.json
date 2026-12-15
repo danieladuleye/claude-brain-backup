@@ -1,0 +1,634 @@
+{
+ "units": "studs",
+ "front": "Roblox -Z (Blender -Y)",
+ "palette": "T_Kestrel_Palette.png",
+ "parts": {
+  "Body_InteriorShell": {
+   "role": "InteriorShell",
+   "tris": 933
+  },
+  "WinFront_0": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 204
+  },
+  "WinFront_1": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 204
+  },
+  "WinRear_0": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 206
+  },
+  "WinRear_1": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 212
+  },
+  "Windshield_0": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 176
+  },
+  "Backlight_0": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 160
+  },
+  "HeadLight_0": {
+   "role": "LightHead",
+   "Material": "Neon",
+   "tris": 146
+  },
+  "HeadLight_1": {
+   "role": "LightHead",
+   "Material": "Neon",
+   "tris": 146
+  },
+  "TailLight_0": {
+   "role": "LightTail",
+   "Material": "Neon",
+   "tris": 138
+  },
+  "TailLight_1": {
+   "role": "LightTail",
+   "Material": "Neon",
+   "tris": 128
+  },
+  "TailLight_2": {
+   "role": "LightTail",
+   "Material": "Neon",
+   "tris": 34
+  },
+  "Indicator_0": {
+   "role": "LightAmber",
+   "Material": "Neon",
+   "tris": 78
+  },
+  "Indicator_1": {
+   "role": "LightAmber",
+   "Material": "Neon",
+   "tris": 74
+  },
+  "Body_Paint": {
+   "role": "Paint",
+   "Material": "SmoothPlastic",
+   "Reflectance": 0.1,
+   "tris": 2304
+  },
+  "Body_TrimBlack": {
+   "role": "TrimBlack",
+   "tris": 2315
+  },
+  "BeltMoulding": {
+   "role": "TrimBlack",
+   "tris": 156
+  },
+  "BeltMoulding_M": {
+   "role": "TrimBlack",
+   "tris": 156
+  },
+  "BPillar": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "BPillar_M": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Mirror": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "MirrorCap": {
+   "role": "Paint",
+   "Material": "SmoothPlastic",
+   "Reflectance": 0.1,
+   "tris": 12
+  },
+  "MirrorGlass": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "Mirror_M": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "MirrorCap_M": {
+   "role": "Paint",
+   "Material": "SmoothPlastic",
+   "Reflectance": 0.1,
+   "tris": 12
+  },
+  "MirrorGlass_M": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "Handle0": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Handle0_M": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Handle1": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Handle1_M": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "GrilleSlat0": {
+   "role": "Rim",
+   "Material": "Metal",
+   "tris": 12
+  },
+  "GrilleSlat1": {
+   "role": "Rim",
+   "Material": "Metal",
+   "tris": 12
+  },
+  "GrilleSlat2": {
+   "role": "Rim",
+   "Material": "Metal",
+   "tris": 12
+  },
+  "GrilleBack": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Plate": {
+   "role": "Plate",
+   "tris": 12
+  },
+  "Exhaust-2": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 44
+  },
+  "ExhaustHole-2": {
+   "role": "TrimBlack",
+   "tris": 44
+  },
+  "Exhaust+2": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 44
+  },
+  "ExhaustHole+2": {
+   "role": "TrimBlack",
+   "tris": 44
+  },
+  "Splitter": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "SideSkirtL": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "SideSkirtR": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Spoiler": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "Underbody": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "WheelFL_Tyre": {
+   "role": "Tyre",
+   "pivot_blender": [
+    3.28,
+    -5.35,
+    1.36
+   ],
+   "pivot_roblox": [
+    -3.28,
+    1.36,
+    -5.35
+   ],
+   "tris": 448
+  },
+  "WheelFL_Rim": {
+   "role": "Rim",
+   "Material": "Metal",
+   "pivot_blender": [
+    3.28,
+    -5.35,
+    1.36
+   ],
+   "pivot_roblox": [
+    -3.28,
+    1.36,
+    -5.35
+   ],
+   "tris": 492
+  },
+  "BrakeFL_Disc": {
+   "role": "Brake",
+   "tris": 76
+  },
+  "BrakeFL_Caliper": {
+   "role": "Caliper",
+   "tris": 12
+  },
+  "WheelFR_Tyre": {
+   "role": "Tyre",
+   "pivot_blender": [
+    -3.28,
+    -5.35,
+    1.36
+   ],
+   "pivot_roblox": [
+    3.28,
+    1.36,
+    -5.35
+   ],
+   "tris": 448
+  },
+  "WheelFR_Rim": {
+   "role": "Rim",
+   "Material": "Metal",
+   "pivot_blender": [
+    -3.28,
+    -5.35,
+    1.36
+   ],
+   "pivot_roblox": [
+    3.28,
+    1.36,
+    -5.35
+   ],
+   "tris": 492
+  },
+  "BrakeFR_Disc": {
+   "role": "Brake",
+   "tris": 76
+  },
+  "BrakeFR_Caliper": {
+   "role": "Caliper",
+   "tris": 12
+  },
+  "WheelRL_Tyre": {
+   "role": "Tyre",
+   "pivot_blender": [
+    3.28,
+    5.5,
+    1.36
+   ],
+   "pivot_roblox": [
+    -3.28,
+    1.36,
+    5.5
+   ],
+   "tris": 448
+  },
+  "WheelRL_Rim": {
+   "role": "Rim",
+   "Material": "Metal",
+   "pivot_blender": [
+    3.28,
+    5.5,
+    1.36
+   ],
+   "pivot_roblox": [
+    -3.28,
+    1.36,
+    5.5
+   ],
+   "tris": 492
+  },
+  "BrakeRL_Disc": {
+   "role": "Brake",
+   "tris": 76
+  },
+  "BrakeRL_Caliper": {
+   "role": "Caliper",
+   "tris": 12
+  },
+  "WheelRR_Tyre": {
+   "role": "Tyre",
+   "pivot_blender": [
+    -3.28,
+    5.5,
+    1.36
+   ],
+   "pivot_roblox": [
+    3.28,
+    1.36,
+    5.5
+   ],
+   "tris": 448
+  },
+  "WheelRR_Rim": {
+   "role": "Rim",
+   "Material": "Metal",
+   "pivot_blender": [
+    -3.28,
+    5.5,
+    1.36
+   ],
+   "pivot_roblox": [
+    3.28,
+    1.36,
+    5.5
+   ],
+   "tris": 492
+  },
+  "BrakeRR_Disc": {
+   "role": "Brake",
+   "tris": 76
+  },
+  "BrakeRR_Caliper": {
+   "role": "Caliper",
+   "tris": 12
+  },
+  "Dash": {
+   "role": "InteriorTrim",
+   "tris": 20
+  },
+  "DashTop": {
+   "role": "InteriorShell",
+   "tris": 12
+  },
+  "ClusterHood": {
+   "role": "InteriorShell",
+   "tris": 12
+  },
+  "Gauges": {
+   "role": "Gauge",
+   "Material": "Neon",
+   "tris": 12
+  },
+  "Screen": {
+   "role": "Glass",
+   "Transparency": 0.4,
+   "Material": "Glass",
+   "tris": 12
+  },
+  "CentreStack": {
+   "role": "InteriorTrim",
+   "tris": 12
+  },
+  "Console": {
+   "role": "InteriorTrim",
+   "tris": 12
+  },
+  "Armrest": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "Shifter": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 108
+  },
+  "Pedal0": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "PedalArm0": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "Pedal1": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "PedalArm1": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "Pedal2": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "PedalArm2": {
+   "role": "Brake",
+   "tris": 12
+  },
+  "MirrorInside": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "DoorArmrest0": {
+   "role": "InteriorTrim",
+   "tris": 52
+  },
+  "DoorArmrest0_M": {
+   "role": "InteriorTrim",
+   "tris": 52
+  },
+  "DoorStripe0": {
+   "role": "SeatInsert",
+   "tris": 52
+  },
+  "DoorStripe0_M": {
+   "role": "SeatInsert",
+   "tris": 52
+  },
+  "DoorArmrest1": {
+   "role": "InteriorTrim",
+   "tris": 52
+  },
+  "DoorArmrest1_M": {
+   "role": "InteriorTrim",
+   "tris": 52
+  },
+  "DoorStripe1": {
+   "role": "SeatInsert",
+   "tris": 52
+  },
+  "DoorStripe1_M": {
+   "role": "SeatInsert",
+   "tris": 52
+  },
+  "SeatDriver_Base": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "SeatDriver_Cushion": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_Bolster-1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_Bolster+1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_CushionInsert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "SeatDriver_Back": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_BackBolster-1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_BackBolster+1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_BackInsert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "SeatDriver_Headrest": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatDriver_HeadPost-1": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "SeatDriver_HeadPost+1": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "SeatPassenger_Base": {
+   "role": "TrimBlack",
+   "tris": 12
+  },
+  "SeatPassenger_Cushion": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_Bolster-1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_Bolster+1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_CushionInsert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "SeatPassenger_Back": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_BackBolster-1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_BackBolster+1": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_BackInsert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "SeatPassenger_Headrest": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "SeatPassenger_HeadPost-1": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "SeatPassenger_HeadPost+1": {
+   "role": "Chrome",
+   "Material": "Metal",
+   "Reflectance": 0.3,
+   "tris": 12
+  },
+  "RearBench_Cushion": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "RearBench_Insert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "RearBench_Back": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "RearBench_BackInsert": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "RearHeadrest-2": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "RearHeadrest+2": {
+   "role": "SeatMain",
+   "tris": 12
+  },
+  "DriverSeatMount": {
+   "role": "SeatInsert",
+   "tris": 12
+  },
+  "SteeringWheel": {
+   "role": "SeatMain",
+   "pivot_blender": [
+    1.45,
+    -1.85,
+    2.62
+   ],
+   "pivot_roblox": [
+    -1.45,
+    2.62,
+    -1.85
+   ],
+   "tris": 312
+  },
+  "SteeringColumn": {
+   "role": "InteriorShell",
+   "pivot_blender": [
+    1.45,
+    -1.85,
+    2.62
+   ],
+   "pivot_roblox": [
+    -1.45,
+    2.62,
+    -1.85
+   ],
+   "tris": 28
+  }
+ },
+ "notes": [
+  "Each object is one MeshPart. Weld everything to Body_Paint except the four Wheel*_Tyre/_Rim pairs (weld tyre to rim, hinge the rim) and SteeringWheel (hinge on its pivot, rotate with steer input).",
+  "DriverSeatMount marks the VehicleSeat: put a VehicleSeat there, Transparency 1, and parent the car model to it.",
+  "Brake*_Disc and Brake*_Caliper stay on the body; they do not spin."
+ ],
+ "total_tris": 13746
+}
