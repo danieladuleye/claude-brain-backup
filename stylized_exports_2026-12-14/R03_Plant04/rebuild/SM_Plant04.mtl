@@ -1,0 +1,26 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl M_Plant04_Cap
+Ka 0.394000 0.117000 0.082000
+Kd 0.394000 0.117000 0.082000
+Ks 0.030000 0.010000 0.005000
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd T_Tree01_Leaf_diff.png
+map_Bump -bm 1.000000 T_Tree01_Leaf_nmap.png
+
+newmtl M_Plant04_Stem
+Ka 0.500000 0.488000 0.379000
+Kd 0.500000 0.488000 0.379000
+Ks 0.030000 0.030000 0.025000
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd T_Tree01_Leaf_diff.png
+map_Bump -bm 1.000000 T_Tree01_Leaf_nmap.png

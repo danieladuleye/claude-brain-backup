@@ -1,0 +1,26 @@
+# Blender 5.3.0 MTL File: 'Stylized_Showcase_v2.blend'
+# www.blender.org
+
+newmtl Largestop1Mtl
+Ka 0.394000 0.117000 0.082000
+Kd 0.394000 0.117000 0.082000
+Ks 0.030000 0.030000 0.030000
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Assetpackicon1_diff.png
+map_d Assetpackicon1_diff.png
+map_Bump Assetpackicon1_nmap.png
+
+newmtl Stem11Mtl
+Ka 0.500000 0.488000 0.379000
+Kd 0.500000 0.488000 0.379000
+Ks 0.030000 0.030000 0.030000
+Ns 0
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Assetpackicon1_diff.png
+map_d Assetpackicon1_diff.png
+map_Bump Assetpackicon1_nmap.png
