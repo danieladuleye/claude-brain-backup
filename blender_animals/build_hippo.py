@@ -6,19 +6,20 @@ from mathutils import Vector, Matrix, Euler
 
 TEX_PATH = r"C:\Users\Eriol\claude-brain-backup\blender_animals\HP_Painted.png"
 COLLECTION_NAME = "Custom_Hippo"
-Y_POS = 504.0
+Y_POS = 516.0
+SCALE = 2.10
 
 PALETTE = {
-    "hide":       (0.46, 0.41, 0.48),
-    "hide_dark":  (0.32, 0.28, 0.35),
-    "belly":      (0.66, 0.56, 0.62),
-    "muzzle":     (0.54, 0.45, 0.50),
-    "nostril":    (0.18, 0.14, 0.18),
-    "mouth_dark": (0.14, 0.06, 0.08),
-    "ear_inner":  (0.72, 0.50, 0.55),
-    "white":      (0.93, 0.92, 0.90),
-    "pupil":      (0.03, 0.03, 0.04),
-    "toes":       (0.74, 0.70, 0.66),
+    "hide":       (0.64, 0.58, 0.72),
+    "hide_dark":  (0.48, 0.43, 0.56),
+    "belly":      (0.82, 0.72, 0.78),
+    "muzzle":     (0.74, 0.66, 0.76),
+    "nostril":    (0.24, 0.19, 0.26),
+    "mouth_dark": (0.18, 0.08, 0.11),
+    "ear_inner":  (0.86, 0.60, 0.66),
+    "white":      (0.95, 0.94, 0.92),
+    "pupil":      (0.04, 0.04, 0.05),
+    "toes":       (0.84, 0.80, 0.76),
 }
 
 
@@ -129,6 +130,9 @@ def build_hippo_mesh(name):
                 t = (l.vert.co.z - zmn) / max(0.01, zmx - zmn)
                 l[uv_layer].uv = (u0 + (u1 - u0) * 0.5, v0 + (v1 - v0) * (0.2 + 0.7 * t))
 
+    bmesh.ops.transform(bm, matrix=Matrix.Diagonal((SCALE, -SCALE, SCALE, 1.0)), verts=bm.verts)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+
     me = bpy.data.meshes.new(name + "_Mesh")
     bm.to_mesh(me)
     col = bpy.data.collections.get(COLLECTION_NAME)
@@ -188,7 +192,9 @@ def build_rig(rig_name, mesh_obj, loc):
     bpy.ops.object.mode_set(mode='EDIT')
     eb = arm.edit_bones
     def ab(n, h, t, p=None):
-        b = eb.new(n); b.head = Vector(h); b.tail = Vector(t)
+        b = eb.new(n)
+        b.head = Vector((h[0] * SCALE, -h[1] * SCALE, h[2] * SCALE))
+        b.tail = Vector((t[0] * SCALE, -t[1] * SCALE, t[2] * SCALE))
         if p: b.parent = eb[p]
     ab("root", (0,0,0), (0,0,0.6))
     ab("body", (0,0.15,1.05), (0,-0.6,1.05), "root")

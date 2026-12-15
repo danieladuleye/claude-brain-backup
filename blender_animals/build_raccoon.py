@@ -7,20 +7,21 @@ from mathutils import Vector, Matrix, Euler
 
 TEX_PATH = r"C:\Users\Eriol\claude-brain-backup\blender_animals\RC_Painted.png"
 COLLECTION_NAME = "Custom_Raccoon"
-Y_POS = 480.0
+Y_POS = 504.0
+SCALE = 1.85
 
-# Palette (linear-friendly base RGB, we will write sRGB PNG directly)
+# Bright, clean, readable pack palette (written as sRGB)
 PALETTE = {
-    "fur_grey":    (0.46, 0.44, 0.42),
-    "fur_dark":    (0.22, 0.21, 0.22),
-    "fur_light":   (0.76, 0.74, 0.70),
-    "mask_black":  (0.10, 0.10, 0.11),
-    "white":       (0.92, 0.91, 0.89),
-    "pupil":       (0.03, 0.03, 0.04),
-    "nose":        (0.06, 0.06, 0.07),
-    "mouth_dark":  (0.08, 0.04, 0.05),
-    "ear_inner":   (0.68, 0.50, 0.48),
-    "paw_dark":    (0.14, 0.13, 0.14),
+    "fur_grey":    (0.64, 0.62, 0.60),
+    "fur_dark":    (0.38, 0.36, 0.38),
+    "fur_light":   (0.86, 0.84, 0.80),
+    "mask_black":  (0.16, 0.16, 0.18),
+    "white":       (0.95, 0.94, 0.91),
+    "pupil":       (0.04, 0.04, 0.05),
+    "nose":        (0.10, 0.10, 0.12),
+    "mouth_dark":  (0.12, 0.06, 0.07),
+    "ear_inner":   (0.84, 0.62, 0.60),
+    "paw_dark":    (0.22, 0.21, 0.23),
 }
 
 
@@ -187,6 +188,10 @@ def build_raccoon_mesh(name):
                 v = v0 + (v1 - v0) * (0.2 + 0.7 * t)
                 l[uv_layer].uv = (u, v)
 
+    # Flip to +Y forward and scale to full pack size (matching Pig/Wolf ~5.8m)
+    bmesh.ops.transform(bm, matrix=Matrix.Diagonal((SCALE, -SCALE, SCALE, 1.0)), verts=bm.verts)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+
     me = bpy.data.meshes.new(name + "_Mesh")
     bm.to_mesh(me)
 
@@ -292,8 +297,8 @@ def build_fk_rig(rig_name, mesh_obj, loc):
 
     def add_bone(name, head, tail, parent=None):
         b = eb.new(name)
-        b.head = Vector(head)
-        b.tail = Vector(tail)
+        b.head = Vector((head[0] * SCALE, -head[1] * SCALE, head[2] * SCALE))
+        b.tail = Vector((tail[0] * SCALE, -tail[1] * SCALE, tail[2] * SCALE))
         if parent:
             b.parent = eb[parent]
         return b
