@@ -42,7 +42,12 @@ def log(root, msg):
     print(line, flush=True)
     with open(os.path.join(root, 'queue.log'), 'a', encoding='utf-8') as f: f.write(line + '\n')
 
+# YouTube answers 403 to downloads whose JS challenge was not solved; yt-dlp only enables deno by default, so point it at
+# the installed Node (the official yt-dlp.exe bundles the yt-dlp-ejs solver scripts)
+NODE = find_exe('node', ['C:/Program Files/nodejs/node.exe'])
+
 def run(cmd, **kw):
+    if cmd and cmd[0] == YTDLP and NODE: cmd = [cmd[0], '--js-runtimes', f'node:{NODE}'] + cmd[1:]
     return subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', **kw)
 
 VIDEO_EXT = ('.mp4', '.webm', '.mkv', '.mov', '.m4v')
