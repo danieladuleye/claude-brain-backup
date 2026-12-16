@@ -1,0 +1,38 @@
+---
+name: gamedev-veteran
+description: Veteran (30-year) working habits and numeric quality gates for every game-dev discipline - animation, drawing/painting, stylized texturing, VFX, modelling/clothing, UI/UX, thumbnails/icons, sound, game feel, level design, Roblox scripting architecture. Use when starting or reviewing any creative or technical game-dev task, to pick the pro workflow and the checks that prove the result before calling it done.
+---
+
+# Game-dev veteran
+
+These are distilled from pro breakdowns (80.lv, Game Developer, GDC talks, Riot, Blender Studio, Roblox docs and DevForum). Full notes with sources are in `claude-brain-backup/research/pro_tips/01..06`. Daniel's own skills (`roblox-sauce`, the style skills) **win on style**. This skill is about **how to work and how to verify**.
+
+## The seven habits (every discipline)
+1. **Reference first:** footage, photos, top games in the niche. Never invent proportions or timing.
+2. **Big to small:** blockout, grey-box, stepped keys, value thumbnails. Primary → secondary → tertiary. Nothing gets detail before the big read passes.
+3. **Measure, don't eyeball.** Each discipline has numbers (below). I can't trust my own eye: score with a script or an independent critic.
+4. **Test in context:** effects in the lit scene at game camera distance, UI at phone size, sound against the mix, levels with real movement metrics.
+5. **Hierarchy and restraint:** rank what matters, make it loudest, quiet the rest. Cut noise.
+6. **In game early, polish last.** Show a rough version fast.
+7. **Reusable systems:** master materials, kits, presets, modules, palettes.
+
+## Per-discipline workflow and gate
+| Discipline | Pro workflow | Numeric gate before "done" |
+|---|---|---|
+| Animation | ref → stepped key poses → breakdowns (still stepped) → spline in 15–30 f chunks via flat tangents → polish arcs by nudging keys | lowest point = 0 every frame; foot slide < 5 mm in contact; loop seam ≈ 0; player-move anticipation ≤ 3–4 f; hit stop present; arc 2nd-difference spikes flagged |
+| Drawing/painting | value thumbnails (2–5 values) → silhouette → limited palette → edges | greyscale check reads; focal point = max contrast; palette ≤ 5 hues |
+| Stylized texture | bake AO/curvature/top-down gradient → grey value base → gradient map → stroke variation → hand paint edges | brightness falls top→bottom; warm-lit/cool-shadow hue shift; one flat colour per material ID; texel density ±25% |
+| VFX | sketch → blockout in game → anticipation / climax / dissipation → ground it (decal, light, shake) | phase timings; last-frame alpha 0; flipbook power-of-two, minimum frames; overdraw proxy; screenshot in scene |
+| Modelling/clothing | blockout from primitives → silhouette + internal breaks → secondary trims as own meshes → exaggerated thickness, few big folds | silhouette IoU vs reference from 3 views; colour-region IoU; `blender-asset-qa` pass; tris ≤ budget |
+| UI/UX | hierarchy list → safe areas → top items first → one style system → juice | tap ≥ 44 pt; one radius/stroke/padding family (measured); phone-res screenshot critic |
+| Icon/thumbnail | one subject, one action, light-separated, short caps hook | reads at 150 px; several variants for Roblox personalization (+8.5% avg qPTR) |
+| Sound | decide feel → layer transient/body/tail(/sub) → trim leading silence → variants | leading silence < 5 ms; LUFS per category (UI ≈ −20, SFX ≈ −16..−14); true peak ≤ −1 dBTP; 3–5 variants + ±5% pitch |
+| Game feel | instant response, wind-up/strike/recovery, hit stop 3–5 f, shake 0.1–0.3 s by distance, easing, pops | input→visible response ≤ 1 frame; every key action ticks the juice checklist |
+| Level design | metrics → sketch → grey blockout with landmarks + critical path → pinch/reveal, leading lines, framing → playtest | path times from speed (16 studs/s); spawn → first goal ≤ 5 s; next gate visible |
+| Roblox scripting | server authority, validated remotes, ProfileStore single data path, modules + bootstraps, engine systems first | every remote validated (type/range/rate/owner); no server code in ReplicatedStorage; best-practices check done |
+
+## How to use this when following a tutorial or brief
+1. Write the **step list as JSON** with a `passes` field per step and the gate metric for each step.
+2. After each step, run the gate (script or fresh-context critic). Only a pass moves you on.
+3. The critic is separate from the builder and is calibrated on Daniel's past verdicts. A self-grade is not a pass.
+4. Save only **verified** lessons back into the relevant skill.
