@@ -657,3 +657,25 @@ After the fixes: hole audit 0 defects, QA pass (0 errors, 0 z-fighting, 0 back-t
 3. Never hard-code an index into a list that can grow (`s2[6]`). Use `[-1]` or a named vert.
 4. An opening with nothing behind it reads as broken, even when the real car has a hole there. Give every opening its part (grille, housing, duct), even a simple dark recess, before showing a render.
 5. Window outlines: trace the window opening's own verts (the corner where the sill meets the pillar). Filling between the pillar foot and the rail makes a block.
+
+## Episode 3: the rear (47:49), in progress, paused 2026-12-15
+Frames are ready at 1 fps: `03_ext3/f1` has 2869 frames; `03_ext3/sheets` has 194 sheets covering 2309 distinct seconds. The transcript is in `03_ext3/transcript.txt`. Chapters: 0:00 intro, 0:12 modelling, 7:52 rear modelling.
+
+Read so far (sheets 1–6, 0:00–1:23):
+- 0:00–0:11: finished-car preview in clay: rear diffuser, quad exhausts, trunk lid with a spoiler lip, taillights.
+- 0:12–0:37, top view: he extrudes single verts (E, transcript 0:13) along the rear window's base, which is the trunk lid's front edge, from the centre line out to the C-pillar.
+- 0:16–0:22: the blueprints are image Empties (Empty, Empty.001–.003 in the `blueprint` collection). At 0:17–0:19 he checks the roof shell from the front.
+- 0:39–1:00, rear blueprint view: the quarter and C-pillar rows seen from behind, with cyan sharps on the quarter's outer edge. He places the decklid edge verts against the rear view. At 0:48–0:49 he checks that edge in side view against the spoiler-lip line.
+- 1:01–1:13: alternates top and rear views, refining the rear-window base and the trunk's front edge.
+- 1:14–1:19, side view: the chain runs from the C-pillar to the tail tip along the trunk shut line and spoiler lip.
+- 1:20–1:22: perspective check of the quarter and C-pillar shell from behind. 1:23: rear view.
+
+**Resume at `03_ext3/sheets/sheet_007.jpg` (1:24).**
+
+Daniel's verdict on the episode 2 rebuild (2026-12-15): "still looks like a low quality version of the video". The gap against his 45:30 frame:
+- His hood has strong crease highlights; mine are faint.
+- His fender flares out over a wide, rounded arch; mine is flatter.
+- His side shows one continuous shoulder highlight from the fender to the haunch.
+- He has 2372 tris against my 1766, with tyres in place.
+
+Close these when the build resumes, before going on to episode 3's rear.
