@@ -1,0 +1,34 @@
+{
+ "Sedan": [
+  "1 cube -> body block 4.2 x 1.8 x 0.62",
+  "2 loops at cabin ends, top face extruded +0.62 and tapered",
+  "3 boolean arches (wheel-size cutters)",
+  "4 bumper bricks, head/tail light quads, mirror, plate",
+  "5 windows: 4 cabin faces inset and set to blue",
+  "6 wheel cylinders, hub inset x2, colours"
+ ],
+ "Hatch": [
+  "1 cube -> body block 3.7 x 1.8 x 0.62",
+  "2 loops at cabin ends, top face extruded +0.58 and tapered",
+  "3 boolean arches (wheel-size cutters)",
+  "4 bumper bricks, head/tail light quads, mirror, plate",
+  "5 windows: 4 cabin faces inset and set to blue",
+  "6 wheel cylinders, hub inset x2, colours"
+ ],
+ "Wagon": [
+  "1 cube -> body block 4.7 x 1.8 x 0.62",
+  "2 loops at cabin ends, top face extruded +0.55 and tapered",
+  "3 boolean arches (wheel-size cutters)",
+  "4 bumper bricks, head/tail light quads, mirror, plate",
+  "5 windows: 4 cabin faces inset and set to blue",
+  "6 wheel cylinders, hub inset x2, colours"
+ ],
+ "Pickup": [
+  "1 cube -> body block 4.5 x 1.8 x 0.66",
+  "2 loops at cabin ends, top face extruded +0.70 and tapered",
+  "3 boolean arches (wheel-size cutters) + pickup bed cut",
+  "4 bumper bricks, head/tail light quads, mirror, plate",
+  "5 windows: 4 cabin faces inset and set to blue",
+  "6 wheel cylinders, hub inset x2, colours"
+ ]
+}
