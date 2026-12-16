@@ -1,0 +1,66 @@
+{
+ "passed": 12,
+ "total": 12,
+ "steps": [
+  {
+   "step": "P1 torus 48x18, 0.1/0.057, smooth",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P1 mug top face deleted (open cup)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P1 modifier stack Solidify then Subdivision",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P2 profile: belly wider than rim and foot",
+   "ok": true,
+   "info": "rim 0.1085 / belly 0.156 / foot 0.0944"
+  },
+  {
+   "step": "P2 Solidify applied (real inner wall now)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P2 handle base face is centred on +X (red line through its middle)",
+   "ok": true,
+   "info": "<Vector (0.1336, 0.0000, -0.0710)>"
+  },
+  {
+   "step": "P2 handle extruded in 8 steps",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P2 body join face found on the body wall (x < 0.13)",
+   "ok": true,
+   "info": "<Vector (0.1120, 0.0000, 0.0979)>"
+  },
+  {
+   "step": "P2 handle bridged into the body (4 new faces)",
+   "ok": true,
+   "info": "4"
+  },
+  {
+   "step": "P2 mug is watertight (no boundary/non-manifold), normals consistent",
+   "ok": true,
+   "info": "{'nonmanifold': 0, 'boundary': 0, 'wire': 0, 'loose': 0, 'degenerate': 0, 'ngons': 2, 'flipped': 0}"
+  },
+  {
+   "step": "P2 no inner faces left at the joins (no wire/loose/degenerate)",
+   "ok": true,
+   "info": "{'nonmanifold': 0, 'boundary': 0, 'wire': 0, 'loose': 0, 'degenerate': 0, 'ngons': 2, 'flipped': 0}"
+  },
+  {
+   "step": "P2 only the 2 bottom n-gons he accepts (inset centre + foot)",
+   "ok": true,
+   "info": "2"
+  }
+ ]
+}
