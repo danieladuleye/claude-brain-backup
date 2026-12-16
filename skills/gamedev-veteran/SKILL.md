@@ -43,3 +43,21 @@ These are distilled from pro breakdowns (80.lv, Game Developer, GDC talks, Riot,
 2. After each step, run the gate (script or fresh-context critic). Only a pass moves you on.
 3. The critic is separate from the builder and is calibrated on Daniel's past verdicts. A self-grade is not a pass.
 4. Save only **verified** lessons back into the relevant skill.
+
+## Scorers (built 2026-12-15, `claude-brain-backup/tools/scorers/README.md`)
+Run before saying "done" or "matches". Every scorer logs to `~/.claude/score_log.jsonl`, and a Stop hook blocks match claims without a recent PASS.
+- 3D vs reference: `render_score.py --ref A --cand B --out DIR` (silhouette IoU, edge F1, normals, diff sheet). Tutorial steps: `steplist.py`.
+- VFX: `vfx_layers.py` makes core/glow/ring/streaks/smoke/sparks/slash flipbooks; `vfx_score.py SHEET --grid 4`.
+- Animation: `blender -b FILE --python anim_score.py -- --rig R --action A --loop` (foot slide vs treadmill, ground, pops, seam).
+- Audio: `audio_qa.py DIR --cat sfx|ui|music --platform pc|mobile`. 2D, icons and thumbnails: `art_judge.py score IMG --kind icon|thumb|pixel [--ref] [--track]`.
+
+## What models trained on millions of human judgements learned (deep dives 09 + 10)
+- Humans agree with each other only 65-77% of the time, so a 1-2% scorer gap is a tie. Learned scorers rank versions; they never prove a match.
+- Pictures lose points for: a subject that is too small, blur or poor focus, being too dark, and missing the brief. Scorers like oversaturation and added clutter, and humans don't, so never tune toward a scorer.
+- Colour: lightness contrast with similar hues; put a lighter, warmer subject on a cooler, darker background. Avoid chartreuse as a main colour.
+- 3D: geometry quality drives the overall rating; textured beats untextured by +144 Elo; review sheets need RGB plus normal renders.
+- UI: designers judge contrast, alignment and proximity first. Zero-shot AI critiques are mostly invalid (13% valid), so show solved examples first.
+- Motion: people see foot sliding above about 21 mm, and any fix beats none. Horizontal speed errors read worse than vertical. Wind-up sells the physics, and the size of a lifted object sells its weight.
+- Juice: none and extreme are both worse; medium to high is best. Heavy feedback blurs cause and effect. Hit feel = hit stop + matching sound + camera response.
+- Audio: mix to -24 LKFS on PC/console and -18 on mobile. SFX are the hardest to score automatically, so trust your ears and the numbers together.
+- Roblox: get the player to the fun inside 5 minutes and track each onboarding step. Test up to 5 genuinely different thumbnails for at least 7 days (personalisation gave +8.5-12%).
