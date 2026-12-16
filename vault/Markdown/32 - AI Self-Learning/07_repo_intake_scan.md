@@ -1,4 +1,4 @@
----
+﻿---
 tags: [security, skills, intake]
 status: findings
 date: 2026-12-15
@@ -78,7 +78,7 @@ Our `roblox-*` engine skills already came from this same repo.
 **Next:** scan the fwjelaa plugin's 25 skills and hooks. The hooks run on every Luau file write, so that scan gets a manual review.
 
 ## fwjelaa plugin scan (25 skills plus the hook): manual review done
-- **20 SAFE, 3 CAUTION** (blender-modeling, systems, trend-game, ui: heuristic "analysis-evasion" or "prompt leakage" flags with no matching code), **2 DO_NOT_INSTALL** (make-anim, make-model) and 1 with no result (make-map).
+- **18 SAFE, 4 CAUTION** (blender-modeling, systems, trend-game, ui: heuristic "analysis-evasion" or "prompt leakage" flags with no matching code), **2 DO_NOT_INSTALL** (make-anim, make-model) and 1 with no result (make-map).
 - I read the flagged code myself. It is benign:
   - `subprocess.run` launches Blender headless (`-b --factory-startup`) or `py -I`.
   - `exec` runs the kit's own local build scripts.
