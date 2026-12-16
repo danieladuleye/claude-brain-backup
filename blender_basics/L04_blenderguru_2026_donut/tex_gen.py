@@ -108,3 +108,22 @@ def make_all(out, n=1024, seed=5):
 if __name__ == '__main__':
     import sys
     make_all(sys.argv[-1])
+
+
+def make_foam(out, n=512, seed=11):
+    """Coffee crema: warm brown base, paler froth patches, bubbles (rings with dark pits), for his coffee-foam atlas step."""
+    rng = np.random.default_rng(seed); os.makedirs(out, exist_ok=True)
+    mott = fbm(n, 4, 6, rng); froth = np.clip((fbm(n, 3, 5, rng) - 0.42) * 3, 0, 1)
+    big = speckles(n, 140, 2, 7, rng); small = speckles(n, 420, 0.8, 2.2, rng)
+    bub = np.maximum(big, small * 0.8)
+    ring = np.clip(bub * (1 - bub) * 4, 0, 1)                      # bright bubble walls, dark centres
+    dark = np.array([0.36, 0.20, 0.10]); light = np.array([0.80, 0.62, 0.42])
+    t = np.clip(0.35 * mott + 0.55 * froth + 0.25 * ring - 0.3 * (bub > 0.85), 0, 1)[..., None]
+    col = dark * (1 - t) + light * t
+    h = 0.5 + 0.25 * froth + 0.2 * ring - 0.3 * (bub > 0.8)
+    maps = dict(BaseColor=col, Roughness=0.35 + 0.25 * (1 - froth) - 0.15 * ring, Normal=normal_from_height(h, 2.0),
+                Displacement=h)
+    paths = {}
+    for k, a in maps.items():
+        p = os.path.join(out, f'CoffeeFoam_{k}.png'); save(p, a); paths[('CoffeeFoam', k)] = p
+    return paths

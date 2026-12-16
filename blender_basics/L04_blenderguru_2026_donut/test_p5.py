@@ -82,7 +82,17 @@ seams = 0
 for e in bm.edges:
     if len(e.link_faces) == 2 and cls[e.link_faces[0]] != cls[e.link_faces[1]]:
         e.seam = True; seams += 1
+# His two rim seams leave each shell as an annulus cut from a curved dome: that can't flatten without stretch (0.41 spread).
+# One extra radial seam on the hidden back side (x>0 behind the camera... any side; pattern hides it) opens it into a strip.
+radial = 0
+ic = icing.matrix_world.inverted() @ donut.matrix_world.translation
+for e in bm.edges:
+    if len(e.link_faces) == 2:
+        a, b = (f.calc_center_median() - ic for f in e.link_faces)
+        if a.x > 0 and b.x > 0 and (a.y < 0) != (b.y < 0):
+            e.seam = True; radial += 1
 bm.to_mesh(icing.data); bm.free()
+check('P5 extra radial seam opens the annuli', radial > 10, radial)
 check('P5 icing seams marked along both rims', seams > 100, seams)
 unwrap(icing)
 # stretch check: per-face UV area / 3D area should be nearly uniform after a good unwrap

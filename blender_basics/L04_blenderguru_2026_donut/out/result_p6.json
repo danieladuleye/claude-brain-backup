@@ -1,0 +1,61 @@
+{
+ "passed": 11,
+ "total": 11,
+ "steps": [
+  {
+   "step": "P6 seams: both handle joins, handle length, body side, rim, underside",
+   "ok": true,
+   "info": "{'handle joins': 8, 'handle length': 9, 'body side': 19, 'rim': 14, 'underside': 14}"
+  },
+  {
+   "step": "P6 seams cut the mug into separate islands (handle, outside, inside, underside...)",
+   "ok": true,
+   "info": "[141, 41, 123, 1]"
+  },
+  {
+   "step": "P6 follow-active-quads (Gridify stand-in) ran on the quad islands",
+   "ok": true,
+   "info": "3"
+  },
+  {
+   "step": "P6 matched texel density across islands (spread < 5 %)",
+   "ok": true,
+   "info": "0.000"
+  },
+  {
+   "step": "P6 outside island is a straight grid: each height ring is level in UV",
+   "ok": true,
+   "info": "ring spread 0.00000 vs ring gap 0.2860"
+  },
+  {
+   "step": "P6 outside island stretch low (area-ratio spread < 20 %)",
+   "ok": true,
+   "info": "0.136"
+  },
+  {
+   "step": "P6 inside island found (floor + inner wall), marked glazed",
+   "ok": true,
+   "info": "141"
+  },
+  {
+   "step": "P6 mug: ceramic colour, roughness driven by a slider-style range not the scan map, normal kept",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P6 concrete graded: texture -> RGB Curves -> Hue/Sat -> Base Color",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P6 foam fills the cup: edge buried in the wall all the way round",
+   "ok": true,
+   "info": "16"
+  },
+  {
+   "step": "P6 foam meniscus: outer ring sits above the centre",
+   "ok": true,
+   "info": "2.5 mm"
+  }
+ ]
+}

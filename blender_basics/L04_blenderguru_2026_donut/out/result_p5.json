@@ -1,6 +1,6 @@
 {
- "passed": 5,
- "total": 6,
+ "passed": 7,
+ "total": 7,
  "steps": [
   {
    "step": "P5 map sets written (4 sets x 4 maps)",
@@ -18,14 +18,19 @@
    "info": ""
   },
   {
+   "step": "P5 extra radial seam opens the annuli",
+   "ok": true,
+   "info": "80"
+  },
+  {
    "step": "P5 icing seams marked along both rims",
    "ok": true,
    "info": "570"
   },
   {
    "step": "P5 icing UV stretch low (area-ratio spread < 35 %)",
-   "ok": false,
-   "info": "cv 0.411"
+   "ok": true,
+   "info": "cv 0.291"
   },
   {
    "step": "P5 donut displacement into Material Output, method BOTH",

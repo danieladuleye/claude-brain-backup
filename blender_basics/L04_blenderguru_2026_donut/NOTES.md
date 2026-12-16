@@ -147,3 +147,36 @@ with numpy: concrete (mottling, grain, air pits), speckled ceramic, icing sugar 
 band, pores). Wired exactly his manual way. Honest fail: icing UV area-ratio spread 0.41 (target < 0.35) after rim seams +
 Angle Based; the thin rim strip skews it. Donut displacement scale 0.004 m (his 0.12 is in the add-on's own units).
 Not done yet: parts 6 (mug UV unwrap), 7 (sprinkle scattering with geometry nodes), 8 (lighting, final render).
+
+## Part 6 - UV unwrapping the mug (2:35:40-3:08:50)
+- Primitives come pre-unwrapped: everything still cylinder-shaped reads OK, the hand-built handle is garbage. Modifier "On Cage"
+  shows the subdivided result while you pick edges.
+- Seams (edge mode, Ctrl+E > Mark Seam), with **Live Unwrap** on (UV Editor/3D header Options) so each seam re-unwraps:
+  both handle joins, one cut down the handle, a vertical body cut hidden next to the handle (seams clustered in one spot the
+  camera can avoid), the underside (/ = local view to get under it). L over an island (delimit Seam) selects that island.
+- Island alignment: the scanned ceramic has a dip line that must run level. Align > Auto on one line at a time is tedious;
+  the free **Mio3 UV** extension's **Gridify** squares a whole island (Edit > Preferences > Get Extensions, allow online
+  access, extensions.blender.org, drag the zip in). Then match texel density across islands (compare square sizes, S / S Y),
+  pull thin rows apart where Gridify squeezed them. Overlapping islands are fine for tiled textures, not for painting or games.
+- Material tweaks: unplug the scan's roughness and use the slider for shinier ceramic; drop metallic and AO (Ctrl+X deletes a
+  node and keeps the link). Concrete too pale: **RGB Curves** S-curve + **Hue/Saturation/Value** saturation down. M mutes nodes.
+- Coffee foam: select the mug's inner ring, Shift+D, Esc, **P > Selection** -> new object "Foam"; F fill; I inset, G Z down,
+  I again; shade smooth. The raised outer ring is the meniscus: the line that catches light, missing it reads fake.
+  Matcaps (viewport shading) show such small shapes. Foam atlas texture: 7, U > Unwrap, scale the UVs over one cell. Unplug
+  alpha if it renders see-through.
+
+### My rebuild (test_p6.py, 11/11)
+- Seams picked by geometry rules: handle = faces flood-filled out from the far +x face; handle-length cut = the +y inner corner
+  row; body cut = the vertex column at 38.6 degrees (back side); rim and foot rings. 4 islands: inside 141, outside 123,
+  handle 41, floor 1.
+- **Follow Active Quads (the built-in stand-in for Gridify) did not straighten anything**: outside ring spread 0.028 -> 0.034. Two
+  traps: it errors if the active face isn't a quad, and my first test measured the inside island instead of the outside.
+  So I wrote an exact Gridify for the outside island: U = angle round the mug x mean circumference, V = arc length up the
+  profile. Every ring is now level (spread 0.00000), area stretch 0.136. Texel density matched across islands.
+- First dip mask came from UV V: wrong on the inside and handle islands (V means height only on the outside) -> patchy
+  black/white rim and handle. A dip is a level line in space: mask from object Z + noise wobble, plus a face attribute
+  `glazed_inside` so the inside is fully glazed. The level UVs still matter for the speckle pattern across seams.
+- Foam: ring radius measured on the subdivided wall (Subdivision pulls the wall inside the cage ring), 64 verts, 1.5 mm into the
+  wall. `bmesh.ops.inset_region` does nothing on a lone face; `inset_individual` does. Meniscus 2.5 mm.
+- Part 5 fix: his two rim seams leave the icing shells as annuli cut from a dome (stretch 0.41). One more radial seam opens them
+  into strips: 0.29, now 7/7.
