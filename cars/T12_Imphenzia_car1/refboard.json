@@ -1,0 +1,29 @@
+{
+ "dims_m": {
+  "L": 4.07,
+  "H": 2.1644,
+  "W": 2.5874
+ },
+ "implied_width_m": {
+  "front_W": 2.5874,
+  "top_W": 2.5653
+ },
+ "width_disagreement": 0.0085,
+ "views": {
+  "side": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\cars\\T12_Imphenzia_car1\\crop_side.png",
+   "w_m": 4.07,
+   "h_m": 2.1644
+  },
+  "front": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\cars\\T12_Imphenzia_car1\\crop_front.png",
+   "w_m": 2.5874,
+   "h_m": 2.1644
+  },
+  "top": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\cars\\T12_Imphenzia_car1\\crop_top.png",
+   "w_m": 4.07,
+   "h_m": 2.5653
+  }
+ }
+}

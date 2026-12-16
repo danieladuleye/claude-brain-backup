@@ -1,0 +1,22 @@
+{
+ "pass": true,
+ "mean_iou": 0.9671,
+ "worst": "side",
+ "views": {
+  "side": {
+   "iou": 0.9592,
+   "missing_px": 1026,
+   "extra_px": 2172
+  },
+  "front": {
+   "iou": 0.9774,
+   "missing_px": 1988,
+   "extra_px": 1308
+  },
+  "top": {
+   "iou": 0.9648,
+   "missing_px": 266,
+   "extra_px": 4413
+  }
+ }
+}
