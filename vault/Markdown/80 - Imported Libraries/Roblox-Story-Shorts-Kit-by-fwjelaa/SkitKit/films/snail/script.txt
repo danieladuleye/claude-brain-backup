@@ -1,0 +1,10 @@
+# voices: narrator=en-US-AnaNeural rate=+55% pitch=+0Hz | newkid=en-US-AndrewNeural rate=+45% pitch=+18Hz
+The new kid says he's the fastest in school.
+I said, bro, you lost a race to a snail.
+He said,
+newkid: The snail had a skateboard.
+I said, it was going backwards.
+He got mad and said,
+newkid: I'll race your dad.
+Dad stood up. And up. And up.
+The new kid ran so fast, he finally beat the snail.

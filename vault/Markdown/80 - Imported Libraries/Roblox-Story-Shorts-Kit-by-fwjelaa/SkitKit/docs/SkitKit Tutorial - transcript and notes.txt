@@ -1,0 +1,205 @@
+SkitKit tutorial: transcript and on-screen notes
+Length 13:37. Times match the video SkitKit_Tutorial.mp4.
+
+  >> What you'll make: This 5-second Short was made in this tutorial, from one voice-over and one character file.
+
+
+============================================================
+SKITKIT TUTORIAL: MAKE ROBLOX STORY SHORTS WITH CLAUDE
+============================================================
+
+[0:05] Okay, so this is the tutorial for the story shorts in Roblox animation, basically. So okay, I'm just going to go right into it. I'm not going to try to waste any time. I'm not going to try to like make it super complicated because it isn't. I have put in a lot of work to make it as simple as possible.
+
+  >> The 2 files you get: START HERE - SkitKit setup.txt / Roblox-Story-Shorts-Kit-by-fwjelaa.zip
+
+[0:26] So everything comes in two files, right? It's the START HERE and Roblox story short zip file. Your job is basically three things. You give it your voiceover and your characters, you look at one picture and you say record. That's it.
+
+  >> Tip: When Claude asks "Allow?", click Allow.
+
+[0:44] Sometimes Claude will ask you if you're going to allow permissions. You say yes, because that's basically what you want to do.
+
+
+============================================================
+PART 1: TWO THINGS YOU DO BY HAND, ONCE
+============================================================
+
+[0:52] And yeah, so the setup, you only do this once, right?
+
+  >> Open the START HERE file: Double-click START HERE - SkitKit setup.txt. It opens in Notepad. (I'm reading the same steps from SETUP.md here.)
+
+[0:58] So go ahead and open START HERE - SkitKit setup.txt. So we're going to open this, right? And then we have the setup.txt here. Let's open it here. So this page is written for somebody who has never used AI, everything in order, basically install Claude. I even have the links in here, that way you don't need to type anything in.
+
+  >> Step 1: the Claude app: 1. Go to claude.ai/download and install the Claude app. / 2. Log in. / 3. Click the Code tab at the top.
+
+[1:19] I'm going to say that you already installed Claude, right? Because I feel like that's like the main thing to do. So step two is installing Roblox Studio and opening it.
+
+  >> Step 2: Roblox Studio: Open Roblox Studio once, log in, then close it again.
+
+[1:32] And then you close it because setup needs it to be closed. It switches on the connection between Studio and Claude for you. So you don't have to do anything. You have the kit file in zip and you need to put it like you can, it can stay wherever you downloaded it, in downloads folder or your desktop.
+
+[1:50] You don't unzip it yourself. Claude does that. So you don't need to touch it at all. The setup message for part two is also in here.
+
+
+============================================================
+PART 2: PASTE ONE MESSAGE, CLAUDE INSTALLS EVERYTHING
+============================================================
+
+[1:58] And so in the part two, basically make sure the Roblox Studio is closed. Let's end the task here. So my studio is closed in the Claude app, Claude app code tab, start a new session. Let's do that. Let's open our Claude, right here. And we already have our new coding session.
+
+[2:19] You're going to notice that up here it needs to be on this one.
+
+  >> New session: Pick your Desktop as the folder.
+
+[2:22] And you open a new session. I made it my desktop. And let me minimize this so that way you can see everything, right? So, now copy the whole message.
+
+  >> The setup message: Copy everything between the two dashed lines in START HERE, paste it into Claude, press Enter.
+
+[2:33] Copy this whole message. It's also in START HERE - SkitKit setup.txt. Paste it into the message box. Press enter. We're going to copy the message here. We're going to put it in our Claude here. And we're going to press send.
+
+  >> Tip: Leave the mode at the bottom of the message box as it is. When Claude asks Allow?, click Allow.
+
+[2:53] You always press allow when it tells you to. And then now, basically all you have to do is do what it says, right? Your Claude will then put everything inside. So he found it. Next I'll peek inside the zip to see how the folder is laid out. He already has a plan.
+
+[3:11] He extracts it. Check if Roblox Studio is closed. Read and run the setup. Run the check and show results. Fix anything marked FIX. Give the three next steps. The kit is unpacked so he's going to be doing all the work for you. All you have to do is just copy this.
+
+[3:26] I have made sure everything gets installed. I have made sure that everything is set up so you can just simply do this. And yeah. Now we wait.
+
+  >> Skipped: waiting: Claude installs everything here. On a new PC this takes about 15 minutes, because it installs Python and FFmpeg. Click Allow when it asks.
+
+[3:35] So let's go over it one more time. You open Claude, you copy the message that I have here in the text file that you are going to receive, you copy it and you put it inside your Claude and the rest he does automatically. You don't need to do anything, right? He's going to be working for a while, he's going to be installing stuff for a while, at the end he's going to show a checklist.
+
+[4:00] When every line has a tick, you should do what it says, right? So, now we're going to wait until it's finished and then I'm going to explain like this part here, part 3, about making the video, it's pretty simple.
+
+  >> The checklist: Every line has a green tick = everything is installed. If Claude says a step was blocked by its safety filter, that's fine: it does the same steps another way.
+
+[4:13] Claude has a checklist, everything is ticked. What to do next, close the Claude app completely, open it again. In the code tab, open the folder SkitKit, then open Roblox Studio. And let's start.
+
+
+============================================================
+PART 3: OPEN THE KIT AND MAKE YOUR SHORTS PLACE
+============================================================
+
+  >> Step 1: Close the Claude app completely, then open it again.
+
+[4:26] Okay, so we're going to end the task completely. We're going to open Claude again, right? We're going to press on new session,
+
+  >> Open the kit folder: New session  >  choose an environment  >  New environment. Name it Shorts. Folder: Add  >  C:\SkitKit  >  Select folder  >  Create environment  >  Trust.
+
+[4:41] so new. We're going to choose an environment here, new environment. Then we're going to name it Shorts, or it doesn't matter what you name it. Folder, we're going to press add, choose, and then we're going to find where he put it. So I'm pretty sure he put it on the C drive, right somewhere over here, it should be SkitKit, there it is.
+
+[5:10] Select folder, create environment, trust this workspace, yes. Now we have it, right? We have our environment made, so let's go ahead and open our Roblox Studio, right? Let's do that. It has now been opened, right? So now what we're going to do is we're going to make a new experience in our
+
+  >> Step 2: In Roblox Studio: New  >  Baseplate.
+
+[5:38] Roblox Studio. And we are going to go, we are going to wait until it loads, we are going to go file, publish to Roblox, create, doesn't matter, it won't be public
+
+  >> Publish: File  >  Publish to Roblox  >  Create. It stays private.
+
+[5:49] to anyone, it's just publishing it so that way the experience is set up, right. We are going to press done, it's going to go out of the game and it's going to go back into the game. We are going to then from this point on, we are going to press on this AI assist
+
+  >> Check the connection: Assistant (AI) button  >  ...  >  Settings  >  MCP servers  >  turn on "Studio as MCP server". Setup already did this; just check it's on.
+
+[6:04] button up here, then we are going to press on the three dots that appear, settings, MCP servers and we are going to enable studio as MCP server, are we going to put it on and we are going to, visual studio code should also be on. After that is finished, we are going to go into file on the top left, experience
+
+  >> Settings: File  >  Experience settings  >  Security: turn on Allow HTTP Requests and Enable Studio Access to API Services  >  Save.
+
+[6:25] settings, we are going to be going into security, allow HTTP requests, enable studio access to API services, save. That's finished already. Since we have this new environment here with Claude,
+
+
+============================================================
+PART 4: /SKITKIT-START (ONCE PER STUDIO PLACE)
+============================================================
+
+[6:38] we have now opened the SkitKit part, right, we named it shorts and we are going to
+
+  >> Important: Don't minimise Roblox Studio. Leave it open, other windows on top are fine. Claude films Studio, and a minimised window can't be filmed.
+
+[6:43] now here type /skitkit-start.
+
+  >> Step 3: Type /skitkit-start and press Enter.
+
+[6:51] It's going to appear immediately, press enter, right. After you press enter, the Claude is going to set up everything for you from ABC. Everything is going to be done, like it's just going to do everything for you. So he's now checking if the computer is ready.
+
+[7:08] He's going to check if the Claude can see Roblox Studio, start the sync helper, install the kit in the place, build the snail test scene and stills. Show the stills picture, right, do all of that. So we are now waiting for him to do that. And Claude can see the studio window.
+
+[7:28] He's starting a small helper that keeps the kit in sync with studio. And sync helper is working, the kit is installed and now he's building the snail test scene in studio scene build. He's taking now one picture from every shot. This takes about half a minute. We're going to see what he has there, right.
+
+  >> Skipped: waiting: Claude installs the kit into your place and builds a test scene. Takes a few minutes.
+
+[7:50] You can see, if we open the studio here halfway through, he's capturing stuff, but I have over here opened it real quick, and it's already started building,
+
+  >> The stills picture: One picture from every shot. If something looks wrong, just tell Claude in normal words, for example: shot 4, make it a close-up.
+
+[7:59] He made a picture from the entire, like, animation that he's gonna do. Right? Your job is basically to now check out if all the frames are looking nice and if you have something that you want to change for each frame, you should tell it, right?
+
+
+============================================================
+PART 5: MAKE A VIDEO WITH /MAKE-SHORT
+============================================================
+
+[8:13] Either way, now he's ready to make video. So how do you actually make a video? You add your voice over and then your characters, right?
+
+  >> Every new video: Type /make-short and say who is who: Kid (main character), Brother, Dad, or any name.
+
+[8:28] So you go /make-short, right? Like this. And now you have already explanations here that you can then use, right? So I'm going to put that in there.
+
+  >> Your files: Drag your voice-over and character files in from a folder on your PC. Not from Discord or the browser: those arrive as links and Claude can't open them.
+
+[8:41] That's my voiceover. It's an MP3, right? So you just download an MP3 and you put it in here, right? Now, after I did that, I need a character or characters. For example, the father, the brother, the xenos, right? So I'm going to put the character Xensot character here.
+
+[9:08] Make sure Xensot is the main character. And now if you have other characters, you put the files in there and you name which character is which, right? Brother or mother or et cetera. And all you want to do is say to make it, right? It's going to be as long as the MP3.
+
+[9:24] But in this case, I don't want it to be as long as MP3.
+
+  >> Note: Normally the video is as long as your voice-over. I asked for only 5 seconds to keep this demo short.
+
+[9:28] Please make only first five seconds because this is a demo run. Thank you.
+
+  >> Tip: If Claude can't find your files, tell it where they are, for example: they're in my Downloads folder.
+
+[9:48] You should just tell it that the voiceover is there, right? So he's going to make a five second demo with Xensot as the main character. And now he's going to be recording and finishing the video. If you at any point want to change the character or tell them, yo, this is a new
+
+  >> Swap characters: New character later? Drag in the .rbxm and say: use this as Dad.
+
+[10:02] character. All you have to do is put the file of the character inside the Claude session or tell it where to find it and tell them, this character from now on is going to be that or this character from now on is going to be this or that, right? You should always tell it what to do, you know?
+
+[10:19] So like any fine tuning or whatever, you can do it as well. So the reason why I'm making this video is just to show how it functions, right? All the stuff I already did backstage, so as soon as you load everything in it's gonna be really simple.
+
+  >> Skipped: waiting: Claude writes the script timing, builds the film in Studio and checks it. Takes a few minutes.
+
+[10:34] Okay, so he then provides you with, he provides you with a picture from every shot, right? It's also in your pngs, right? He's naming them, right? And now, basically you can check here, right? Five second, five second demo is built in studio, right?
+
+  >> Record: Happy with the picture? Type: record it
+
+[10:59] If we wanna record it, we're gonna press record it and we're gonna wait for it to finish recording and providing us with the demo.
+
+  >> Recording: While it records, Studio flashes pink and shows the film sideways. That's normal. Don't click inside Studio.
+
+[11:10] Okay, so now he's checking everything out, being a good boy he is.
+
+  >> Where's my video?: Your finished videos are in C:\SkitKit\films\<name>\out\
+
+[11:16] So his five second demo is ready, he then opened it where it is. Let's open the demo and check out if it works. Let's open it like this, let's go. My brother thinks bananas give him superpowers, dad eats 20 a day and dad is the strongest man alive. Right, that's our demo and then the finished video should then look like this.
+
+  >> Full length: And this is a full 20-second one, made the same way.
+
+[11:58] As you can see the video that Claude made in a brand new session in a brand new studio is like perfect, right? It's already, it's one to one to the video that he made back then. So the skill should be working perfectly on every PC, right?
+
+
+============================================================
+QUESTIONS: YOU MIGHT HAVE
+============================================================
+
+[12:15] Okay, so there is some questions that you might ask, I'm gonna answer them now. You don't need my studio file, you're gonna make an empty baseplate and kit will put everything in there. Can you use it without Claude? No, you cannot. Claude makes every short and the kit is what makes Claude good at it.
+
+[12:32] Does each video cost extra? No, only the Claude plan. Can it make one minute shorts? Yes, longer shorts just take longer sessions. Does it upload to YouTube? No, you post the MP4 yourself. Music is not built in, you can add it in any CapCut or any editor afterwards.
+
+[12:51] Lip sync? No, it swaps faces on words, just talking characters nod.
+
+  >> R15?: R15 characters: not yet. R6 only for now.
+
+[12:55] It's Windows only for now. Yes, it can add on to your game, you can use your own gameplays and etc. Roblox or Claude updated and broke it? Message me if anything breaks in 30 days. It's free, I'm gonna fix it Yeah, that's it. That's my tutorial, right? You're going to get the MP4 here, right?
+
+[13:17] You download it and then you just post it on YouTube. I appreciate your time, I appreciate the business and yeah, that's it. Bye bye.
+
+  >> Cheat sheet: Take a screenshot of this page.

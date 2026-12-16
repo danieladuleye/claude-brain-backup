@@ -1,7 +1,14 @@
 # START HERE
 
 ## Mission
+**Scope widened 2026-12-15 (Daniel):** this vault is no longer Roblox-only. It covers everything development, creativity and AI have to offer: every game-dev craft (animation 2D and 3D on any rig, drawing, texturing, modelling, VFX, GFX, UI/UX, sound, scripting, level design, game feel), any engine (Roblox, Unity, Unreal, Godot, web), and AI that teaches itself. The goal is 30-year-veteran skill in every craft.
+
 Production-focused guidance for Roblox engineering, design, technical art, research and AI-assisted game development. The vault is **under construction**; an uncited note is not evidence of platform behavior.
+
+## New sections (2026-12-15)
+- [[31 - Craft Pro Tips/00 Index|31 - Craft Pro Tips]]: pro workflows and numeric quality gates per discipline, plus the `gamedev-veteran` skill
+- **32 - AI Self-Learning**: how agents teach themselves (verifiers, skill libraries, tutorial following, repos, action plan)
+- [[80 - Imported Libraries/00 Index|80 - Imported Libraries]]: third-party knowledge packs, security-scanned (fwjelaa vault with 1,696 notes, UI references, cutscene, maps, animations kits)
 
 ## How to retrieve
 1. Read the relevant [[Topic Map]] entry.
