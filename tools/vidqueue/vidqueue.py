@@ -50,8 +50,8 @@ def log(root, msg):
 # the installed Node (the official yt-dlp.exe bundles the yt-dlp-ejs solver scripts)
 NODE = find_exe('node', ['C:/Program Files/nodejs/node.exe'])
 
-def run(cmd, **kw):
-    if cmd and cmd[0] == YTDLP and NODE: cmd = [cmd[0], '--js-runtimes', f'node:{NODE}'] + cmd[1:]
+def run(cmd, nojs=False, **kw):
+    if cmd and cmd[0] == YTDLP and NODE and not nojs: cmd = [cmd[0], '--js-runtimes', f'node:{NODE}'] + cmd[1:]
     kw.setdefault('creationflags', NOWIN)
     return subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', **kw)
 
@@ -215,6 +215,9 @@ def process(root, vid, url, tag, args):
         fmt = f'bv*[height<={args.height}][ext=mp4]+ba[ext=m4a]/b[height<={args.height}][ext=mp4]/b[height<={args.height}]'
         r = run([YTDLP, '-f', fmt, '--merge-output-format', 'mp4', '--no-playlist', '--ffmpeg-location', FFMPEG,
                  '-o', os.path.join(d, 'v.%(ext)s'), url])
+        if not os.path.exists(os.path.join(d, 'v.mp4')):   # the forced node runtime can make the n-challenge fail (HTTP 403): retry with yt-dlp's own default
+            r = run([YTDLP, '-f', fmt, '--merge-output-format', 'mp4', '--no-playlist', '--ffmpeg-location', FFMPEG,
+                     '-o', os.path.join(d, 'v.%(ext)s'), url], nojs=True)
         if not os.path.exists(os.path.join(d, 'v.mp4')):
             st['error'] = 'download: ' + r.stderr.strip()[-400:]; save_status(d, st); log(root, f'{vid} download failed'); return 'error'
         st['video'] = True; st.pop('error', None); save_status(d, st)
