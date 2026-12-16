@@ -1,0 +1,46 @@
+{
+ "passed": 8,
+ "total": 8,
+ "steps": [
+  {
+   "step": "P3 icing is a duplicate in the same spot",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P3 bottom half deleted, edge rows left at the equator",
+   "ok": true,
+   "info": "96"
+  },
+  {
+   "step": "P3 8 drips extruded from edge pairs",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P3 stack order Shrinkwrap > Solidify > Subdivision",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P3 all applied; vertex count in his range (16,128 at 88:50)",
+   "ok": true,
+   "info": "16832"
+  },
+  {
+   "step": "P3 drip heads inflated",
+   "ok": true,
+   "info": "677"
+  },
+  {
+   "step": "P3 icing has no loose/wire/degenerate geometry",
+   "ok": true,
+   "info": "{'nonmanifold': 0, 'boundary': 0, 'wire': 0, 'loose': 0, 'degenerate': 0, 'ngons': 0, 'flipped': 0}"
+  },
+  {
+   "step": "P3 icing hugs the donut (closest layer within 1 mm)",
+   "ok": true,
+   "info": "min 0.00000 median 0.0045"
+  }
+ ]
+}

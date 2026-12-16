@@ -61,3 +61,30 @@ and draw its outline in red on his frame (`out/p2_front_mask.png`). That overlay
    Measure cages from cage lines, not the smooth surface.
 5. Workbench final renders ignore the viewport background colour; use film_transparent + alpha for silhouettes.
 Remaining differences vs his: my top join sits at the rim (his slightly below it), my handle base flares a bit wider.
+
+## Part 3 - Organic Modelling: the icing (59:05-1:30:13)
+- Name things: double-click in the Outliner or F2 in the viewport. Delete the reference image when done.
+- Icing follows the surface it sits on, so start from the donut: Shift+D then Esc (stays in place, now Donut.001; never leave two
+  objects overlapping in a final scene), rename Icing.
+- Front view, **X-ray on before box-selecting** (otherwise only visible verts get selected), select the bottom half incl. the middle
+  row, X > **Faces** (Vertices would also eat the middle row). W cycles select tools: if drag-select turned into a circle, W was hit.
+- Solidify 0.01 m with **offset +1** (default -1 pushes it inside the donut). Disable it in the viewport while editing.
+- "Imperfection is the digital perfection": proportional editing (O / the icon), G Z, **scroll to resize the falloff** (Page Up/Down);
+  the falloff circle can be huge and off-screen at first. Lock to Z so the pull doesn't skew in perspective.
+- Drips: select 2 neighbouring edge verts, E Z down (one vert can't make a face). Real drips: thin neck, fat head.
+- Shrinkwrap (Deform) target = donut (eyedropper) snaps the drips onto the surface; modifiers run top to bottom, so Shrinkwrap must
+  be **first**, then Solidify, then Subdivision. It searches for the nearest surface point; pull too far and it loses the mesh.
+- Subdivision rounds the icing away from the donut where it meets it: Solidify > Edge Data > **Crease Inner 1.0** keeps the inner
+  edge tight so the icing hugs.
+- Expose a bit more donut on top (pull some edge points up) - handmade look. Do the inner edge too (he forgot in his final).
+- Thickness variation: apply modifiers **top to bottom** (Shrinkwrap, Solidify, Subdivision; Ctrl+A over the modifier), then the
+  Sculpting workspace (view selected in Object mode first: numpad . doesn't work in Sculpt mode). F = brush size.
+  **Inflate/Deflate** on drip heads and along the edge (fluid stalls there), **Grab** to reshape. His final icing: 16,128 verts.
+- Homework: the plate (Circle, Solidify + Subdivision, concentric loops; shown at 89:35-89:50).
+
+### My rebuild (test_p3.py, 8/8)
+Pulls: 14 proportional pulls (mostly down, some up, falloff 3-5 cm); 8 drips of 2-3 extrusions, neck scaled 0.8, head 1.5;
+modifiers exactly as his; applied; inflate emulated (headless, no sculpt viewport): verts pushed along normals with a smooth
+falloff at the drip heads (what one Inflate dab does). Result 16,832 verts. Checked the icing's closest layer touches the donut.
+First try was too timid: small pulls left a nearly straight edge, so look at his silhouette (88:50) and match the amplitude.
+Also: positions captured before a Shrinkwrap are not where the geometry ends up - re-project them (BVH nearest) after applying.
