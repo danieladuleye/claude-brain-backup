@@ -31,6 +31,13 @@ These are distilled from pro breakdowns (80.lv, Game Developer, GDC talks, Riot,
 | Level design | metrics → sketch → grey blockout with landmarks + critical path → pinch/reveal, leading lines, framing → playtest | path times from speed (16 studs/s); spawn → first goal ≤ 5 s; next gate visible |
 | Roblox scripting | server authority, validated remotes, ProfileStore single data path, modules + bootstraps, engine systems first | every remote validated (type/range/rate/owner); no server code in ReplicatedStorage; best-practices check done |
 
+## Verifier order (deep dive 2026-12-15, `research/deep_dive/08_MASTER_PLAN.md`)
+1. **Numbers I don't control** first: IoU, normal error, foot slide, LUFS, contrast, tests in play.
+2. **Learned scorers** next, used to rank versions and never as a pass mark: DreamSim (96% agreement with humans), DINOv3 or SigLIP-2 for 3D renders, MotionCritic, Audiobox Aesthetics, UIClip.
+3. **A judge last**: a fresh-context critic that **lists differences** against the reference, runs both A/B orders, and gives one judgement per dimension. AI judges agree with humans less than humans agree with each other (0.66 vs 0.79 in 3D, about chance on subtle UI), so a judge alone never passes work.
+- **Keep the best attempt; roll back** when a score drops. Make several variants and keep the best by metric.
+- Roblox: **inspect the place before editing**, and check both the edited scene **and** play. "The error went away" is not done.
+
 ## How to use this when following a tutorial or brief
 1. Write the **step list as JSON** with a `passes` field per step and the gate metric for each step.
 2. After each step, run the gate (script or fresh-context critic). Only a pass moves you on.
