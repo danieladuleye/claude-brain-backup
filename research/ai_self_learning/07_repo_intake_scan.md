@@ -76,3 +76,13 @@ Our `roblox-*` engine skills already came from this same repo.
 **Not now:** sickn33 (12k skills, mostly generic) and ComposioHQ (864 SaaS connectors). Out of scope.
 
 **Next:** scan the fwjelaa plugin's 25 skills and hooks. The hooks run on every Luau file write, so that scan gets a manual review.
+
+## fwjelaa plugin scan (25 skills plus the hook): manual review done
+- **20 SAFE, 3 CAUTION** (blender-modeling, systems, trend-game, ui: heuristic "analysis-evasion" or "prompt leakage" flags with no matching code), **2 DO_NOT_INSTALL** (make-anim, make-model) and 1 with no result (make-map).
+- I read the flagged code myself. It is benign:
+  - `subprocess.run` launches Blender headless (`-b --factory-startup`) or `py -I`.
+  - `exec` runs the kit's own local build scripts.
+  - `serve.py` serves on 127.0.0.1 only.
+  - `upload.py` and `upload_asset.py` post to the official `apis.roblox.com/assets/v1` with the user's Open Cloud key, and only when asked. **Uploading still needs Daniel's explicit OK each time.**
+- **Hook** (`PostToolUse` on Write/Edit): a PowerShell or sh linter that pattern-matches Luau for Roblox mistakes. No network, no deletes, no `iex`, no downloads. It runs `-ExecutionPolicy Bypass` on its own script only.
+- **Verdict:** OK to install as a plugin (marketplace `file:///.../fwjelaa`) once Daniel approves. Its knowledge base is already in the vault under `80 - Imported Libraries/fwjelaa vault`.
