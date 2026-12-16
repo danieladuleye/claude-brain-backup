@@ -1,0 +1,57 @@
+[
+ {
+  "step": "window face found",
+  "ok": true,
+  "info": "1"
+ },
+ {
+  "step": "second shelf is a duplicate sharing the look",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "vases are closed-ish solids with a hollow (face count)",
+  "ok": true,
+  "info": "98"
+ },
+ {
+  "step": "vases rest on the shelf (bottom == shelf top)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "array modifier makes 14 slats",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "depth of field focuses on the vase",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "render saved",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "Room has a material",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "Shelf has a material",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "Vase1 has a material",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "Vase2 has a material",
+  "ok": true,
+  "info": ""
+ }
+]
