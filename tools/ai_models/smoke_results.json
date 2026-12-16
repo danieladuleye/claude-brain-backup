@@ -1,0 +1,42 @@
+{
+ "aesthetic": {
+  "ok": true,
+  "s": 26,
+  "tail": "  \"img\": \"C:/Users/Eriol/AI Models/tests/car_photo.jpg\", |   \"aesthetic_v25\": 3.432 |  } | ]"
+ },
+ "rank": {
+  "ok": true,
+  "s": 34,
+  "tail": "  \"img\": \"C:/Users/Eriol/AI Models/tests/out_depth/depth.png\", |   \"pickscore\": 19.796 |  } | ]"
+ },
+ "audio_aes": {
+  "ok": true,
+  "s": 12,
+  "tail": "  \"PQ\": 6.24 |  } | ] | CE=enjoyment CU=usefulness PC=complexity PQ=production quality (1-10). SFX scores are the least reliable (r~0.75)."
+ },
+ "sound_match": {
+  "ok": true,
+  "s": 29,
+  "tail": "{\"file\": \"C:/Users/Eriol/AI Models/tests/good_hit.wav\", \"p_pos\": 0.769, \"p_neg\": 0.231, \"pos\": \"a short punchy impact hit\", \"neg\": \"a person speaking\"}"
+ },
+ "pose": {
+  "ok": true,
+  "s": 25,
+  "tail": "{\"out\": \"C:/Users/Eriol/AI Models/tests/out_pose/pose.json\", \"frames\": 12, \"with_person\": 7}"
+ },
+ "normals": {
+  "ok": true,
+  "s": 52,
+  "tail": "Loading pipeline components...:  20%|\u2588\u2588        | 1/5 [00:01<00:06,  1.51s/it] |                                                                  \u001b[A | Marigold predictions...: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:01<00:00,  1.05s/it] | Marigold predictions...: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1/1 [00:01<00:00,  1.05s/it]"
+ },
+ "blockout": {
+  "ok": true,
+  "s": 43,
+  "tail": "{\"out\": \"C:/Users/Eriol/AI Models/tests/out_blockout/blockout.obj\", \"verts\": 18895, \"faces\": 37766, \"extents\": [0.45, 0.923, 0.289]}"
+ },
+ "stems": {
+  "ok": true,
+  "s": 31,
+  "tail": "{\"out\": \"C:/Users/Eriol/AI Models/tests/out_stems\"} |   0%|                                                                                   | 0.0/5.85 [00:00<?, ?seconds/s] | 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 5.85/5.85 [00:10<00:00,  1.86s/seconds] | 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 5.85/5.85 [00:10<00:00,  1.86s/seconds]"
+ }
+}

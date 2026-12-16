@@ -1,0 +1,82 @@
+{
+ "dinov2-base": {
+  "repo": "facebook/dinov2-base",
+  "purpose": "image/3D-render similarity, part matching",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/dinov2-base",
+  "size_mb": 693,
+  "got": "2026-12-15"
+ },
+ "depth-anything-v2-small": {
+  "repo": "depth-anything/Depth-Anything-V2-Small-hf",
+  "purpose": "depth from a reference photo -> profiles, proportions, relief",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/depth-anything-v2-small",
+  "size_mb": 99,
+  "got": "2026-12-15"
+ },
+ "sam-vit-base": {
+  "repo": "facebook/sam-vit-base",
+  "purpose": "click/box segmentation of reference photos into parts",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/sam-vit-base",
+  "size_mb": 750,
+  "got": "2026-12-15"
+ },
+ "vitpose-base": {
+  "repo": "usyd-community/vitpose-base-simple",
+  "purpose": "body keypoints from reference video -> animation timing/poses",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/vitpose-base",
+  "size_mb": 344,
+  "got": "2026-12-15"
+ },
+ "rtdetr-person": {
+  "repo": "PekingU/rtdetr_r50vd_coco_o365",
+  "purpose": "person boxes for ViTPose",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/rtdetr-person",
+  "size_mb": 172,
+  "got": "2026-12-15"
+ },
+ "pickscore": {
+  "repo": "yuvalkirstain/PickScore_v1",
+  "purpose": "rank image versions by human preference (ranking only)",
+  "licence": "MIT",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/pickscore",
+  "size_mb": 7893,
+  "got": "2026-12-15"
+ },
+ "clip-h-processor": {
+  "repo": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+  "purpose": "processor for PickScore",
+  "licence": "MIT",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/clip-h-processor",
+  "size_mb": 4,
+  "got": "2026-12-15"
+ },
+ "clap-htsat": {
+  "repo": "laion/clap-htsat-unfused",
+  "purpose": "sound vs text match (use paired opposite prompts)",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/clap-htsat",
+  "size_mb": 618,
+  "got": "2026-12-15"
+ },
+ "triposr": {
+  "repo": "stabilityai/TripoSR",
+  "purpose": "single photo -> rough mesh for blockout proportions (never the final model)",
+  "licence": "MIT",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/triposr",
+  "size_mb": 1680,
+  "got": "2026-12-15"
+ },
+ "marigold-normals": {
+  "repo": "prs-eth/marigold-normals-v1-1",
+  "purpose": "normal map from a photo/painting for texturing",
+  "licence": "Apache-2.0",
+  "path": "C:/Users/Eriol/AI Models/weights/hf/marigold-normals",
+  "size_mb": 15482,
+  "got": "2026-12-15"
+ }
+}

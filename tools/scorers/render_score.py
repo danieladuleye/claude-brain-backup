@@ -1,4 +1,4 @@
-"""Score a candidate 3D model against a reference from fixed views. The builder must not grade itself; this does.
+﻿"""Score a candidate 3D model against a reference from fixed views. The builder must not grade itself; this does.
 
 Full run (renders with Blender headless, then scores):
   py -3.14 -I render_score.py --ref REF --cand CAND --out DIR [--views 8 --top --fit-scale --align ground]
@@ -67,6 +67,7 @@ def edge_f1(ea, eb, r=2):
     return float(2 * p * rc / max(p + rc, 1e-9))
 
 
+KIT = 'C:/Users/Eriol/AI Models'
 _ds = None
 def dreamsim_dist(pa, pb):
     global _ds
@@ -75,7 +76,7 @@ def dreamsim_dist(pa, pb):
             import torch
             from dreamsim import dreamsim
             dev = 'cuda' if torch.cuda.is_available() else 'cpu'
-            m, pre = dreamsim(pretrained=True, device=dev); _ds = (m, pre, dev, torch)
+            m, pre = dreamsim(pretrained=True, device=dev, cache_dir=KIT + '/weights/dreamsim'); _ds = (m, pre, dev, torch)
         m, pre, dev, torch = _ds
         def prep(p):
             im = Image.open(p).convert('RGBA'); bg = Image.new('RGBA', im.size, (128, 128, 128, 255))
@@ -186,6 +187,11 @@ def main():
     ap.add_argument('--gate-iou', type=float, default=0.90); ap.add_argument('--gate-worst', type=float, default=0.80); ap.add_argument('--gate-normal', type=float, default=15.0)
     ap.add_argument('--gate-edge', type=float, default=0.85)
     a = ap.parse_args()
+    if a.deep:  # DreamSim lives in the AI Models kit venv; re-run there if this Python can't import it
+        import importlib.util, subprocess
+        vpy = KIT + '/venv/Scripts/python.exe'
+        if importlib.util.find_spec('dreamsim') is None and os.path.exists(vpy) and os.path.abspath(sys.executable).lower() != os.path.abspath(vpy).lower():
+            sys.exit(subprocess.run([vpy, os.path.abspath(__file__)] + sys.argv[1:]).returncode)
     if a.img_ref:
         os.makedirs(a.out, exist_ok=True)
         ra, ca = load_rgba(a.img_ref), load_rgba(a.img_cand)

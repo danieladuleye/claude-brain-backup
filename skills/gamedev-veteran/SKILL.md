@@ -61,3 +61,10 @@ Run before saying "done" or "matches". Every scorer logs to `~/.claude/score_log
 - Juice: none and extreme are both worse; medium to high is best. Heavy feedback blurs cause and effect. Hit feel = hit stop + matching sound + camera response.
 - Audio: mix to -24 LKFS on PC/console and -18 on mobile. SFX are the hardest to score automatically, so trust your ears and the numbers together.
 - Roblox: get the player to the fun inside 5 minutes and track each onboarding step. Test up to 5 genuinely different thumbnails for at least 7 days (personalisation gave +8.5-12%).
+
+## AI Models kit + modelling from photos (2026-12-16)
+- All trained models live in `C:/Users/Eriol/AI Models` (README there): one venv, one weights folder, one launcher, `tools/kit.py`.
+  - Making: refprep (cut-out), depth, segment (SAM), blockout (TripoSR, guide only), normals (Marigold), pose (ViTPose from video), stems (Demucs).
+  - Judging: sim (DINOv2, DreamSim, LPIPS), rank (PickScore), aesthetic (v2.5), audio_aes (Audiobox), sound_match (CLAP).
+- No tutorial? Use the `model-from-references` skill: references from 4 views, then refprep, then `refboard.py setup`, then build, then `refboard.py check` (every view IoU ≥ 0.92).
+- `render_score.py --deep` (DreamSim) and `art_judge.py --learned` call the kit automatically. They rank; they never pass anything on their own.

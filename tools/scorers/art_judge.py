@@ -1,4 +1,4 @@
-"""2D art / GFX / thumbnail / icon judge with numbers, keep-best and a verdict bank (deep dives 02 + 09).
+﻿"""2D art / GFX / thumbnail / icon judge with numbers, keep-best and a verdict bank (deep dives 02 + 09).
 
   py -3.14 -I art_judge.py score IMG [--ref REF] [--kind art|icon|thumb|pixel] [--track NAME]
   py -3.14 -I art_judge.py verdict IMG good|bad "reason"        # Daniel's call -> verdict bank (calibrates gates later)
@@ -116,6 +116,20 @@ def cmd_score(a):
     m, arr = metrics(a.img, a.kind)
     if a.ref:
         m.update(ref_metrics(arr, a.ref))
+    if a.learned:  # trained scorers from the AI Models kit: they RANK versions, they never decide pass/fail
+        import subprocess
+        kit, vpy = 'C:/Users/Eriol/AI Models/tools/kit.py', 'C:/Users/Eriol/AI Models/venv/Scripts/python.exe'
+        def run(*args):
+            p = subprocess.run([vpy, kit, *args], capture_output=True, text=True, encoding='utf-8', errors='replace')
+            s = p.stdout; i = s.find('[') if s.lstrip().startswith('[') else s.find('{')
+            try:
+                return json.loads(s[i:s.rfind(']' if s.lstrip().startswith('[') else '}') + 1])
+            except Exception:
+                return {'error': (p.stderr or s)[-200:]}
+        aes = run('aesthetic', a.img)
+        m['learned_aesthetic_v25'] = aes[0]['aesthetic_v25'] if isinstance(aes, list) else aes
+        if a.ref:
+            r = run('sim', a.img, a.ref); m['learned_dinov2_cos'] = r.get('dinov2_cos'); m['learned_dreamsim'] = r.get('dreamsim_dist')
     checks = gate(m, a.kind); m['checks'] = checks; m['fail_checks'] = [k for k, v in checks.items() if not v]
     m['pass'] = not m['fail_checks']; m['score'] = composite(m, checks)
     if a.track:
@@ -154,7 +168,7 @@ def cmd_calibrate(a):
 
 def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
-    s = sp.add_parser('score'); s.add_argument('img'); s.add_argument('--ref'); s.add_argument('--kind', default='art'); s.add_argument('--track')
+    s = sp.add_parser('score'); s.add_argument('img'); s.add_argument('--ref'); s.add_argument('--kind', default='art'); s.add_argument('--track'); s.add_argument('--learned', action='store_true', help='add trained scorers (aesthetic v2.5, DINOv2/DreamSim vs --ref) from the AI Models kit')
     v = sp.add_parser('verdict'); v.add_argument('img'); v.add_argument('verdict', choices=['good', 'bad']); v.add_argument('reason', nargs='?', default='')
     sp.add_parser('calibrate')
     a = ap.parse_args(); {'score': cmd_score, 'verdict': cmd_verdict, 'calibrate': cmd_calibrate}[a.cmd](a)
