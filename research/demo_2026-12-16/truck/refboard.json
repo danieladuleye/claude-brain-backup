@@ -1,0 +1,35 @@
+{
+ "dims_m": {
+  "L": 2.8,
+  "H": 1.3034,
+  "W": 1.5019
+ },
+ "implied_width_m": {
+  "front_W": 1.5019,
+  "back_W": 1.5019,
+  "top_W": 1.5019
+ },
+ "width_disagreement": 0.0,
+ "views": {
+  "side": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\research\\demo_2026-12-16\\truck\\crop_side.png",
+   "w_m": 2.8,
+   "h_m": 1.3034
+  },
+  "front": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\research\\demo_2026-12-16\\truck\\crop_front.png",
+   "w_m": 1.5019,
+   "h_m": 1.3034
+  },
+  "top": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\research\\demo_2026-12-16\\truck\\crop_top.png",
+   "w_m": 2.8,
+   "h_m": 1.5019
+  },
+  "back": {
+   "image": "C:\\Users\\Eriol\\claude-brain-backup\\research\\demo_2026-12-16\\truck\\crop_back.png",
+   "w_m": 1.5019,
+   "h_m": 1.3034
+  }
+ }
+}
