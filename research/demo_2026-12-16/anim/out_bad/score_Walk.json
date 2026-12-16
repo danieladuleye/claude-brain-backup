@@ -1,0 +1,63 @@
+{
+ "rig": "Rig",
+ "action": "Walk",
+ "frames": [
+  1,
+  25
+ ],
+ "feet": [
+  "foot.L",
+  "foot.R"
+ ],
+ "checks": {
+  "ground_steady": true,
+  "foot_slide": false,
+  "no_jitter": true,
+  "loop_seam": true
+ },
+ "ground_min_mm": -0.0,
+ "ground_max_mm": 0.0,
+ "ground_range_mm": 0.0,
+ "rig_height_m": 1.67,
+ "treadmill_mm_per_frame": [
+  0.0,
+  -38.9
+ ],
+ "foot_slide_mm": {
+  "foot.L": 213.5,
+  "foot.R": 160.0
+ },
+ "foot_slide_pct_of_height": {
+  "foot.L": 12.79,
+  "foot.R": 9.58
+ },
+ "jitter_pops": [],
+ "arcs": {
+  "foot.L": {
+   "max_turn_deg": 107.1,
+   "sharp_turns": 1
+  },
+  "foot.R": {
+   "max_turn_deg": 132.6,
+   "sharp_turns": 2
+  },
+  "head": {
+   "max_turn_deg": 180.0,
+   "sharp_turns": 2
+  },
+  "arm.L": {
+   "max_turn_deg": 180.0,
+   "sharp_turns": 2
+  },
+  "arm.R": {
+   "max_turn_deg": 180.0,
+   "sharp_turns": 2
+  }
+ },
+ "loop_seam_deg": 0.0,
+ "loop_velocity_mismatch_mm": 32.0,
+ "pass": false,
+ "fail_checks": [
+  "foot_slide"
+ ]
+}
