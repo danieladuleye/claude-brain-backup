@@ -1,0 +1,2414 @@
+[
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects",
+  "depth": 1,
+  "files": 719,
+  "mb": 44.0,
+  "top_ext": [
+   [
+    ".json",
+    149
+   ],
+   [
+    ".luau",
+    116
+   ],
+   [
+    ".ts",
+    114
+   ],
+   [
+    ".txt",
+    53
+   ]
+  ],
+  "newest": "2026-12-16",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/IdeaResearch_2026-11-15",
+  "depth": 2,
+  "files": 17,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".py",
+    17
+   ]
+  ],
+  "newest": "2026-11-15",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/IdeaResearch_2026-11-23",
+  "depth": 2,
+  "files": 86,
+  "mb": 12.2,
+  "top_ext": [
+   [
+    ".txt",
+    51
+   ],
+   [
+    ".json",
+    16
+   ],
+   [
+    ".py",
+    14
+   ],
+   [
+    ".jpg",
+    5
+   ]
+  ],
+  "newest": "2026-11-25",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/PopTheBubbleWrap",
+  "depth": 2,
+  "files": 12,
+  "mb": 0.2,
+  "top_ext": [
+   [
+    ".luau",
+    6
+   ],
+   [
+    ".png",
+    4
+   ],
+   [
+    ".rbxm",
+    1
+   ],
+   [
+    ".py",
+    1
+   ]
+  ],
+  "newest": "2026-11-15",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/TeleportSystemRework",
+  "depth": 2,
+  "files": 276,
+  "mb": 24.9,
+  "top_ext": [
+   [
+    ".luau",
+    80
+   ],
+   [
+    ".json",
+    63
+   ],
+   [
+    ".rbxm",
+    44
+   ],
+   [
+    ".ps1",
+    19
+   ]
+  ],
+  "newest": "2026-11-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/Treehouse",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".luau",
+    1
+   ]
+  ],
+  "newest": "2026-11-19",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/TrendWatch",
+  "depth": 2,
+  "files": 49,
+  "mb": 2.0,
+  "top_ext": [
+   [
+    ".json",
+    42
+   ],
+   [
+    ".md",
+    4
+   ],
+   [
+    ".bat",
+    1
+   ],
+   [
+    ".log",
+    1
+   ]
+  ],
+  "newest": "2026-12-16",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/Working Repositories",
+  "depth": 2,
+  "files": 270,
+  "mb": 4.7,
+  "top_ext": [
+   [
+    ".ts",
+    114
+   ],
+   [
+    ".map",
+    38
+   ],
+   [
+    ".luau",
+    29
+   ],
+   [
+    ".json",
+    28
+   ]
+  ],
+  "newest": "2026-06-19",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/01 Projects/Working Repository Shortcuts",
+  "depth": 2,
+  "files": 8,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".lnk",
+    8
+   ]
+  ],
+  "newest": "2026-10-13",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/02 Roblox Studio",
+  "depth": 1,
+  "files": 293,
+  "mb": 320.1,
+  "top_ext": [
+   [
+    ".rbxm",
+    96
+   ],
+   [
+    ".rbxl",
+    90
+   ],
+   [
+    ".lua",
+    45
+   ],
+   [
+    ".zip",
+    26
+   ]
+  ],
+  "newest": "2026-11-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/02 Roblox Studio/Models and Scripts",
+  "depth": 2,
+  "files": 86,
+  "mb": 2.9,
+  "top_ext": [
+   [
+    ".lua",
+    41
+   ],
+   [
+    ".rbxm",
+    18
+   ],
+   [
+    ".rbxmx",
+    14
+   ],
+   [
+    ".retired",
+    4
+   ]
+  ],
+  "newest": "2026-10-17",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/02 Roblox Studio/Templates and Imports",
+  "depth": 2,
+  "files": 207,
+  "mb": 317.3,
+  "top_ext": [
+   [
+    ".rbxl",
+    90
+   ],
+   [
+    ".rbxm",
+    78
+   ],
+   [
+    ".zip",
+    25
+   ],
+   [
+    ".lua",
+    4
+   ]
+  ],
+  "newest": "2026-11-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D",
+  "depth": 1,
+  "files": 1658,
+  "mb": 1121.5,
+  "top_ext": [
+   [
+    ".png",
+    506
+   ],
+   [
+    ".jpg",
+    389
+   ],
+   [
+    ".luau",
+    172
+   ],
+   [
+    ".json",
+    114
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Axe",
+  "depth": 2,
+  "files": 124,
+  "mb": 31.8,
+  "top_ext": [
+   [
+    ".jpg",
+    114
+   ],
+   [
+    ".json",
+    4
+   ],
+   [
+    ".py",
+    2
+   ],
+   [
+    ".jpeg",
+    2
+   ]
+  ],
+  "newest": "2026-11-18",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Cars",
+  "depth": 2,
+  "files": 111,
+  "mb": 64.8,
+  "top_ext": [
+   [
+    ".png",
+    59
+   ],
+   [
+    ".fbx",
+    29
+   ],
+   [
+    ".blend",
+    8
+   ],
+   [
+    ".blend1",
+    8
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Cat",
+  "depth": 2,
+  "files": 125,
+  "mb": 36.1,
+  "top_ext": [
+   [
+    ".jpg",
+    99
+   ],
+   [
+    ".png",
+    16
+   ],
+   [
+    ".py",
+    4
+   ],
+   [
+    ".npy",
+    2
+   ]
+  ],
+  "newest": "2026-11-18",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Codex Fish Study",
+  "depth": 2,
+  "files": 79,
+  "mb": 31.7,
+  "top_ext": [
+   [
+    ".png",
+    67
+   ],
+   [
+    ".jpg",
+    3
+   ],
+   [
+    ".json",
+    2
+   ],
+   [
+    ".py",
+    1
+   ]
+  ],
+  "newest": "2026-11-16",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Codex Reef and Tools",
+  "depth": 2,
+  "files": 231,
+  "mb": 273.5,
+  "top_ext": [
+   [
+    ".png",
+    122
+   ],
+   [
+    ".json",
+    43
+   ],
+   [
+    ".jpg",
+    23
+   ],
+   [
+    ".glb",
+    15
+   ]
+  ],
+  "newest": "2026-11-16",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Gold Bar",
+  "depth": 2,
+  "files": 21,
+  "mb": 4.2,
+  "top_ext": [
+   [
+    ".png",
+    9
+   ],
+   [
+    ".fbx",
+    7
+   ],
+   [
+    ".blend",
+    3
+   ],
+   [
+    ".blend1",
+    2
+   ]
+  ],
+  "newest": "2026-11-05",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Loose Models",
+  "depth": 2,
+  "files": 124,
+  "mb": 297.4,
+  "top_ext": [
+   [
+    ".png",
+    41
+   ],
+   [
+    ".txt",
+    28
+   ],
+   [
+    ".mat",
+    16
+   ],
+   [
+    ".fbx",
+    12
+   ]
+  ],
+  "newest": "2026-08-10",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Presents Game",
+  "depth": 2,
+  "files": 541,
+  "mb": 64.5,
+  "top_ext": [
+   [
+    ".luau",
+    171
+   ],
+   [
+    ".png",
+    99
+   ],
+   [
+    ".lua",
+    59
+   ],
+   [
+    ".json",
+    45
+   ]
+  ],
+  "newest": "2026-11-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Props Set 01",
+  "depth": 2,
+  "files": 167,
+  "mb": 62.9,
+  "top_ext": [
+   [
+    ".jpg",
+    107
+   ],
+   [
+    ".png",
+    36
+   ],
+   [
+    ".py",
+    15
+   ],
+   [
+    ".json",
+    4
+   ]
+  ],
+  "newest": "2026-11-18",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/TestFish",
+  "depth": 2,
+  "files": 26,
+  "mb": 13.1,
+  "top_ext": [
+   [
+    ".png",
+    19
+   ],
+   [
+    ".py",
+    3
+   ],
+   [
+    ".blend",
+    1
+   ],
+   [
+    ".blend1",
+    1
+   ]
+  ],
+  "newest": "2026-11-15",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Treasure Chest",
+  "depth": 2,
+  "files": 33,
+  "mb": 11.5,
+  "top_ext": [
+   [
+    ".png",
+    22
+   ],
+   [
+    ".py",
+    5
+   ],
+   [
+    ".fbx",
+    3
+   ],
+   [
+    ".blend",
+    1
+   ]
+  ],
+  "newest": "2026-11-26",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Whale",
+  "depth": 2,
+  "files": 10,
+  "mb": 3.1,
+  "top_ext": [
+   [
+    ".png",
+    4
+   ],
+   [
+    ".py",
+    2
+   ],
+   [
+    ".blend",
+    1
+   ],
+   [
+    ".blend1",
+    1
+   ]
+  ],
+  "newest": "2026-11-12",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Working Files",
+  "depth": 2,
+  "files": 12,
+  "mb": 136.1,
+  "top_ext": [
+   [
+    ".blend",
+    10
+   ],
+   [
+    ".blend1",
+    1
+   ],
+   [
+    ".png",
+    1
+   ]
+  ],
+  "newest": "2026-10-13",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/Workshop",
+  "depth": 2,
+  "files": 28,
+  "mb": 75.5,
+  "top_ext": [
+   [
+    ".jpg",
+    24
+   ],
+   [
+    ".py",
+    2
+   ],
+   [
+    ".blend",
+    1
+   ],
+   [
+    ".blend1",
+    1
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/03 Blender and 3D/tools",
+  "depth": 2,
+  "files": 24,
+  "mb": 15.5,
+  "top_ext": [
+   [
+    ".py",
+    11
+   ],
+   [
+    ".png",
+    10
+   ],
+   [
+    ".json",
+    1
+   ],
+   [
+    ".blend",
+    1
+   ]
+  ],
+  "newest": "2026-11-18",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library",
+  "depth": 1,
+  "files": 28124,
+  "mb": 2018.0,
+  "top_ext": [
+   [
+    ".png",
+    17354
+   ],
+   [
+    ".svg",
+    5687
+   ],
+   [
+    ".md5",
+    1135
+   ],
+   [
+    ".ctex",
+    658
+   ]
+  ],
+  "newest": "2026-11-25",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/Downloaded Packs",
+  "depth": 2,
+  "files": 4171,
+  "mb": 660.4,
+  "top_ext": [
+   [
+    ".png",
+    2698
+   ],
+   [
+    ".svg",
+    1303
+   ],
+   [
+    ".swf",
+    73
+   ],
+   [
+    ".xml",
+    28
+   ]
+  ],
+  "newest": "2026-11-24",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/Loose Images",
+  "depth": 2,
+  "files": 19,
+  "mb": 10.4,
+  "top_ext": [
+   [
+    ".png",
+    18
+   ],
+   [
+    ".jpg",
+    1
+   ]
+  ],
+  "newest": "2026-10-09",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/Marketing and References",
+  "depth": 2,
+  "files": 6,
+  "mb": 4.8,
+  "top_ext": [
+   [
+    ".png",
+    4
+   ],
+   [
+    ".webp",
+    1
+   ],
+   [
+    ".jpg",
+    1
+   ]
+  ],
+  "newest": "2026-10-24",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/Models and UGC",
+  "depth": 2,
+  "files": 6882,
+  "mb": 327.2,
+  "top_ext": [
+   [
+    ".png",
+    2414
+   ],
+   [
+    ".md5",
+    1135
+   ],
+   [
+    ".ctex",
+    658
+   ],
+   [
+    ".cfg",
+    644
+   ]
+  ],
+  "newest": "2026-09-02",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/Research Intake 2026-11-16",
+  "depth": 2,
+  "files": 1768,
+  "mb": 211.7,
+  "top_ext": [
+   [
+    ".png",
+    1082
+   ],
+   [
+    ".svg",
+    434
+   ],
+   [
+    ".obj",
+    61
+   ],
+   [
+    ".fbx",
+    55
+   ]
+  ],
+  "newest": "2026-11-16",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/UI and Icons",
+  "depth": 2,
+  "files": 15271,
+  "mb": 803.4,
+  "top_ext": [
+   [
+    ".png",
+    11131
+   ],
+   [
+    ".svg",
+    3949
+   ],
+   [
+    ".xml",
+    34
+   ],
+   [
+    ".txt",
+    34
+   ]
+  ],
+  "newest": "2026-11-25",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/04 Asset Library/VFX",
+  "depth": 2,
+  "files": 7,
+  "mb": 0.1,
+  "top_ext": [
+   [
+    ".png",
+    7
+   ]
+  ],
+  "newest": "2026-11-01",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research",
+  "depth": 1,
+  "files": 3135,
+  "mb": 566.7,
+  "top_ext": [
+   [
+    ".md",
+    1920
+   ],
+   [
+    ".py",
+    368
+   ],
+   [
+    ".jpg",
+    215
+   ],
+   [
+    ".json",
+    141
+   ]
+  ],
+  "newest": "2026-11-26",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Antigravity Handoff",
+  "depth": 2,
+  "files": 4,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    4
+   ]
+  ],
+  "newest": "2026-11-26",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Blender AI Skills Research 2026-11-15",
+  "depth": 2,
+  "files": 2265,
+  "mb": 21.4,
+  "top_ext": [
+   [
+    ".md",
+    1690
+   ],
+   [
+    ".py",
+    308
+   ],
+   [
+    ".json",
+    134
+   ],
+   [
+    "(none)",
+    54
+   ]
+  ],
+  "newest": "2026-11-18",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/ChatGPT Recovered",
+  "depth": 2,
+  "files": 167,
+  "mb": 21.0,
+  "top_ext": [
+   [
+    ".md",
+    78
+   ],
+   [
+    ".lua",
+    46
+   ],
+   [
+    ".docx",
+    16
+   ],
+   [
+    ".luau",
+    8
+   ]
+  ],
+  "newest": "2026-11-01",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Downloaded Guides",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.1,
+  "top_ext": [
+   [
+    ".pdf",
+    1
+   ]
+  ],
+  "newest": "2026-11-26",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Game Design Master Library",
+  "depth": 2,
+  "files": 80,
+  "mb": 2.0,
+  "top_ext": [
+   [
+    ".md",
+    59
+   ],
+   [
+    ".csv",
+    12
+   ],
+   [
+    ".zip",
+    3
+   ],
+   [
+    ".json",
+    3
+   ]
+  ],
+  "newest": "2026-10-16",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Project Handoffs",
+  "depth": 2,
+  "files": 27,
+  "mb": 12.6,
+  "top_ext": [
+   [
+    ".md",
+    15
+   ],
+   [
+    ".docx",
+    6
+   ],
+   [
+    ".txt",
+    2
+   ],
+   [
+    ".zip",
+    2
+   ]
+  ],
+  "newest": "2026-11-04",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/RoClicks",
+  "depth": 2,
+  "files": 548,
+  "mb": 507.0,
+  "top_ext": [
+   [
+    ".jpg",
+    214
+   ],
+   [
+    ".html",
+    111
+   ],
+   [
+    ".luau",
+    91
+   ],
+   [
+    ".py",
+    57
+   ]
+  ],
+  "newest": "2026-10-15",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/05 Guides and Research/Roblox Guides",
+  "depth": 2,
+  "files": 43,
+  "mb": 2.6,
+  "top_ext": [
+   [
+    ".md",
+    33
+   ],
+   [
+    ".txt",
+    3
+   ],
+   [
+    ".docx",
+    3
+   ],
+   [
+    ".pdf",
+    2
+   ]
+  ],
+  "newest": "2026-10-27",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/06 Licenses and Attribution",
+  "depth": 1,
+  "files": 2,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".txt",
+    2
+   ]
+  ],
+  "newest": "2026-08-26",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/24 Tooling",
+  "depth": 1,
+  "files": 20,
+  "mb": 426.3,
+  "top_ext": [
+   [
+    ".json",
+    12
+   ],
+   [
+    ".py",
+    2
+   ],
+   [
+    ".md",
+    1
+   ],
+   [
+    ".ps1",
+    1
+   ]
+  ],
+  "newest": "2026-11-20",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/24 Tooling/3D Tool Updates",
+  "depth": 2,
+  "files": 20,
+  "mb": 426.3,
+  "top_ext": [
+   [
+    ".json",
+    12
+   ],
+   [
+    ".py",
+    2
+   ],
+   [
+    ".md",
+    1
+   ],
+   [
+    ".ps1",
+    1
+   ]
+  ],
+  "newest": "2026-11-20",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio",
+  "depth": 1,
+  "files": 3,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    3
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/00 - Navigation",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    1
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/01 - 2D & Anime Animation",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    1
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/02 - Krita & KritaPilot",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    1
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/03 - Character Design & FX",
+  "depth": 2,
+  "files": 0,
+  "mb": 0.0,
+  "top_ext": [],
+  "newest": "",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/04 - Video & Kdenlive",
+  "depth": 2,
+  "files": 0,
+  "mb": 0.0,
+  "top_ext": [],
+  "newest": "",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Creative Studio/90 - Research Inbox",
+  "depth": 2,
+  "files": 0,
+  "mb": 0.0,
+  "top_ext": [],
+  "newest": "",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Roblox Sauce",
+  "depth": 1,
+  "files": 2458,
+  "mb": 120.1,
+  "top_ext": [
+   [
+    ".md",
+    2303
+   ],
+   [
+    ".json",
+    45
+   ],
+   [
+    ".py",
+    29
+   ],
+   [
+    ".csv",
+    29
+   ]
+  ],
+  "newest": "2026-12-16",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Roblox Sauce/Markdown",
+  "depth": 2,
+  "files": 2303,
+  "mb": 106.1,
+  "top_ext": [
+   [
+    ".md",
+    2223
+   ],
+   [
+    ".txt",
+    24
+   ],
+   [
+    ".py",
+    22
+   ],
+   [
+    ".luau",
+    17
+   ]
+  ],
+  "newest": "2026-12-16",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/Roblox Sauce/Research Libraries",
+  "depth": 2,
+  "files": 152,
+  "mb": 14.1,
+  "top_ext": [
+   [
+    ".md",
+    77
+   ],
+   [
+    ".json",
+    35
+   ],
+   [
+    ".csv",
+    27
+   ],
+   [
+    ".py",
+    7
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/UEFN Sauce",
+  "depth": 1,
+  "files": 7,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    7
+   ]
+  ],
+  "newest": "2026-11-10",
+  "referenced": false
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/UEFN Sauce/Learn",
+  "depth": 2,
+  "files": 2,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    2
+   ]
+  ],
+  "newest": "2026-11-10",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/UEFN Sauce/Research",
+  "depth": 2,
+  "files": 2,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    2
+   ]
+  ],
+  "newest": "2026-11-10",
+  "referenced": true
+ },
+ {
+  "root": "C:/Users/Eriol/Documents/Assets",
+  "path": "C:/Users/Eriol/Documents/Assets/UEFN Sauce/Workflow",
+  "depth": 2,
+  "files": 2,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".md",
+    2
+   ]
+  ],
+  "newest": "2026-11-10",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/01 Projects",
+  "depth": 1,
+  "files": 2752,
+  "mb": 404.5,
+  "top_ext": [
+   [
+    ".lua",
+    1608
+   ],
+   [
+    ".luau",
+    388
+   ],
+   [
+    ".png",
+    180
+   ],
+   [
+    ".json",
+    82
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/01 Projects/Card Projects",
+  "depth": 2,
+  "files": 254,
+  "mb": 251.8,
+  "top_ext": [
+   [
+    ".png",
+    142
+   ],
+   [
+    ".fbx",
+    52
+   ],
+   [
+    ".json",
+    26
+   ],
+   [
+    ".py",
+    11
+   ]
+  ],
+  "newest": "2026-11-04",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/01 Projects/Loose Places",
+  "depth": 2,
+  "files": 52,
+  "mb": 109.6,
+  "top_ext": [
+   [
+    ".rbxl",
+    49
+   ],
+   [
+    ".lock",
+    3
+   ]
+  ],
+  "newest": "2026-12-12",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/01 Projects/Recovered Projects",
+  "depth": 2,
+  "files": 70,
+  "mb": 26.9,
+  "top_ext": [
+   [
+    ".png",
+    36
+   ],
+   [
+    ".docx",
+    13
+   ],
+   [
+    ".lnk",
+    6
+   ],
+   [
+    ".rbxl",
+    3
+   ]
+  ],
+  "newest": "2026-07-12",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/01 Projects/Working Repositories",
+  "depth": 2,
+  "files": 2375,
+  "mb": 16.2,
+  "top_ext": [
+   [
+    ".lua",
+    1605
+   ],
+   [
+    ".luau",
+    388
+   ],
+   [
+    ".md",
+    72
+   ],
+   [
+    "(none)",
+    62
+   ]
+  ],
+  "newest": "2026-09-02",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/02 Roblox Studio",
+  "depth": 1,
+  "files": 3,
+  "mb": 1.6,
+  "top_ext": [
+   [
+    ".rbxl",
+    2
+   ],
+   [
+    ".lua",
+    1
+   ]
+  ],
+  "newest": "2026-12-04",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/02 Roblox Studio/Models and Scripts",
+  "depth": 2,
+  "files": 2,
+  "mb": 1.0,
+  "top_ext": [
+   [
+    ".lua",
+    1
+   ],
+   [
+    ".rbxl",
+    1
+   ]
+  ],
+  "newest": "2026-11-13",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library",
+  "depth": 1,
+  "files": 10555,
+  "mb": 3566.8,
+  "top_ext": [
+   [
+    ".png",
+    7125
+   ],
+   [
+    "(none)",
+    1336
+   ],
+   [
+    ".svg",
+    971
+   ],
+   [
+    ".rbxm",
+    283
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Bikes Reverse Engineer",
+  "depth": 2,
+  "files": 41,
+  "mb": 14.1,
+  "top_ext": [
+   [
+    ".png",
+    27
+   ],
+   [
+    ".glb",
+    13
+   ],
+   [
+    ".json",
+    1
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/BuiltByBit",
+  "depth": 2,
+  "files": 4238,
+  "mb": 1461.9,
+  "top_ext": [
+   [
+    ".png",
+    2280
+   ],
+   [
+    "(none)",
+    1330
+   ],
+   [
+    ".rbxm",
+    265
+   ],
+   [
+    ".rbxl",
+    198
+   ]
+  ],
+  "newest": "2026-12-04",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/CC0_HDRIs",
+  "depth": 2,
+  "files": 1,
+  "mb": 5.9,
+  "top_ext": [
+   [
+    ".hdr",
+    1
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/CC0_Kenney_Car_Kit",
+  "depth": 2,
+  "files": 0,
+  "mb": 0.0,
+  "top_ext": [],
+  "newest": "",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/CC0_Kenney_Racing_Kit",
+  "depth": 2,
+  "files": 67,
+  "mb": 3.0,
+  "top_ext": [
+   [
+    ".import",
+    23
+   ],
+   [
+    ".glb",
+    13
+   ],
+   [
+    "(none)",
+    5
+   ],
+   [
+    ".png",
+    5
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Car Tutorial Study",
+  "depth": 2,
+  "files": 2,
+  "mb": 262.2,
+  "top_ext": [
+   [
+    ".json",
+    1
+   ],
+   [
+    ".mp4",
+    1
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Cars Reverse Engineer",
+  "depth": 2,
+  "files": 584,
+  "mb": 852.6,
+  "top_ext": [
+   [
+    ".png",
+    544
+   ],
+   [
+    ".obj",
+    27
+   ],
+   [
+    ".json",
+    8
+   ],
+   [
+    ".blend1",
+    2
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Clothing Study",
+  "depth": 2,
+  "files": 1,
+  "mb": 0.2,
+  "top_ext": [
+   [
+    ".blend",
+    1
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Kestrel",
+  "depth": 2,
+  "files": 63,
+  "mb": 29.8,
+  "top_ext": [
+   [
+    ".png",
+    50
+   ],
+   [
+    ".json",
+    7
+   ],
+   [
+    ".blend1",
+    2
+   ],
+   [
+    ".blend",
+    2
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Loose Images",
+  "depth": 2,
+  "files": 2,
+  "mb": 2.4,
+  "top_ext": [
+   [
+    ".png",
+    2
+   ]
+  ],
+  "newest": "2026-11-25",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Models",
+  "depth": 2,
+  "files": 6,
+  "mb": 13.2,
+  "top_ext": [
+   [
+    ".rbxm",
+    3
+   ],
+   [
+    ".zip",
+    1
+   ],
+   [
+    ".obj",
+    1
+   ],
+   [
+    ".mtl",
+    1
+   ]
+  ],
+  "newest": "2026-12-11",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/Studio Stylized Exports",
+  "depth": 2,
+  "files": 1114,
+  "mb": 580.1,
+  "top_ext": [
+   [
+    ".png",
+    1080
+   ],
+   [
+    ".mtl",
+    8
+   ],
+   [
+    ".obj",
+    7
+   ],
+   [
+    ".py",
+    7
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/UI and Icons",
+  "depth": 2,
+  "files": 4429,
+  "mb": 337.4,
+  "top_ext": [
+   [
+    ".png",
+    3137
+   ],
+   [
+    ".svg",
+    971
+   ],
+   [
+    ".md",
+    117
+   ],
+   [
+    ".jpg",
+    82
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/04 Asset Library/VFX",
+  "depth": 2,
+  "files": 6,
+  "mb": 4.0,
+  "top_ext": [
+   [
+    ".zvfx",
+    4
+   ],
+   [
+    ".zip",
+    1
+   ],
+   [
+    ".mp4",
+    1
+   ]
+  ],
+  "newest": "2026-12-09",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research",
+  "depth": 1,
+  "files": 126313,
+  "mb": 95861.7,
+  "top_ext": [
+   [
+    ".jpg",
+    100681
+   ],
+   [
+    ".png",
+    12138
+   ],
+   [
+    ".md",
+    4707
+   ],
+   [
+    ".svg",
+    2913
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Animation Study",
+  "depth": 2,
+  "files": 53090,
+  "mb": 50758.0,
+  "top_ext": [
+   [
+    ".jpg",
+    50163
+   ],
+   [
+    ".vtt",
+    684
+   ],
+   [
+    ".md",
+    668
+   ],
+   [
+    ".json",
+    523
+   ]
+  ],
+  "newest": "2026-12-13",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Blender Roblox Modeling Study",
+  "depth": 2,
+  "files": 1496,
+  "mb": 24214.7,
+  "top_ext": [
+   [
+    ".png",
+    868
+   ],
+   [
+    ".jpg",
+    401
+   ],
+   [
+    ".log",
+    64
+   ],
+   [
+    ".mp4",
+    55
+   ]
+  ],
+  "newest": "2026-12-09",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Car Tutorials",
+  "depth": 2,
+  "files": 10487,
+  "mb": 4061.7,
+  "top_ext": [
+   [
+    ".jpg",
+    9888
+   ],
+   [
+    ".png",
+    477
+   ],
+   [
+    ".txt",
+    38
+   ],
+   [
+    ".json",
+    24
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Chart Thumbnails 2026-12-03",
+  "depth": 2,
+  "files": 225,
+  "mb": 94.4,
+  "top_ext": [
+   [
+    ".png",
+    225
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Downloaded Studies",
+  "depth": 2,
+  "files": 991,
+  "mb": 3876.9,
+  "top_ext": [
+   [
+    ".jpg",
+    462
+   ],
+   [
+    ".json",
+    182
+   ],
+   [
+    ".mkv",
+    156
+   ],
+   [
+    ".md",
+    91
+   ]
+  ],
+  "newest": "2026-12-03",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Prompts",
+  "depth": 2,
+  "files": 9,
+  "mb": 0.1,
+  "top_ext": [
+   [
+    ".txt",
+    5
+   ],
+   [
+    ".md",
+    4
+   ]
+  ],
+  "newest": "2026-12-08",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Roblox Skills and Prompts",
+  "depth": 2,
+  "files": 43,
+  "mb": 2.0,
+  "top_ext": [
+   [
+    ".py",
+    22
+   ],
+   [
+    ".md",
+    7
+   ],
+   [
+    ".ttf",
+    6
+   ],
+   [
+    ".png",
+    2
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Roblox UI Study",
+  "depth": 2,
+  "files": 208,
+  "mb": 1256.0,
+  "top_ext": [
+   [
+    ".jpg",
+    191
+   ],
+   [
+    ".mp4",
+    4
+   ],
+   [
+    ".vtt",
+    4
+   ],
+   [
+    ".wav",
+    2
+   ]
+  ],
+  "newest": "2026-12-09",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Source Archives 2026-12-14 (Discord)",
+  "depth": 2,
+  "files": 12585,
+  "mb": 1442.8,
+  "top_ext": [
+   [
+    ".png",
+    6699
+   ],
+   [
+    ".md",
+    2015
+   ],
+   [
+    ".svg",
+    1942
+   ],
+   [
+    ".py",
+    440
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Study Only (do not ship)",
+  "depth": 2,
+  "files": 3,
+  "mb": 9.4,
+  "top_ext": [
+   [
+    ".rbxl",
+    2
+   ],
+   [
+    ".txt",
+    1
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Stylized Modelling Videos",
+  "depth": 2,
+  "files": 39044,
+  "mb": 9567.6,
+  "top_ext": [
+   [
+    ".jpg",
+    38908
+   ],
+   [
+    ".json",
+    69
+   ],
+   [
+    ".vtt",
+    25
+   ],
+   [
+    ".mp4",
+    23
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Thumbnail Study",
+  "depth": 2,
+  "files": 3,
+  "mb": 1.7,
+  "top_ext": [
+   [
+    ".json",
+    1
+   ],
+   [
+    ".py",
+    1
+   ],
+   [
+    ".png",
+    1
+   ]
+  ],
+  "newest": "2026-12-04",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/Video Studies",
+  "depth": 2,
+  "files": 10,
+  "mb": 20.4,
+  "top_ext": [
+   [
+    ".txt",
+    5
+   ],
+   [
+    ".srt",
+    2
+   ],
+   [
+    ".mp3",
+    2
+   ],
+   [
+    ".py",
+    1
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/05 Guides and Research/fwjelaa Guides and Kits",
+  "depth": 2,
+  "files": 8119,
+  "mb": 555.8,
+  "top_ext": [
+   [
+    ".png",
+    3561
+   ],
+   [
+    ".md",
+    1891
+   ],
+   [
+    ".svg",
+    971
+   ],
+   [
+    ".py",
+    415
+   ]
+  ],
+  "newest": "2026-12-14",
+  "referenced": false
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/06 Libraries",
+  "depth": 1,
+  "files": 18126,
+  "mb": 1197.7,
+  "top_ext": [
+   [
+    ".webp",
+    6241
+   ],
+   [
+    ".png",
+    4210
+   ],
+   [
+    ".mp3",
+    2210
+   ],
+   [
+    ".jpg",
+    1714
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/06 Libraries/Downloaded Skill Zips",
+  "depth": 2,
+  "files": 4,
+  "mb": 0.1,
+  "top_ext": [
+   [
+    ".zip",
+    4
+   ]
+  ],
+  "newest": "2026-12-12",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/06 Libraries/Real-ESRGAN",
+  "depth": 2,
+  "files": 92,
+  "mb": 5.6,
+  "top_ext": [
+   [
+    ".py",
+    25
+   ],
+   [
+    ".md",
+    16
+   ],
+   [
+    ".png",
+    15
+   ],
+   [
+    ".yml",
+    13
+   ]
+  ],
+  "newest": "2026-12-04",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/06 Libraries/Roblox",
+  "depth": 2,
+  "files": 18030,
+  "mb": 1192.0,
+  "top_ext": [
+   [
+    ".webp",
+    6241
+   ],
+   [
+    ".png",
+    4195
+   ],
+   [
+    ".mp3",
+    2210
+   ],
+   [
+    ".jpg",
+    1709
+   ]
+  ],
+  "newest": "2026-12-15",
+  "referenced": true
+ },
+ {
+  "root": "D:/Assets",
+  "path": "D:/Assets/Shortcuts",
+  "depth": 1,
+  "files": 2,
+  "mb": 0.0,
+  "top_ext": [
+   [
+    ".lnk",
+    2
+   ]
+  ],
+  "newest": "2026-10-21",
+  "referenced": true
+ }
+]

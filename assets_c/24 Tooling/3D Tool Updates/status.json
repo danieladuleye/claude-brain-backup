@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-11-20T15:26:38.043474+00:00",
+  "check_only": false,
+  "updates": {
+    "blender": {
+      "version": "5.3.0",
+      "status": "already-cached-and-verified",
+      "file": "C:\\Users\\Eriol\\OneDrive\\Documents\\Assets\\24 Tooling\\3D Tool Updates\\cache\\blender\\5.3.0\\blender-5.3.0-windows-x64.zip",
+      "source": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.zip",
+      "checksum_source": "https://download.blender.org/release/Blender5.3/blender-5.3.0.sha256",
+      "sha256": "3ac567a63d59d9934f7b9213bfb27ba05760e1fb366f8f55c381573ec3eabfa8",
+      "activation": "Portable ZIP staged only. Existing installation, open process, preferences and MCP are unchanged."
+    },
+    "roblox_mcp": {
+      "official_builtin_configured": true,
+      "official_launcher_exists": true,
+      "official_update_owner": "Roblox Studio. The built-in MCP ships with Studio updates; do not install the archived Rust server.",
+      "third_party_version": "3.5.0",
+      "third_party_status": "already-cached-and-verified",
+      "file": "C:\\Users\\Eriol\\OneDrive\\Documents\\Assets\\24 Tooling\\3D Tool Updates\\cache\\robloxstudio-mcp\\3.5.0\\robloxstudio-mcp-3.5.0.tgz",
+      "source": "https://registry.npmjs.org/@chrrxs/robloxstudio-mcp/-/robloxstudio-mcp-3.5.0.tgz",
+      "integrity": "sha512-f27NwWEQavOL1NFg7mOxNf0ZpzFUmp9xZw1fCdQPoQwpHBZPgpUCfjeD9QtpeB1GpFUoDL4YafrxyVEIUkTaXQ==",
+      "activation": "Existing npx @latest --auto-install-plugin updates on a fresh MCP launch. No running process or plugin file is replaced by this checker."
+    }
+  },
+  "errors": []
+}

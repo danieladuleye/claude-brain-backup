@@ -1,0 +1,70 @@
+AssetId,AssetUri,Name,Category,UsedFor,Uses,Where,Notes
+70945982360079,rbxassetid://70945982360079,Shop card lines,UI Texture,Decorative line overlay on shop cards,121,StarterGui.GUI.Frames.Shop,Most-used image in the place
+6372755229,rbxassetid://6372755229,Plot border texture,World Texture,Tiling texture on every plot border rail,86,Workspace.Plots.*.Border,Applied to all six plots
+16756014301,rbxassetid://16756014301,Soft shadow,UI Texture,Drop shadow behind cards and buttons,45,StarterGui.GUI.Frames.Shop,Generic shadow sprite
+109921876439492,rbxassetid://109921876439492,Card shadow (alt),UI Texture,Second shadow variant used in shop rows,34,StarterGui.GUI.Frames.Shop,
+101633131507096,rbxassetid://101633131507096,Food stall beam,World Texture,Beam texture on the food stall,24,Workspace.Plots.*.Food.Beams,
+96471768663073,rbxassetid://96471768663073,Golden weather icon,UI Icon,Admin panel weather selector,22,StarterGui.GUI.Frames.Admin,
+80145061338382,rbxassetid://80145061338382,Sunburst,UI Texture,Radial burst behind featured shop items,16,StarterGui.GUI.Frames.Shop,Spun by RewardsController
+99174903737611,rbxassetid://99174903737611,Gift icon,UI Icon,Gift button on shop cards,13,StarterGui.GUI.Frames.Shop,
+109093299411555,rbxassetid://109093299411555,Close X,UI Icon,Panel close button,13,StarterGui.GUI.Frames.*.Close,Shared across panels
+85697657610499,rbxassetid://85697657610499,Studs pattern,UI Texture,Textured backing on shop item tiles,10,StarterGui.GUI.Frames.Shop,
+93653924746095,rbxassetid://93653924746095,Index slot frame,UI Texture,Collection book slot art,8,StarterGui.GUI.Frames.Index,
+113796826221922,rbxassetid://113796826221922,Cash icon,UI Icon,The coin icon used everywhere money is shown,7,Shared,UpgradeConfig.Icons.income + CASH_ICON
+103882977,rbxassetid://103882977,Muzzle flash,World Texture,NPC gun muzzle flash,5,ReplicatedStorage.WeaponModels,Harvested asset
+88927391873105,rbxassetid://88927391873105,Player title icon,UI Icon,Admin panel player header,4,StarterGui.GUI.Frames.Admin,
+112502401632896,rbxassetid://112502401632896,Shop icon 5.2,UI Icon,Shop product icon,3,StarterGui.GUI.Frames.Shop,
+110274004927505,rbxassetid://110274004927505,Shop icon 7,UI Icon,Shop product icon,3,StarterGui.GUI.Frames.Shop,
+130789482267193,rbxassetid://130789482267193,Shop icon 6.1,UI Icon,Shop product icon,3,StarterGui.GUI.Frames.Shop,
+61019872,rbxassetid://61019872,Pistol decal,World Texture,NPC weapon decal,3,ReplicatedStorage.WeaponModels,Harvested asset
+102723818701680,rbxassetid://102723818701680,Luck x8 icon,UI Icon,Admin luck event selector,3,StarterGui.GUI.Frames.Admin,
+47760372,rbxassetid://47760372,Pistol decal 2,World Texture,NPC weapon decal,2,ReplicatedStorage.WeaponModels,Harvested asset
+75140840351027,rbxassetid://75140840351027,Luck x4 icon,UI Icon,Admin luck event selector,2,StarterGui.GUI.Frames.Admin,
+76736076284471,rbxassetid://76736076284471,Volcano weather icon,UI Icon,Admin weather selector,2,StarterGui.GUI.Frames.Admin,
+78304149302819,rbxassetid://78304149302819,Premium icon (black),UI Icon,Premium boost chip,2,StarterGui.GUI.Boosts.Premium,
+134940783984402,rbxassetid://134940783984402,Galaxy weather icon,UI Icon,Admin weather selector,2,StarterGui.GUI.Frames.Admin,
+111971911336252,rbxassetid://111971911336252,Padlock,UI Icon,Locked state,2,StarterGui.GUI.Boosts.Premium + UpgradeTree,Reused for the upgrade tree LockIcon
+107509252741107,rbxassetid://107509252741107,Rainbow weather icon,UI Icon,Admin weather selector,2,StarterGui.GUI.Frames.Admin,
+101335357428300,rbxassetid://101335357428300,Reward sunburst,UI Texture,Burst behind reward items,2,StarterGui.GUI.Frames.Shop,
+90071322399770,rbxassetid://90071322399770,Luck x6 icon,UI Icon,Admin luck event selector,2,StarterGui.GUI.Frames.Admin,
+120142909558765,rbxassetid://120142909558765,Random Slime icon,UI Icon,Random Slime quick-purchase card,2,StarterGui.GUI.Right.RandomSlime,Paid random item - see PolicyService
+86959188208002,rbxassetid://86959188208002,Diamond weather icon,UI Icon,Admin weather selector,2,StarterGui.GUI.Frames.Admin,
+102841663728073,rbxassetid://102841663728073,Golden weather icon 2,UI Icon,Admin weather selector,2,StarterGui.GUI.Frames.Admin,
+109166255435070,rbxassetid://109166255435070,Villain contract,UI Icon,Upgrade tree default hex icon (mutation),1,StarterGui.UpgradeGui,UpgradeConfig.Icons.mutation
+111357801870149,rbxassetid://111357801870149,Hexagon,UI Texture,The upgrade tree hex tile art,1,StarterGui.UpgradeGui,One art for all four tile states
+94086251517606,rbxassetid://94086251517606,Hover card background,UI Texture,Upgrade tree hover panel,1,StarterGui.UpgradeGui,
+1053548563,rbxassetid://1053548563,Singular rays,World Texture,Archived plot decor,1,ServerStorage.PlotArchives,Unused - archive only
+1084975295,rbxassetid://1084975295,Surrounding aura,World Texture,Archived plot decor,1,ServerStorage.PlotArchives,Unused - archive only
+71730225513414,rbxassetid://71730225513414,Auto AA icon,UI Icon,Admin button,1,StarterGui.GUI.Frames.Admin,
+72499867391758,rbxassetid://72499867391758,Shop icon 5.3,UI Icon,Shop product icon,1,StarterGui.GUI.Frames.Shop,
+139087603700137,rbxassetid://139087603700137,Rebirth icon,UI Icon,HUD rebirth button,1,StarterGui.GUI.HUD.Rebirth,
+79726277781384,rbxassetid://79726277781384,Crown,UI Icon,VIP / premium shop card,1,StarterGui.GUI.Frames.Shop,
+96651193383124,rbxassetid://96651193383124,Vote icon,UI Icon,Admin button,1,StarterGui.GUI.Frames.Admin,
+89208142358904,rbxassetid://89208142358904,Shop icon 6.4,UI Icon,Shop product icon,1,StarterGui.GUI.Frames.Shop,
+127832258562848,rbxassetid://127832258562848,Shop icon 6.2,UI Icon,Shop product icon,1,StarterGui.GUI.Frames.Shop,
+123573617906930,rbxassetid://123573617906930,Networth icon,UI Icon,Admin player stats,1,StarterGui.GUI.Frames.Admin,
+119928024915098,rbxassetid://119928024915098,Speed icon,UI Icon,Admin player stats,1,StarterGui.GUI.Frames.Admin,
+140028087782420,rbxassetid://140028087782420,Global icon,UI Icon,Admin button,1,StarterGui.GUI.Frames.Admin,
+90209483539190,rbxassetid://90209483539190,Shop icon 6.3,UI Icon,Shop product icon,1,StarterGui.GUI.Frames.Shop,
+130737165547340,rbxassetid://130737165547340,Tutorial pointer,UI Icon,Tutorial hand pointer,1,StarterGui.GUI.Pointer,TutorialController
+125799490083919,rbxassetid://125799490083919,Upgrades icon,UI Icon,HUD upgrades button,1,StarterGui.GUI.HUD.Upgrades,
+126819200877257,rbxassetid://126819200877257,Shop icon 5.1,UI Icon,Shop product icon,1,StarterGui.GUI.Frames.Shop,
+82131038213750,rbxassetid://82131038213750,Backpack icon,UI Icon,HUD bag button,1,StarterGui.GUI.HUD.Backpack,
+105482846860147,rbxassetid://105482846860147,Settings icon,UI Icon,HUD settings button,1,StarterGui.GUI.HUD.Settings,
+119761949362125,rbxassetid://119761949362125,Player icon,UI Icon,Admin button,1,StarterGui.GUI.Frames.Admin,
+120623411385668,rbxassetid://120623411385668,Friend boost icon,UI Icon,Friend boost chip,1,StarterGui.GUI.Boosts.FriendBoost,
+138787751104353,rbxassetid://138787751104353,Index icon,UI Icon,HUD collection button,1,StarterGui.GUI.HUD.Index,
+97493315422791,rbxassetid://97493315422791,Shop icon,UI Icon,HUD shop button,1,StarterGui.GUI.HUD.Shop,
+78177596646611,rbxassetid://78177596646611,Hexagon (legacy),UI Texture,Older upgrade tree hex art,0,UpgradeController IMG table,Referenced in code as the owned/buyable/locked art
+78716776587262,rbxassetid://78716776587262,Dark Fortune,UI Icon,Upgrade tree luck chain icon,0,UpgradeConfig.Icons.luck,
+105077353817989,rbxassetid://105077353817989,Barracks,UI Icon,Upgrade tree capacity + podium icon,0,UpgradeConfig.Icons,
+70552367482504,rbxassetid://70552367482504,Coal Edge,UI Icon,Upgrade tree Rich Diet icon,0,UpgradeConfig.Icons.density,
+140261141615631,rbxassetid://140261141615631,Sharper Claws,UI Icon,Upgrade tree strength icon,0,UpgradeConfig.Icons.strength,
+113989263804952,rbxassetid://113989263804952,Default node mark,UI Icon,Upgrade tree core node icon,0,UpgradeConfig.Icons.core,
+6399401493,rbxassetid://6399401493,Tutorial beam,World Texture,Guide beam from player to objective,0,TutorialController,Beam texture - see guide-beam-recipe
+241650934,rbxassetid://241650934,Soft particle,World Texture,Poof and generic particle sprite,0,Effects + JuiceKit,Default soft blob
+6017523796,rbxassetid://6017523796,Shockwave ring,World Texture,Expanding ground ring,0,JuiceKit Juice.Shockwave,
+1039998940,rbxassetid://1039998940,Vignette,UI Texture,Loading screen edge darkening,0,ReplicatedFirst.LS,
+127768050243969,rbxassetid://127768050243969,Delete sound,Sound,Edit-mode store sound,0,SoundConfig,Sound not image - listed for completeness
+7464917496,rbxassetid://7464917496,Raid victory sound,Sound,Plays on wave cleared (aliased as Confetti),0,SoundConfig.RaidVictory,Sound not image
+125623877509633,rbxassetid://125623877509633,Raid lose sound,Sound,Plays when raiders break through,0,SoundConfig.RaidLose,Sound not image
