@@ -1,0 +1,61 @@
+{
+ "passed": 11,
+ "total": 11,
+ "steps": [
+  {
+   "step": "P7 six sprinkle shapes: 6-sided, end loop cuts, Subdivision, smooth, origin centred",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P7 one shared sprinkle material (6 users), Constant ramp, purple dominant, no stop fully saturated",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P7 weight-painted vertex group: top painted, underside/inner shell zero",
+   "ok": true,
+   "info": "4384/16832"
+  },
+  {
+   "step": "P7 menus set: Density / Poisson Disk / Collection / axis Y",
+   "ok": true,
+   "info": "{'Density Method': 'Density', 'Distribution Method': 'Poisson Disk', 'Instance Type': 'Collection', 'Alignment Axis': 'Y'}"
+  },
+  {
+   "step": "P7 mask wired as Distribution Mask (attribute Group), not Density",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P7 sprinkle count in range 250-1500, all 6 shapes used (Pick Instance)",
+   "ok": true,
+   "info": "605, 6 shapes"
+  },
+  {
+   "step": "P7 sprinkles only where painted",
+   "ok": true,
+   "info": "601/605"
+  },
+  {
+   "step": "P7 sprinkles rest on the icing (origin within 1.6 radii of the surface)",
+   "ok": true,
+   "info": "605/605"
+  },
+  {
+   "step": "P7 sprinkles lie flat (long axis tangent to the icing)",
+   "ok": true,
+   "info": "605/605"
+  },
+  {
+   "step": "P7 few overlapping pairs (centres closer than a sprinkle width) < 3 %",
+   "ok": true,
+   "info": "0/605"
+  },
+  {
+   "step": "P7 colour management look: Medium High Contrast",
+   "ok": true,
+   "info": "AgX - Medium High Contrast"
+  }
+ ]
+}

@@ -180,3 +180,34 @@ Not done yet: parts 6 (mug UV unwrap), 7 (sprinkle scattering with geometry node
   wall. `bmesh.ops.inset_region` does nothing on a lone face; `inset_individual` does. Meniscus 2.5 mm.
 - Part 5 fix: his two rim seams leave the icing shells as annuli cut from a dome (stretch 0.41). One more radial seam opens them
   into strips: 0.29, now 7/7.
+
+## Part 7 - Sprinkles (3:09:28-3:46:20)
+- Shift+RMB drag places the 3D cursor on a surface. Sprinkle = cylinder, **6 verts** (Subdivision multiplies: 32 would explode),
+  tiny radius; Subdivision gives a diamond until **Ctrl+R loop cuts near both ends** hold the caps round; shade smooth.
+- Repetition reads fake: make several shapes (short, long, bent, kinked). Put them in a **collection** (M > New Collection),
+  untick it so only the scattered copies show. **Origin to Geometry** so each spawns from its middle.
+- **Scatter on Surface** (new modifier in 5.0) on the icing: Instance Type Collection, **Pick Instance** on (else the whole
+  collection is one instance) + Reset Transform; raise Density; Transform > Alignment Axis cycled to Y (lie flat);
+  Randomize rotation 360 on Y + a little X; Surface Offset up slightly (they sink in wet icing a bit, not that much).
+- Limit where: **Weight Paint** mode (red = 1, blue = 0) a vertex group; turn on **Front Faces Only** in the brush settings or
+  it paints through; edit mode, weight 0, Assign to clear. Then plug the group into **Distribution Mask, not Density**
+  (Density would replace 900 with 0-1).
+- Overlaps: no circle packing; **Distribution Method Poisson Disk** (only with Density method) + Minimum Distance. Too high looks
+  tweezer-placed; keep it a bit chaotic and reroll Seed. Rigid body is overkill.
+- Colour: one shared material (Ctrl+L > Link Materials; the number shows users) with **Object Info > Random -> Color Ramp**,
+  interpolation **Constant** (real sprinkles are one batch colour each); one primary colour with splashes; never fully
+  saturated (contrast looks blow them out). Park the material in a spare slot on the icing to reach it. Sprinkles: a bit
+  shiny + **subsurface** (weight 1, radius 1,1,1, tiny scale): the difference between plastic and sugar.
+- View Transform AgX look: **Medium High Contrast** / High for finals (None is for grading), Very High for thumbnails.
+- Homework: sprinkles on the plate (apply its Solidify first so you paint the right side).
+
+### My rebuild (test_p7.py, 11/11)
+- Used his actual node group: `geometry_nodes_essentials.blend` ships in `5.3/datafiles/assets/nodes/`; appended
+  'Scatter on Surface' into a NODES modifier.
+- **Blender 5.3 API change**: modifier inputs are no longer ID properties. `mod["Socket_2"] = x` raises "id properties not
+  supported for this type". Now: `mod.properties.inputs.Socket_N.value = x`, menus take the item name ('Poisson Disk'),
+  attribute mode `sock.type = 'ATTRIBUTE'; sock.attribute_name = 'Group'`. Identifiers from `node_group.interface.items_tree`.
+- Weight paint emulated: outer shell only (BVH distance to the donut tells the shells apart = front faces only), weight from
+  the normal's up-component with a soft shoulder fade and a little hand jitter.
+- Result: 605 sprinkles, 6 shapes, 601/605 on painted area, 605/605 resting on the surface and lying flat, 0 overlapping
+  centres (min distance 6.8 mm). Instances read back through `depsgraph.object_instances` (parent == Icing).
