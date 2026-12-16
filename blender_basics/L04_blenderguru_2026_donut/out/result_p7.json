@@ -28,29 +28,29 @@
    "info": ""
   },
   {
-   "step": "P7 sprinkle count in range 250-1500, all 6 shapes used (Pick Instance)",
+   "step": "P7 sprinkle count in range 120-500, all 6 shapes used (Pick Instance)",
    "ok": true,
-   "info": "605, 6 shapes"
+   "info": "204, 6 shapes"
   },
   {
    "step": "P7 sprinkles only where painted",
    "ok": true,
-   "info": "601/605"
+   "info": "203/204"
   },
   {
    "step": "P7 sprinkles rest on the icing (origin within 1.6 radii of the surface)",
    "ok": true,
-   "info": "605/605"
+   "info": "204/204"
   },
   {
    "step": "P7 sprinkles lie flat (long axis tangent to the icing)",
    "ok": true,
-   "info": "605/605"
+   "info": "204/204"
   },
   {
    "step": "P7 few overlapping pairs (centres closer than a sprinkle width) < 3 %",
    "ok": true,
-   "info": "0/605"
+   "info": "0/204"
   },
   {
    "step": "P7 colour management look: Medium High Contrast",

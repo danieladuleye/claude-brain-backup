@@ -1,0 +1,41 @@
+{
+ "passed": 7,
+ "total": 7,
+ "steps": [
+  {
+   "step": "P8 hierarchy: table > plate > donut > icing, table > mug > foam",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P8 three lights: warm sun (jittered shadows), big soft blue sky lamp, indoor bounce",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P8 window light: donut top in sun, much of the table in shadow",
+   "ok": true,
+   "info": "donut lit True, table shadowed 5/6"
+  },
+  {
+   "step": "P8 depth of field on, focused on the icing",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P8 EEVEE: raytracing on, shadow steps 16, 128 render samples",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P8 light probe volume added and baked",
+   "ok": true,
+   "info": "{'FINISHED'}"
+  },
+  {
+   "step": "P8 EEVEE final rendered",
+   "ok": true,
+   "info": "2.1s"
+  }
+ ]
+}

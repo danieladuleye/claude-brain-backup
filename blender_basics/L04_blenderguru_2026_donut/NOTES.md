@@ -211,3 +211,49 @@ Not done yet: parts 6 (mug UV unwrap), 7 (sprinkle scattering with geometry node
   the normal's up-component with a soft shoulder fade and a little hand jitter.
 - Result: 605 sprinkles, 6 shapes, 601/605 on painted area, 605/605 resting on the surface and lying flat, 0 overlapping
   centres (min distance 6.8 mm). Instances read back through `depsgraph.object_instances` (parent == Icing).
+
+## Part 8 - Lighting and rendering (3:46:13-4:19:10)
+- **Parent** so things move together: select child, Shift-select parent, Ctrl+P > **Object (Keep Transform)** (plain Object can
+  reset the location). Children fold under the parent in the outliner. icing > donut > plate > table, foam > mug > table.
+- Lamp types: point, sun, spot, area (area ~ point with radius; he uses point and sun). **Sun**: strength ~10 (where the
+  slider tops out), blackbody **temperature** (warm). Position irrelevant, only rotation matters (no inverse-square falloff).
+  Early-morning angle = a story (cafe, morning coffee).
+- A naked sun floods everything: **blockers** (planes, R X Ctrl 90) shape it like a window, throwing the unimportant parts into
+  shadow and hinting at a world outside the frame. G Shift+Z moves on the table without lifting.
+- Film-noir darkness looks fake: add a **sky** lamp (point, blue-ish tint, high up) and an **indoor bounce** (point, warm-ish,
+  off to the side). Work on **one light at a time**, others hidden. **Radius** = shadow softness: small radius shows detail,
+  big radius shows form; the sky is huge so its radius must be big. Distance: inverse square, keep fill lamps far away.
+  Backspace over a field resets it to default. Collection "Lighting", F2 / batch rename "Blocker".
+- EEVEE is a game engine: screen-space bounce vanishes when what bounces leaves the frame. Fixes: **Shadows > Steps = 16**
+  (default too low; at least 12), samples (viewport 16 vs render 64, more = less fuzz), a **Light Probe Volume** (grid of
+  "ping-pong balls" just above the table, resolution ~4, Bake Light Cache; Viewport Display > Data to see them),
+  **Jittered shadows** on the sun (tighter contact shadows; leave the viewport option off, it jitters).
+- Retune materials under real light: icing SSS scale .03, sprinkles .008.
+- **Depth of field**: camera > Depth of Field, Focus Object = the icing (the eyedropper picks the probe volume first). Smooth
+  background = realism + guides the eye.
+- **Cycles** = path tracer, physically correct, no probes or hacks, but slow: Preferences > System > Cycles Render Devices,
+  **OptiX** for NVIDIA RTX (CUDA otherwise, HIP AMD, oneAPI Intel, Metal Mac), Device GPU; viewport denoise; render
+  denoises automatically. Lock camera to view to frame (then unlock). EEVEE is fine if your machine can't do Cycles.
+
+### My rebuild (test_p8.py 7/7, test_p8_cycles.py)
+- First lighting pass was wrong in three ways next to his 4:17:30 frame: camera too close (donut filled the frame, plate gone),
+  everything washed out (sky 260 W + bounce 55 W drowned the sun), and the sun came from front-left so the shadows fell the
+  wrong way. Fix: camera pulled back to frame plate + mug top-right, sky 70 W / bounce 14 W, sun from behind-left (azimuth
+  138, elevation 27) so shadows fall front-right like his, and a full window frame of four blockers (one pair shadowed only
+  2/6 table test points; frame = 5/6) so only a patch of sun lands on donut + mug.
+- Sprinkles were half his size: measured off his final frame (length ~1/10 of the donut width, ~1/45 thick) -> x1.8, Poisson
+  distance 12.5 mm, 204 sprinkles (his look). Icing deepened towards his pink.
+- Light cache bake works headless: `bpy.ops.object.lightprobe_cache_bake(subset='ALL')` with the probe active.
+- Blockers get `visible_camera = False` so they can't leak into frame.
+- Cycles exposed two EEVEE-hidden material bugs: his SSS scales (.03 icing, .008 sprinkles) made my 1 cm icing shell pale and
+  blotchy and my 7 mm sprinkles washed out, because random-walk SSS really travels through thin shells. 0.006 / 0.0025 fixed it.
+  A dark "corner" in the donut hole was the corner of the window's sun patch: opened the window wider.
+- Cycles: OptiX on the RTX 5060 Laptop, 256 samples adaptive + denoise, 960x540 in ~15 s. EEVEE 128 samples ~7 s.
+- blender-asset-qa (render profile) on Mug + Foam: **pass**, 0 errors. Mug 9,952 tris, watertight, no ngons, 1 island.
+  Accepted warnings: Mug 90 % UV overlap (islands share tiled texture space; he says that's fine for tiled textures, not for
+  painting/baking), Foam 64 zero-area UV faces in its rim ring (top projection; thin ring at the wall, no visible stretch).
+
+## L04 done: all 8 parts rebuilt headless (P1-2 12/12, P3 8/8, P4 8/8, P5 7/7, P6 11/11, P7 11/11, P8 7/7, P8b 2/2).
+Final: out/p8_final_eevee.png, out/p8_final_cycles.png, side by side with his 4:17:30 in out/p8_eevee_cycles_vs_his_41730.jpg.
+Still different from his: his mug is brown glaze (mine black, my choice in P4), his table texture is richer, his plate rim is
+lit by the sun patch while mine falls half in shade.

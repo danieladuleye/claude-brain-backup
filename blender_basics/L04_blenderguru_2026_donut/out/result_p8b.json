@@ -1,0 +1,16 @@
+{
+ "passed": 2,
+ "total": 2,
+ "steps": [
+  {
+   "step": "P8b Cycles on the GPU (OptiX preferred)",
+   "ok": true,
+   "info": "OPTIX: NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  {
+   "step": "P8b Cycles final rendered",
+   "ok": true,
+   "info": "9.0s"
+  }
+ ]
+}

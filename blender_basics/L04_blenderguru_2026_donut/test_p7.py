@@ -15,11 +15,11 @@ random.seed(7)
 
 # ---------------- sprinkle shapes: 6-vertex cylinder, loop cuts near the ends (tight round caps under Subdivision), smooth
 coll = bpy.data.collections.new('Sprinkles'); sc.collection.children.link(coll)
-R0 = 0.0021
+R0 = 0.0036                 # his final frame: sprinkle ~1/10 of the donut's width, ~1/45 thick (my first pass was half that)
 def sprinkle(name, length, bend=0.0, kink=0.0, radius=R0):
     bm = bmesh.new()
     bmesh.ops.create_cone(bm, cap_ends=True, segments=6, radius1=radius, radius2=radius, depth=length)
-    for zc in (length / 2 - 0.0011, -length / 2 + 0.0011) + ((0.0, length / 4, -length / 4) if (bend or kink) else ()):
+    for zc in (length / 2 - 0.0019, -length / 2 + 0.0019) + ((0.0, length / 4, -length / 4) if (bend or kink) else ()):
         bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zc), plane_no=(0, 0, 1))
     for v in bm.verts:                       # piped-and-snapped sprinkles: some bow, some kink
         t = v.co.z / (length / 2)
@@ -30,9 +30,10 @@ def sprinkle(name, length, bend=0.0, kink=0.0, radius=R0):
     o.modifiers.new('Subdivision', 'SUBSURF').levels = 2
     o.modifiers['Subdivision'].render_levels = 2
     return o
-shapes = [sprinkle('Sprinkle', 0.0150), sprinkle('Sprinkle.short', 0.0095), sprinkle('Sprinkle.long', 0.0190),
-          sprinkle('Sprinkle.bow', 0.0160, bend=0.0016), sprinkle('Sprinkle.kink', 0.0140, kink=0.0018),
-          sprinkle('Sprinkle.stub', 0.0065, radius=R0 * 1.05)]
+K = 1.8
+shapes = [sprinkle('Sprinkle', 0.0150 * K), sprinkle('Sprinkle.short', 0.0095 * K), sprinkle('Sprinkle.long', 0.0190 * K),
+          sprinkle('Sprinkle.bow', 0.0160 * K, bend=0.0016 * K), sprinkle('Sprinkle.kink', 0.0140 * K, kink=0.0018 * K),
+          sprinkle('Sprinkle.stub', 0.0065 * K, radius=R0 * 1.05)]
 for o in shapes:                            # Set Origin > Origin to Geometry: spawn point = middle of the sprinkle
     c = sum((Vector(b) for b in o.bound_box), Vector()) / 8
     o.data.transform(Matrix.Translation(-c))
@@ -113,8 +114,8 @@ setv('Randomize Rotation', (0.18, math.tau, 0.0))  # spin about the normal + a l
 setv('Surface Offset', R0 * 0.55)  # resting on the wet icing, slightly sunk
 sock('Distribution Mask').type = 'ATTRIBUTE'; sock('Distribution Mask').attribute_name = 'Group'
 area = sum(p.area * statistics.mean(w[i] for i in p.vertices) for p in icing.data.polygons)
-setv('Density', 1400 / max(area, 1e-6))  # aim ~1400 raw points before Poisson pruning
-setv('Minimum Distance', 0.0068)
+setv('Density', 600 / max(area, 1e-6))  # aim ~600 raw points before Poisson pruning
+setv('Minimum Distance', 0.0125)
 setv('Seed', 4)
 got = {n: sock(n).value for n in ('Density Method', 'Distribution Method', 'Instance Type', 'Alignment Axis')}
 check('P7 menus set: Density / Poisson Disk / Collection / axis Y', list(got.values()) == ['Density', 'Poisson Disk', 'Collection', 'Y'], got)
@@ -127,7 +128,7 @@ for inst in dg.object_instances:
     if inst.is_instance and inst.parent and inst.parent.original == icing:
         pts.append((inst.matrix_world.translation.copy(), inst.matrix_world.to_3x3().copy())); kinds.add(inst.object.original.name)
 n = len(pts)
-check('P7 sprinkle count in range 250-1500, all 6 shapes used (Pick Instance)', 250 <= n <= 1500 and len(kinds) == 6, f'{n}, {len(kinds)} shapes')
+check('P7 sprinkle count in range 120-500, all 6 shapes used (Pick Instance)', 120 <= n <= 500 and len(kinds) == 6, f'{n}, {len(kinds)} shapes')
 ib = bmesh.new(); ib.from_mesh(icing.data); itree = BVHTree.FromBMesh(ib); ib.verts.ensure_lookup_table(); ib.faces.ensure_lookup_table()
 imi = icing.matrix_world.inverted()
 masked = rest = flat = 0
@@ -149,7 +150,7 @@ check('P7 few overlapping pairs (centres closer than a sprinkle width) < 3 %', c
 
 # ---------------- icing a touch hotter, towards purple (223:46); AgX Medium High Contrast look
 ib_ = icing.active_material.node_tree.nodes['Principled BSDF']
-ib_.inputs['Base Color'].default_value = (*srgb_to_lin((0.93, 0.47, 0.86)).tolist(), 1)
+ib_.inputs['Base Color'].default_value = (*srgb_to_lin((0.95, 0.56, 0.76)).tolist(), 1)
 try:
     sc.view_settings.look = 'AgX - Medium High Contrast'
 except TypeError:
