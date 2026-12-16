@@ -1,0 +1,46 @@
+{
+ "passed": 8,
+ "total": 8,
+ "steps": [
+  {
+   "step": "P4 plate: one open surface (single rim boundary), no doubles/loose",
+   "ok": true,
+   "info": "{'nonmanifold': 0, 'boundary': 32, 'wire': 0, 'loose': 0, 'degenerate': 0, 'ngons': 1, 'flipped': 0}"
+  },
+  {
+   "step": "P4 plate stack Solidify > Subdivision",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P4 lattice added over donut + icing",
+   "ok": true,
+   "info": "operator"
+  },
+  {
+   "step": "P4 lattice applied to both and deleted",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P4 EEVEE with ray tracing on",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P4 materials: icing pink glossy w/ subsurface, near-black mug",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P4 table under the plate with a gap (no coplanar z-fighting)",
+   "ok": true,
+   "info": "gap 0.00050"
+  },
+  {
+   "step": "P4 EEVEE render written",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

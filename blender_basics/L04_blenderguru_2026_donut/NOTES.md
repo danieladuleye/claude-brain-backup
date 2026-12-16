@@ -88,3 +88,26 @@ modifiers exactly as his; applied; inflate emulated (headless, no sculpt viewpor
 falloff at the drip heads (what one Inflate dab does). Result 16,832 verts. Checked the icing's closest layer touches the donut.
 First try was too timid: small pulls left a nearly straight edge, so look at his silhouette (88:50) and match the amplitude.
 Also: positions captured before a Shrinkwrap are not where the geometry ends up - re-project them (BVH nearest) after applying.
+
+## Part 4 - Materials (1:30:13-2:03:46)
+- Plate: Circle (r 0.2, 32 verts, Fill N-Gon - an unfilled circle is just verts and doesn't render), E up, delete the top face,
+  Alt+click loop S out (slanted wall), E + right-click (cancel the move) + S out (flat rim), E Z up (lip). If you cancel an extrude
+  and click off you get **doubled verts**: select all, M > By Distance. Subdivision 2; inset the centre face far in (pinch hides
+  under the donut); Ctrl+R support loops or **Shift+E edge crease** (cheaper, less nice); Solidify (0.01, above Subdivision).
+- Lumps after the fact: **Shift+A > Lattice > Lattice Deform Selected** (new in 5.0) over donut+icing; resolution 4/4/3; scale the
+  middle row in (fried donuts are pale and less puffy around the oil line), raise a few points, then apply the Lattice modifier on
+  both and delete the lattice. H hide / Alt+H unhide. Multi-object edit mode also works for small tweaks.
+- F12 renders from the **camera**; F11 shows the last render; numpad 0 camera view; N panel View > **Camera to View** lock to fly it
+  (untick after!). Camera Viewport Display size only changes the viewport gizmo. Render slots + J to A/B compare.
+- EEVEE: Render properties > **Raytracing ON** (off by default; bounce light, crevices, reflections). Cycles = path tracing,
+  slower; he keeps EEVEE and compares at the end. Rendered viewport shading = live render.
+- Principled BSDF: Base Color, Metallic, Roughness (icing ~0.31). Never pure black/white or 100 % saturation.
+  **Subsurface** for food and skin: Weight 1 (0 or 1, not between), Scale = depth; **Radius defaults to 1/0.2/0.1 (red, for skin):
+  set it to 1/1/1 for food** (drag down across the three fields and type once).
+- The table is just a plane: model only what the camera sees.
+
+### My rebuild (test_p4.py, 8/8)
+Plate by his extrusion steps; lattice via `bpy.ops.object.lattice_add_to_selected()` (works headless in 5.3); EEVEE + ray tracing;
+materials as above. Bug caught by a check: plate's flat bottom sat exactly on the table plane (z-fighting) and its Solidify grew
+**downward** (floor normal faces down), sinking 9.5 mm into the table. Fix: measure the evaluated lowest point, put it 0.5 mm above
+the table, raycast the plate floor and seat the donut on it. Also I had deleted the default light in part 1; he keeps it - restored.
