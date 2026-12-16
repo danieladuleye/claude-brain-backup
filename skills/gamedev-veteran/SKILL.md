@@ -27,7 +27,7 @@ These are distilled from pro breakdowns (80.lv, Game Developer, GDC talks, Riot,
 | UI/UX | hierarchy list → safe areas → top items first → one style system → juice | tap ≥ 44 pt; one radius/stroke/padding family (measured); phone-res screenshot critic |
 | Icon/thumbnail | one subject, one action, light-separated, short caps hook | reads at 150 px; several variants for Roblox personalization (+8.5% avg qPTR) |
 | Sound | decide feel → layer transient/body/tail(/sub) → trim leading silence → variants | leading silence < 5 ms; LUFS per category (UI ≈ −20, SFX ≈ −16..−14); true peak ≤ −1 dBTP; 3–5 variants + ±5% pitch |
-| Game feel | instant response, wind-up/strike/recovery, hit stop 3–5 f, shake 0.1–0.3 s by distance, easing, pops | input→visible response ≤ 1 frame; every key action ticks the juice checklist |
+| Game feel | instant response, wind-up/strike/recovery, easing, pops. Tiers: small (trauma 0.1–0.2, no stop), medium (0.3–0.5, stop 0.04–0.06 s, 6–12 particles), large (0.7–1.0, stop 0.10–0.15 s, 20–40 particles, zoom). Shake = max × trauma², decaying, limited by distance | input→visible response ≤ 1 frame; repeat during the effect and change scenes, and state restores; reduce-shake option still readable |
 | Level design | metrics → sketch → grey blockout with landmarks + critical path → pinch/reveal, leading lines, framing → playtest | path times from speed (16 studs/s); spawn → first goal ≤ 5 s; next gate visible |
 | Roblox scripting | server authority, validated remotes, ProfileStore single data path, modules + bootstraps, engine systems first | every remote validated (type/range/rate/owner); no server code in ReplicatedStorage; best-practices check done |
 

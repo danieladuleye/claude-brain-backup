@@ -25,6 +25,20 @@ Checklist per player action (attack, pickup, buy, level-up). Each one gets:
 - **Easing everywhere:** nothing moves linearly. Use out-back for pop-ins and out-quad for settles.
 - **Numbers and rewards pop:** scale punch, colour flash, count-up tweens, coins flying to the counter.
 - **Restraint:** juice until the action communicates enough and fits the game. Too much shake overwhelms. Juice the **important** actions most; this is hierarchy again.
+- **Juice tiers** (from `gamedev-skills/game-feel`, engine-neutral). Shake uses **trauma**: offset = max × trauma², with trauma decaying about 1.2/s.
+
+  | Tier | Trauma | Hit stop | Particles | Extra | Events |
+  |---|---|---|---|---|---|
+  | small | 0.10–0.20 | none | 0–4 | tick SFX | footstep, coin, UI hover |
+  | medium | 0.30–0.50 | 0.04–0.06 s | 6–12 | flash | normal hit, landing, pickup |
+  | large | 0.70–1.00 | 0.10–0.15 s | 20–40 | flash, zoom, number | crit, boss, death, explosion |
+- **Test twice:**
+  - Repeat the action while its effect is still active.
+  - Change scenes mid-effect.
+  - Check that time scale, camera and sprite return to their original values.
+  - Give a late input during a freeze and check it registers when play resumes.
+- **One owner for game speed.** Overlapping hit stops keep the slowest speed until the last deadline. A hit during slow motion must never speed the game up. In multiplayer, use local visual feedback instead of slowing the simulation.
+- Accessibility: provide reduce-shake and reduce-flash options, and keep a readable outcome with them on.
 - Roblox mapping: hit stop is `AnimationTrack:AdjustSpeed(0)` on both rigs for a few frames, client-side. Shake is a camera offset via `RenderStepped` or a spring. Pops use TweenService with Back easing. Hit flash uses a Highlight.
 
 ## Level design
