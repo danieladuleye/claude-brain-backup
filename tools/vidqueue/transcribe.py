@@ -7,7 +7,7 @@ captions, then sets status.json subs = 'whisper'. Roughly 1-2x real time on this
 import argparse, json, os, subprocess, sys, tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from vidqueue import FFMPEG  # noqa: E402
+from vidqueue import FFMPEG, NOWIN  # noqa: E402
 
 
 def main():
@@ -15,7 +15,7 @@ def main():
     a = ap.parse_args()
     src = os.path.join(a.dir, 'v.mp4')
     wav = os.path.join(tempfile.gettempdir(), f'vq_{os.path.basename(os.path.normpath(a.dir))}.wav')
-    subprocess.run([FFMPEG, '-hide_banner', '-loglevel', 'error', '-y', '-i', src, '-ac', '1', '-ar', '16000', wav], check=True)
+    subprocess.run([FFMPEG, '-hide_banner', '-loglevel', 'error', '-y', '-i', src, '-ac', '1', '-ar', '16000', wav], check=True, creationflags=NOWIN)
     from faster_whisper import WhisperModel
     model = WhisperModel(a.model, device='cpu', compute_type='int8')
     segs, info = model.transcribe(wav, vad_filter=True, beam_size=1)

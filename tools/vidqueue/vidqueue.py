@@ -19,6 +19,10 @@ Stops (state 'paused: disk') when the drive has less than --min-free-gb free. Ru
 """
 import argparse, datetime, glob, json, os, re, shutil, subprocess, sys, time
 
+# The scheduled task runs under pythonw (no console); every child console program (yt-dlp, ffmpeg, python) would pop its own
+# window on screen. CREATE_NO_WINDOW keeps them all hidden.
+NOWIN = 0x08000000 if os.name == 'nt' else 0
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 def find_exe(name, globs=()):
@@ -48,6 +52,7 @@ NODE = find_exe('node', ['C:/Program Files/nodejs/node.exe'])
 
 def run(cmd, **kw):
     if cmd and cmd[0] == YTDLP and NODE: cmd = [cmd[0], '--js-runtimes', f'node:{NODE}'] + cmd[1:]
+    kw.setdefault('creationflags', NOWIN)
     return subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', **kw)
 
 VIDEO_EXT = ('.mp4', '.webm', '.mkv', '.mov', '.m4v')
@@ -246,7 +251,7 @@ def main():
         # scheduled-task entry: run every queue root listed in roots.txt next to this script, one after another
         roots = [l.strip() for l in open(os.path.join(HERE, 'roots.txt'), encoding='utf-8') if l.strip() and not l.startswith('#')]
         for r in roots:
-            subprocess.run([sys.executable, '-I', os.path.abspath(__file__), 'run', r] + sys.argv[2:])
+            subprocess.run([sys.executable, '-I', os.path.abspath(__file__), 'run', r] + sys.argv[2:], creationflags=NOWIN)
         return
     ap.add_argument('cmd', choices=['add', 'addlocal', 'run', 'status']); ap.add_argument('root'); ap.add_argument('urls', nargs='*')
     ap.add_argument('--tag', default=''); ap.add_argument('--min-free-gb', type=float, default=6.0)
