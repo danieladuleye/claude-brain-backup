@@ -1,4 +1,4 @@
-"""Headless Blender build of the M8 study rebuild (study only, never shipped).
+﻿"""Headless Blender build of the M8 study rebuild (study only, never shipped).
 Run: blender -b --factory-startup --python blender_build.py -- OUT.blend EP
 One object per panel (car_18 rule), each with Mirror X (Clipping, Merge 0.001) like his. Millimetres -> metres.
 Episode 2 shading (his 0:00-2:10): every panel Shade Smooth, character lines Mark Sharp (the chains each Sheet
@@ -25,7 +25,10 @@ def mat(name, rgb, rough=0.5, metal=0.0):
     return m
 PAINT = mat('M8_paint', (0.55, 0.57, 0.60), 0.35, 0.4)
 TRIM = mat('M8_trim_black', (0.03, 0.03, 0.035), 0.6)
-ROLE = {'arch_band': TRIM, 'rear_arch_band': TRIM, 'gill_vent': TRIM}
+GRILLE = mat('M8_gloss_black', (0.02, 0.02, 0.022), 0.45, 0.0)
+HOUSING = mat('M8_housing_dark', (0.06, 0.06, 0.065), 0.5)
+ROLE = {'arch_band': TRIM, 'rear_arch_band': TRIM, 'gill_vent': TRIM, 'intake_ducts': TRIM,
+        'kidney_grille': GRILLE, 'headlight_recess': HOUSING}
 INSIDE = {'gill_vent': None}          # the vent insert faces outward from its own walls: keep its winding
 
 root = bpy.data.objects.new(f'M8_ep{EP}_study', None); sc.collection.objects.link(root)

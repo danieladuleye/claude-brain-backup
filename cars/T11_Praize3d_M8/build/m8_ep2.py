@@ -59,7 +59,7 @@ FENDER_SHUT = [(849, -795, 902), (907, -822, 844), (935, -848, 792), (930, -851,
 RD_C2 = [(612, 972), (607, 962), (594, 928), (578, 880), (559, 797), (545, 725), (508, 553), (486, 400), (493, 282)]
 RD_C3 = [(1163, 995), (1163, 985), (1130, 909), (1109, 862), (1088, 816), (1055, 746), (988, 593), (935, 465),
          (867, 288)]
-SHUT_R = [(1397, 995), (1397, 985), (1352, 909), (1327, 862), (1303, 819), (1259, 748), (1199, 659), (1152, 586),
+SHUT_R = [(1407, 1037), (1400, 1000),(1352, 909), (1327, 862), (1303, 819), (1259, 748), (1199, 659), (1152, 586),
           (1099, 293)]   # rear shut line (quarter side); the rear door's edge sits GAP ahead of it
 SHARP_ROWS = (1, 4, 7)   # belt, shoulder crease, lower crease
 
@@ -99,7 +99,7 @@ def fender_rear(fen, C, M, L, ci, side_angs):
     T0 = a((945, -1142, 778), 'T0'); T1 = a((945, -1004, 792), 'T1'); T2 = a((945, -964, 792), 'T2')
     T3 = a((942, -921, 792), 'T3'); T4 = a((935, -848, 792), 'T4')
     B1 = a((927, -999, 779), 'B1'); B2 = a((926, -962, 776), 'B2'); B3 = a((925, -920, 781), 'B3')
-    B4 = a((922, -849, 781), 'B4')
+    B4 = a((934.4, -848.4, 781), 'B4')   # on the door's shut edge T4-R3: the ledge's step dies out at the shut line
     D0 = a((942, -1098, 702), 'D0'); R1 = a((930, -980, 703), 'R1'); R2 = a((932, -921, 702), 'R2')
     R3 = a((930, -851, 703), 'R3')
     D1 = a((946, -1100, 651), 'D1'); P1 = a((933, -971, 639), 'P1'); P2 = a((936, -907, 639), 'P2')
@@ -114,8 +114,8 @@ def fender_rear(fen, C, M, L, ci, side_angs):
     q = fen.f.append
     # shoulder line down to the ledge
     q((S0, S1, T1, T0)); q((S1, T2, T1)); q((S1, T3, T2)); q((S1, S2, T4, T3))
-    # the ledge (1 quad deep, its lower row steps in)
-    q((T1, T2, B2, B1)); q((T2, T3, B3, B2)); q((T3, T4, B4, B3))
+    # the ledge (1 quad deep, its lower row steps in); T0-T1-B1 closes its front end
+    q((T0, T1, B1)); q((T1, T2, B2, B1)); q((T2, T3, B3, B2)); q((T3, T4, B4, B3))
     # front: from the side grid's last column (shoulder, mid, lip at -62 deg) to the gill's leading edge
     q((S0, T0, M6)); q((T0, B1, D0, M6)); q((M6, D0, D1, L6)); q((L6, D1, D2, AP80)); q((AP80, D2, D3, AP92))
     q((AP92, D3, G1, SC))
@@ -200,7 +200,9 @@ def quarter(sail_top):
             row.append(P(x, p))
         rows.append(row)
     sh = shut_rear()
-    for r in range(1, 6): rows[r][0] = sh[r]                      # front column = the rear door's rear edge
+    # front column = the rear door's rear edge. Row 0 is the C-pillar foot: his door top rises to it (987 at Y 1128 ->
+    # 1037 at Y 1407, f_2566.5), so the window sill runs into the C-pillar with no step
+    for r in range(0, 6): rows[r][0] = sh[r]
     ids = s.grid(rows, 'q')
     s.mark(ids[0][:7]); s.mark(ids[4]); s.mark(ids[5][:5])       # trunk line, shoulder, arch top
     # body-colour band round the rear arch: outer = rear shut line below the shoulder, then the arch-top row.
@@ -217,10 +219,15 @@ def quarter(sail_top):
     s.strip(outer, lip)
     s.mark(lip)
     s.rear_lip = [s.v[i] for i in lip]
-    # C-pillar sail: one row of quads from the rail band's lower edge down to the trunk line, then the end fold
-    top = [s.add(p, ('st', i)) for i, p in enumerate(sail_top[0])]       # 6 points: r5..r10 of rail col 6
+    # C-pillar sail: one row of quads from the rail band's lower edge down to the trunk line, then the end fold.
+    # His side window runs on past the C-pillar foot to a rear corner W (f_2566.5, 42:46): window edge foot -> W ->
+    # rail, and two triangles foot-Q0[1]-W, W-Q0[1]-Q0[2] carry the rear shut line up into that corner. (Filling the
+    # foot-to-rail quad instead left a solid block in the window, circled by Daniel on 2026-12-15.)
+    top = [None] + [s.add(p, ('st', i)) for i, p in enumerate(sail_top[0]) if i > 0]   # rail col 6, rows r0..r4
     bot = ids[0][:6]
-    s.strip(bot, top)
+    W = s.add((820.0, 1484.0, 1059.0), 'win_corner')
+    s.f.append((bot[0], bot[1], W)); s.f.append((W, bot[1], bot[2]))
+    s.strip([W] + bot[2:], top[1:])
     c4, c5 = [s.add(p, ('se', i)) for i, p in enumerate(sail_top[1][:2])]
     s.f.append((top[5], bot[5], ids[0][6], c5)); s.f.append((c5, ids[0][6], ids[0][7], c4))
     return s

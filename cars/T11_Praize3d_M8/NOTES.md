@@ -635,3 +635,25 @@ Tools added for the measuring (`tools/`):
 2. Every calibration needs a two-point check against known geometry: hub to hub for the side, the mirror line plus one body edge for the top. A good registration score did not catch a 3% scale error.
 3. Measure widths as a widest-line table plus row offsets. That one rule gives the tumblehome on the doors and the quarter, and the rows stay level across panels.
 4. A gill is a frame round a hole plus a separate black insert. The paint panel never gets a black face painted on.
+
+## Episode 2 fixes after Daniel's review (2026-12-15)
+He circled six spots on the episode 2 render. All six were real; QA passed every time because open edges are allowed in the render profile. What each was, and the fix:
+
+| Spot | Cause | Fix |
+|---|---|---|
+| splitter corner (bottom of bumper) | the splitter row had one vert fewer than the row above it, so every quad past the blade foot was skewed one step and the outer corner had a triangle hole; a hard-coded `s2[6]` then pointed at the wrong vert | one splitter vert under each vert above (`face(540,196,-30)` added), `assert len(s2) == len(s1b)`, `s2[-1]` |
+| side notch at the bumper's front corner | the quad between the cheek's outer column and the side panel's front edge was never made | `quad(Hi[6], Mi[6], Ti[6], RX[1])` |
+| headlight / intake notches | every opening was see-through to the inner arch flange and the backs of panels | his kidney grille (episode 2, 1:07-1:57): surround turning 26 mm into the opening, a 28 mm centre divider, a 60 mm tunnel, 7 ridged slats; dark recesses (walls + back) behind the headlight and both intakes. Each is its own part (`m8_ep2_front.py`), placed on the hole's rim found by walking the panels' open edges between anchor points, so it follows any panel change |
+| block at the C-pillar | my sail filled the whole quad from the C-pillar foot to the rail. His side window runs on to a rear corner (Y 1484, Z 1059) and two triangles carry the shut line up into it | window corner vert + 2 triangles; his rear door top rises to the C-pillar foot (987 at Y 1128 to 1037 at Y 1407), so the door's top rear corner is now the foot itself: no step in the sill |
+| (found by the audit) fender ledge | the triangle T0-T1-B1 at the ledge's front end was missing, and the ledge's lower row stepped in at the door, leaving a sliver gap | the face was added; B4 now sits on the door's shut edge |
+
+New check: `build/hole_audit.py [EP]`, run after every build. For each part and each island it finds boundary loops that are not the island's own border, plus pinch verts (two holes touching). Every hole must be on the `INTENDED` list (gill slot, corner intake) or it is a defect. Exit code 1 on defects.
+
+After the fixes: hole audit 0 defects, QA pass (0 errors, 0 z-fighting, 0 back-to-back). The scene with mirror is 1310 v / 940 f / 1766 tris; his 45:30 scene was 2372 tris, which includes the tyre guides and blueprint planes.
+
+**Lessons**
+1. QA "pass" in the render profile says nothing about missing faces. Run the hole audit too, and look at close-ups of every corner where three or more panels meet.
+2. Building a strip from two rows needs equal lengths. Assert it. A silent off-by-one skews every quad after it.
+3. Never hard-code an index into a list that can grow (`s2[6]`). Use `[-1]` or a named vert.
+4. An opening with nothing behind it reads as broken, even when the real car has a hole there. Give every opening its part (grille, housing, duct), even a simple dark recess, before showing a render.
+5. Window outlines: trace the window opening's own verts (the corner where the sill meets the pillar). Filling between the pillar foot and the rail makes a block.

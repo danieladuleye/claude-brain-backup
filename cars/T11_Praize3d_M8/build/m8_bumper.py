@@ -74,6 +74,8 @@ def build():
     RX = [Ti[6], add(face(880, 400), ('RX', 1)), add(face(885, 331), ('RX', 2)), add(face(880, 270), ('RX', 3))]
     b.f.append((Ti[5], Ti[6], RO[0]))
     strip(RX, RO)
+    # corner where the cheek's outer column meets the side panel's front edge (was an open 4-sided hole)
+    quad(Hi[6], Mi[6], Ti[6], RX[1])
     # bottom bar: hole bottom edge (upper) and the bar's lower edge, blade foot -> outer corner
     BB0 = [bo[3], add(face(585, 262, 12), ('BB0', 1)), add(face(698, 262, 12), ('BB0', 2)), add(face(800, 262, 12), ('BB0', 3)), RO[3]]
     BB1 = [bo[4], add(face(585, 236), ('BB1', 1)), add(face(722, 236), ('BB1', 2)), add(face(822, 236), ('BB1', 3)), RX[3]]
@@ -88,8 +90,13 @@ def build():
     strip(s1, s0)
     # splitter row runs on under the intake bar to the outer foot
     tip = add(face(470, 193, -40), ('S2', 3))   # the splitter wedge sticks forward most at the blade foot (54:14)
-    s2 += [tip, add(face(600, 205, -10), ('S2', 4)), add(face(722, 205, -6), ('S2', 5)), add(face(800, 190, -6), ('S2', 6))]
+    # one splitter vert under each vert above it: s1 ends at the blade's middle foot (bm4), then the blade's outer foot
+    # (bo4) and the bar bottom BB1. (Was one vert short: every quad past the blade foot was skewed by one step and the
+    # outer corner had a triangle hole, the "splitter corner" Daniel circled on 2026-12-15.)
+    s2 += [tip, add(face(540, 196, -30), ('S2', 'b')), add(face(600, 205, -10), ('S2', 4)),
+           add(face(722, 205, -6), ('S2', 5)), add(face(800, 190, -6), ('S2', 6))]
     s1b = s1 + [bo[4], BB1[1], BB1[2], BB1[3]]
+    assert len(s2) == len(s1b), (len(s2), len(s1b))
     strip(s2, s1b)
     # ---- side panel: wraps from the intake's outer frame back to the arch flange (side view grid, 4 cols x 4 rows)
     # columns front -> rear; rows top -> bottom. Front column is the ring's outer edge RX (front view) at its own Y.
@@ -115,7 +122,7 @@ def build():
         else:
             strip(grid[r], grid[r + 1])
     # bar's outer foot joins the side panel's front-bottom corner and the splitter end
-    b.f.append((RX[3], BB1[3], grid[4][0])); b.f.append((BB1[3], s2[6], grid[4][0]))
+    b.f.append((RX[3], BB1[3], grid[4][0])); b.f.append((BB1[3], s2[-1], grid[4][0]))
     return {'bumper': b}
 
 if __name__ == '__main__':

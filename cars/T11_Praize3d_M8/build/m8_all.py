@@ -9,6 +9,9 @@ def build(ep=1):
         import m8_ep2
         P.update(m8_ep2.build(P['roof'], P['fender']))
     P.update(m8_bumper.build())
+    if ep >= 2:
+        import m8_ep2_front
+        P.update(m8_ep2_front.build(P))
     return P
 
 if __name__ == '__main__':
