@@ -1,0 +1,42 @@
+[
+ {
+  "step": "cylinder with 8 sides",
+  "ok": true,
+  "info": "16"
+ },
+ {
+  "step": "trunk taller after grabbing top face",
+  "ok": true,
+  "info": "1.6"
+ },
+ {
+  "step": "extruded ring is a cone (12 base + 12 tip verts)",
+  "ok": true,
+  "info": "24"
+ },
+ {
+  "step": "loop cut adds 12 verts",
+  "ok": true,
+  "info": "36"
+ },
+ {
+  "step": "3 canopy tiers, shrinking",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "shade smooth by angle applied",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "render saved",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "tree stays low poly (<300 faces)",
+  "ok": true,
+  "info": "82"
+ }
+]
