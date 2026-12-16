@@ -1,0 +1,57 @@
+{
+ "core": {
+  "sheet": "C:/Users/Eriol/claude-brain-backup/research/demo_2026-12-16/vfx\\core.png",
+  "grid": 4,
+  "frames": 16,
+  "additive": true,
+  "roblox": {
+   "FlipbookLayout": "Grid4x4",
+   "FlipbookMode": "OneShot",
+   "LightEmission": 1
+  }
+ },
+ "glow": {
+  "sheet": "C:/Users/Eriol/claude-brain-backup/research/demo_2026-12-16/vfx\\glow.png",
+  "grid": 4,
+  "frames": 16,
+  "additive": true,
+  "roblox": {
+   "FlipbookLayout": "Grid4x4",
+   "FlipbookMode": "OneShot",
+   "LightEmission": 1
+  }
+ },
+ "ring": {
+  "sheet": "C:/Users/Eriol/claude-brain-backup/research/demo_2026-12-16/vfx\\ring.png",
+  "grid": 4,
+  "frames": 16,
+  "additive": true,
+  "roblox": {
+   "FlipbookLayout": "Grid4x4",
+   "FlipbookMode": "OneShot",
+   "LightEmission": 1
+  }
+ },
+ "sparks": {
+  "sheet": "C:/Users/Eriol/claude-brain-backup/research/demo_2026-12-16/vfx\\sparks.png",
+  "grid": 4,
+  "frames": 16,
+  "additive": true,
+  "roblox": {
+   "FlipbookLayout": "Grid4x4",
+   "FlipbookMode": "OneShot",
+   "LightEmission": 1
+  }
+ },
+ "slash": {
+  "sheet": "C:/Users/Eriol/claude-brain-backup/research/demo_2026-12-16/vfx\\slash.png",
+  "grid": 4,
+  "frames": 16,
+  "additive": true,
+  "roblox": {
+   "FlipbookLayout": "Grid4x4",
+   "FlipbookMode": "OneShot",
+   "LightEmission": 1
+  }
+ }
+}

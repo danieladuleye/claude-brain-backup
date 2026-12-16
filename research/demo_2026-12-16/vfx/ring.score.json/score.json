@@ -1,0 +1,39 @@
+{
+ "pass": true,
+ "fail_checks": [],
+ "checks": {
+  "size_pow2": true,
+  "grid_ok": true,
+  "border_clear": true,
+  "peak_early": true,
+  "fade_out": true,
+  "fade_in": true,
+  "reads_small": true,
+  "overdraw": true,
+  "dark_additive": true
+ },
+ "frames": 16,
+ "peak_frame": 3,
+ "energy": [
+  0.0,
+  0.0431,
+  0.1005,
+  0.1053,
+  0.1015,
+  0.0921,
+  0.0796,
+  0.0655,
+  0.0514,
+  0.0382,
+  0.0266,
+  0.017,
+  0.0096,
+  0.0043,
+  0.0012,
+  0.0
+ ],
+ "peak_alpha_coverage": 0.105,
+ "reads_small_iou": 0.977,
+ "max_border_alpha": 0.0,
+ "colour_bins": 1
+}
