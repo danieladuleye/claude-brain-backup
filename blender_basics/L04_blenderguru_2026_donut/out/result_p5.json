@@ -1,0 +1,36 @@
+{
+ "passed": 5,
+ "total": 6,
+ "steps": [
+  {
+   "step": "P5 map sets written (4 sets x 4 maps)",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P5 table: 3 maps wired, colour sRGB, others Non-Color",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P5 plate unwrapped",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "step": "P5 icing seams marked along both rims",
+   "ok": true,
+   "info": "570"
+  },
+  {
+   "step": "P5 icing UV stretch low (area-ratio spread < 35 %)",
+   "ok": false,
+   "info": "cv 0.411"
+  },
+  {
+   "step": "P5 donut displacement into Material Output, method BOTH",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

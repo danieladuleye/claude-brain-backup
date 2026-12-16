@@ -70,7 +70,8 @@ def zorig(zm):            # his cage heights (metres above the foot) -> object s
 
 bm = bmesh.new(); bm.from_mesh(mug.data)
 # 50:17 Ctrl+R on the body near the top so one body face matches the handle's end (an edge-ring cut: body only, so done before the handle exists)
-bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zorig(0.218)), plane_no=(0, 0, 1), dist=1e-6)
+for zc in (0.198, 0.231):   # two cuts so the join face sits under the rim and is about the tube's height (his join is below the rim)
+    bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, zorig(zc)), plane_no=(0, 0, 1), dist=1e-6)
 bm.faces.ensure_lookup_table()
 def outer_x_face(zlo, zhi):
     c = [f for f in bm.faces if f.normal.x > 0.5 and abs(f.calc_center_median().y) < 0.02 and zlo < f.calc_center_median().z < zhi
@@ -82,7 +83,7 @@ check('P2 handle base face is centred on +X (red line through its middle)', base
       base.calc_center_median() if base else None)
 def ang(n):
     return math.atan2(n.z, n.x)
-def extrude_to(face, tgt, new_n, height=None):
+def extrude_to(face, tgt, new_n, height=None, width=None):
     """E (or Ctrl+RMB): extrude the face, move its centre to tgt, turn it about Y only so its normal is new_n; optional thin to height"""
     r = bmesh.ops.extrude_face_region(bm, geom=[face])
     nf = [g for g in r['geom'] if isinstance(g, bmesh.types.BMFace)][0]
@@ -98,20 +99,23 @@ def extrude_to(face, tgt, new_n, height=None):
         for v in nf.verts:
             d = (v.co - tgt).dot(up)
             v.co += up * ((height / 2) * (1 if d > 0 else -1) - d)
+    if width is not None:           # the face's Y size: the belly face is ~6.9 cm wide, his handle is a round tube, so taper to square
+        for v in nf.verts:
+            v.co.y = (width / 2) * (1 if v.co.y > tgt.y else -1)
     nf.normal_update()
     return nf
-body_face = outer_x_face(zorig(0.218), zorig(0.2462))   # picked now, before handle faces exist in that height band
+body_face = outer_x_face(zorig(0.198), zorig(0.231))   # picked now, before handle faces exist in that height band
 c0 = base.calc_center_median().copy(); n0 = base.normal.copy()
 # 45:12 E along the normal (short), G up, R; 47:14 Ctrl+R on that stub pulled down to the base (= a short first segment)
-face = extrude_to(base, c0 + n0 * 0.004, n0)
+face = extrude_to(base, c0 + n0 * 0.010 + Vector((0, 0, 0.004)), Vector((0.85, 0, 0.53)).normalized(), width=0.05)
 path = [(0.1826, 0.0944), (0.211, 0.1203), (0.239, 0.1534), (0.2525, 0.1864), (0.244, 0.2147),
-        (0.2204, 0.2289), (0.1944, 0.2289), (0.1732, 0.226)]
+        (0.2204, 0.2289), (0.1944, 0.2259), (0.1732, 0.214)]
 prev = face.calc_center_median().copy()
 for i, (x, zm) in enumerate(path):
     tgt = Vector((x, 0, zorig(zm)))
     nxt = Vector((path[i + 1][0], 0, zorig(path[i + 1][1]))) if i + 1 < len(path) else tgt + (tgt - prev)
     tangent = ((tgt - prev).normalized() + (nxt - tgt).normalized()).normalized()
-    face = extrude_to(face, tgt, tangent, height=0.033)
+    face = extrude_to(face, tgt, tangent, height=0.033, width=(0.045 if i == 0 else 0.034))
     prev = tgt
 end_face = face
 check('P2 handle extruded in 8 steps', len(path) == 8)

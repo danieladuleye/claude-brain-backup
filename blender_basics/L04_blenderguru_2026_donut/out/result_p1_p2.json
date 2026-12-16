@@ -40,7 +40,7 @@
   {
    "step": "P2 body join face found on the body wall (x < 0.13)",
    "ok": true,
-   "info": "<Vector (0.1120, 0.0000, 0.0979)>"
+   "info": "<Vector (0.1167, 0.0000, 0.0803)>"
   },
   {
    "step": "P2 handle bridged into the body (4 new faces)",

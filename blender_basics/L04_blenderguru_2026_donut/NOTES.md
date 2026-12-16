@@ -111,3 +111,16 @@ Plate by his extrusion steps; lattice via `bpy.ops.object.lattice_add_to_selecte
 materials as above. Bug caught by a check: plate's flat bottom sat exactly on the table plane (z-fighting) and its Solidify grew
 **downward** (floor normal faces down), sinking 9.5 mm into the table. Fix: measure the evaluated lowest point, put it 0.5 mm above
 the table, raycast the plate floor and seat the donut on it. Also I had deleted the default light in part 1; he keeps it - restored.
+
+## Handle v3 (after Daniel's review: "nothing like his, looks deformed")
+He was right: v2 passed every check and the front outline, but from any other angle it was a **flat strap twisted at the top**.
+- Cause 1: the handle kept the full 6.9 cm width of the 14-gon belly face while being 3.3 cm thick (2:1 strap). His handle is a
+  round tube. Fix: taper the face's Y size to 5 cm on the stub, 3.4 cm after (square cross-section -> round under subdivision).
+- Cause 2: the base face slopes 45 degrees down-out and the path turned up at once, dragging a thin fin down the body. Fix: a
+  1 cm stub straight out of the belly (tilted up ~30 degrees) before the curve.
+- Cause 3: the top joined at the rim and bulged above it; his meets the body clearly under the rim. Fix: join face between two
+  cuts at 19.8 and 23.1 cm, about the tube's height.
+Lesson: a front orthographic overlay only proves one projection. **Always review at least one 3/4 view and one back view next
+to his frames before calling a shape done**, and compare cross-sections (width vs thickness), not only silhouettes.
+Also: D:\Assets went offline mid-session (drive not mounted), taking the source video with it; keep the key 1080p grabs in the
+lesson folder as they're made.
