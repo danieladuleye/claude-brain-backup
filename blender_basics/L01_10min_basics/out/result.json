@@ -1,0 +1,47 @@
+[
+ {
+  "step": "add at 3D cursor",
+  "ok": true,
+  "info": "(3.0, 0.0, 0.0)"
+ },
+ {
+  "step": "duplicate+G/R/S",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "extrude (cube 6 faces -> 10)",
+  "ok": true,
+  "info": "10"
+ },
+ {
+  "step": "inset adds a ring of 4 faces",
+  "ok": true,
+  "info": "14"
+ },
+ {
+  "step": "bevel with 3 segments",
+  "ok": true,
+  "info": "6"
+ },
+ {
+  "step": "per-face material slots",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "4 light types",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "step": "render image saved",
+  "ok": true,
+  "info": "C:/Users/Eriol/claude-brain-backup/blender_basics/L01_10min_basics/out\\l01_render.png"
+ },
+ {
+  "step": "project saved",
+  "ok": true,
+  "info": ""
+ }
+]
