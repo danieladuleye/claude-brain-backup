@@ -124,3 +124,26 @@ Lesson: a front orthographic overlay only proves one projection. **Always review
 to his frames before calling a shape done**, and compare cross-sections (width vs thickness), not only silhouettes.
 Also: D:\Assets went offline mid-session (drive not mounted), taking the source video with it; keep the key 1080p grabs in the
 lesson folder as they're made.
+
+## Part 5 - Texturing (2:03:46-2:35:40)
+- Image Texture into Base Color looks like a print on cardboard: real surfaces need **PBR map sets** (he uses Poliigon; free
+  account). Blender 5.0 treats names containing 1001-2000 as UDIMs: switch the node to Single Image.
+- Shading workspace (he joins the file browser/image editor away and splits a big Shader Editor on the right). Material Preview =
+  fake HDRI lighting to judge materials.
+- Wiring by hand: Base Color map = **sRGB**; every other map = **Non-Color**. Normal map (purple) -> **Normal Map node** -> Normal
+  (colour to vector). Roughness map -> Roughness (unplug it if you want a buffed/epoxy look). ORM is for game engines; AO rarely
+  needed; base colour + normal + roughness = 90 % of materials. The Poliigon add-on does all of this in one click.
+- Textures are 2D: objects need UVs. Plate: Tab, A, **U > Unwrap (Angle Based)**; in UV Editing, S/R/G the islands to size the
+  texture (30x30 cm scans). Torus primitives come with UVs, but extrusions and lattice changes break them: icing gets seams
+  (**Ctrl+E > Mark Seam**) on the outer rim and the inner rim, then Unwrap. Ctrl+RMB drag cuts node links.
+- Icing: disconnect the captured colour (keep the bump/roughness), restore his pink + subsurface 1/1/1.
+- Donut: the scanned donut map fits the torus UVs directly. Displacement map -> Displacement node -> **Material Output
+  Displacement**, material Settings > Displacement = **Displacement and Bump** (EEVEE now supports it), plus a Subdivision (3)
+  so there is geometry to push. Restore subsurface.
+
+### My rebuild (test_p5.py, 5/6)
+No Poliigon account (I won't create accounts) and no downloads while Daniel was away, so `tex_gen.py` makes original map sets
+with numpy: concrete (mottling, grain, air pits), speckled ceramic, icing sugar crystals, fried dough (golden crust, pale oil
+band, pores). Wired exactly his manual way. Honest fail: icing UV area-ratio spread 0.41 (target < 0.35) after rim seams +
+Angle Based; the thin rim strip skews it. Donut displacement scale 0.004 m (his 0.12 is in the add-on's own units).
+Not done yet: parts 6 (mug UV unwrap), 7 (sprinkle scattering with geometry nodes), 8 (lighting, final render).
