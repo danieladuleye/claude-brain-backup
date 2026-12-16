@@ -1,2 +1,3 @@
 # queue roots processed by `vidqueue.py runall` (the ClaudeVideoQueue scheduled task runs this at logon and hourly)
 D:/Assets/05 Guides and Research/Stylized Modelling Videos
+C:/Users/Eriol/Video Study/Rescan 1fps

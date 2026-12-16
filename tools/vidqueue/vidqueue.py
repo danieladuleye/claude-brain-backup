@@ -45,16 +45,73 @@ def log(root, msg):
 def run(cmd, **kw):
     return subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace', **kw)
 
+VIDEO_EXT = ('.mp4', '.webm', '.mkv', '.mov', '.m4v')
+
+def local_id(path):
+    import hashlib
+    return 'L' + hashlib.sha1(os.path.abspath(path).lower().encode('utf-8')).hexdigest()[:10]
+
 def read_queue(root):
+    """URL lines: 'URL tag'. Local lines: 'local|ABS PATH|tag' (videos already on disk)."""
     q = os.path.join(root, 'queue.txt')
     if not os.path.exists(q): return []
     out = []
     for line in open(q, encoding='utf-8'):
         line = line.strip()
         if not line or line.startswith('#'): continue
+        if line.startswith('local|'):
+            _, path, tag = (line.split('|') + [''])[:3]
+            out.append((local_id(path), 'local|' + path, tag)); continue
         url, _, tag = line.partition(' ')
         if vid_id(url): out.append((vid_id(url), url, tag.strip()))
     return out
+
+def add_local(root, paths, tag):
+    """add video files already on disk (files, or folders searched recursively); only sheets are kept for these"""
+    os.makedirs(root, exist_ok=True)
+    have = {v for v, _, _ in read_queue(root)}
+    files = []
+    for p in paths:
+        if os.path.isdir(p):
+            for dp, _, fs in os.walk(p):
+                files += [os.path.join(dp, f) for f in sorted(fs) if f.lower().endswith(VIDEO_EXT)]
+        elif p.lower().endswith(VIDEO_EXT): files.append(p)
+    n = 0
+    with open(os.path.join(root, 'queue.txt'), 'a', encoding='utf-8') as f:
+        for p in files:
+            p = os.path.abspath(p); v = local_id(p)
+            if v in have or '|' in p: continue
+            f.write(f'local|{p}|{tag}\n'); have.add(v); n += 1
+    print(f'added {n} local files, queue now {len(have)}')
+
+def process_local(root, vid, src, tag):
+    """1 fps frames into a temporary folder, deduped sheets, then the temporary frames are removed (the source video
+    stays where it is and is never modified; full-resolution grabs come from it)"""
+    d = os.path.join(root, vid); os.makedirs(d, exist_ok=True)
+    st = load_status(d); st.update(src=src, tag=tag, title=os.path.basename(src),
+                                   channel=os.path.basename(os.path.dirname(src)), subs=st.get('subs', 'local'))
+    if st.get('done'): return 'done'
+    if not os.path.exists(src):
+        st['error'] = 'missing source'; save_status(d, st); return 'error'
+    tmp = os.path.join(d, '_f1_tmp'); os.makedirs(tmp, exist_ok=True)
+    base = [FFMPEG, '-hide_banner', '-loglevel', 'error', '-y']
+    tail = ['-i', src, '-vf', 'fps=1,scale=960:-2', '-q:v', '4', '-start_number', '1', os.path.join(tmp, 's_%05d.jpg')]
+    r = run(base + ['-hwaccel', 'cuda'] + tail)
+    if r.returncode != 0 or not os.listdir(tmp): r = run(base + tail)
+    n = len(os.listdir(tmp))
+    if not n:
+        st['error'] = 'frames: ' + r.stderr.strip()[-300:]; save_status(d, st); shutil.rmtree(tmp, ignore_errors=True)
+        return 'error'
+    _, distinct, ns = sheets(tmp, os.path.join(d, 'sheets'))
+    side =os.path.splitext(src)[0]                     # a transcript next to the source from an earlier study
+    for ext in ('.txt', '.vtt', '.srt'):
+        if os.path.exists(side + ext):
+            shutil.copyfile(side + ext, os.path.join(d, 'transcript' + ext)); st['subs'] = 'beside source'; break
+    shutil.rmtree(tmp, ignore_errors=True)
+    st.update(frames=n, duration=n, distinct=distinct, sheets=ns, done=True); st.setdefault('studied', False)
+    st.pop('error', None); save_status(d, st)
+    log(root, f'{vid} done (local): {st["title"]} | {n} s, {distinct} distinct, {ns} sheets')
+    return 'done'
 
 def add(root, urls, tag):
     os.makedirs(root, exist_ok=True)
@@ -186,12 +243,13 @@ def main():
         for r in roots:
             subprocess.run([sys.executable, '-I', os.path.abspath(__file__), 'run', r] + sys.argv[2:])
         return
-    ap.add_argument('cmd', choices=['add', 'run', 'status']); ap.add_argument('root'); ap.add_argument('urls', nargs='*')
+    ap.add_argument('cmd', choices=['add', 'addlocal', 'run', 'status']); ap.add_argument('root'); ap.add_argument('urls', nargs='*')
     ap.add_argument('--tag', default=''); ap.add_argument('--min-free-gb', type=float, default=6.0)
     ap.add_argument('--height', type=int, default=1080)
     args = ap.parse_args()
     root = os.path.abspath(args.root)
     if args.cmd == 'add': add(root, args.urls, args.tag); index(root); return
+    if args.cmd == 'addlocal': add_local(root, args.urls, args.tag); index(root); return
     if args.cmd == 'status': print('\n'.join(index(root))); return
     if not (FFMPEG and YTDLP): sys.exit(f'missing ffmpeg={FFMPEG} yt-dlp={YTDLP}')
     lock = os.path.join(root, 'queue.lock')
@@ -200,12 +258,25 @@ def main():
     open(lock, 'w').write(str(os.getpid()))
     try:
         log(root, f'run start, pid {os.getpid()}')
+        tried = set()
         while True:
-            todo = [q for q in read_queue(root) if not load_status(os.path.join(root, q[0])).get('done')
-                    and not load_status(os.path.join(root, q[0])).get('error')]
+            todo = []
+            for q in read_queue(root):
+                st = load_status(os.path.join(root, q[0]))
+                if st.get('done') or q[0] in tried or st.get('tries', 0) >= 3: continue
+                todo.append(q)
             if not todo: break
             vid, url, tag = todo[0]
-            res = process(root, vid, url, tag, args)
+            tried.add(vid)
+            d = os.path.join(root, vid); os.makedirs(d, exist_ok=True)
+            st = load_status(d); st['tries'] = st.get('tries', 0) + 1; st.pop('error', None); save_status(d, st)
+            try:
+                res = process_local(root, vid, url[6:], tag) if url.startswith('local|') else process(root, vid, url, tag, args)
+            except Exception as e:                      # one bad video never stops the queue
+                st = load_status(d); st['error'] = f'{type(e).__name__}: {e}'[:400]; save_status(d, st)
+                log(root, f'{vid} crashed: {st["error"]}'); res = 'error'
+            if res == 'done':
+                st = load_status(d); st.pop('tries', None); save_status(d, st)
             index(root)
             if res == 'disk': break
             open(lock, 'w').write(str(os.getpid()))           # refresh the lock's time
