@@ -30,7 +30,7 @@ The car games' pages list update dates but not what changed, so I couldn't confi
 3. **A goal exists for day 1, day 7 and day 30.**
 4. **New zones ship as weekly updates,** each with an admin abuse event.
 
-## Pick 1: win cars, then race them
+## Pick 2: win cars, then race them
 
 **What gets bigger.** Your garage row fills car by car, and your best car sits on a stand at the front. A board at the strip shows your best time next to the server's best.
 
@@ -46,7 +46,7 @@ The car games' pages list update dates but not what changed, so I couldn't confi
 | Day 7 | Second and third docks with better containers. Engine levels for favorite cars. Index half full. The weekly limited car and a weekly race ladder |
 | Day 30 | Rebirth for a bigger garage and a luck boost. New themed ports (desert, snow, neon city) from weekly updates. A longer 402m strip for top cars |
 
-## Pick 2 (new): net sea animals for your aquarium
+## Pick 1 (new): net sea animals for your aquarium
 
 **Fantasy.** You throw a net off a pier, catch sea animals and fill your own giant aquarium. Kids know crabs, sharks, turtles, octopuses and whales.
 
