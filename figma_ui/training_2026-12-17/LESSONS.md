@@ -300,3 +300,14 @@ Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/212715
 - Footer bar: "Lvl 100" with the number in gold, a white XP bar with an orange fill, then gold SKIP and green CLAIM tiles.
 - Recolouring image clones (tickets, cash): tint with a COLOR blend layer over a masked clone instead of editing fills. Works on PNG rects and vectors alike.
 - Gap left: the item renders. The pack uses painted 3D clover, cash stack, wheel and mystery box. Mine are flat-ish clones. Next time pull renders from a free pack or ui-resources instead.
+
+## Pack study 15: RoAssets Index (collection) panel
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:30). Build: builds/roassets-index-v1.png. Self score 8/10.
+- Same shell, header swapped to sky blue (#8ee0ff > #6cc6fb > #56b0f5 with a lighter #7ccbfd bottom band, edge #0f4c93), faint stripe sheen, and a big tilted watermark of the panel icon at about 18% opacity in the header.
+- Breakout icon: the book sits half outside the panel's top-left corner, tilted about 10 degrees, roughly 1.4x the header height. That overlap is what makes it look "designed".
+- Grid of 120x121 cells, 8px gaps, inside a clipping frame so the third row is cut off (reads as scrollable). Thin grey scroll thumb on the right.
+- Cell recipe: radial grey glass body, 8 white sunburst wedges at 12% opacity, dark vignette at the edges, soft top shine, 3px inner border coloured by rarity (common #c3c7c6, uncommon #98dc52, rare #5ad6ea).
+- Text stack per cell: rarity name (10px, tinted to the rarity), income in yellow-green (#e6ff52, 13px), item name at the bottom (14px). All Fredoka One with dark outside strokes.
+- Locked items are pure black silhouettes. Trick: clone the icon as a mask and put a black rect over it, so any PNG or vector becomes a silhouette without touching the source.
+- Right side: a column of rarity filter buttons (white, ice blue, purple, gold, red, rainbow) using the usual body + darker lip + top shine stack. Rainbow = horizontal 7-stop gradient with a vertical light-to-dark overlay on top.
+- Gap: unlocked item art. The pack uses painted renders (taped orange box, cash stack, glossy clover). Mine are recoloured clones of the pasted vector pack.
