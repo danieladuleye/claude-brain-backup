@@ -216,3 +216,16 @@ Recipe notes:
 - Empty slot: dark square with a 2px L tick on the top-left corner only, label in mono caps under it with wide letter spacing.
 - HUD band: teal gradient strip with small up-triangles as markers, then a pill bar of repeated chevrons.
 - Weak spot: the character render. A flat block figure reads as a placeholder; use a real free render or Roblox avatar image next time.
+
+## Frames study 8: cyberpunk HP bar + hotbar (anita, same commission), v1, self score 8.6
+
+Source: anita (@anqtas) on X, "cyberpunkish whole game ui commission", Dec 16 2026, https://x.com/anqtas/status/2133282638060507207 (public image, HP bar, media HZrxQJnWYAA1xiL, 937x269).
+Build: builds/cyberpunk-hpbar-v1.png. Figma page "Tutorial 13 - Frames study", 1:1 at 937x269.
+Measured recipe (pixel sampled):
+- HP bar: chamfer TL/BR 10. Vertical gradient: dark edge #306460, top highlight #7dd6cd at 7%, #6bc1b5, #4e958f mid, #318b82, deep band #0b7c6b at 75%, lift #1b968b at 90%, dark lip #0e4138. Then a 1.4px olive bevel #8da58f under it. Masked diagonal stripes 7px apart at 7% white.
+- Frame: two chamfered outlines 4px apart (#6d7577 outer, #828a84 inner, chamfer 15 and 12). Small bright tabs (#b9c1a8, 10x3) sit on the inner line at four points.
+- End caps: ring 12px + 4px dot + small outlined diamond, linked to the frame with short lines.
+- Top ornament: outlined diamond plate with an X, two rounded pill outlines either side, tiny diamond terminals, "///" slashes under it, and RECOVERY in spaced mono caps (6px tracking) with two gold #cab74a diamonds.
+- Chevron bar: hexagon pill, pale olive gradient (#eef6d7 highlight, #a9b380 body, #485028 shadow band), dark #394015 chevrons every 18.4px with a 1px light drop line. Outer hexagon outline plus lines out to two small squares.
+- Hotbar: [ ] brackets, 10 slots 65x66, pitch 73.6, chamfer TL/BR 11, near-black olive gradient (#2a2d24 to #0a0c09), selected slot lighter (#4e5541 top) with a brighter 2px border and gold mono label. Pentagon number tabs under each slot.
+- Lesson: in sci-fi HUDs the "detail" is mostly 1px outlines offset from the main shape (double frames, end caps, terminals). The main shapes stay simple.
