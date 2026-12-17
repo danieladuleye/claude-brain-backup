@@ -4,7 +4,7 @@ import bpy, os
 root = os.path.dirname(os.path.abspath(__file__))
 L = [('L01_10min_basics', 'l01.blend'), ('L02_beginner_basics_pine', 'pine.blend'), ('L03_quickstart_vase_scene', 'vase_scene.blend'),
      ('L04_blenderguru_2026_donut', 'p8_final.blend'), ('L05_lowpoly_barrel', 'barrel.blend'), ('L06_stylized_tree', 'tree.blend'),
-     ('L07_lowpoly_rocks', 'rocks.blend'), ('L08_lowpoly_well', 'well_v2.blend')]
+     ('L07_lowpoly_rocks', 'rocks.blend'), ('L08_lowpoly_well', 'well_v2.blend'), ('L09_handpainted_plank', 'plank.blend')]
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
 for i, (d, f) in enumerate(L):
     path = os.path.join(root, d, 'out', f)
