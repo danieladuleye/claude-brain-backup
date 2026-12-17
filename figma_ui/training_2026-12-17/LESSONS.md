@@ -330,3 +330,13 @@ Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/212715
 - Buy row: a small purple gift button (gift to a friend) next to a wide gold price button with a currency coin and the price.
 - Best Value card: orange header band with "Best Value!" in light blue and the pack name in white, yellow body (#ffe84a > #f1a822) with a white glow behind a big pile, bigger amount (30px), bigger buy row.
 - Layer order matters inside a tile: body, rays, band, item, then buttons, then ALL text last. Re-stacking items after a rescale buried the price text once.
+
+## Pack study 18: RoAssets Upgrades hex skill tree (8/10)
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:14.6, clean frame before the toasts at 0:16).
+Build: builds/roassets-upgrades-v1.png (Figma page Tutorial 13, frame "Upgrades hex tree v1").
+- Hex nodes: figma.createPolygon with pointCount 6 gives a pointy-top hex. Flat width = height x 0.866. Honeycomb spacing is about 0.82 x width across and 0.64 x height down.
+- Each node stacks: soft dark shadow (blurred, offset down), dark outline hex, gradient body hex, a white checker overlay at about 16% (tiled image fill), a top light, then icon and 3 text lines (name, level, lime price).
+- Locked or special nodes use a rainbow body (teal, blue, purple, pink diagonal). Make the gradient strong or it reads as plain blue.
+- Header: green striped title bar with a big breakout arrow icon on the left, a faint arrow watermark on the right, red X, and a dark money box hanging under the bar.
+- Shadow: a warm brown shadow reads flat on yellow. Near black at about 60% with a 6px blur matches the pack better.
+- Gaps: painted 3D icons (lucky block cube, gold crown with gems, clover) still beat my recoloured clones.
