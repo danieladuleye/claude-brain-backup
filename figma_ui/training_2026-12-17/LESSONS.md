@@ -412,3 +412,11 @@ Process from the video, translated to Figma vectors:
 5. Detail: thin wavy heat lines inside the shape at ~28% (stands in for his ripple and grunge textures), embers (tiny glowing dots, clustered under the banner), a 4-point sparkle star with double glow on the left end.
 6. Panel: black rounded rect, edge stroke with a gradient that is bright cream at the ends and dim in the middle, plus a soft orange glow rising from the bottom.
 Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and grunge overlays in Photoshop. In Figma the next step would be a ui-resources.com fire or grunge texture clipped in with Color Dodge or Overlay.
+
+## Variant: header recoloured to Battlepass purple (v1b)
+- Source: same gfxcomet video (wRs0udbxiyY), intro example at 0:02 shows a purple Battlepass header.
+- Process: cloned the fire header frame, then shifted hue by -95 degrees on every saturated fill, stroke, gradient stop and glow colour. Grey and black (saturation under 0.25) left alone so the panel stays black.
+- Gotcha: text strokes got shifted twice (loop plus a manual pass) and went teal. Shift each node once, then hand-set the title outline to a deep purple.
+- Lesson: build a header once with clean gradients and it reskins in one script. Keep a palette per theme (fire, battlepass, ice) instead of rebuilding.
+- Score: 7.5/10, same gaps as v1 (no painted fire texture, edges too clean).
+- Build: builds/gfxcomet-anime-header-v1b-battlepass.png
