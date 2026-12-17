@@ -6,3 +6,14 @@ Notes from the Dec 17 research pass: charts by section and device, the repos and
 - Data source: TrendWatch snapshots in vault/Markdown/91 - Chart Tracker (Dec 16, 18:01 UTC). Live Roblox chart API was not reachable from the cloud session.
 - TrendWatch bug: the "phone-ca" key holds device=computer data. Valid device ids: computer, high_end_phone, low_end_phone, high_end_tablet, console.
 - Top picks: Animal Control Simulator, Busk to a Million Fans, Lasso and Tame (build at most one of the two animal ideas).
+
+## Dec 17 re-rank for a 500 to 1k CCU target (roterminal.co)
+
+Daniel asked to always use roterminal.co for charts, study each game individually, and aim for a 500 to 1,000 CCU game.
+
+- Full report: "Roblox ideas for 500 to 1k CCU.md" (also the first tab of the Claude Doc above).
+- Raw notes per chart section, the band study, lane checks and videos: roterminal_notes/.
+- New top 3: Animal Control with a Sanctuary (Lasso and Tame folded in as its big-animal tool), street musician where the crowd is the score (keep "busk" out of the title), Be a Bouncer! (2-day greybox test only).
+- Key finding: old evergreen games sit in the 500 to 1k band as a floor; new 2026 games mostly pass through it on the way down. Plan for a 2 to 5k launch spike in a lane with a proven floor, then settle.
+- Not measured: device and country splits (roterminal.co API only), game loops (no descriptions on its pages).
+- roterminal.co tips: every page has a .md version (/charts/{name}.md, /g/{universeId}.md, /trends/{word}.md, /search.md?q=). Universe ids are not place ids.
