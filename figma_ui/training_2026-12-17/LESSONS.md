@@ -151,3 +151,21 @@ Sharp anime recipe:
 Takeaway: the "split gradient" (light top half, dark bottom half with a hard stop) is what makes this anime style read as sharp. It is on the banner, title, tags and close.
 
 Gaps: swords thinner than the ref's chunky ones; ref has a darker swoosh behind the header on the body; damage text a bit lighter than the ref.
+
+## Frames study 4: clean "modern medieval" Gun Store (Hassan Musaddaq), v1, self score 8.0
+
+Source: Hassan Musaddaq (@hassan_musaddaq) on X, "A modern-medival UI i made, what do you think?", Dec 13 2026, https://x.com/hassan_musaddaq/status/2132167426179817708 (public image, media HZb6pZ4bIAAR6sW, 3789x2106).
+Rebuilt: torn grunge window, header with title, Money and Bank, torn paper category tabs, license line, 3x3 parchment item cards (bottom row clipped by the window), detail panel with Buy License tag, crossed revolvers, title, price, description, three stat boxes and the torn green BUY bar. Figma page "Tutorial 13 - Frames study".
+
+Clean / medieval recipe:
+- Everything is texture, made as canvas images: a near black window with grunge noise and a torn outline (jagged path, 6 to 9px steps, 3 to 5px amplitude), a darker header band whose bottom edge is also torn.
+- Type: one serif family only (Lora). Regular for titles and values, Italic for tabs, labels and the hero name. Off white #f1e6d6 on dark, dark brown #24170d on paper. Prices green: #2f6b2a on paper, bright #5fd34a on dark.
+- Header extras in muted colour: Money in sage #b9c8a6, Bank in warm grey. Plain serif X for close, no button shape.
+- Tabs and cards: torn edge parchment (tan #d9b98a to light #f1dcb5 with dark burnt edges). Active tab is the same torn shape in green with dark green text.
+- Detail panel: flat #1a1817, 2px grey brown border, torn top edge strip. Stat boxes are dark see-through rectangles with a thin border, label small grey, value bigger off white, both left aligned.
+- Accent tag: torn blue paper (#3f8cf0 to #5aa8ff) with navy italic text. Primary button: torn bright green paper with dark green text, no outline.
+- Hero art: the illustration carries the screen. I drew the revolvers on canvas (steel gradient, black 3px outline, fine diagonal hatching clipped to each part, white highlight lines), mirrored and rotated about 31 degrees so the grips sit outside and the barrels cross low.
+
+Takeaway: serif type plus torn edges plus a muted palette gives 80 percent of this look. The last 20 percent is a detailed, etched hero illustration.
+
+Gaps: my revolvers are cleaner and chunkier than the ref's engraved ones; card guns are smaller; stat boxes miss the faint grunge fill.
