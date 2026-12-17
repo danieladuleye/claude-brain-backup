@@ -97,3 +97,60 @@ will look more saturated.
 ref_000_5 to ref_014_5 (opening turntable, 15 angles) and ref_841_5 to ref_848_5 (closing turntable, 8 angles):
 the finished well with roof, ground and materials from the full series. The part-1 result is the 4-ring base and
 the grey frame at 13:30-14:00 (see sheets/s13.jpg in the study folder).
+
+---
+
+# Part 2 (+ Part 3) - roof tiles, ground, materials, lighting, render
+
+Sources: "Create A Low Poly Well | Beginners Tutorial | Blender 2.8 | PART2" (YouTube bWHhx4uos84, 16:33) and "... PART3" (m7m3QkwRcGE, 26:34).
+Local study: `C:\Users\Eriol\Downloads\blender_study_bWHhx4uos84\` and `...\blender_study_m7m3QkwRcGE\` (f/ = 1 fps frames, sh/ = contact sheets, hi/ = full-res panel frames).
+Blender 2.80, EEVEE. Part 2 = roof tiles only. Part 3 = winch rope detail, ground pebbles, ALL materials, HDRI, 3 sun lights, render.
+
+## Key finding: his "shading" is just flat Principled BSDF colours
+Every material is a plain **Principled BSDF -> Material Output**, no textures, no vertex colour, no noise, no AO node, no edge wear. The look comes from:
+1. **Modelling with chunky, irregular, hand-placed shapes** (each brick and tile a separate, slightly rotated/scaled piece, gaps visible). Light catches the many small faces.
+2. **Colour variation by assigning 2-4 shades of the same material per object, face by face** (stones: base grey-blue plus darker/lighter bricks; roof: "brown red", "brown red light", "brown red dark" assigned to random individual tiles in Edit Mode).
+3. **Lighting**: HDRI world at 0.8 + warm key sun + cool blue fill sun + a third sun, EEVEE AO on, soft shadows, SSR.
+So the fix for "default slop" is NOT procedural textures: it is irregular hand-built geometry, a curated warm palette, per-piece shade variation and proper EEVEE light setup. Flat-colour slop looks bad because geometry is uniform, colours are untuned defaults, and lighting is one default light.
+
+## Modelling (Part 2)
+- **Bevels:** no Bevel modifier anywhere in Parts 2/3 (modifier panels show only "Add Modifier"). The softness of bricks came from Part 1's modelling; tiles are NOT bevelled at all, edges stay sharp. Do not add bevels to tiles, wood or ground.
+- **Roof tile method:**
+  1. Add Plane, Edit Mode, cut/merge the bottom corners so the tile has a pointed/clipped bottom (5-6 sided shingle). Extrude for a little thickness.
+  2. Shift+D duplicate along X to make a row of ~8-10 tiles; vary each slightly (G/R/S per tile, some clipped differently) so no two are identical.
+  3. Duplicate rows upward, offset half a tile, overlapping like shingles -> a flat irregular patch (~4-5 rows).
+  4. Join, then in **Sculpt Mode Grab brush** (radius ~57px, strength 1.0) push tiles to break the grid and lift some edges.
+  5. Move patch onto the roof; add a **Lattice** (two lattices: Lattice, Lattice.001) and use a Lattice modifier to bend the patch to the curved roof beam (dips in the middle, ends lift). Mirror/duplicate for the other side of the roof. Some tiles nudged by hand afterwards so they stick out and hang over the gable.
+- **Ground disc:** a low-segment Cylinder (Cylinder.004), very flat, wide; edges stay sharp.
+- **Pebbles:** Icospheres (subdiv 1), scaled non-uniformly, flattened, scattered randomly on the disc in clusters, plus a few bigger rocks leaning against the well base. Some placed on top of the well wall rim.
+- Part 3 start: winch drum gets a rope wrap = row of separate rings (cylinders) around the axle, rope line down into the well.
+
+## Materials (Part 3) - all Principled BSDF, Specular 0.5, Metallic 0
+Hex values are sampled from the on-screen colour swatches (display sRGB, so +-small error):
+| Material | Base colour | Roughness | Notes |
+|---|---|---|---|
+| Wood (frame, winch, bucket) | `#DB9D60` (warm tan-orange) | ~0.5 | one material on all wood |
+| Roof tiles, first pass | `#9E6456` (dusty brown-red) | 0.5 | later changed |
+| Roof "brown red" (main) | `#DE7C4C` -> tuned to about `#E17253` | 0.5 | |
+| Roof "brown red light" | very light pink, approx `#E6A08A`-ish (swatch shown white while editing) | 0.5 | assigned to random single tiles |
+| Roof "brown red dark" | `#854532` | 0.5 | assigned to random single tiles |
+| Stone bricks (main) | `#72767C` grey-blue (final reads lighter blue-grey in render) | 0.655 | |
+| Stone variants | darker blue-grey and lighter grey bricks | ~0.65 | assigned per brick, maybe 1 in 6 dark |
+| Ground disc | `#F9CB79` sand/cream (renders peachy cream) | ~0.5 | |
+| Pebbles | same stone greys | | |
+| Rope | pale cream / light beige | | |
+Workflow: pick a colour in the viewport (Material Preview), Edit Mode, select individual faces/tiles (L to select linked), add material slot, Assign. He compares against reference images (a stylised blue-roof well) for palette.
+
+## Lighting & world (Part 3)
+- **World:** Environment Texture "Old City Centre.jpg" (an HDRI-like photo, Equirectangular, sRGB) -> Background **Strength 0.8** -> World Output. Gives coloured ambient and reflections.
+- **Light (key):** Sun, colour `#FFF1DB` (warm white), **Strength 2.0**, Specular 1.0, Angle 11.4 deg (soft shadow), shadow softness 3.0, bias 1.0, contact shadows off.
+- **Light.001 (fill):** Sun, colour `#9AB7FF` (cool blue), **Strength 0.4**, Angle 11.4 deg, coming from the opposite side.
+- **Light.002:** a third sun (rim/back); exact values not shown on screen.
+- **EEVEE:** Render samples 64, viewport 16; **Ambient Occlusion ON** (factor 1.0, trace precision 0.25, bent normals ON, bounces approx ON; distance small, value hidden by cursor); **Bloom OFF**; **Screen Space Reflections ON** (trace 0.25, max roughness 0.5, thickness 0.2m, edge fading 0.075, clamp 10); Shadows VSM, cube 512px, cascade 1024px, **Soft Shadows ON**, light threshold 0.01; Film filter 1.5px, **Transparent ON** (background added later in compositing / the final shows a flat light blue `#B7D2EC` backdrop).
+- **Colour management:** panel not opened on screen -> Blender 2.80 default = **Filmic, Look None**.
+
+## Final camera
+- Camera ~ three-quarter, elevated about 30 deg looking down (camera rotation X ~ 60-ish), well framed centred with the disc filling the lower half. Viewport focal length shown 50mm; the camera itself is default **50mm**. Lock Camera to View used to frame. Final renders show a slow turntable on a light blue background.
+
+## Refs saved here
+ref_p2_turntable_1..6.png (finished well turntable), ref_p3_final_2/6.png, ref_p3_end_1585/1590.png (final renders), ref_p3_render_1395.png, ref_p3_viewport_stone_variation.png, ref_p3_fill_sun_world.png (fill sun + world nodes), ref_p3_eevee_settings.png, ref_p3_roof_tile_colour_steps.png (light/dark tile assignment).

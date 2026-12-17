@@ -21,3 +21,6 @@ Order:
 7. **Complex, weird and unique pieces:** creatures, odd props, from pictures only.
 
 Next lesson: L05, a stylised nature asset.
+
+## File rule (Daniel, 2026-12-17)
+All lessons live in ONE file: `lessons.blend`, one collection per lesson. Build scripts render to out/; `merge_lessons.py` rebuilds the shared file. No per-lesson .blend files.
