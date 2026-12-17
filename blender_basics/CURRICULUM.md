@@ -23,4 +23,4 @@ Order:
 Next lesson: L05, a stylised nature asset.
 
 ## File rule (Daniel, 2026-12-17)
-All lessons live in ONE file: `lessons.blend`, one collection per lesson. Build scripts render to out/; `merge_lessons.py` rebuilds the shared file. No per-lesson .blend files.
+All lessons live in ONE file: `lessons.blend`, one collection per lesson. Build scripts render to out/; `add_lesson.py` appends or replaces one lesson collection in it (merge_lessons.py was the one-time initial merge). No per-lesson .blend files.
