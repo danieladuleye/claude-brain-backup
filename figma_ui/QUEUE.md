@@ -1,4 +1,9 @@
-# UI + modelling work queue (set by Daniel, 2026-12-17 night)
+# UI + modelling work queue
+
+**UI PAUSED by Daniel 2026-12-17 ~04:00: switch to Blender (item 7).** Where UI stopped:
+- Stud: study done (stud/study/); build script half-written by an agent (stud/build_stud.js may be incomplete).
+- Anime remixes: crimson colour variant and Anime Shop v1 (kek_anime/build_anime_shop.js) built at y 6300. The shop's next fix is real icon art from the Free Icon Pack (D:/Assets/04 Asset Library/BuiltByBit/Roblox UI/Free Icon Pack) and dimmer inactive tabs.
+- New sources ranked in SOURCES.md: Kek Pixel UI hx1rF9Hh0iM, plus DevForum showcases (Zaiven Store/VIP first). (set by Daniel, 2026-12-17 night)
 
 Method for every job: watch the source frame by frame at 1 fps and follow its transcript, use the creator's real assets, trace irregular shapes as polished pen paths (few anchors), score against the reference, iterate strictly, commit and push. Keep the Figma page organised (one row per project, label above, REF on the left, versions left to right).
 

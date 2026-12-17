@@ -1,0 +1,453 @@
+[00:00] Hello everyone! Welcome to another tutorial. My name is Keck and today I have brought you another
+[00:04] Figma tutorial. In this tutorial you are going to be learning how to make a study UI. The process is
+[00:09] very simple so please don't fret. Follow the tutorial step by step and you will not face any
+[00:14] issues. The tutorial was once again made by the Figma goat Hamuri. The socials should pop up on
+[00:19] the screen right now. Go ahead and follow him and thank him in the server for his efforts.
+[00:23] Join us to have a lot of UI related conversation. Help or just have fun
+[00:28] at uiGenesis discord.tdslashuGen and yeah good luck and have fun bye-bye!
+[00:34] Hello guys welcome to another tutorial. My name is Hamuri and today I'm going to be showing you how
+[00:38] to make study UI in Figma. Before we get started thanks to Keck for letting me make this video
+[00:43] tutorial for you guys and if you have any questions make sure to join the discord found
+[00:47] in the description. It's just a quick rundown of Figma basics. On the right side we have
+[00:51] the properties of your shape or frame. On the left side we have the layers and at the
+[00:56] bottom we have the tools. So let's start by making a frame so we can put our designs on.
+[01:02] We'll click on the frame and then we'll go under presentation on the right side
+[01:06] and we'll pick 1920 by 1080. Alright so how to navigate the canvas you can hold space
+[01:14] and left click on your mouse to move your canvas around. If you want to zoom out and in
+[01:21] you hold ctrl and use your scroll wheel. Perfect! Let's start by getting us a nice background so we
+[01:27] can imagine our UI better. How it would look in game. I'll be using a background found in
+[01:32] UI resources. You can use whatever background you want. So I'll go here
+[01:40] the background and then let's see oh let's remove stud real quick.
+[01:45] Let's pick this one. Copy and then ctrl v to paste it in Figma. Nice! I'll just make it bigger
+[01:56] to fit the canvas and there we have it. I'll lock it so I don't accidentally move it
+[02:02] and actually I might add a layer blur to this one. So under effects in the properties right side
+[02:09] under effects we'll change it from drop shadow to layer blur. So you can you can already see that
+[02:15] it's blurry and getting blurred a little bit. So let's increase the value by hovering our mouse
+[02:22] on the icon and click drag into however value you want. I'll say this looks good.
+[02:31] Amazing! Let's start by making the menu. So we'll go to the bottom and pick the shape tool
+[02:36] and then click and drag in the middle of the canvas to whatever size you like. I'll say
+[02:43] about here looks pretty good. Nice! Let's center this in the middle. So we'll use the alignment
+[02:50] tool in the properties right side. We'll center it horizontally. We don't have to center it
+[02:55] vertically because we're going to add a header as well soon. So let's make this one a darker
+[03:00] color. Actually let's make this one black and then let's make it transparent. So next to fill
+[03:08] we have the color and we have the transparency. So if you hover your mouse on the percentage icon
+[03:14] you can click and drag and make it transparent. Nice! I like I like how this looks amazing.
+[03:22] Let's add a stroke to the main background. So we'll select our shape. On the right side we will
+[03:32] press the plus button on stroke and let's make it a bit thicker by hovering on the weight icon
+[03:41] and click and dragging. Five looks pretty nice. All right let's start by making the header as well.
+[03:49] So we'll use shape tool again and then let's click and drag to match the size of the mainframe.
+[03:59] Fix it a little bit. Nice! Now it's perfectly aligned. What we will do is add a gradient to
+[04:05] this. So press on the color icon and then we'll select gradient. So we want the gradient to be
+[04:12] from the top going to the bottom. So let's rotate it. Let's make it somewhat of a greenish
+[04:18] blend gradient. So I'll change the darker color first. Let's pick some kind of
+[04:25] not so bright green as then we'll change the white to a little bit of a brighter green.
+[04:32] This does not look bad. We can tweak the colors later as well. I'll be moving this one up using
+[04:37] my arrows keys because I'm planning on making it a bit 3D. So let's duplicate this layer using
+[04:46] control D and then we can select the bottom layer and move it down with the arrow keys as well.
+[04:53] So let's make it touch the mainframe. Perfect! So it's barely visible right now because both of them
+[04:59] have almost the same color. So let's change that. So selecting the bottom layer of course.
+[05:06] We'll press on the fill color and then let's change it to solid. We don't need it to have a
+[05:11] gradient and let's make it a darker green. About here looks good. This might be too big for the
+[05:21] header so let's select both of them and then I'm just gonna make it smaller here. This does not
+[05:30] look bad. All right nice. So what we will do actually we'll change the mainframe stroke to
+[05:40] outside. Nice and then what we will do here we will add a stroke to both of these
+[05:48] and we want it on the outside as well. So we'll duplicate both of these layers by control D
+[05:55] and then we can flatten them by control E and now we have one vector. So let's drag this one all the
+[06:04] way to the bottom and then let's remove its colors because right now it just has colors and
+[06:09] we want it to only have the outline. Fill color and delete it. Now if you move it around you see
+[06:16] there's nothing there because there's no color. So control Z again to move it back in place
+[06:21] and then let's add the stroke. Stroke is currently set to inside let's make it to outside and now
+[06:26] it's visible. So we had in the mainframe we had five as a thickness five pixels so let's change
+[06:34] it to five as here as well. There we go and you can see it lines up perfectly and it looks pretty
+[06:40] good as well. I would like to make this bigger slightly bigger so hold everything real quick
+[06:47] and then make it somewhat like that nice. Let's make some space for the exit button.
+[06:54] Before we do that let's group the header actually. So we say organize by control G
+[07:00] and then double click the name and let's rename it to header. Nice. Now if we select everything
+[07:07] inside we can move it away a little bit make it smaller so we can have a little bit of space.
+[07:15] As you can see the mainframe is a bit too high. We can bring it down a bit by selecting
+[07:23] it and moving it down those arrows keys and now it just aligns perfectly and we don't have any
+[07:28] issues. Nice. So what we can do is duplicate this header and change its color to make an exit button.
+[07:36] So we'll just select the whole group of the header control D and now we have two layers.
+[07:42] So let's move it to the right and in position of the exit button.
+[07:45] So I'll hold shift plus the right arrow to move it in bigger steps.
+[07:49] So let's use only the arrows now. Perfect. And let's make it smaller so it fits properly.
+[08:02] Make it like that. Nice. Let's change the color. We'll control select it in Figma. If you just
+[08:12] left click on a shape that is a part of a group it will select the whole group and we don't want
+[08:18] that. We just want the top layer over here. So if you hold control on your keyboard and left click
+[08:24] you can see it's highlighting the top layer only. So let's change the color to
+[08:28] somewhat of a red gradient. So we'll click the color icon and let's change the darker color to
+[08:35] red and let's change the green one to red as well and see how this looks. Okay. Not bad.
+[08:42] And move the canvas a little bit so we can see a little bit better.
+[08:45] Want a bit darker? No, but maybe we can make it a bit brighter at the top here.
+[08:52] All right. Not bad for now. Let's change the bottom. We can use the same thing.
+[08:57] Control and click. Then color icon and change it to a darker red. This already looks
+[09:04] pretty decent. I think the 3D effect is too much. So let's control left click on the main
+[09:09] shape of the header and then if you also hold shift while holding the control button
+[09:16] you can also select the mainframe of the exit button. Cool. Now let's drag it down or make
+[09:25] it bigger on the bottom. So let's get a stud texture. I'll be finding one from UI resources.
+[09:34] At the top I'll type stud and then we have one right here. So I'll click it. I'll click it.
+[09:41] Right click, copy image and then in Figma I will control V, paste it. As you can see it's filling
+[09:48] up the main shape and we don't want that. So we'll click on the fill image and then we'll
+[09:54] change it from fill to type and then we can resize it. There we go. Scroll down a little bit
+[10:01] and resize it. That does not look bad. And then we'll click away. Nice. We can move this up a
+[10:10] little bit too. Make it look nicer. Something like that. And then we can do the same thing
+[10:18] with this one as well. So control D, duplicate and then control V to add it. And because
+[10:25] this is a perfect four by four shape so we don't have to resize it or tile it or anything.
+[10:33] Nice. Now we have the shapes. I think they are a bit too strong slash harsh on the eyes.
+[10:40] They pop too much. So let's click on the image or on the image layer and let's change the blending
+[10:49] mode. So under appearance there's a eyedrop. We'll click it and then we'll hover our mouse
+[10:57] on each option and see which one looks best. I think overlay looks pretty good.
+[11:04] Let's do overlay on the other one as well. Let's change the color a little bit on the exit button.
+[11:15] Select the main shape and then make this one a little bit brighter. Let's add an inner stroke.
+[11:27] So selecting the main shape. We'll press plus on the stroke and make it three pixels for now.
+[11:38] And let's make it a bright pink, brighter red I guess. Let's make it a little bit bigger as well.
+[11:46] Four. Four. Four does not look bad. Yeah four. And then let's do the same thing with
+[11:54] main header. Should have liked the main shape plus on the stroke. Keep it on the inside and make it
+[12:00] four. And let's make it a brighter green. I'm not fully 100% sure about the blending mode
+[12:16] currently. Let's keep it at normal for now on the header at least. And then nice. Let's add a text.
+[12:27] So press T on our keyboard or select the text tool at the bottom. Click somewhere in the screen
+[12:35] and type let's name this one shop and then click away. Now let's make it bigger.
+[12:43] On the right side we can change the sizing. So let's make it a little bit bigger.
+[12:49] Let's see four maybe. Nice. Let's see you let's change the font to maybe more.
+[12:57] And have a stroke. We'll make it have five stroke as well. Do we change it to five as well?
+[13:14] We'll keep it four. Keep it at five. So it's like equal everywhere. All right nice.
+[13:23] Then what we can do is add an effect. Make it 3D. So we'll use a drop shadow and keep the
+[13:34] position at four for now. And the blurriness will make it zero. And then we'll make the opacity
+[13:41] full 100. Now it looks like it's 3D-ish. All right nice. Actually let's make the stroke
+[13:50] four only because it's too too much right now. There we go. And let's make this a bit more up.
+[14:01] You know what it's fine. Now let's copy this text. So this one is called header and this one is called
+[14:07] also header. So let's change it to exit button. And then let's control D on shop and move it to
+[14:14] the exit button. And then we can just use our shift plus arrows to move it in place and rename
+[14:21] it to x perfecto center. All right so Figma has this one issue where you can add outlines or strokes
+[14:48] to images. So a workaround is by using plugins. So we'll be doing that today. Let's get a Robux icon.
+[15:01] If you have one you can use that one or you can find one from the UI resources website.
+[15:06] Here it is. So if we if we try adding a stroke to this one by placing the plus button on the stroke
+[15:13] you can see the outline is literally around the whole image and not the icon itself. Because
+[15:20] it's a bitmap and Figma is a base of vectors and mathematics equations. So let's fix this.
+[15:30] Let's control Z to remove the stroke and then select the Robux icon and press the actions button
+[15:39] down at the toolbar. And then let's move to plugins and widgets and we can search vectorize.
+[15:49] There we go. You can use any of these but I think what best is vectorized bitmap because
+[15:55] it uses photo p and it just converts into a vector and inserts it into Figma for you.
+[16:01] So what you'll have to do is click on the Victorize bitmap and then press OK. And then
+[16:09] here it is. And then all you have to do is press control S to save it. And when it saves it,
+[16:15] it automatically inserts it into Figma and here we have it. So the way it inserted it into Figma
+[16:22] is it had a group and then the vector is inside of it. So let's move the vector outside of that
+[16:30] group and it will automatically delete that group for us. Boom. Perfect. Now we have the color set
+[16:37] to black. Let's make it white by changing the fill color and then the stroke. Let's set it to 3.
+[16:44] There we go. And let's set the position to outside as well. And then also it's not visible
+[16:51] because the opacity is set to 0. So let's make that 100. And there we go. So if we resize this
+[16:56] real quick by holding shift and alt maybe. There we go. Now it's looking much better and we can
+[17:04] drag it to the button over here. Nice. Let's zoom in a little bit, make it a bit smaller
+[17:11] and let's add a drop shadow to make it more 3D. So under effects plus button drop shadow is already
+[17:18] set. We'll change the y-axis to 3 instead of 4 and blur this to 0. There we go. 0 and then
+[17:28] the opacity of course to 100. I keep moving the menu. There we go. All right. Nice. Now this
+[17:39] isn't the best way. It won't give you the best results but it will do. If you want better results
+[17:46] you should probably use photopea and import the image there and add a stroke there and then export
+[17:52] it and import it into Figma. Or you can use Photoshop or any other software. But for now
+[18:00] this will do. I'll resize this a bit so it fits better. Something like that does not look bad.
+[18:11] Yeah maybe a little bit. Okay cool. That looks good. So let me bring the vector, the Robox icon.
+[18:23] Let's call it Robox icon and let's drag it under button in the hero frame. So under this whole
+[18:32] group. And let's group the price and the Robox icon together and name it price. We'd like to
+[18:39] stay organized over here. And I would like to change the layout a bit. So I'll select the
+[18:44] button group, the whole group and then click and drag it to the other side. I'll keep this here.
+[18:52] Maybe move it a little bit to the left so it aligns with the button. Maybe we can add a text here
+[18:59] and name it. Oh a description. Description. Oh this is a description. Short description. There we go.
+[19:14] And why is it a dot? All right. We can keep it a dot. It doesn't matter. Let's make it white.
+[19:21] And then let's change the resizing a little bit. There we go. Put it over here. Let's add a
+[19:29] stroke like always. Since this is a smaller text, I think two stroke would do well for now.
+[19:41] And so let's duplicate this with control D and move it down a little bit.
+[19:48] Oh, I love. Control Z to undo this and then select it. Control D and now we can move it down nice.
+[20:03] That does not look bad. Let's add an icon or an image to the right side over here.
+[20:10] So we can fill up the space. That image will be any item you have in your game maybe. A rendering
+[20:18] of it as well would work. So I'll just use this gem icon over here. It's pretty nice. Pretty cool.
+[20:28] It's not bad at all. I mean we can also drag the layer of course. Let's drag all of these,
+[20:35] the text as well, into the hero frame. And then we have a group mask here already made.
+[20:41] So let's expand that and if we have... I'm gonna delete this. Not sure what that is.
+[20:47] It's a gem icon. If we drag it inside the group mask, we can make something cool here.
+[20:55] Make it like that. Maybe we can drag the start texture below. It's a group mask.
+[21:02] And you can play with the sizing. You can make it look nice. Let's do that.
+[21:11] Actually, I'll just keep it normal size. It's fine. If you want, of course, you can also add
+[21:18] duplicate gem icon. We can rotate it a little bit. Make it something like this.
+[21:25] And bring down the opacity. Play around with where it should be, where it looks
+[21:33] good. Something like that. Even duplicate the same layer of the main gem. Make it bigger
+[21:43] and bring down the opacity. That looks pretty nice. All right. Okay. We'll keep it as is for now.
+[21:55] We can think of something else. We'll keep it as is for now. Let's move on. Let's make a new
+[22:01] section maybe for currency buying. We'll have three options maybe with different values.
+[22:09] So let's do that real quick. We can probably duplicate this hero frame. So we'll select
+[22:14] the whole group. Duplicate it and then I'll use my shift button with down arrow key to
+[22:19] move in bigger steps. If you hold it, it moves quicker. So something like that. I'll just use
+[22:26] arrow keys alone. And let me expand this and collapse everything inside of it so we can
+[22:36] resize it. So I'll open the group mask and I'll actually, I'll select the main shape,
+[22:47] which is our main frame shape. And I will also expand the group mask and select the
+[22:56] first layer inside the group, which is our layer mask. And then I will resize this.
+[23:02] Oh, we also forgot about our vector. It's locked. So let's unlock that one. So now we can
+[23:09] resize it normally. Nice. So if we need three frames, we'll make it this sized.
+[23:19] I don't think that that's bad. All right. That's nice. And then,
+[23:26] and then we can resize our stud picture. There we go. Let's resize our text. So we'll keep it
+[23:41] 36, center it, and then we don't need the short descriptions. It's just money,
+[23:48] so it's easy to understand the button. Of course, we'll need to make it smaller. So let's,
+[23:54] let's change the move tool down at the toolbar. Let's change it from move to scale that that way
+[24:01] we can resize it without changing the properties and stretching it out, making it look weird.
+[24:07] So something like that looks good. Scale is very, very useful. You probably be using it a lot. So
+[24:14] yep, something like that does not look bad. We might want to make it longer on the x-axis.
+[24:23] So let's do that. We'll go back to the move tool and we'll just collapse the group mask and
+[24:31] expand the group button. Now let's do the same thing we did with the main shape.
+[24:37] So we'll select the main shape, make sure the vector is unlocked, and then expand the group mask
+[24:43] and select the first first layer, first layer in that group. And then if we hold alt, if we hold
+[24:51] alt, click and drag, we will expand both sides. And that is exactly what we want. So let's do that.
+[24:59] 20, 20, supposed to be 23. All right, that looks good. I will move the button down slightly,
+[25:12] actually, and then we can go. Then we can do the same thing again. Select the main,
+[25:20] select the main shape and the first layer of the group mask and alt click. And
+[25:24] there we go. It's 21 down there, so we'll make it 21. That is 22. That is 18.
+[25:35] Okay, so we want to move it. One, two, three. Now it's 21. Nice. Amazing. Let's fix the stop texture.
+[25:47] We can do the same thing by left alt and click dragging. And there we go. This looks good to me.
+[25:59] Oh, we already have gym players over here, so let's just move it into place, I guess.
+[26:04] And this one, let's make it smaller. Let's make it longer. There we go. And like that.
+[26:26] And then let's play with the textures a little bit. So it looks good.
+[26:32] This is a corner texture. We'll make it smaller. It doesn't need to be that big.
+[26:37] And then we'll play with the other one as well. We'll make it also smaller.
+[26:43] That looks good. We'll drag the button down. Let's collapse every...
+[26:51] Okay, collapsing the hero frame. So we say organized, so I don't get lost over here.
+[26:56] And I will name this hero frame to currency. Currency pass. No, currency product. There we go.
+[27:10] And then we'll move the button down a little bit. So select the group, shift arrow keys.
+[27:16] Arrow keys like that. Control click the gym. So we move that one only. Center it.
+[27:28] Nice. Control click the title. Move it up a little bit.
+[27:31] Control click the gym. Move it up a little bit.
+[27:36] That does not look bad. Let's fix the texture of the studs. We can drag.
+[27:47] Actually, we might have to resize it. So if we press enter, it will go into edit mode.
+[27:54] That way, we can just resize it to however small or big we want it.
+[27:59] This size is good. Press enter again and we're done. Move it down a little bit. There we go.
+[28:06] Let's change the color to a blue maybe on the background.
+[28:10] So we'll collapse the group mask. Group mask button. And then we'll open the main shape.
+[28:18] So the top layer will change the color of that to somewhat of a bluish color.
+[28:22] So we'll start with this for now and then change the other side.
+[28:28] Not too bright or too good. That's good. And let's change the inner stroke. No,
+[28:33] let's not forget about that one. This blue is good to me.
+[28:39] And then let's change the top, I mean the bottom layer to a darker blue instead of orange.
+[28:47] Yep, yep, yep, yep, yep. I like it. Let's make sure that the outer stroke
+[28:57] is looking good and equally sized because sometimes it does get messed up when you're resizing.
+[29:03] But it is looking pretty good right now. So let's change the color of the text as well.
+[29:09] Control click on the text and change the fill color to, let's make it white. White is good.
+[29:17] Let's name it plus 50 cash. Yeah, plus 50 cash. Not bad.
+[29:27] Let's use the alignment tool and center it. There we go. I like it.
+[29:32] I'll make the gym icon a bit smaller. So let's duplicate this two more times so we fill up the
+[29:39] space. So I'll collapse the currency product, select it and then control D, shift, right arrow.
+[29:49] And what we can do is actually by selecting the currency product,
+[29:53] we can use alignment tool to center it horizontally. There we go.
+[30:00] And then we can duplicate that one and it fits into position. It's not perfectly aligned.
+[30:08] So we'll have to fix that a little bit. So let's select all of them, all the layers.
+[30:14] As long as we have our mouse on it, we can see this dash in between. This is how many pixels
+[30:19] or padding there is in between. So currently set to 23. Let's increase that value a little bit
+[30:26] so it lines up. So top 24 looks good. There was only one pixel difference. So no, maybe not.
+[30:34] Yeah, it is. It is. It is. We're good. But let's move. Let's move it up a little bit as well.
+[30:40] So select all of them. Let's group them first of all and then name it
+[30:46] product dev products and then shift arrow up once and actually that looks good.
+[30:54] I'm trying to have, I'm trying to keep it equal padding all around. So at the top here and over
+[31:00] here still have pretty bad padding here and here, but that is fine for now. I'll resize the
+[31:08] bottom so it's not as bad. So we'll select the controls, control click like always and click and
+[31:15] drag. If you want, we can always use the alt key and hover our mouse on the frames that we are
+[31:29] trying to get the values of the pixels, the paddings off. So on the left we have 32,
+[31:37] on the right we have 30, at the bottom we have 30. So we need to fix the left side.
+[31:47] Well, let's move it two pixels. I'll zoom in so I can see the pixels and there we go.
+[31:52] That is fixed. 30, 30, 30 and let's fix the header as well. We'll click on the header
+[32:01] and that is change the size of these bottom three layers over here. Move it one to the right.
+[32:10] There we go. Nice. Amazing. Let's move everything up a bit so we can fix a bad
+[32:23] padding on top as well as I will make the mainframe smaller again so it fits the padding. So
+[32:31] let's see here. We need the hero frame and the products. We'll move it up a little bit.
+[32:37] That's too much. Let's check the padding by holding alt. That is 22. I'll keep holding
+[32:43] alt and use my keys, I mean use my arrow keys to move it around. So now that looks good.
+[32:53] And what we can do is make the mainframe a bit smaller. It is currently set to
+[33:01] 31 so we'll make it 30 by zooming and moving it up one pixel. All right, now we're talking.
+[33:10] Amazing. So we have our mainframe done. Let's work on the HUD. So I will make,
+[33:18] let's group everything in here. I'll remove these two layers. You don't need those.
+[33:24] This is a mainframe so let's rename it to base background. So it's a bit different header,
+[33:33] exit button. So we'll group these two, say top, maybe banner or something. I'll just keep it up
+[33:42] top. It's fine. And this is a hero frame, dev products. All right, cool. So
+[33:49] let's group these also and name it shop frame.
+[33:56] Interesting. Nice. Let's move it down a little bit. There we go. Nice.
+[34:04] Now let's add some buttons at the top. We'll add the cell base and shop button. Similar to how
+[34:14] Grower Garden has it, I believe. So let's do that as well. So control click,
+[34:21] button, control C, go back to the shop frame, collapse it and control V. There we go. Let's
+[34:26] drag it outside and move it up. There we go. Collapse the shop frame and inside the button
+[34:35] frame we'll change, we'll remove the row box icon and move the text outside of the group
+[34:43] and it deletes it automatically. And then let's change the text to base. Base. There we go.
+[34:52] And let's center that one by using the alignment tool. Then let's make another one
+[35:01] on the right. We'll name this one base, duplicate that one, control D, shift right
+[35:10] click, shift right arrow, sorry, to move it to the right. And then we'll rename this one to
+[35:19] shop and we'll make it a blue color. So control left click on the top frame.
+[35:29] So it selected the sub texture. We do not want that. And let's open up the main shape
+[35:36] and then select the top layer over here. Nice. Let's change the color from green to blue.
+[35:45] What we can do is go down here, control left click on the main frame of one of these buttons that
+[35:55] have the blue and find it in the layers tab here to the left. And then we can click on an empty
+[36:02] spot in the fill color. And then we can control C. That way we copied the color of that layer.
+[36:10] So if we go back, let's collapse everything. And if we go back to the button over here,
+[36:17] or this top layer, we can delete this and then control V. And there we have it. We have the
+[36:23] exact same color as we had on the bottom frames. Nice. Now let's just change the inner stroke
+[36:29] to a blue color. We can do the same thing here as well. We can copy and paste it,
+[36:33] but we don't really have to. It's very easy to find. I think something like that was okay.
+[36:42] Yeah, there we go. And then we'll change the bottom layer as well to a darkish blue color.
+[36:54] Accidentally moved everything. All right. Nice. Cool. Might have to make this smaller
+[37:02] because it's a piece dropping over the edge over here. So make it 45. There we go. And then
+[37:12] that looks good to me. There we go. Move it up a little bit. So now we'll collapse this.
+[37:26] This was base and this was shop. So we'll rename this one to shop button and the one below it to
+[37:33] base button. Oh, button. And then let's duplicate the base button, shift left arrow to move it into
+[37:42] place as well. And then we'll rename it to cell. This will teleport you to the cell merchant.
+[37:51] And the center using the alignment tool. There we go. Amazing. And let's not forget changing the
+[37:59] color. So top layer of the main shape group and change that gradient to a blue. No, let's change
+[38:06] it to a red-ish gradient. So we'll move this red, green, move it to red. I think the bottom red is
+[38:13] too strong. So let's bring it down a little bit. Change the inner stroke to see how it looks.
+[38:23] Very quick. Change the bottom layer. Fix it in a second. This does not look bad. Let's go back to
+[38:37] the top layer and fix the colors a little bit better. Okay. I like how this looks. So we have
+[38:46] the top buttons over here done. We'll group these as well so we don't get confused. Let's rename
+[38:52] the base button to cell button so we don't also get confused. And select all of them by
+[38:58] clicking the top layer and holding shift, clicking the bottom layer, and it will select
+[39:02] everything in between. So let's group that as well by ctrl g and renaming it to top buttons
+[39:11] or teleport buttons. Both work. Nice. Now let's make some buttons on the left for maybe the
+[39:20] the shop, robot shop item. So it opens this menu, a rebirth, maybe an index and settings.
+[39:29] So let's do that. We can also like always duplicate one of these layers
+[39:37] and it will work fine. So we'll copy the base layer and then ctrl v and let's move it outside
+[39:46] of that group and move it to the left somewhere. Around here is good and then let's resize it.
+[39:56] So let's open the main shape and select everything inside and move it to the left.
+[40:06] Let's make it a 70 by 70. There we go. So it's like a perfect square
+[40:15] and then we'll just have to play with the stock texture a little bit.
+[40:22] I'll do something like that because I'll move it. There we go. The group mask over here,
+[40:27] let's resize as well till we do it. That may be same shape of the main frame
+[40:38] and then we'll play around with how this looks. We'll move it into the center and then
+[40:43] shift alt and resize it and then I'll just select one of them and make it a bit longer
+[40:57] and then do the same thing with the other one just in case.
+[41:02] There we go. I think the bottom is a bit too small though so let me just change the text to
+[41:09] fit it in better. Change the text in a second. Now change it from move to scale like before
+[41:24] and scale the whole thing up because it was too small in my opinion. Something like that
+[41:34] is good. Now ctrl click the text and then resize it. The stroke is also too too much over here.
+[41:43] So let's change that vector and then it's set to seven. It's also it's because we use the scale so
+[41:50] and let's change that to three. Actually it was five right?
+[41:55] Five yep it was five same as here and then let us change the text properties as well.
+[42:04] So the stroke will be three and then the drop shadow would also be three. There we go.
+[42:13] I would even go lower to two and but I think it's fine. Move this down a bit and
+[42:22] change the color to a blue color so it matches right. Let's copy the same color gradient we had
+[42:30] here. So ctrl click and then select the top layer, click on the empty spot in the fill layer,
+[42:35] ctrl c to copy it then we can go back to the bottom we were working on and select the top
+[42:42] layer of the main shape we have here. I will delete this one ctrl v and now we have the blue
+[42:49] gradient. Let's change the stroke to a bluish color. The stroke here also needs changing.
+[42:57] Is it also five? Let me check. It is actually set to three and let's copy this the color since we're
+[43:05] here and then let's delete that one ctrl v and change the weight to three. There we go and then
+[43:15] let's change the bottom shape to a darker blue. Let's resize the bottom a bit. Go rename this to
+[43:30] shot and enter. We'll just drag down the shot text to here somewhere. We'll align it to horizontally.
+[43:42] Drag it down a little bit and now we can play with the opacity of the highlights. It's too bright
+[43:48] in my opinion so let's bring it down a little bit and then add a icon. So I'll just find a
+[43:57] shop icon I have here somewhere. Shop or maybe even a court icon but fine. I have one with a outline
+[44:06] already so we'll use that one. It's not the perfect outline most perfect outline but we'll use that
+[44:12] for now and there we go. We'll add it inside of the this the base bottom yep let's change it to
+[44:23] Robux Shot. What we can do actually add a sunburst effect if we use UI resources and search sunburst
+[44:34] and we'll use this one right here. Copy that one. Copy image go back inside of the group. Select
+[44:42] the group mask ctrl v and it adds inside. So let's resize that one and move it to the center.
+[44:49] So resize it even more and then change the blending options to maybe
+[44:56] overlay. Yeah overlay looks good and there we go. Now we have a nice button. Of course you can
+[45:02] use better icons if you have some. I personally do not have any better icons so I'll be using these
+[45:08] for now. Also let's not forget to move the icon inside of the group button so we can use alignment
+[45:18] tools properly. There we go and now we have one button done. It looks a bit odd so I think we want
+[45:28] to resize it on the left and right a little bit make it smaller. So let's do that. We'll select
+[45:34] the main shapes plus the first layer in the group mask. Let's not forget that one we did before.
+[45:41] Then we'll hold alt click and drag to make it smaller. Do we make the inner stroke bigger?
+[45:56] Select the top layer. Yeah let's make it five as well. I like how this looks so far.
+[46:07] So we'll duplicate the collapse everything. Duplicate the Robux Shot.
+[46:12] Shift arrows to move it to your desired position. We'll make it that and then we'll change the color
+[46:24] but to change it to maybe a green color or let's make it pink for rebirth. So I'll change the gradient
+[46:34] to a purple-ish slash pink. We'll see what comes up. Pink is too bright. Yeah let's bring this
+[46:50] to a pinkish color here and then this one to a darkish reverse. Let's change the stroke to a
+[47:12] pinkish color. This looks good to me. Let's change the layer below it to a darker purple. This also
+[47:20] looks good. This one has an outline already so we'll use that one. I'll delete this one
+[47:26] and move it into the group in the layers and then center it and of course resize it properly.
+[47:47] You might want to bring it under shot so if your text was above it you know like this
+[47:55] I would be under and this does not look bad either. So yeah nice and then let's duplicate
+[48:05] this one. Let's rename it extra to rebirth and let's change the text as well. Let's not forget
+[48:10] about that rebirth and then let's center it using the alignment tool or we can move it manually.
+[48:19] If it doesn't work there we go. Let's move it down a little bit. Let's align and then let's
+[48:34] duplicate both of these down. You can make an index. Name this to index and then we'll name
+[48:51] this to settings. Let's fix up the index real quick. Let's change the color.
+[49:02] What color is index usually? We'll just make it green. Let's make it green.
+[49:08] Stroke, stroke, green and then the layer under it will change to a darker green. You can see it's
+[49:18] above the text button so we'll have to first of all drag it into index and under shot. There we go.
+[49:26] That looks good and then let's finally change and oh let's not forget about index and then
+[49:36] let's not forget about centering it and then let's change this to settings
+[49:49] and then let's change the colors of this one to a grayish white button. So we'll go
+[50:01] and actually let's control z and change the main layer first to a gray color at the bottom and
+[50:10] almost a white at the top. Yeah let's change the stroke to a bright white and then the layer at
+[50:22] the bottom to a darker gray. I mean I can barely see it right now so let's move the text. Yeah
+[50:30] looks good. Do we there make the text smaller? We do there. Let's make it smaller and just control
+[50:47] shift click all of them and then make it one step smaller. There we go. Then we can move it
+[50:55] back into position. It was centered and here centered as well. We'll control click drag it
+[51:08] into position, shift alt and resize it. Nice. Resize a bit more. Come on there we go. I like it.
+[51:23] So far so good. Let's add some cache at the bottom. That's pretty easy to do so we'll add
+[51:29] a text. First of all let's just close these. There's too much going on here to the left
+[51:35] and then select the text tool, click and let's do a dollar sign and then
+[51:44] nine nine nine nine nine nine nine nine nine. Big number. Change the color to green.
+[51:54] Oh I have to click off first and then change it to green and then let's add a stroke.
+[51:59] Let's resize a little bit. Should be big. Or just six is good. Broke should be a bit bigger.
+[52:16] Four is decent. How does five look like? Maybe too much. Four. Four is a good middle ground and
+[52:27] let's make it to outside. I don't know why it's in center. There we go. Let's check again how
+[52:33] five looks. What about three? Well my goal is three but let's add effect, drop shadow,
+[52:41] blurness all the way to zero, opacity all the way to 100 and let's also not forget to change
+[52:50] stroke settings from sharp to round. There we go. That looks good. That looks amazing actually.
+[52:58] Move it up a little bit so we give it some space and there we go. This number maybe too. It's too
+[53:06] big so let's remove a few nines. There we go and let's add a plus button here to the right.
+[53:17] We can either just you know add some spaces and then add the plus button but we want it to be
+[53:23] button. So we'll just use a shape tool, hold shift and collect drag to make a small box over here
+[53:32] and then we'll make it a green color. It doesn't have to be a gradient. It's pretty small as is and
+[53:40] then let's duplicate it, select the bottom layer, move it down a little bit with the arrow keys and
+[53:46] then select a darker green color. That is nice indeed. Select the top layer, add a stroke,
+[53:52] keep it inside this time and make it into three pixels and select a brighter green color like that
+[54:02] and then select both layers, duplicate, ctrl e to flatten and then move it all the way down.
+[54:09] Just remove the stroke on this one, add a fill color and remove it to make it just an empty
+[54:14] plane as you can see and then let's add a stroke and change it to outside. There we go
+[54:19] and let's add three pixels as well. We don't need it to be too much
+[54:25] and then let's add, let's group all of them first of all and then let's add a text and then let's use
+[54:36] a text tool, press somewhere and let's type in the plus symbol. There we go, move it into position,
+[54:47] just change the color to white, add a stroke, make it three pixels as well and maybe let's
+[54:58] resize this, make it a bit smaller. There we go, maybe you want to make it 3D so let's add an
+[55:07] effect to it and then let's make it zero blurriness and 100% on the opacity. Let's make it
+[55:20] three, do we make it round? So settings icon, yeah we do pop a little bit, good, there we go.
+[55:40] Feel like the stroke is a bit too much so let's make it two and then change the
+[55:47] y-axis to two as well and now it's a little bit more subtle and it fits a bit better.
+[55:53] So here's how much do we have it on four, let's make it three and then let's change the shadow
+[55:59] to three as well, there we go and the bottom is a bit too big actually so we'll move it into the
+[56:07] group here, this will be your currency. We'll group all of these together by left clicking the first
+[56:13] layer and then shift clicking the last layer and then we'll select all everything in between
+[56:18] and then ctrl g group them and let's rename it to plus button. I'll just duplicate this one over
+[56:33] here the index since it's green, oh oh that is cool and then move, change it to move back to move
+[56:42] we'll move it up a bit so it's all the way at the top and then we'll remove this icon from the
+[56:50] inside and then resize it, select the main shape and the first layer of the group mask and
+[56:57] voila, like so, stud texture bigger and we don't need to have it that tall so we'll
+[57:11] select the main shape and the first layer in the mask, we'll make it three studs long,
+[57:23] change the stud to something like that and move it down a tiny bit, there we go
+[57:30] and we do not want that sunburst icon or image I mean sorry and let's move this into position
+[57:42] and let's change the color a bit, it's too dark, too dark for my preference,
+[57:48] there we go and then let's add, let's move the text into the center and type slow mode on
+[58:00] and then we can press enter, let's see how we can make it, yeah I think this is good,
+[58:18] don't just move it around a little bit, there we go, I like it a lot, I like it a lot,
+[58:29] this one is the index so I'll rename it to slow mode and should I move it down a little bit,
+[58:37] also another tip, since we have the mainframe locked so we can click and drag which is
+[58:42] really good and useful so let's do that, click drag around the whole left side menu or buttons
+[58:49] and then we can just ctrl g to group all of them and then let's rename it to left side buttons,
+[58:57] that way when it's grouped we can just center it vertically so let's use alignment tool, boom
+[59:04] perfect, text over here it just looks a bit odd when it's touching the sides of the bottom,
+[59:10] same thing with settings so we'll do that by ctrl shift selecting all of the texts like that
+[59:19] and then we'll change the size to let's play around with
+[59:27] 30 maybe, 28, 7, let me see how the settings look like if I move it to the center,
+[59:40] I think it needs to be a little bit smaller so we'll just do that, ctrl shift and select everything
+[59:46] and move it and change it to 25 maybe we'll do the trick so I'll click on the text,
+[59:55] ctrl click text, alignment tool, ctrl click text, alignment tool, ctrl click text,
+[60:02] ctrl click text, alignment tool and then one more time, there we go, amazing I might want to drag
+[60:09] all these texts down so again ctrl shift click and there we have it, we also fix the 3d effect
+[60:29] on the slow mode button it's a bit smaller than the rest and so I will
+[60:37] ctrl click and then find the bottom two layers which is a vector and darker layer over here
+[60:45] so I'll resize it to like that how many pixels are there about one, two, three, four, five, six, seven
+[60:56] and then here we have one, two, three, four, five, six, seven yeah that's correct and then let's move it
+[61:03] up a bit it's a whole thing and not rebirth slow mode, few pixels, there we go, so guys that video
+[61:13] is finally done thank you for sticking with me so far if you have any questions comment down below
+[61:19] don't forget to subscribe like and share the video I haven't been uploading lately because I've been
+[61:24] singing a lot I've been doing a lot of professional work and also been busy with a ton of other things
+[61:29] but I will do my best to get back to you guys if you message me or ping me in the server also
+[61:33] would like to remind you that this UI like the ones before it is going to be sold on the gum
+[61:38] road for just five dollars so if you would like to buy the Figma file it will be there anyways
+[61:43] don't forget to comment down below what you want next and yeah see you guys later bye bye
