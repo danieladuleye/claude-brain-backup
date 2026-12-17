@@ -482,3 +482,13 @@ Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select
 - Boundary between halves is a black band plus a red line, both diagonal.
 - Black character parts vanish on the black zigzag. A thin paper coloured outline (2.5 to 3px, outside) on the hair, hoodie and arms fixes it.
 - Gaps vs ref: the chibi is a flat placeholder vs a 3D render, and the ref's ransom letters have more font variety.
+
+## Pack study 28: AssetDesk comic style emote wheel (8/10)
+Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select and emote wheel", https://www.youtube.com/watch?v=aW6CpiUEjtQ, frame 0:46 (the wheel is only fully open for about a second, 0:46 to 0:47). Build: builds/assetdesk-comic-emotewheel-v1.png.
+- Wheel stack, back to front: paper gear edge (48 teeth, r 178/168), red gear (r 172/164), black disc r 163, thin red ring r 150, dim inner ring r 96, scattered red and white stars at r 125.
+- Centre: red jagged burst (20 points) under a paper disc with a black stroke, a black EMOTE tag on top, ransom PICK A MOVE (keep it to about 15px so it fits inside a 58 radius disc), red PAGE 1 tag below.
+- Four emote cards sit on the wheel at N, E, S, W, each tilted a few degrees the opposite way to its neighbour. Card = paper frame, dark photo area with a faint red slash, red ransom label bar, white number box hanging off the top-left corner.
+- Paging uses red diamond buttons with white strokes either side of the wheel, with small Q and E key tags under them.
+- Background: radial rays from the wheel centre plus a hard diagonal split, red left and near-black right, with bright red slabs and a thin paper line crossing the dark side. Rays need to be faint on the dark side (I put a 50 percent dark overlay above the rays but below the slabs).
+- Ransom words over a busy background need every letter on its own tile (paper tile + black letter, first letter red tile + paper letter). Letters without tiles disappear.
+- Gaps vs ref: placeholder figures instead of rendered emote poses, smaller chibi head than the ref.
