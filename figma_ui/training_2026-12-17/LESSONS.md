@@ -311,3 +311,12 @@ Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/212715
 - Locked items are pure black silhouettes. Trick: clone the icon as a mask and put a black rect over it, so any PNG or vector becomes a silhouette without touching the source.
 - Right side: a column of rarity filter buttons (white, ice blue, purple, gold, red, rainbow) using the usual body + darker lip + top shine stack. Rainbow = horizontal 7-stop gradient with a vertical light-to-dark overlay on top.
 - Gap: unlocked item art. The pack uses painted renders (taped orange box, cash stack, glossy clover). Mine are recoloured clones of the pasted vector pack.
+
+## Pack study 16: RoAssets Free Reward panel + toasts
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:42). Build: builds/roassets-freereward-v1.png. Self score 8/10.
+- Smaller panel (466x302) on the same shell; header in lime (#c9ee52 > #9be22c > #6fd70f, lighter #86f01e bottom band, edge #038906), gift breakout icon and a faded gift watermark.
+- Two-column body: left a 186x225 reward card (purple radial #b44cff > #7c0fd6, light #e9a2ff 3px inner border, white sunburst at 8%, soft white glow behind the item), "FREE REWARD!" and the amount in lime #c4f54c with a near-black green stroke.
+- Right column: numbered blue step buttons (body #8be0ff > #3f95e6, lip #2a6aa8). The number is set much bigger (30px) than the label (18px), which makes the steps scannable.
+- The Claim button is a slight parallelogram (6px skew) in gold (#ffe24a > #f09a17, lip #a85d0c) with a diagonal white streak at 18%. The skew alone makes it read as "the action".
+- Toast messages sit above the panel on a dark band that fades out at both ends (black 55% in the middle, 0 at the edges), red #ff3d3d text with a very dark red stroke. Stacked toasts just repeat the band 37px apart.
+- Gap: my gift is a COLOR-tinted clone, so the bow turned purple too. Next time tint only the box layer or use a two-part gift.
