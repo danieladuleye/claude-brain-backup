@@ -39,26 +39,31 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
   await svg("MainPanel", svgDoc(`<path d="${SH.Main_Panel.svg}" fill="url(#g)" stroke="#D6A3DB" stroke-width="5" stroke-linejoin="round"/>`,
     lin("g", [[0, "#1A0B22"], [0.55, "#0F0714"], [1, "#24102E"]], 1, 1)), { effects: [glow("#E7B8F0AA", 40, 4), glow("#000000FF", 0, 9)] });
   // 3:26 bottom grid strip: square halftone in Color Dodge (purple dots)
-  await svg("GridStrip", svgDoc(`<rect x="222" y="800" width="1016" height="108" fill="url(#s)"/>`, lin("s", [[0, "#5A1F7800"], [1, "#7A2AA8"]], 0, 1)));
-  await img("GridHalftone", "kek_circle_halftone_7.png", 222, 790, 1016, 125, { blendMode: "COLOR_DODGE", opacity: 0.6 });
+  // 3:26 bottom strip: dark band + square (diamond) halftone in Color Dodge, big on the left shrinking to the right
+  let dia = "";
+  for (let gx = 0; gx < 30; gx++) for (let gy = 0; gy < 5; gy++) { const cx = 232 + gx * 34 + (gy % 2) * 17, cy = 806 + gy * 22, r = Math.max(0, 12 - gx * 0.42);
+    if (r > 1) dia += `<path d="M${cx},${cy - r} L${cx + r},${cy} L${cx},${cy + r} L${cx - r},${cy} Z"/>`; }
+  await svg("BottomStrip", svgDoc(`<rect x="222" y="792" width="1016" height="118" fill="url(#s)"/>`, lin("s", [[0, "#12081A"], [1, "#2A0E3A"]], 0, 1)));
+  await svg("DiamondHalftone", svgDoc(`<g fill="#7426C4">${dia}</g>`), { opacity: 0.75 });
+
   // inspector column boxes
   for (const [nm, x, y, w, h] of [["InspectTitle", 1286, 196, 390, 133], ["InspectButtons", 1286, 700, 390, 218]])
     await call("create_nodes", { parentId: root, nodes: [{ type: "RECTANGLE", name: nm, x, y, width: w, height: h, cornerRadius: 12, fills: "#0F0714", strokes: "#FFFFFF", strokeWeight: 5, strokeAlign: "INSIDE", effects: [glow("#E7B8F088", 30, 2)] }] });
 
-  // 24:00 unit slots: 6 cols, tier frame gradient + diagonal stripes inside
-  const slots = [];
+  // 24:00 unit slots live in a ScrollingFrame (clips): all rows full 128 px, row 3 cut by the frame, not shortened
+  const FX = 262, FY = 372, FW = 942, FH = 418;
+  const scroll = idOf(await call("create_nodes", { parentId: root, nodes: [{ type: "FRAME", name: "ScrollingFrame", x: FX, y: FY, width: FW, height: FH, fills: [], clipsContent: true }] }));
+  const slots = []; let hatch = "", clips = "";
   for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) {
-    const x = 270 + c * 153.5, y = 382 + r * 152, [hi, lo] = TIER[r], s = r === 2 ? 0.7 : 1;
-    slots.push({ type: "RECTANGLE", name: `Slot_${r}_${c}`, x, y, width: 128, height: 128 * s, cornerRadius: 8, fills: { type: "GRADIENT_LINEAR", angle: 135, stops: [{ position: 0, color: hi }, { position: 1, color: lo }] },
+    const x = 270 + c * 153.5 - FX, y = 382 + r * 152 - FY, [hi, lo] = TIER[r];
+    slots.push({ type: "RECTANGLE", name: `Slot_${r}_${c}`, x, y, width: 128, height: 128, cornerRadius: 8, fills: { type: "GRADIENT_LINEAR", angle: 135, stops: [{ position: 0, color: hi }, { position: 1, color: lo }] },
       strokes: c === 0 && r === 0 ? "#FFFFFF" : hi, strokeWeight: 4, strokeAlign: "INSIDE", effects: [glow("#000000CC", 0, 4)] });
+    clips += `<clipPath id="c${r}${c}"><rect x="${x + 6}" y="${y + 6}" width="116" height="116" rx="5"/></clipPath>`;
+    hatch += `<g clip-path="url(#c${r}${c})">${[...Array(12)].map((_, i) => `<path d="M${x - 128 + i * 22},${y + 128} l128,-128 l10,0 l-128,128 Z"/>`).join("")}</g>`;
   }
-  await call("create_nodes", { parentId: root, nodes: slots });
-  // stripes: one svg, clipped by slot rects in the path itself (diagonal hatch, Overlay)
-  let hatch = "";
-  for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) { const x = 270 + c * 153.5, y = 382 + r * 152, h = r === 2 ? 90 : 128;
-    hatch += `<g clip-path="url(#c${r}${c})">${[...Array(12)].map((_, i) => `<path d="M${x - 128 + i * 22},${y + h} l${h},-${h} l10,0 l-${h},${h} Z"/>`).join("")}</g>`;
-    hatch = `<clipPath id="c${r}${c}"><rect x="${x + 6}" y="${y + 6}" width="116" height="${h - 12}" rx="5"/></clipPath>` + hatch; }
-  await svg("SlotStripes", `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="#FFFFFF">${hatch}</svg>`, { opacity: 0.18 });
+  await call("create_nodes", { parentId: scroll, nodes: slots });
+  const st = idOf(await call("import_svg", { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${FW}" height="${FH}" viewBox="0 0 ${FW} ${FH}" fill="#FFFFFF"><defs>${clips}</defs>${hatch}</svg>`, parentId: scroll, name: "SlotStripes", x: 0, y: 0 }));
+  await call("set_properties", { nodeId: st, props: { opacity: 0.18 } });
 
   // 4:00 search, filter, lock
   await call("create_nodes", { parentId: root, nodes: [
@@ -84,19 +89,37 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
   // 9:00 title inverted: panel-colour text with a thick white stroke
   await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "Title", characters: "Inventory", x: 205, y: 160, fontSize: 56, fontName: M, fills: "#140A1C", strokes: "#FFFFFF", strokeWeight: 6, strokeAlign: "OUTSIDE" }] });
   // 11:00 close splat (pen path)
-  await svg("CloseSplat", svgDoc(`<path d="${SH.Close_Splat.svg}" fill="#E61569" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>`), { effects: [glow("#000000FF", 0, 4)] });
-  await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "CloseX", characters: "X", x: 1190, y: 170, fontSize: 60, fontName: M, fills: "#FFFFFF", strokes: "#1A0A22", strokeWeight: 4, strokeAlign: "OUTSIDE" }] });
-
+  const cp = SH.Close_Splat.points, ccx = cp.reduce((t, p) => t + p[0], 0) / cp.length, ccy = cp.reduce((t, p) => t + p[1], 0) / cp.length;
+  await svg("CloseSplat", svgDoc(`<path d="${SH.Close_Splat.svg}" fill="url(#cg)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>`, lin("cg", [[0, "#F76AC8"], [0.5, "#EC2A86"], [1, "#E0182E"]], 0, 1)), { effects: [glow("#000000AA", 8)] });
+  await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "CloseX", characters: "X", x: ccx - 40, y: ccy - 36, width: 80, fontSize: 56, fontName: M, textAlignHorizontal: "CENTER", fills: "#FFFFFF" }] });
   // 19:31 buttons: colour gradient, dark spread-13 outline, magenta outer glow, hard top shine (Color Dodge)
-  const BTN = { green: ["#9CFF7A", "#2FC24A"], pink: ["#FFB0F4", "#D62BD0"], yellow: ["#FFF08A", "#F2A72A"], red: ["#FF8A9A", "#E0304A"], blue: ["#9EE6FF", "#2C8EF0"], orange: ["#FFD09A", "#F07A2A"] };
-  const btn = (n, t, x, y, w, h, col, fs) => [
-    { type: "RECTANGLE", name: n, x, y, width: w, height: h, cornerRadius: 10, fills: { type: "GRADIENT_LINEAR", angle: -9, stops: [{ position: 0, color: BTN[col][0] }, { position: 1, color: BTN[col][1] }] },
-      strokes: "#1A0A22", strokeWeight: 6, strokeAlign: "OUTSIDE", effects: [glow("#F020E096", 16), { type: "INNER_SHADOW", color: "#00000078", offset: { x: 0, y: -6 }, radius: 0, spread: 0 }] },
-    { type: "RECTANGLE", name: n + "_Shine", x: x + 4, y: y + 4, width: w - 8, height: h * 0.42, cornerRadius: 7, fills: "#FFFFFF", opacity: 0.35, blendMode: "COLOR_DODGE" },
-    { type: "TEXT", name: n + "_Text", characters: t, x, y: y + h / 2 - fs * 0.62, width: w, fontSize: fs, fontName: M, textAlignHorizontal: "CENTER", fills: "#FFFFFF", strokes: "#1A0A22", strokeWeight: 4, strokeAlign: "OUTSIDE" }];
+  const BTN = { green: ["#9CFF7A", "#2FC24A"], pink: ["#FFB0F4", "#D62BD0"], yellow: ["#FFF08A", "#F5B638"], red: ["#FF8A9A", "#E0304A"], blue: ["#9EE6FF", "#2C8EF0"], orange: ["#FFD09A", "#F07A2A"] };
+  // 18:45-20:00 Kek button (study/BUTTONS.md): flat colour + hand-painted white wash (=white polygon) + slash,
+  // Overlay -9 deg deepen, inverted-satin light band, Bevel Down as inner shadows, #1A0A22 spread outline, #F020E0 glow
+  const BC = { green: "#30F83C", pink: "#E030D8", yellow: "#F8C030", red: "#F04050", orange: "#F89040", blue: "#40A0F0" };
+  const makeBtn = async (n, t, x, y, w, h, col, fs) => {
+    const sx = w / 197, sy = h / 58, P = (px, py) => `${(px * sx).toFixed(1)},${(py * sy).toFixed(1)}`;
+    await call("create_nodes", { parentId: root, nodes: [{ type: "RECTANGLE", name: n + "_Outline", x, y, width: w, height: h, cornerRadius: 9, fills: "#1A0A22",
+      effects: [glow("#1A0A22FF", 3, 3), glow("#F020E073", 16)] }] });
+    const face = idOf(await call("create_nodes", { parentId: root, nodes: [{ type: "FRAME", name: n, x, y, width: w, height: h, cornerRadius: 9, clipsContent: true, fills: BC[col],
+      effects: [{ type: "INNER_SHADOW", color: "#0000002E", offset: { x: 0, y: -2 }, radius: 3, spread: 0 }, { type: "INNER_SHADOW", color: "#FFFFFF99", offset: { x: 0, y: 2 }, radius: 2, spread: 0 }] }] }));
+    // painted wash = white with a feathered lower edge that rises to the right (his brushed glow), soft slash streak, light satin band
+    await call("import_svg", { parentId: face, name: "Paint", x: 0, y: 0, svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs>
+      <linearGradient id="wv" x1="0" y1="0" x2="0.12" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.46" stop-color="#FFFFFF"/><stop offset="0.62" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+      <linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+      <radialGradient id="sb"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs>
+      <path d="M${P(0, 0)} L${P(178, 0)} L${P(150, 58)} L${P(0, 58)} Z" fill="url(#wv)"/>
+      <path d="M${P(180, 0)} L${P(194, 0)} L${P(168, 40)} L${P(156, 40)} Z" fill="url(#sl)"/>
+      <ellipse cx="${(95 * sx).toFixed(1)}" cy="${(50 * sy).toFixed(1)}" rx="${(70 * sx).toFixed(1)}" ry="${(9 * sy).toFixed(1)}" fill="url(#sb)"/></svg>` });
+    await call("create_nodes", { parentId: face, nodes: [{ type: "RECTANGLE", name: "SideDeepen", x: 0, y: 0, width: w, height: h, blendMode: "OVERLAY",
+      fills: { type: "GRADIENT_LINEAR", gradientTransform: [[0.988, 0.156, 0], [-0.156, 0.988, 0.08]], gradientStops: [{ position: 0, color: "#00000000" }, { position: 1, color: "#0000002E" }] } }] });
+    await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: n + "_Text", characters: t, x, y: y + h / 2 - fs * 0.64, width: w, fontSize: fs, fontName: { family: "Montserrat", style: "Black" },
+      textAlignHorizontal: "CENTER", fills: "#FFFFFF", strokes: "#100814", strokeWeight: 3, strokeAlign: "OUTSIDE", effects: [{ type: "DROP_SHADOW", color: "#10081499", offset: { x: 0, y: 2 }, radius: 0, spread: 0 }] }] });
+  };
+  for (const a of [["EquipBest", "Equip Best", 408, 830, 197, 58, "green", 27], ["Teams", "Teams", 632, 830, 197, 58, "pink", 27], ["SellMode", "Sell Mode", 856, 830, 197, 58, "yellow", 27],
+    ...[["Equip", "green"], ["Favorite", "orange"], ["Feed", "red"], ["Upgrade", "pink"], ["Lock", "blue"], ["Sell", "yellow"]].map(([t, c], i) => ["I_" + t, t, [1315, 1490][i % 2], [725, 787, 849][i >> 1], 155, 48, c, 22])])
+    await makeBtn(...a);
   await call("create_nodes", { parentId: root, nodes: [
-    ...btn("EquipBest", "Equip Best", 408, 830, 197, 58, "green", 26), ...btn("Teams", "Teams", 632, 830, 197, 58, "pink", 26), ...btn("SellMode", "Sell Mode", 856, 830, 197, 58, "yellow", 26),
-    ...[["Equip", "green"], ["Favorite", "orange"], ["Feed", "red"], ["Upgrade", "pink"], ["Lock", "blue"], ["Sell", "yellow"]].flatMap(([t, c], i) => btn("I_" + t, t, [1315, 1490][i % 2], [725, 787, 849][i >> 1], 155, 48, c, 22)),
     // inspector title
     { type: "TEXT", name: "UnitName", characters: "Executioner", x: 1310, y: 210, fontSize: 38, fontName: M, fills: "#FFFFFF" },
     { type: "TEXT", name: "Rarity", characters: "Mythical", x: 1310, y: 252, fontSize: 24, fontName: M, fills: "#F0208A" },
@@ -110,5 +133,9 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
     { type: "ELLIPSE", name: "PillIcon" + i, x: 1620, y: y - 8, width: 74, height: 74, fills: c, strokes: "#1A0A22", strokeWeight: 4 },
     { type: "TEXT", name: "PillVal" + i, characters: v, x: 1700, y: y + 12, width: 150, fontSize: 30, fontName: M, textAlignHorizontal: "CENTER", fills: "#FFFFFF", strokes: "#1A0A22", strokeWeight: 3, strokeAlign: "OUTSIDE" },
     { type: "TEXT", name: "PillTier" + i, characters: t, x: 1760, y: y - 12, fontSize: 18, fontName: M, fills: "#FFFFFF", strokes: "#1A0A22", strokeWeight: 3, strokeAlign: "OUTSIDE" }]; }) });
+  // placeholders for art I don't have (character render, unit portraits)
+  await call("create_nodes", { parentId: root, nodes: [{ type: "RECTANGLE", name: "Placeholder_Character", x: 1300, y: 345, width: 310, height: 340, cornerRadius: 12, fills: "#FFFFFF", opacity: 0.08, strokes: "#FFFFFF", strokeWeight: 2, dashPattern: [10, 8] },
+    { type: "TEXT", name: "Placeholder_CharacterLabel", characters: "character", x: 1300, y: 500, width: 310, fontSize: 22, fontName: M, textAlignHorizontal: "CENTER", fills: "#FFFFFF", opacity: 0.35 }] });
+  await call("create_nodes", { parentId: scroll, nodes: [0, 1, 2].flatMap((r) => [0, 1, 2, 3, 4, 5].map((c) => ({ type: "ELLIPSE", name: `Placeholder_Portrait_${r}_${c}`, x: 270 + c * 153.5 - FX + 24, y: 382 + r * 152 - FY + 14, width: 80, height: 80, fills: "#FFFFFF", opacity: 0.22 }))) });
   console.log(JSON.stringify({ root }));
 })().catch((e) => { console.error(e.message); process.exit(1); });
