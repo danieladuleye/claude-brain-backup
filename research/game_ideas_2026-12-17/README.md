@@ -62,3 +62,9 @@ Daniel wants visible progression and a loop that isn't repetitive, and he opened
 - New top pick: net sea animals for your own aquarium (Throw a Net for Sea Animals 832 and breaking out, Grow an Aquarium 1,941 after 5 months). Cars pick is second.
 - Closed animal lanes: lasso, ride, dart, dinosaurs, dragons (12 tries each, none over 213).
 - Report: Roblox ideas progression check.md
+
+## Dec 17 v8: solo, fast action and broad genre check
+
+Daniel cut the cars pick (needs friends, dies in the ad phase) and the sea animal aquarium (the whole fish and sea genre is full). Three rules added to every check: fun solo from minute one, count saturation across the whole broad genre, and the player reaches the action within seconds.
+
+Pick: a fix and flip shop, riding the Flip for Profit wave (16,696 players on Dec 17). Only 5 games across flip, resell, thrift, junk, pawn and yard sale hold 500 or more players. Copies that reused "for Profit" or "Flip a X", and every pawn shop try, sit under 100. Cleaning, decorate, license, "for Powers" and Be a Doctor or Vet were checked and cut. Full report: "Roblox ideas solo fast action check.md". Sources: roterminal.co game and search pages listed in the report.
