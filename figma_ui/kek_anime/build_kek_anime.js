@@ -40,11 +40,12 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
     lin("g", [[0, "#1A0B22"], [0.55, "#0F0714"], [1, "#24102E"]], 1, 1)), { effects: [glow("#E7B8F0AA", 40, 4), glow("#000000FF", 0, 9)] });
   // 3:26 bottom grid strip: square halftone in Color Dodge (purple dots)
   // 3:26 bottom strip: dark band + square (diamond) halftone in Color Dodge, big on the left shrinking to the right
-  let dia = "";
-  for (let gx = 0; gx < 30; gx++) for (let gy = 0; gy < 5; gy++) { const cx = 232 + gx * 34 + (gy % 2) * 17, cy = 806 + gy * 22, r = Math.max(0, 12 - gx * 0.42);
-    if (r > 1) dia += `<path d="M${cx},${cy - r} L${cx + r},${cy} L${cx},${cy + r} L${cx - r},${cy} Z"/>`; }
-  await svg("BottomStrip", svgDoc(`<rect x="222" y="792" width="1016" height="118" fill="url(#s)"/>`, lin("s", [[0, "#12081A"], [1, "#2A0E3A"]], 0, 1)));
-  await svg("DiamondHalftone", svgDoc(`<g fill="#7426C4">${dia}</g>`), { opacity: 0.75 });
+  await svg("BottomStrip", svgDoc(`<rect x="222" y="792" width="1016" height="118" fill="url(#s)"/>`, lin("s", [[0, "#140A1E"], [0.45, "#3A1258"], [1, "#7A28B8"]], 0, 1)));
+  // 17:00 his file kek_square_halftone_3 (radial diamonds, white), masked to the bottom-left of the panel: first copy Normal 30%, copies Overlay 30-50%
+  const strip = idOf(await call("create_nodes", { parentId: root, nodes: [{ type: "FRAME", name: "StripHalftones", x: 222, y: 792, width: 1016, height: 118, fills: [], clipsContent: true }] }));
+  const KA = "..\\kek_anime_assets\\";
+  for (const [x, y, sz, bm, op] of [[-120, -110, 330, "OVERLAY", 0.45], [-60, -150, 394, "OVERLAY", 0.5], [90, -120, 330, "OVERLAY", 0.35]])
+    await call("set_properties", { nodeId: idOf(await call("import_asset", { path: path.join(K, KA + "bottom_strip_pattern_kek_square_halftone_3.png"), parentId: strip, name: "kek_square_halftone_3", x, y, width: sz, height: sz })), props: { blendMode: bm, opacity: op } });
 
   // inspector column boxes
   for (const [nm, x, y, w, h] of [["InspectTitle", 1286, 196, 390, 133], ["InspectButtons", 1286, 700, 390, 218]])
@@ -81,11 +82,18 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
   await svg("HeaderShadow", svgDoc(`<path d="${SH.Header_Shadow.svg}" fill="#1A0A20" opacity="0.85"/>`));
   await svg("HeaderBlade", svgDoc(`<path d="${SH.Header_Blade.svg}" fill="url(#h)" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>`,
     lin("h", [[0, "#EAD2F3"], [0.3, "#F9D1F5"], [0.55, "#F47DF8"], [0.78, "#C040E0"], [1, "#7A1FB8"]])), { effects: [glow("#F47DF866", 30, 0)] });
-  await img("HeaderHalftoneL", "kek_circle_halftone_3.png", 70, 110, 220, 200, { blendMode: "SOFT_LIGHT", opacity: 0.8, rotation: -20 });
+  // 6:48 / 7:32 his textures clipped to the blade: circle_halftone_3 Overlay 30%, scorch_3 claw (Overlay copy + dark shadow copy)
+  const hdr = idOf(await call("create_nodes", { parentId: root, nodes: [{ type: "FRAME", name: "HeaderTextures", x: 0, y: 0, width: W, height: H, fills: [], clipsContent: false }] }));
+  const mk = idOf(await call("import_svg", { svg: svgDoc(`<path d="${SH.Header_Blade.svg}" fill="#FFFFFF"/>`), parentId: hdr, name: "BladeMask", x: 0, y: 0 }));
+  await call("set_properties", { nodeId: mk, props: { isMask: true } });
+  const KA2 = path.join(A, "kek_anime_assets");
+  for (const [f, x, y, w2, h2, bm, op, rot] of [["header_circle_halftone_kek_circle_halftone_3.png", 40, 70, 380, 350, "OVERLAY", 0.3, 0], ["header_circle_halftone_kek_circle_halftone_3.png", 760, 90, 280, 258, "OVERLAY", 0.4, 0],
+    ["header_claw_texture_kek_scorch_3.png", 560, 60, 420, 420, "NORMAL", 0.55, 0], ["header_claw_texture_kek_scorch_3.png", 540, 50, 420, 420, "OVERLAY", 1, 0]]) {
+    const id = idOf(await call("import_asset", { path: path.join(KA2, f), parentId: hdr, name: f.replace(".png", ""), x, y, width: w2, height: h2 }));
+    await call("set_properties", { nodeId: id, props: { blendMode: bm, opacity: op, rotation: rot } }); }
   // 7:47 glimmers: 3 slashes, thick / mid / skinny, Overlay
   await svg("Glimmers", svgDoc(["Glimmer_L", "Glimmer_M", "Glimmer_R"].map((n) => `<path d="${SH[n].svg}" fill="#FFFFFF"/>`).join("")), { blendMode: "OVERLAY", effects: [glow("#FFFFFFAA", 10)] });
   await svg("GlimmersCore", svgDoc(["Glimmer_L", "Glimmer_M", "Glimmer_R"].map((n) => `<path d="${SH[n].svg}" fill="#FFFFFF"/>`).join("")), { opacity: 0.8 });
-  await img("HeaderHalftoneR", "kek_circle_halftone_4.png", 820, 120, 180, 140, { blendMode: "SOFT_LIGHT", opacity: 0.9, rotation: -20 });
   // 9:00 title inverted: panel-colour text with a thick white stroke
   await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "Title", characters: "Inventory", x: 205, y: 160, fontSize: 56, fontName: M, fills: "#140A1C", strokes: "#FFFFFF", strokeWeight: 6, strokeAlign: "OUTSIDE" }] });
   // 11:00 close splat (pen path)
