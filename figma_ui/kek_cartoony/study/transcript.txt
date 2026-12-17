@@ -1,0 +1,572 @@
+[00:00] Hello everyone, welcome to another tutorial.
+[00:02] My name is Kek and today in this video, I have finally got you guys a Figma tutorial
+[00:06] as you've been asking for the past god knows how long.
+[00:09] This video goes over how to make cartoony UIs in Figma.
+[00:13] There is no speeding going on here, no time lapse, it's just going to teach you step
+[00:17] by step so please watch the video in great detail.
+[00:19] The entire video has been created by one of our staff members in UIGenesis.
+[00:23] His name is Hamuri and his socials should pop up on the screen right now.
+[00:27] Please go ahead and follow him and thank him in the comment section and also in the server
+[00:31] and discord for going through the effort and recording this entire video and sending it
+[00:34] over to me.
+[00:35] And yeah, good luck and have fun.
+[00:38] Hello everyone, my name is Hamuri and today I'm going to be showing you how to make simple
+[00:42] yet clean cartoony UI in Figma.
+[00:44] Let's get started.
+[00:45] Firstly, we need a place to make our design zone.
+[00:48] Let's make a frame.
+[00:49] Down below you can see we have the toolbar over here.
+[00:51] Right here next to the arrow button or move, we have the frame button shortcut to F.
+[00:56] If we press that on the right side, a few options pop up.
+[00:59] I would recommend going to presentation and using 1920 by 1080.
+[01:04] Now we have a place to make our designs on.
+[01:06] White is a bit too bright so let's change the color.
+[01:09] On the right side, we have all the properties of the thing you're working with.
+[01:12] So in this case, we have this frame selected.
+[01:15] So all these properties are for that specific frame.
+[01:18] So as we can see here, we have the 1920 by 1080 resolution.
+[01:21] We have the opacity right below it and so we have the fill color.
+[01:23] If we click on the white square over here under fill, a color menu will pop up.
+[01:28] Here you can pick whatever color you want.
+[01:31] We have solid colors, we have a gradient, we have patterns, we have images and we have
+[01:37] videos but we won't be using any of these.
+[01:40] Let's go back to solid.
+[01:41] Let's make this color a bit darker.
+[01:45] Something like that looks good.
+[01:46] Let's start by making our base frame, the background.
+[01:49] If we go to the shape tool over here, down at the bottom, you can press and drag anywhere
+[01:54] on the screen.
+[01:56] Let's say the size is maybe decent, something like that maybe, yeah.
+[02:02] So let's center this as well.
+[02:04] At the top right, as you can see the properties again, we have alignment.
+[02:10] We have the left side, center, right, top, middle, bottom.
+[02:15] So we want to center it on the left and right horizontally and centering it vertically.
+[02:21] As you can see, now it's completely centered perfectly in the middle.
+[02:25] I feel like this color, let's make it a little bit whiter, maybe a full white even.
+[02:28] So we go back to the fill color, press the little square and pick our color.
+[02:32] I'll go lighter.
+[02:33] I think the shape looks a little bit too sharp for me.
+[02:36] So let's add a little bit of corner radius.
+[02:38] After selecting the shape at the right side on your properties, you can see corner
+[02:42] radius.
+[02:43] Click and hold and drag right or left.
+[02:47] You can also just click and write the number you want.
+[02:50] Let's go with stem.
+[02:51] Let's click off so we can see how it looks.
+[02:54] I think it looks pretty decent.
+[02:55] Let's maybe add a stroke to this.
+[02:57] If we select the shape again on the right side in our properties, we find stroke.
+[03:03] Let's click the plus button to add a stroke.
+[03:05] Let's go with a bluish color, something like this.
+[03:12] So now it's barely visible as you can see.
+[03:15] It's because the stroke size is very small.
+[03:18] If we select it again, right under stroke, we can see weight.
+[03:22] You can hover your mouse on the icon.
+[03:24] You can click and drag to however thick or thin you want this stroke to be.
+[03:27] I'll make it about five looks decent.
+[03:31] Now we have a stroke.
+[03:32] I would actually like to have another white stroke around this.
+[03:35] In Figma, you cannot really add double strokes.
+[03:38] It just manipulates the color if you do.
+[03:41] So in that case, we'd have to duplicate this layer.
+[03:43] On the left hand side of your screen, you can find the layers section.
+[03:46] If you have your shape selected, you can press control plus D to duplicate your layer.
+[03:52] That way now you have two layers.
+[03:54] Let's call this one the top one, base frame, the one under it, let's call it white outline.
+[04:03] Here already has a stroke because we just duplicated the same shape.
+[04:06] So as you can see under stroke on the right side, you can see position.
+[04:11] Currently it's set to inside.
+[04:13] So this is a shape and the stroke is inside that shape.
+[04:17] Let's make it to outside.
+[04:18] You can see it's thicker now because we made it to outside.
+[04:23] Let's change the color to white and look.
+[04:27] Now we have another white outline around.
+[04:29] Let's add a little bit of styling to this blue stroke, inner stroke.
+[04:34] We go to the base frame again because that's where we have the blue stroke, right side
+[04:39] stroke and then we can press this settings icon next to white.
+[04:45] If you press that, here you have many options you can tweak and play with.
+[04:49] I want to make it somewhat dotted.
+[04:52] So if we go to style, we can change it from solid to dashed and this looks a little bit
+[04:58] better already.
+[04:59] I like that a lot.
+[05:00] I'm going to change the color a little bit because it's too dark.
+[05:04] That blue looks perfect.
+[05:05] So we're done with the base frame.
+[05:07] Let's group them to stay organized.
+[05:09] On the left side, on the layers, you can highlight both shapes by holding shift and clicking
+[05:16] on both of them.
+[05:17] If you press control plus G, that groups them.
+[05:20] As you can see, there's a little arrow right next to the group.
+[05:23] If you click that, it will expand and you can see everything inside.
+[05:26] Let's rename the group by double clicking.
+[05:28] Main background.
+[05:30] Let's make a search bar.
+[05:31] I will go back down to my toolbar, click shapes and just make a rectangle somewhere
+[05:37] around here.
+[05:38] See something like that.
+[05:40] Let's make it white.
+[05:42] I know you can't see it.
+[05:44] Let's add a inner shadow on the right side again in your properties.
+[05:48] You can add effects.
+[05:50] If you click plus, it's automatically set to drop shadow.
+[05:52] So we have to change that so we can click on the drop shadow and then pick inner shadow.
+[05:57] You can see it's a little bit more visible now if we select the shape again to edit
+[06:00] the properties of your effects by clicking on the button next to the effect name.
+[06:04] You can edit your effects again.
+[06:06] As you can see, the effect is just coming down slightly from the top.
+[06:10] That's because it's a white position set to four, which Figma does that automatically.
+[06:15] If you see this happening to you, just change this to zero.
+[06:19] Now it's perfectly centered.
+[06:21] Let's add a little bit more blurring.
+[06:22] If you do that, you can see around here is perfect to me.
+[06:26] If you want this to be a little bit darker, you can do the same thing with color.
+[06:31] This is your color and over here is your opacity.
+[06:34] It's set to 25%.
+[06:36] So if we hover also on the percentage, click and drag, you can make it harsher or darker
+[06:42] or you can make it lighter.
+[06:43] I'll stick with 30%.
+[06:48] Let's add some corner radius to this as well.
+[06:50] Around 10 would be good as well here.
+[06:51] There we go.
+[06:52] So let's add a text.
+[06:55] You can press T on your keyboard to enable the text tool or you can go down here at
+[07:00] the toolbar and press text.
+[07:02] Let's click somewhere.
+[07:03] Now we're in text mode.
+[07:05] If we start typing, it will start typing.
+[07:07] Let's type search and if we click away, there we have it.
+[07:11] At the right side, you can change the font, you can change the thickness maybe, styling
+[07:15] of it, the sizing.
+[07:16] Let's change the sizing.
+[07:17] Let's make it a little bit bigger.
+[07:21] This does not look bad.
+[07:22] 48.
+[07:23] Let's keep it at 48 and let's change the font.
+[07:26] Let's use something like Fidoka.
+[07:28] Fidoka 1.
+[07:29] You can never go wrong with Fidoka 1.
+[07:32] And let's click and drag it into position.
+[07:35] This does not look bad.
+[07:36] Maybe we can make it a little bit smaller.
+[07:38] Now we want to center this perfectly.
+[07:40] You can drag it or as I've shown you before, we can use the alignment tool, but you have
+[07:46] to shift click what you need to align it to.
+[07:50] So if you're trying to align it to this rectangle, you have to click the text first
+[07:55] and then shift click the rectangle.
+[07:58] Now we can go ahead and use alignment tools.
+[08:00] If we use a vertically center, it does it for us automatically.
+[08:04] If you're very picky, we can fix the padding a little bit.
+[08:06] If you click on your shape, text or whatever it is, hold alt on your keyboard and hover
+[08:10] your mouse around.
+[08:11] You can see at the top, I have nine, at the bottom, I have eight.
+[08:14] This is not aligned.
+[08:15] At the left side, I have 15, definitely not aligned.
+[08:19] So you can use your arrows keys to move it slightly while holding alt still.
+[08:24] Let's make it nine.
+[08:25] So now we have equal padding at the top and equal padding at the left, but we need
+[08:28] to fix the bottom.
+[08:29] We can do that by making the rectangle bigger at the bottom.
+[08:32] So you zoom in a little bit, select the rectangle and drag down one pixel.
+[08:36] Now if we click back in the text and hold alt, we can see that it's perfectly centered.
+[08:42] Let's make this color a little bit lighter, something like that.
+[08:47] Let's go ahead and start making pet frames.
+[08:49] We can, like always, select the shape tool down at the bottom, like and drag wherever
+[08:54] you want.
+[08:56] If you hold shift while you're dragging, it will make a perfect square, but we don't
+[09:01] want a perfect square right now.
+[09:03] Let's make it somewhat of a longer rectangle on the Y axis, something like that looks decent
+[09:11] to me.
+[09:12] I'll drag this a little bit to the left so it's perfectly aligned.
+[09:15] Let's add a gradient to this one.
+[09:17] If we go to fill layer on the right side, gradient, we can see that the gradient is
+[09:23] starting from the top all the way to the bottom.
+[09:26] You can edit it from the right side.
+[09:28] So let's make the top color somewhat of a golden-ish indicating it's a legendary pet
+[09:36] or something.
+[09:37] And then let's change the bottom color by clicking on the other one and also changing
+[09:42] that one to maybe a darker orange.
+[09:44] Yeah, it does not look bad.
+[09:46] Let's add some corner radius to this as well.
+[09:48] We can make this look a little bit more 3D in a way.
+[09:51] A cool trick is by duplicating this layer, dragging it slightly down and adding a darker
+[09:58] color.
+[09:59] We select the shape, duplicate the layer by Ctrl plus D, the bottom layer, you can press
+[10:02] a couple times on your down arrow.
+[10:04] If we go to fill, go to solid color, perfect, I like how this looks.
+[10:09] And let's add an outline around the whole thing.
+[10:11] If we just click this shape and add an outline or a stroke, we'll add it to just the inside
+[10:16] or the top layer.
+[10:17] And we don't want that.
+[10:18] We want it to the whole thing.
+[10:19] So we got to merge both layers to be able to add a stroke around the whole thing.
+[10:24] If we select both shapes duplicated by Ctrl plus D and then right click on the highlighted
+[10:30] layer and flatten, now you've made a vector.
+[10:37] Both shapes are flattened or in other words combined.
+[10:40] Add a stroke, position it to outside, it makes a stroke around the whole shape as you can
+[10:45] see.
+[10:46] Let's drag it right under the layers so it's easier to understand.
+[10:49] Good practice is to remove your fill colors in your outline.
+[10:53] So by adding one and removing one, now if we drag out the outline, you can see it's
+[10:59] just an outline and nothing else.
+[11:01] Perfect.
+[11:02] Let's Ctrl Z to undo this, there we go.
+[11:05] Let's make the stroke a little bit thicker.
+[11:06] All right, cool.
+[11:07] Let's add a white outline around there as well, similar to how we did with the main
+[11:11] background.
+[11:12] We'll take the black outline, let's name it black, stroke actually.
+[11:18] And then we can duplicate this one of course and drag it below.
+[11:23] Let's name this one to white stroke, easier to recognize.
+[11:29] And then we will change the stroke to white and make it thicker.
+[11:34] Now of course we don't see anything because everything is white but if we change the color,
+[11:39] it's right there.
+[11:40] So we had three over here on the black one, let's make it six so it's equal sized.
+[11:47] Now it looks a bit flat, it looks like it's stuck to the back frame.
+[11:52] We want it to be somewhat floating a little.
+[11:54] So let's add a shadow effect to this.
+[11:57] If we go to the white stroke, we're going to change the color in a bit, but let's add
+[12:01] the shadow first.
+[12:02] Under effects, we can press the plus button and it will add a drop shadow
+[12:05] automatically, which is cool.
+[12:08] As you can see, like always, the shadow is four pixels down.
+[12:13] So let's fix that by changing the Y axis to zero and making the blur a little bit
+[12:17] bigger.
+[12:18] So we don't see it because our opacity is set to 25% only.
+[12:22] So let's increase that.
+[12:23] As you can see, easily visible right now.
+[12:28] Let's increase the blur a little bit and then maybe decrease the opacity.
+[12:35] Something like this.
+[12:36] Let's change the color of the strokes back to white.
+[12:40] So let's say you want to add a texture or a highlight or something like that.
+[12:44] How would you do that?
+[12:45] So an easy way or my way, I'd like to duplicate the top layer or every layer trying to mask
+[12:54] your texture or highlights in.
+[12:57] So select it, control plus D, then you right click and group selection or control plus
+[13:02] G.
+[13:03] That way you made a group.
+[13:05] Inside the group is your shape.
+[13:08] Now let's right click that shape again and use this mask.
+[13:11] And now we've created a group mask.
+[13:14] So everything that you create and put inside this group will be automatically masked into
+[13:19] the shape.
+[13:20] So let's try it out.
+[13:21] Let's use the shape tool and make somewhat of a rectangle, a long rectangle and then
+[13:29] tilt it a little bit.
+[13:30] Let's change the color to white.
+[13:35] And then we can drag it from the layer section all into the group mask we have.
+[13:40] Let's call it group mask.
+[13:44] As you can see, it's masked.
+[13:46] Even though the shape is much bigger than the main frame or the main shape, we can move
+[13:52] it around a little bit with your arrows keys or if you hold shift and arrows, it does
+[13:56] bigger jumps.
+[13:57] So that looks good.
+[14:00] And then we can click on it in the layers tab and control D to duplicate again, make
+[14:04] another one and move it a little bit slightly to the right maybe.
+[14:09] And then I would like to resize it a little bit, make it smaller so we add a little bit
+[14:13] of variety.
+[14:15] That does not look bad.
+[14:16] Let me resize the other one as well.
+[14:17] Now it looks just like a white color, does not look good.
+[14:21] So what we can do, highlight or select both shapes, both highlights, go to the right side
+[14:29] under appearance, you can see this water drop, that's a blending mode.
+[14:35] If you press on it, you can hover your mouse on all the different effects and you can
+[14:39] see how each one looks.
+[14:41] So we will be using overlay or soft light today.
+[14:45] I think both of them look pretty similar, slight differences.
+[14:50] I will choose soft light, it's just a little bit softer.
+[14:53] Pick that, you can see how the shapes are blending into the color of the main shape.
+[14:58] Let's add some half tones.
+[15:00] A great place to find your half tones or any textures you want is UI resources.
+[15:11] I'll be using this one right here.
+[15:16] You can download it if you want, I'll just be copying the image.
+[15:22] We've already created this group mask and we know that everything we put inside of it
+[15:26] will clip into this main shape.
+[15:28] So if we copied the image that you wanted or insert the image you wanted with Ctrl V,
+[15:35] it's barely visible because it's white on white, not possible to see, and drag the
+[15:41] layer into the group mask, you can see it's clipping into the main shape.
+[15:46] So let's resize this a little bit by holding Alt and Shift.
+[15:49] Let's drag this a little bit down or move it with your arrows and let's change the blending
+[15:54] mode to overlay or soft light.
+[15:58] Let's go with soft light.
+[15:59] Let's add a title.
+[16:00] If we press T shortcut for text, click somewhere, we can write a title.
+[16:05] I'll call it doggy.
+[16:06] Let's drag it into place.
+[16:08] As you can see it's behind everything because in the layers it's all the way at the bottom.
+[16:11] So we gotta drag this all the way to the top.
+[16:15] Perfect.
+[16:16] I'll just collapse this group mask so we can be a little bit more organized.
+[16:20] And let's drag it into the center, a little bit more to the top.
+[16:23] There we go.
+[16:24] Let's change the color to white, perfect.
+[16:28] And then under stroke let's add a black stroke.
+[16:32] Let's make it a little bit thicker, change the size a little bit.
+[16:35] If you hold Alt, click and drag, it will duplicate the shape you were selecting.
+[16:39] Now let's move it down a little bit without holding Alt so we don't duplicate it
+[16:43] accidentally again.
+[16:45] And let's type level 1.
+[16:48] Now let's group everything together, besides the search of course, so we can be a little
+[16:52] bit more organized.
+[16:53] So let's group the search actually, Ctrl G, name goes to the search bar, and then everything
+[17:00] here is the pet frame.
+[17:03] Let's add a pet icon, of course.
+[17:06] You can use the same website, UI resources, at the top all categories.
+[17:11] You can find icons, you can download whatever icons you need, if you have an icon, you can
+[17:17] use that.
+[17:18] I'll be adding my own icon over here, this one, alright, nice little doggy.
+[17:23] Let's resize that one a little bit, put it in the middle, I like to flip this horizontally.
+[17:28] There we go, that looks cool.
+[17:29] Let's make it a little bit bigger, let's move the text a little bit down.
+[17:33] Let's not forget to put the pet icon inside of your pet frame group.
+[17:39] Now if we select the pet frame group, Ctrl D to duplicate, shift on the right arrow to
+[17:44] move it a little bit, to fill the screen up, something like that.
+[17:51] You can now just Ctrl D to duplicate, and it will move it automatically to the correct
+[17:56] position.
+[17:57] We can do this a couple of times, that's enough.
+[18:00] Let's fix the padding.
+[18:01] On the left side, under layers, if we shift, click all the frames, and hover our mouse
+[18:07] on the frames.
+[18:08] You can see these dashes over here, these are the padding sizes in between.
+[18:12] Currently it's a 4-2-1, let's make that a little bit bigger, so we can fill the screen
+[18:15] a little bit more.
+[18:18] So something like that looks good enough, we can of course be a little bit more picky
+[18:23] by holding Alt and checking how it is.
+[18:27] I did, so I'm just going to fix it a little bit.
+[18:31] This is fine, one pixel out, not the end of the world.
+[18:35] And then we can group these as well.
+[18:39] We'll make it golden pet frames.
+[18:47] Then we can duplicate these ones, Ctrl D, shift down arrow a couple of times, or hold it.
+[18:53] And now we have something called, I'll be making the base frame a little bit bigger.
+[19:00] Let's add the eye stroke to the search bar real quick.
+[19:03] Inside of the search bar group, select rectangle, and add a stroke.
+[19:09] We'll make it a little bit grey, thicker stroke, and that looks good to me.
+[19:16] And let's change the position from inside to outside.
+[19:18] There we go.
+[19:19] And of course, to zoom in, you hold Ctrl and scroll wheel.
+[19:23] And if you want to move around in the canvas, you can either hold down your scroll wheel,
+[19:28] click and hold, or you can hold space and click with your left click.
+[19:33] Now we can make some buttons at the top.
+[19:34] Let's make a quip best button.
+[19:36] Click and drag using your shape tool, something like that.
+[19:40] We'll fix the siding later or the padding.
+[19:44] Let's make it greenish, let's add a gradient.
+[19:48] And then as you can see, the gradient is going from left to right.
+[19:51] I want it from top to bottom.
+[19:53] You can either move it manually, if you hover your mouse a little bit to the left,
+[19:59] or a little bit outside of the dot.
+[20:02] You can see, click and drag, and you can move it manually.
+[20:05] Or you can use this button over here.
+[20:09] Rotate gradient, perfect.
+[20:14] Let's make this one a little bit, the top one a little bit greenish, bright green, something
+[20:19] like that.
+[20:20] At the bottom, darker green, something like that.
+[20:24] Nice.
+[20:25] Let's add a 10 corner radius.
+[20:28] And of course, let's make it 3D to match the whole thing.
+[20:31] Select it, Ctrl D, duplicate, and drag it down, and move it slightly down.
+[20:42] Nice.
+[20:43] Now we can change the color, solid, and make it darker, like that.
+[20:51] Then we'd like to add a outline to the whole thing, of course.
+[20:55] Select both layers.
+[20:57] Ctrl D, right click on the highlighted, flatten.
+[21:02] Now it's a vector, move it down, under both layers.
+[21:07] Add a stroke, outside, and make it thicker.
+[21:13] Three frames is good.
+[21:15] Now we have a 3D looking button.
+[21:17] Nice.
+[21:18] We Ctrl D, the main frame, main shape, Ctrl G, to make it into a group, and then
+[21:27] right click the shape that's inside of the group, and use this mask.
+[21:32] Now we'll just create a nice little shape over here, rotate it.
+[21:39] We can Ctrl D, duplicate it, and move it, and make it a bit smaller.
+[21:45] And then these two selected in the layers section, drag it under the group, under the
+[21:50] mask group.
+[21:51] We'll name this one also mask group.
+[21:57] And then we'll, of course, change the color of the highlights, and change the blending
+[22:04] mode to, I like overlay this time.
+[22:08] Let's keep it overlay.
+[22:10] Let's copy the dotted texture that we have here, and add it to it, group mask, image.
+[22:17] Let's Ctrl C, so we can close all of this again, go in here, Ctrl V.
+[22:23] Now it's inside.
+[22:24] But the position is all the way down here, so let's move it up.
+[22:27] Like shift and up arrow, or you can click and drag it.
+[22:32] I want to have it on the corners only, so I'm just going to make this smaller, rotate
+[22:37] it, drag it a bit, and we have something like, that does not look bad, and I'm going
+[22:44] to Ctrl D, duplicate it, then over here, on the right side, you can flip it horizontally.
+[22:53] So I'll do that, and shift and click the arrows a few, shift and right arrow a few
+[23:01] times, then I'm going to flip it up vertically.
+[23:04] Now we have a nice looking button over here.
+[23:07] Let's group these, so we can be organized, and name it quip button, there we go.
+[23:14] And then inside, let's add a text by pressing T, clicking, equip, best.
+[23:23] Then click away, click and drag, center it, add a stroke, make it thicker.
+[23:33] You can also do the same effect with text, if you want to make it 3D, you just Ctrl D,
+[23:37] duplicate, drag it down a little bit, and then move it down a little bit.
+[23:41] As you can see, it looks cool.
+[23:44] Let's duplicate this button actually, Ctrl D, select the whole group, Ctrl D, shift arrow,
+[23:52] and let's double click on the text a few times, and edit it to delete mode.
+[24:00] We have two ticks now, just delete that, equip best.
+[24:14] Let's make the size a little bit smaller, or actually let's center the text, and make
+[24:22] it a bit smaller, do the same thing with this one.
+[24:34] Center it, perfect.
+[24:42] And then we can Ctrl D, duplicate, drag it down on the layer section, and move it down
+[24:49] a bit.
+[24:50] If you want a stronger 3D effect, you can move it down more, but you can see it's white
+[24:53] now, so you can just change the fill color to black.
+[24:57] Now it's stronger.
+[24:58] Anyways, we don't want it that much, but let's change the delete mode color.
+[25:04] We can select the main shape, and then let's change the gradient from just green to red,
+[25:11] and then the same thing with the other thing, let's see how the, how does that look?
+[25:16] Not look bad.
+[25:17] We can maybe fix it a little bit better, if we get a little bit like that, then of course
+[25:28] let's do the same thing with the bottom layer, red, that does not look bad either.
+[25:36] Nice.
+[25:39] Let's make a filter button, a small filter button to fill out the empty space.
+[25:42] Select the whole group, Ctrl D, duplicate, shift and right arrow to move it, move it to a cool
+[25:49] nice place, and then open up the group, delete both texts, we can remake those, delete the
+[25:57] vector as well, because we're about to resize the shape, and it just doesn't resize properly,
+[26:02] so we'll have to remake that one as well.
+[26:05] Open up the mask, we can select the rectangle all the way at the bottom, it's a masked one,
+[26:11] and then the other layers as well.
+[26:15] There we go.
+[26:16] Now we can resize this, something like this maybe, nice.
+[26:22] Now we can play around with items or the images inside of the mask, because now we have a
+[26:27] smaller shape, so we also need to make these smaller, of course.
+[26:34] Something like that, make this a bit bigger actually.
+[26:51] And then let's add an, let's remake the outline of course.
+[26:54] So select both layers, top and bottom, Ctrl D, duplicate, right click on the selected, and
+[27:01] flatten.
+[27:02] Perfect.
+[27:03] Let's drag the way down, and then we can finally add the stroke, make it outside, and
+[27:11] make it three pixels, I call this, nice.
+[27:15] And let's remake the text real quick, T, text tool, click, filter, filter, and then add
+[27:25] a nice little stroke, make it three, click and drag into position, and then let's change
+[27:34] the colors of the main shapes.
+[27:37] So main shape, let's make it gray, like white into gray, yeah let's change, it's too bright
+[28:00] at the top.
+[28:01] So let's change that, it will not look bad.
+[28:17] Oh yeah, and now the shapes look a bit weird, because we will use softer.
+[28:27] If you think it's a bit too bright still, you can of course select them again, and then
+[28:33] play with the opacity a little bit.
+[28:35] Something like that looks pretty decent to me, I'm just going to make this top a little
+[28:40] bit brighter actually.
+[28:45] Let's resize the search bar real quick, drag it down a little bit, that's perfect, then
+[28:51] of course we can't forget about re-centering the search text.
+[28:56] Select the search text, shift click the rectangle, center vertically, but I was already centered,
+[29:03] so that's good.
+[29:04] Let's add an exit button real quick, let's go to everything over here, organized, then
+[29:10] make a square, I'll hold shift to make a perfect square using the shape tool, something like
+[29:16] that does not look bad, let's add some cornering, let's add 10, zoom in a bit,
+[29:30] close control and scroll wheel, click it, change the color to gradient, and make this
+[29:36] one a little bit somewhat of a reddish color for clothes of course, and let's add an inner
+[29:43] stroke this time, inside, and make it somewhat pinkish, nice.
+[29:54] Of course duplicate, drag it down, shift arrow, something like that.
+[30:02] Let's remove the stroke from this layer, as you can see there's a stroke as well on this
+[30:05] one, so let's remove that one, can drag it up a little bit, and then we can make the
+[30:11] color a bit darker.
+[30:12] Let's change it to solid, like that does not look half bad, let's add a black outline,
+[30:24] to select both layers, control D, duplicate, right click, flatten, drag it down, and then
+[30:32] add an outside outline, let's change it to black, there we go, looks amazing, let's group
+[30:41] these, control G, exit button, the arrows move a little bit, so it looks a little bit
+[30:51] better, there we go, and then inside we can just use the text tool, T, click, and type
+[31:02] in the text, drag it to the middle, let's make it a little bit bigger, drag it to the
+[31:07] middle, that does not look half bad, let's add an outline to it, stroke, also 3, should
+[31:17] we make it 3D, duplicate, drag it down, or you can use the bottom layer, that also works,
+[31:23] I just like dragging it down, yeah perfect, now let's just make the header, and we're
+[31:29] almost done.
+[31:32] So header, we use the shape tool, hold and drag, size it a little bit better, something
+[31:40] like that maybe, let's add some cornering, 10 like always, maybe we can fix it in a bit,
+[31:50] let's add a gradient, we like gradients, rotate the gradient, with this rotate gradient button,
+[31:58] or click and drag, like that, let's change the color to a brightish blue, and then a darker
+[32:07] blue, 3D, I like 3D, always do, duplicate, shift arrow down, let's change the color to
+[32:21] solid, and then some more of a darker blue, something like that, we like those, does that
+[32:29] look decent, we might want to resize this down a little bit, something like this, and
+[32:37] then do we move that a little bit to the right, something like that does not look half bad,
+[32:43] in my opinion, let's select both layers, let's add an outline, control D, duplicate, right
+[32:48] click on the selected layer, flatten, and we have a vector, hold and drag it all the
+[32:53] way down, stroke, outside, let's add some thickness, looking clean, let's add a title
+[33:01] to the header, let's use a text tool and click somewhere, and then we can name it inventory,
+[33:08] inventory, let's drag it into position, and then let's add a stroke, there we go, let's
+[33:15] add a 3D effect to this one as well, use the bottom one this time, there we go, it's
+[33:21] looking good, we will be making a layer mask for this one as well, so we can add textures
+[33:27] to it, duplicate, control G, group it, select the one inside of the group, and then use this
+[33:35] mask, and now we can just, of course create these, or you can reuse these, I feel like
+[33:42] it's easier, it's faster to just do this like that, you can alt click, or control D,
+[33:48] I like alt clicking and dragging, now we have two layers, exactly two layers, I'll resize
+[33:55] this one a little bit, and then I will add them both into the group mask, we'll also
+[34:02] name this one group mask, and then we'll change the blending mode to soft colour, like always,
+[34:13] and I'll just make this one a bit closer to this guy, let's add they, we still have it,
+[34:20] how we do, let's add the dotted half tones, put it up here, and then duplicate, drag it
+[34:34] to the other side, and then either flip it, or just rotate it yourself, there we go, I'll
+[34:44] move these to the right a little bit, and rotate them a little bit more, I think we're
+[34:48] almost done, just tweaking it a little bit, and making it look nicer over here, let me
+[34:59] fix the search position real quick, a little bit on the padding, of course, but yeah, so
+[35:04] it's a bit off, it's a bit, it's fine, let's add a drop shadow for the main frame, to give
+[35:13] it a little bit of a lively feeling, we'll go to white outline, why not, and then effects,
+[35:21] drop frame, we'll change y axis to zero pixels, and then we'll make the blur a bit stronger,
+[35:31] and the opacity of course, and there we go, we can kinda see it now, nothing like that
+[35:38] does not look half bad.
+[35:40] Let's add some more colours to the pet frames, currently we only have orange, indicating
+[35:43] the legendary rarity maybe, let's add a purple one, for epic, what we can do, is select the
+[35:50] full row group, on the right side, under properties, if you scroll down a little bit, you can see
+[35:55] selection colours, here are all the colours that are in that group, so we can find the
+[36:02] colours that we wanna change, so linear is the gradient we have of the main frame,
+[36:08] so we'll click on that, top colour, we'll change it to somewhat of a pinkish colour purple,
+[36:18] alright we'll try that, maybe something like that actually, that looks cool, actually I
+[36:23] like this gradient a lot, but let's change the orange, doesn't mean anything, let's change
+[36:27] the orange, to a darker purple, something like that, we like, that does not look bad
+[36:38] at all, let's do the same thing with the darker colour down here, so we will select
+[36:42] it under selection colours, and change it to a darker purple colour, that does not look
+[36:50] bad at all, I like it, let's also add some highlight to the exit button, because it
+[36:54] feels out of place, so we'll open this texture button up, select the main frame, duplicate
+[37:01] it with ctrl D, group it with ctrl G, and then right click the shape inside of that
+[37:05] group and use as mask, cool, and then of course we can just add the shapes, but we can just
+[37:12] copy these as well, so I'm just gonna copy these, select both of them, ctrl C, select
+[37:17] the mask shape, ctrl V, and now they're inside, and now it's just a matter of positioning
+[37:22] them correctly, I would also like to add an inner stroke to all of these, so let's
+[37:27] quickly do that, let's open up one of the frames, and then select the top frame, so
+[37:36] we're on this one currently, and then we'll just add a stroke, and then it's
+[37:41] inside, which is perfect, and we'll change the colour to a brighter yellow, and then
+[37:48] let's thicken up the weight real quick, so we can see a little bit easier, now
+[37:54] we've added it to one, so we can delete the rest and duplicate them again into
+[37:58] the correct positions, now we'll select the main frame we have, and ctrl D like
+[38:03] always, and the shift arrow, shift with your arrow, and move it into place, we can
+[38:09] even use our mouse to move it perfectly like that, so when you shift D again it
+[38:15] just moves it perfectly into place without doing extra work, and so we can
+[38:18] do the same thing down here, find one of the frames, and then find the main
+[38:22] shape at the top, and add a stroke with four, and then changing the colour to a
+[38:31] bright-ish purple, so we'll just do the same thing, delete the rest, then we'll
+[38:37] select the only frame we have left, ctrl D, and then move it with your mouse
+[38:43] until it clicks to the right position like that, leave it, just ctrl D, so we
+[38:50] can do the same thing over here, do that one quickly, main shape, stroke, four
+[38:57] pixels, inside, green colour, bright green colour, something like that, what we can
+[39:04] do is you can collect on an empty space on any of your properties, so let's say we
+[39:11] want the stroke, here's an empty space, we'll click it, and now it's highlighted
+[39:14] the whole stroke property, we can ctrl C to copy it, go to a different shape
+[39:18] like the red button we're about to do, select a shape you want the stroke to be
+[39:24] on, and then ctrl V, as you can see the colour is copied to the new frame, but not
+[39:28] the weight, so we will just adjust that to four, and then we can just change this
+[39:33] to red, so bad, something like that, nice, and then I'll just copy this and then
+[39:48] go to filter, and then the main top shape, then ctrl V, fix the weight to four, and then
+[39:58] add a white, a lighter inner stroke, nice, oh and we forgot to add the 3d effect to
+[40:05] the filter text, so let's do that quickly, with the, let's select the filter text
+[40:11] first of all, and then like before, duplicate it with ctrl plus D, and then
+[40:16] select the bottom layer, then we'll just use the arrow keys to move it down a few
+[40:21] steps, but just notice that I accidentally moved one of the pit frames down one
+[40:25] pixel while duplicating, and now it's not aligned properly at the bottom here as
+[40:29] you can see, an easy solution to this problem is by selecting all the pit frames
+[40:34] that we have at the top, by clicking the first one, and shift clicking the last one,
+[40:38] after that we're gonna be using the alignment tool, at the right side under
+[40:43] position we can use vertical center, that way it will do that for us
+[40:48] automatically, as you can see, now it's perfectly aligned from the top and
+[40:53] bottom, and we didn't have to move them one by one. Hello everyone, so the video
+[41:09] is finally done, thank Hamoudi for his efforts in making the entire video, I'd
+[41:14] also like to announce that this entire UI will be sold for five dollars on
+[41:18] my Gumroad, and there was an issue in the past with people not being able to
+[41:23] buy the anime UI and the imported version of the anime UI, because the
+[41:27] payments for not being processed on the Gumroad, that issue has now been fixed
+[41:30] and there should be no problem, so if you guys want to go ahead and buy the UI
+[41:34] please feel free to do so, and other than that if you have any questions leave
+[41:37] them in the comment section, do not forget to join our discord server if
+[41:40] you have any questions you can also take them there, I check the comments all
+[41:44] the time and I will get back to you as soon as I can, don't forget to
+[41:47] follow me on Twitter, and subscribe, like, turn on bell notifications, and yeah see
+[41:51] you guys again, bye bye!

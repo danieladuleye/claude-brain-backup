@@ -7,6 +7,7 @@ const PAGE = process.argv[2];
 const VER = process.argv[3] || "v1";
 const ASSETS = "C:\\Users\\Eriol\\figma-mcp\\assets";
 const HALFTONE = path.join(ASSETS, "KekUIEssentials", "kek_circle_halftone_3.png");
+const HALFTONE2 = path.join(ASSETS, "KekUIEssentials", "kek_circle_halftone_4.png");  // even dot grid for the header right
 const ZOOMHT = path.join(ASSETS, "KekUIEssentials", "kek_circle_halftone_3.png");  // v1 used the speed-line burst by mistake
 const REF = path.join(ASSETS, "ref_kek_cartoony", "ref_1920.png");
 
@@ -57,9 +58,14 @@ function bevel(name, x, y, w, h, o) {
   kids.push({ type: "RECTANGLE", name: "BottomLip", x: 0, y: lip, width: w, height: h, cornerRadius: R, fills: o.lip });
   kids.push({ type: "RECTANGLE", name: "TopFace", x: 0, y: 0, width: w, height: h, cornerRadius: R,
     fills: grad(o.top, o.bottom), strokes: o.hi, strokeWeight: 4, strokeAlign: "INSIDE" });
-  const shines = (o.shines || [[0.18, 0.32], [0.52, 0.18]]).map(([fx, op], i) => ({
-    type: "RECTANGLE", name: "Shine", x: w * fx, y: -h * 0.3, width: (o.shineWs ? o.shineWs[i] : o.shineW) ?? 40, height: h * 2.2,
-    rotation: o.tilt ?? -15, fills: "#FFFFFF", opacity: 1, blendMode: "SOFT_LIGHT" }));
+  // Kek's glimmers: white bars in the group mask, Soft light, placed by their CENTRE (rotation pivots on the
+  // top-left corner, so placing by x alone drifts the bar sideways). spec: [centre x fraction, bar width px]
+  const th = Math.abs(o.tilt ?? 22) * Math.PI / 180, H = 2.6 * Math.max(w, h);
+  const shines = (o.shines || [[0.38, w * 0.2], [0.56, w * 0.07]]).map(([cx, bw]) => ({
+    type: "RECTANGLE", name: "Shine", width: bw, height: H, rotation: -Math.abs(o.tilt ?? 22),
+    x: w * cx - (bw / 2 * Math.cos(th) - H / 2 * Math.sin(th)),
+    y: h / 2 - (bw / 2 * Math.sin(th) + H / 2 * Math.cos(th)),
+    fills: "#FFFFFF", opacity: o.shineOp ?? 1, blendMode: "SOFT_LIGHT" }));
   kids.push({ type: "FRAME", name: "GroupMask", x: 0, y: 0, width: w, height: h, cornerRadius: R, clipsContent: true,
     fills: [], children: shines });
   if (o.content) kids.push(...o.content);
@@ -72,7 +78,7 @@ const PURPLE = { top: "#D556FF", bottom: "#E848E1", lip: "#8E2AA8", hi: "#F3A6FF
 function card(i, row, pal) {
   const x = 381 + i * 237, y = row ? 631 : 370, w = 179, h = 209;
   return bevel(row ? "PetFrame Rare" : "PetFrame", x, y, w, h, Object.assign({}, pal, {
-    shines: [[0.30, 1], [0.58, 1]], shineWs: [44, 16],
+    shines: [[0.50, 50], [0.76, 17]], tilt: 22, shineOp: 0.7,
     content: [label("Doggy", 0, 4, w, 36), label("Level 1", 0, 152, w, 36)] }));
 }
 
@@ -115,7 +121,7 @@ const DOG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="100" height="88"
       effects: [{ type: "INNER_SHADOW", color: "#00000030", offset: { x: 2, y: 4 }, radius: 4, spread: 0 }] },
     { type: "TEXT", name: "Placeholder", characters: "Search...", x: 18, y: 14, fontSize: 40,
       fontName: { family: "Fredoka One", style: "Regular" }, fills: "#000000", opacity: 0.28 } ] };
-  const btn = (name, x, w, pal, text) => bevel(name, x, 253, w, 66, Object.assign({ lipH: 6 }, pal, {
+  const btn = (name, x, w, pal, text) => bevel(name, x, 253, w, 66, Object.assign({ lipH: 6, tilt: 35, shines: [[0.36, w * 0.2], [0.55, w * 0.065]] }, pal, {
     content: [label(text, 0, 10, w, 36)] }));
   const buttons = [
     btn("EquipBest", 848, 227, { top: "#2CFF19", bottom: "#0BB700", lip: "#2D7A21", hi: "#93FF85" }, "Equip Best"),
@@ -123,10 +129,10 @@ const DOG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="100" height="88"
     btn("Filter", 1346, 166, { top: "#E6E6E6", bottom: "#9A9A9A", lip: "#666666", hi: "#FFFFFF" }, "Filter"),
   ];
   const header = bevel("Header", 313, 127, 620, 97, { top: "#5DAAF2", bottom: "#2F6FD6", lip: "#1D3E8E", hi: "#91CBFF",
-    shines: [[0.42, 0.22], [0.62, 0.14]], shineW: 70,
-    content: [label("INVENTORY!", 26, 16, 360, 58, { textAlignHorizontal: "LEFT" })] });
+    shines: [[0.37, 64], [0.49, 24]], tilt: 40,
+    content: [label("INVENTORY!", 26, 20, 360, 50, { textAlignHorizontal: "LEFT" })] });
   const close = bevel("Close", 1490, 148, 77, 77, { top: "#FB5151", bottom: "#E81717", lip: "#9E1212", hi: "#FF9C9C",
-    shines: [[0.1, 0.25]], shineW: 22, content: [label("X", 0, 6, 77, 58)] });
+    shines: [[0.40, 18], [0.66, 7]], tilt: 35, content: [label("X", 0, 6, 77, 58)] });
   const cards = [];
   for (let i = 0; i < 5; i++) cards.push(card(i, 0, GOLD));
   for (let i = 0; i < 5; i++) cards.push(card(i, 1, PURPLE));
@@ -148,13 +154,15 @@ const DOG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="100" height="88"
   const masks = await call("find_nodes", { scope: rootId, name: "GroupMask", limit: 50 });
   const list = masks.nodes || masks.results || masks;
   for (const m of list) {
-    const parentName = m.parentName || "";
     const big = m.width > 300;
-    const r = await call("import_asset", { path: big ? ZOOMHT : HALFTONE, parentId: m.id, name: "Halftone",
-      x: big ? m.width * 0.45 : -32, y: big ? -m.height * 0.6 : m.height * 0.42, width: big ? m.width * 0.62 : 244,
-      height: big ? m.width * 0.62 * 461 / 500 : 225 });
-    const id = idOf(r);
-    await call("set_properties", { nodeId: id, props: { blendMode: "SOFT_LIGHT", opacity: 1 } });
+    const spots = big
+      ? [{ x: -20, y: -30, w: m.width * 0.42, src: HALFTONE2, op: 0.6 }, { x: m.width * 0.52, y: -40, w: m.width * 0.5, src: HALFTONE2 }]
+      : [{ x: -32, y: m.height * 0.42, w: m.width > 150 ? 244 : m.width * 1.3, src: HALFTONE }];
+    for (const sp of spots) {
+      const r = await call("import_asset", { path: sp.src, parentId: m.id, name: "Halftone", x: sp.x, y: sp.y,
+        width: sp.w, height: sp.w * 461 / 500 });
+      await call("set_properties", { nodeId: idOf(r), props: { blendMode: "SOFT_LIGHT", opacity: sp.op ?? 1 } });
+    }
   }
   // dog icon: one SVG import, cloned into every card
   const cardsFound = (await call("find_nodes", { scope: rootId, name: "PetFrame", limit: 20 }));
