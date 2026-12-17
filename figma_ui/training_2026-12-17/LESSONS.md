@@ -243,3 +243,22 @@ Recipe:
 - Tabs: grungy torn smudge behind the word. Active is a white smudge with dark text; inactive is a near-black smudge with white text and black outline.
 - Slots: 64x65, black 2px, inner 1px #bebebe rim, dark gradient, items fill the slot. Green check badges overlap the top-right corner.
 - What I lost: the ref uses painted art (mountain painting, armor renders, avatar render). Vector placeholders score low on those. Next time drop in real free renders or ui-resources art and keep vectors for frames, tabs and type.
+
+## Pack study 10: Simulator HUD (RoAssets UI pack preview video) - self score 7/10
+- Source: RoAssets (@RoAssetsRBLX), "A NEW CHEAP UI PACK HAS RELEASED!" (12+ editable frames, 10+ HUD, bonus admin panel), Nov 29 2026, https://x.com/RoAssetsRBLX/status/2127156222067364109 . Studied video frame 0 (poster image), watched in browser, nothing downloaded.
+- Build: builds/roassets-hud-v1.png (Figma page Tutorial 13, frame "Simulator HUD v1").
+- Simulator HUD layout (1200x675): 2x3 tile grid on the left (93x91 tiles, 3px gaps), three top tabs with the middle one taller (Home 193x75 vs 151x57), spin wheel in a navy shield top right, Starter Pack + X2 boosts + FREE button down the right edge, cash bottom left, XP bar + three level buttons bottom center, boost timers bottom right.
+- Tile recipe: dark outline (#0d0418, r10) > vertical body gradient > darker bottom lip (5-6px) > white top shine at ~35% > icon > Fredoka/Lilita label with dark outside stroke and hard drop shadow.
+- Sampled gradients (top to bottom):
+  - Store #ff0b7e > #f41e5d > #e81f44, lip #b72637
+  - Pass #fcdb3b > #f8c922 > #faa92c
+  - Rebirth #ce0cff > #b42af9
+  - Index #a3e8f7 > #c7efff > #85c5f1 > #3892ea
+  - Codes #cafc04 > #b3f000 > #8cff35
+  - Daily #eed349 > #f5bc37 > #f6a935
+  - Shop tab #fd338d > #f22e5d; Home #94e0f7 > #5baaf7 edge #134684; Upgrades #c8f71a > #67fd00
+- Diagonal stripe sheen: one linear gradient with hard stops repeating white 16% / 0%, angled about 30 degrees, laid over the button body. Same trick on the XP track at 35%.
+- Level button labels are white with a dark stroke in the button's own hue (orange-brown, navy, purple), not black.
+- Inactive boosts are shown faded (about 55% opacity), active one at full colour.
+- Reused Daniel's pasted icons (Ref_backpack, Ref_ticket, Ref_book, Ref_cash, Ref_star, RefPNG_gift) as scaled clones.
+- Gap: their icons are painted 3D renders. Vectors cannot match that; next time pull matching free renders from ui-resources or a free icon pack.
