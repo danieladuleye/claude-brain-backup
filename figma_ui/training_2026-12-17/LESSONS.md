@@ -431,3 +431,13 @@ Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and
 - Scalloped badge: figma.createStar with pointCount 24 and innerRadius 0.9 reads as a scallop, 18 points at 0.86 is too spiky.
 - Gaps vs ref: their SHOP letters have a slight bevel, their header pattern is smaller and softer, and their basket is chunkier.
 - Build: builds/airtame-rainbow-shop-v1.png
+
+## Pack study 23: Wanders Workshop "Ultimate Studs UI Pack", Rebirth frame (8.5/10)
+- Source: YouTube, Wanders Workshop, "Ultimate Studs UI Pack for Roblox | 30 Fully Animated Frames", https://www.youtube.com/watch?v=Hai4Dal29Ao (Rebirth frame at 0:55). Seller preview video, pack not bought.
+- Frame style: charcoal body (#34363b to #25262a) with thick dark outline plus a 2px white rim at 12% inside; a separate header bar that is wider than the body and sits over it, pink red with diagonal white stripes at 16%; close button is a darker red block in the header split by a dark divider line.
+- Layout: current vs next rebirth cards with a yellow chevron, progress bar with the cash icon overlapping its left end, a red warning line, then a green action button and a rainbow premium "skip" button.
+- Cards: vertical gradient plus a sunburst (22 alternating wedges in one path, white 13%) and a big faded watermark of the header icon in the corner. The "next" card gets a gold stroke and a gold outer glow so the eye goes there.
+- Refresh icon: two thick arcs (radius 36, stroke 24 colour over 36 dark) each about 160 degrees, with triangle heads placed using the arc tangent. My first try with thin arcs read as an eye, not arrows. Thicker arcs and a tighter radius fixed it.
+- Helpers made: __sunburst(par,cx,cy,R,n,col,a) and __rebirthIcon(par,x,y,size,opacity,colours), reusable for any wheel or reward card.
+- Gaps: their header icon is a bit chunkier and tilted, and their lucky block icon is flatter. Otherwise very close.
+- Build: builds/wanders-studs-rebirth-v1.png
