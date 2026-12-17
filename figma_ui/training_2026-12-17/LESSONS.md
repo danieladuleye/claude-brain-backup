@@ -68,3 +68,14 @@ X posts replicated:
 X accounts worth following for references: asurauiux, lawfio_, zol_ui, jackdoesui, R9Builds, Niki_Interface, DevionUI, AltroUIUX, NarekArts, unouiux, mortaluiux
 Your own references: Rodeo spin wheel screenshot (Tutorial 2 page), your 3D icon pack (Tutorial 1 page), V4 delete/equip buttons ("Claude - Kek Cartoony Trace")
 Asset sources: ui-resources.com (halftones, sunbursts; check each creator's license), OpenGameArt CC0 placeholder characters
+
+## asurauiux Results screen (X post), v1.1, self score 8.9
+Source: https://x.com/asurauiux/status/2119938324710502853 (author asurauiux). Figma page "Tutorial 11 - X showcase: Results screen (asurauiux)". Build: builds/asurauiux-results-v1.png
+What I learned:
+- Measure first. Pixel scanning the full size X image gave every band edge as a line (for example the top stripe is y = 238.5 + 0.029x), so the layout lined up with the ref on the first try.
+- Patterns are cheaper and cleaner as canvas images than as hundreds of vectors: diamond band, hex outlines and checker halftone were each one generated image, masked to a polygon.
+- The checker halftone is squares on alternate grid cells whose size grows toward the panel. Dark maroon (#600006) on red, about 32px grid at 1936 wide. Too light a colour kills it.
+- Font matching by width: type the same string in candidate fonts, compare widths and cap height to the ref. Barlow Semi Condensed Black matched the labels and numbers; Oswald Bold matched the title. Anton was too narrow.
+- Comic titles are never one straight text line. Split the word into letters, give each a small tilt (2 to 4 degrees) and a stepped baseline, and put a dark offset copy behind each for the extrusion.
+- Rows read as 3D because the white outline is thin on top and left and thick on bottom and right, with a black slab shadow under it.
+Gaps left: S rank letter shape, faint all over checker inside the panel, softer hex lines.
