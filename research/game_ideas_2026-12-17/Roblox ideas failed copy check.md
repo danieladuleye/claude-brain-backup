@@ -18,7 +18,7 @@ All numbers are from RoTerminal on Dec 17, 2026, at about 4:24 to 4:34 AM ET.
 | Mine a Meteor | 10 games named "Mine a Meteor" or close | 1 player | Cut. Ten tries, no winner, weak noun |
 | Stomp to Grow Giant! | 12 "stomp" games, 12 "grow giant" games | 24 (Stomp An Egg), 127 (Grow A GIANT Farm) | Cut. Stomp to Grow has 4 players, Stomp a City! has 7 |
 | +1 Magic Wand Forge | 0 wand games, 1 spell forge | 0 (+1 Spells To Forge) | Cut. No proof anyone wants wands |
-| Steal a Planet (checked) | 12 | 23 | Dead noun |
+| Steal a Planet (checked) | 12 | 49 players across all 12 | Dead noun |
 | Gaming setup room (checked) | 8 | 0 | Dead noun |
 
 ## What the failed copies teach
