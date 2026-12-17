@@ -320,3 +320,13 @@ Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/212715
 - The Claim button is a slight parallelogram (6px skew) in gold (#ffe24a > #f09a17, lip #a85d0c) with a diagonal white streak at 18%. The skew alone makes it read as "the action".
 - Toast messages sit above the panel on a dark band that fades out at both ends (black 55% in the middle, 0 at the edges), red #ff3d3d text with a very dark red stroke. Stacked toasts just repeat the band 37px apart.
 - Gap: my gift is a COLOR-tinted clone, so the bow turned purple too. Next time tint only the box layer or use a two-part gift.
+
+## Pack study 17: RoAssets Store (currency shop) panel
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:02.5). Build: builds/roassets-store-v1.png. Self score 8/10.
+- Hot pink header (#ff2d86 > #fe095e > #e8044f, lighter #ff5c7e bottom band, edge #690813) with the basket breaking out top-left.
+- Layout trick for a currency shop: a 2x2 grid of small offers on the left, one big "Best Value!" card on the right that is as tall as the whole grid. The size difference does the selling.
+- Small offer tile (125x143): dark blue name band on top (#2f74c4 > #1d4f98), light blue body (#a9e7ff > #5fb6f0) with white sunburst at 13%, item pile in the middle, bonus "+10%" top-right in yellow-green, amount under the item in lime.
+- The item pile grows with price: 1 stack, 2 stacks, 3 stacks, then a bag plus stacks. You read the value without reading numbers.
+- Buy row: a small purple gift button (gift to a friend) next to a wide gold price button with a currency coin and the price.
+- Best Value card: orange header band with "Best Value!" in light blue and the pack name in white, yellow body (#ffe84a > #f1a822) with a white glow behind a big pile, bigger amount (30px), bigger buy row.
+- Layer order matters inside a tile: body, rays, band, item, then buttons, then ALL text last. Re-stacking items after a rescale buried the price text once.
