@@ -26,3 +26,11 @@ Daniel said the earlier picks were empty-lane ideas with only a title and loop. 
 - `trend_notes/trend_families_and_curves.md`: player totals, 7 day growth, curve shapes and copy survival per family (live reads Dec 17).
 - `trend_notes/monetization_teardowns.md`: pass ladders, dev products and Top Earning ranks for about 30 games.
 - `trend_notes/retention_spend_virality.md`: what brings players back on day 7 and 10, what triggers purchases, and Roblox's invite and referral rules.
+
+## Dec 17 v4: cash games with live ops
+
+Daniel's brief: short-lived cash games (2 to 3 months) that are updatable, with live events, admin abuse and odds boosts, a clear fantasy, a clickable title, a small map (no open world), and a check on audience, session length and retention. Grounded in Tizzy's videos and roterminal.co.
+
+- `Roblox cash games with live ops.md`: the v4 report. Picks: Stomp to Grow Giant!, Mine a Meteor, Build a Snowman Army. Includes the live ops kit and a 12-week calendar.
+- `trend_notes/tizzy_teachings.md`: 24 Tizzy videos with YouTube and transcript links, sorted into 10 themes.
+- `trend_notes/live_events_admin_abuse_lifecycle.md`: admin abuse schedules, measured CCU effects, spend levers, cash game lifecycle and revenue ranges, signals for spotting trends early.
