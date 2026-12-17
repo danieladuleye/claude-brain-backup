@@ -23,12 +23,12 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 10. Rodeo Royale spin wheel from Daniel's pasted screenshot, with placeholders (waits until he says go)
 
 ## Rework with vault icons (next)
-- RoXplode variant icons (profile, store, settings, quests)
 - Brainrot store price buttons (coin)
 - Stud season pass: lock and ticket stay, check kit for crate art
 - Swap hand drawn icons in older studies where a kit icon fits
 
 ## Done
+- RoXplode HUD v2 with vault coin and target
 - Vault icon library built in Figma (15 icons); Brainrot HUD v2 reworked with vault icons
 - Study 32 Funzy stud season pass (8/10) (latest first)
 - 31 spuqe Brainrot pack settings window + side HUD (8/10)

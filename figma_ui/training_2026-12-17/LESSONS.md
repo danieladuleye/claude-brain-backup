@@ -553,3 +553,7 @@ Build: builds/brainrot-pack-settings-hud-v1.png (Figma page Tutorial 13, frame "
 ## Rework: Brainrot pack settings + HUD v2 (vault icons)
 - Build: builds/brainrot-pack-settings-hud-v2-vault-icons.png. Store = vault coin, Index = book-clover, Rebirth = arrows-ring, Rewards = chest-diamonds.
 - Invite and Trade still use my hand drawn glyphs and now look obviously weaker next to the kit icons; the kit has no person or swap icon. Next: find a free person/trade icon in the vault or kit before redrawing.
+
+## Rework: RoXplode clean HUD buttons v2 (vault icons)
+- Build: builds/roxplode-clean-hud-button-v2-vault-icons.png. STORE = vault coin, QUESTS = vault target, both at about 62% of the button so they sit between the brackets and above the label.
+- Profile and Settings keep flat white glyphs: the kit has no person or gear. Mixing one colourful 3D icon per coloured button with flat glyphs on the neutral ones still reads as a set, because the button colour carries the theme.
