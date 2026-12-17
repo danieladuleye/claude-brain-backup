@@ -35,3 +35,8 @@ Two roots. Nothing was moved: Daniel chose to leave `C:\Users\Eriol\Documents\As
 
 ## How a Claude finds things
 1. Read this map. 2. Run `asset_inventory.py` if it's older than a week. 3. For a model or skill, search the vault (`80 - Imported Libraries/00 Index.md`) before downloading anything new.
+
+## Indexes (2026-12-16)
+- [UI_ASSET_INDEX.md](UI_ASSET_INDEX.md) - every UI icon, pet/currency/egg pack, button sheet, texture (halftone, stud, weld, universal, sparkle, glimmer), UI kit and style reference, with paths and sizes. Check before making any icon or texture.
+- [VAULTS_DIGEST.md](VAULTS_DIGEST.md) - what Roblox Sauce, its backup mirror and the fwjelaa vault teach, with the 20 most useful notes each.
+- [COMFYUI_OLLAMA.md](COMFYUI_OLLAMA.md) - what is installed in D:\ComfyUI and D:\Ollama, how to start them, what they are good for, gaps.
