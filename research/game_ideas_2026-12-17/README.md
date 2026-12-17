@@ -79,3 +79,12 @@ Daniel cut the flip shop and asked for a deeper read of the charts plus l_eif's 
 - Lesson: Roblox's search feed (apis.roblox.com/search-api/omni-search) gives live player counts for 40 games per word. Checking 25 words showed almost every simple "Verb a Noun" idea already has 5 to 15 recent attempts at 0 to 30 players (abduct, tow, dentist, rodeo, cheat at X). Test: is the setting rising, and did copies fail because they were straight copies?
 - Pick: Confiscate Everything! School games under 4 weeks old hold 1.6K to 10K (Be a teacher! 10,390; Cheat During The Test 3,674; No More School! 3,592); straight teacher copies died (75, 17); no title uses "confiscate".
 - Full write-up: Roblox ideas trend prediction v10.md in this folder.
+
+## v11 (Dec 17, about 5:20 PM Regina)
+- Daniel cut v10 (school idea). He says animal and ragdoll trends are too far along to enter. A friend's tip about pixel and Minecraft-style games was checked: both lanes are flooded with copies (about 15 "One Block Horror but X" in days), so skipped.
+- Lesson: rotrends.com/game/<universeId> pages are readable and give created date, peak, 7-day vs 14-day averages, session length and favorites per 1,000 visits. Good stand-in while RoTerminal blocks automated reads.
+- Lesson: the rising lane is one satisfying action on a familiar object at absurd scale (Feed a Million People 9.5K, up 2,570% in a week; Hammer Million Nails 7.9K; Eat 1 Million Cookies 4.7K at 98%). Copies of a used object die at 0 to 22 (Unscrew One Million Screws 0, Shred 1 BILLION DOLLARS 22, piñata and wrap presents copies at 0). Sources: https://www.rotrends.com/game/10779812821 , https://www.rotrends.com/game/10776574667 , https://www.rotrends.com/game/10775760200
+- Pick: Microwave Everything! No microwave incremental exists (search "microwave": only an old dinner game at 80 and a 2025 hamster game at 10).
+- Second pick: ship Daniel's existing Firework Incremental before Dec 31. Firecracker Sim (Nov 2) is 4.7K and still rising, https://www.rotrends.com/game/10774418142
+- Watch: emergency job sims, where copies still land at 1K to 2K (Ski Patrol Sim 1,679, My Ambulance 1,455).
+- Full write-up: Roblox ideas trend prediction v11.md in this folder.
