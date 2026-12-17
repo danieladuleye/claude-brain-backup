@@ -462,3 +462,14 @@ Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and
 - Gotcha: my __txt helper only takes a hex string for colour; pass '#ffffff' then overwrite fills with a gradient after.
 - Gaps: their hotbar icons fill the slots more, their book and bag icons are more painted.
 - Build: builds/wanders-studs-hud-v1.png
+
+## Pack study 26: AssetDesk comic style character select (8/10)
+Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select and emote wheel", https://www.youtube.com/watch?v=aW6CpiUEjtQ, frame 0:12. Build: builds/assetdesk-comic-charselect-v1.png (my own text and placeholder character).
+- Style recipe: split screen. Cream paper side with a thick black ink spiral (Archimedean path, r = 8 + 9.2*t, stroke 30, round cap, second thin wobbly stroke for brush feel) and white/black splats. Red side (#c4141e to #7a0a12) with concentric 8 point star outlines alternating dark and light red, plus halftone dots that grow toward one edge.
+- The boundary is a hard diagonal polygon with a black ink edge, and a dark red wedge cut into the top.
+- Ransom note text is the signature: every letter its own font (Anton, Bangers, Archivo Black, Black Ops One, Bebas Neue, Montserrat Black Italic), size jitter about 6 percent, rotation jitter about 2 degrees, every third letter inverted onto a paper tile. Wrote a __ransom(par, str, x, y, size, opts) helper.
+- Everything is skewed: black slabs are 4 point polygons, never rectangles, tilted 2 to 4 degrees. Stat bars step diagonally (dx -16 per row) with red/cyan diamond gems on the ends and diamond pips under them.
+- Roster cards are tilted polaroids with alternate rotations (4, -3, 2, -4) and a red tag in the corner. Selected card gets a red back plate.
+- Stickers (WHO IS NEXT?, PICK ONE) are ransom text on bordered paper pads.
+- Big vertical outlined title reads top to bottom (rotation -90), and a thin black edge strip carries repeated small text.
+- Gaps vs ref: the ref character is a 3D render, mine is a flat blocky placeholder; ref ransom letters are wilder (outlined glyphs, more fonts); I swapped the kanji for letters because no CJK font loaded.
