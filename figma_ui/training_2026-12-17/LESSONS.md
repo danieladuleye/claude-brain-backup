@@ -204,3 +204,15 @@ Tile anatomy (249x229 tile, measured with a pixel sampler):
 - Label: Lilita One, cap height about 40px, fitted per word (long words get a smaller size so the width stays under about 190px), dark outline 7px outside, red copy -3px and blue copy +3px under the white fill = chromatic split. Label overlaps the bottom rim.
 - Background: #20232a with 2.5px darker grid lines (#181b22) every 39.4px. Footer: 8px white rounded rules either side of a logo.
 Lesson: glossy candy icons are 80% the tile recipe and colour logic, 20% the icon. The icon is where painted 3D (facet borders, rim light, iridescence) separates pro from good.
+
+## Frames study 7: cyberpunk Character screen (anita, same commission), v1, self score 8.4
+
+Source: anita (@anqtas) on X, "cyberpunkish whole game ui commission", Dec 16 2026, https://x.com/anqtas/status/2133282638060507207 (public image, Character screen, media HZrxQJYWAAAelWZ, 1144x653).
+Build: builds/cyberpunk-character-v1.png. Figma page "Tutorial 13 - Frames study".
+Rebuilt: header and tabs (cloned from the Lore build, active style moved to Character, diamond under it), Attributes panel (title, rule, diamond, POINTS field, 4 rows with square + buttons and hairline dividers), Overview panel (8 stat rows with dim modifier column and bright multiplier column, Talents label with rule, inset talents box with 4 entries and LV x/5 tags), 10 implant slots in two columns with corner-tick boxes and chip glyphs, Subdermal armor slot on the teal HUD band, chevron progress bar, hotbar slots with letter tags and dots.
+Recipe notes:
+- Make the frame a function first (triple line #aeb69f/#939b85/#858d77 3px apart, TL27/BR24 chamfer, masked diagonal stripes, spurs, ticks, dots, corner triangle). Then each screen of the game is layout only.
+- Narrow panels: same function, just new bounds. Stat rows: label left at 11px, two right-aligned columns, 1px rule under each row at about 25% alpha.
+- Empty slot: dark square with a 2px L tick on the top-left corner only, label in mono caps under it with wide letter spacing.
+- HUD band: teal gradient strip with small up-triangles as markers, then a pill bar of repeated chevrons.
+- Weak spot: the character render. A flat block figure reads as a placeholder; use a real free render or Roblox avatar image next time.
