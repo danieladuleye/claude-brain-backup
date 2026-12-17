@@ -505,3 +505,16 @@ Build: builds/roxplode-clean-hud-button-v1.png (Figma page Tutorial 13, frame "R
 - Variants: same frame, swap the hue set (rim, panel top/bottom, dot, bracket, star) for green, gray and gold. Icon is white-to-tint gradient with a coloured glow and a 1px dark drop. Label (Lilita One, white, dark outside stroke) straddles the bottom rim.
 - Gotchas: figma.createVector() comes with a default black stroke, so set strokes=[] on every fill vector. Build gears by unioning a circle with rotated teeth rects (rotation via relativeTransform around the centre), then subtract the hole.
 - Self-score: main button 8.5 vs ref (shape, rim, stars, brackets match; dots a bit dense, stripes slightly too visible). Set of four 8 (my own extension of the video's final Profile/Store/Settings row).
+
+## Study 30: Brainrot game UI pack, store panel (8/10)
+Source: spuqe, "Roblox Ultimate Brainrot Game UI Pack ( File + Download )", https://www.youtube.com/watch?v=Q0ZDMAIqsHg (frame 0:24; settings panel seen at 0:47)
+Build: builds/brainrot-pack-store-v1.png (Figma page Tutorial 13, frame "Brainrot pack store v1")
+- Style: bright simulator / brainrot look. Saturated gradient slabs (red, blue, yellow, green) with a 3px near-black border, a white shine strip across the top and a darker strip at the bottom. Square corners, no rounding.
+- All text is Fredoka One, white, with a thick dark OUTSIDE stroke (about 10-12% of font size) plus a hard 2-3px drop. Price and percent labels use the same recipe, smaller.
+- Window = yellow header bar (title + red X square) sitting above a separate translucent dark panel (#1C1D22 at ~82%) with a gray inner stroke and a dark outer spread. The gap between header and panel is part of the look.
+- Offer cards: rainbow gradient STROKE (red, orange, yellow, green, blue, purple) on a dark see-through fill, with soft radial colour glows (purple top right, orange behind the hero item).
+- Odds row: same item drawn 5 times growing in size left to right, each slightly tilted a different way, % under each. The hero item bleeds off the card's left edge.
+- Price buttons: hex coin outline + number, centred as one group; multiplier tags ("10x", "3x") sit just above the button corner.
+- Headline words get gradient fills: yellow-to-orange for NEW!/OP!, full rainbow for the featured item name.
+- Placeholder art: my own isometric cardboard cube helper (front, top and side faces, tape strip, navy outline), no assets from the pack.
+- Gaps: the ref's cubes have rounder edges and real lighting, my scene background is a flat placeholder, and the multiplier tags sit a bit low.

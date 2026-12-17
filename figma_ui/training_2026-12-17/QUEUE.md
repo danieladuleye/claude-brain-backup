@@ -12,7 +12,7 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 - Figma file: "Claude Training 2". Builds go on page "Tutorial 13 - Frames study".
 
 ## Up next (in order)
-1. spuqe Brainrot UI pack preview: https://www.youtube.com/watch?v=Q0ZDMAIqsHg
+1. spuqe Brainrot UI pack: settings panel at 0:47 and HUD side buttons (store done, study 30)
 2. Funzy Stud UI pack preview: https://www.youtube.com/watch?v=pXALtlZkVEI
 3. AssetDesk Simulator UI pack preview: https://www.youtube.com/watch?v=03hRMSDYfEg
 4. Artinex Anime UI kit preview: https://www.youtube.com/watch?v=9tsquymKC6k
@@ -24,6 +24,7 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 10. Rodeo Royale spin wheel from Daniel's pasted screenshot, with placeholders (waits until he says go)
 
 ## Done (latest first)
+- 30 spuqe Brainrot pack store panel (8/10)
 - 29 RoXplode clean neon HUD buttons (8/10)
 - 28 AssetDesk comic emote wheel (8/10)
 - 27 AssetDesk comic main menu (7.5/10)
