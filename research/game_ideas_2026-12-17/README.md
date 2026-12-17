@@ -88,3 +88,17 @@ Daniel cut the flip shop and asked for a deeper read of the charts plus l_eif's 
 - Second pick: ship Daniel's existing Firework Incremental before Dec 31. Firecracker Sim (Nov 2) is 4.7K and still rising, https://www.rotrends.com/game/10774418142
 - Watch: emergency job sims, where copies still land at 1K to 2K (Ski Patrol Sim 1,679, My Ambulance 1,455).
 - Full write-up: Roblox ideas trend prediction v11.md in this folder.
+
+## v12 (Dec 17, ~6:30 PM Regina): every action earns something
+- Microwave Everything! was cut because the action had no purpose or reward and gave players no reason to come back.
+- Lesson: today's risers make the action produce a kept item.
+  - The item has a visible rarity.
+  - It earns offline.
+  - It has a second use, such as a fight, a goal or a story.
+  - Examples: Pull a Potato (98.3%, 18.6 min, https://www.rotrends.com/game/10775666172) and Throw Magnet For Treasure (92.1%, 59 fav per 1k, https://www.rotrends.com/game/10777448171).
+- Copies of the verb die: "Pull a" copies, magnet copies and "+1 X for Treasure" copies sit near 0.
+- Picks:
+  1. Cut a Kite, Keep the Kite. The kite-fight lane is rising: Brazilian Kites at 3,775 (https://www.rotrends.com/game/10779245079) and Pipa PVP up 365% over 7 days.
+  2. Be the Tooth Fairy. Only a horror take exists.
+  3. Firework only if it ships before Dec 31.
+- Full write-up: Roblox ideas trend prediction v12.md
