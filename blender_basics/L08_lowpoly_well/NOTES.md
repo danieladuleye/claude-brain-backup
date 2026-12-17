@@ -24,3 +24,10 @@
 - **Every brick needs loop cuts about every metre before the bend,** or it bends into flat straight segments.
 - **Randomise a stacked structure only downward.** A brick raised by the roughness pass floated off the course below. Overlap the courses slightly (1.88 m spacing for 2 m bricks), the way hand-stacked work does.
 - **Choosing the view transform:** Filmic washed out colours sampled from his render. Colours sampled from a render need **Standard** to come back right. Filmic or AgX only make sense when the base colours were entered as he typed them.
+
+## v2 (rounds 2–11), rebuilt from Grant's parts 2 and 3
+- His shading: plain Principled shader, 2–5 shades per material assigned per brick and tile, no bevels on the wood. Lighting: city HDRI 0.8, warm key sun 2.0, blue fill sun 0.4, EEVEE AO and soft shadows, Filmic, transparent film.
+- **Lessons learned:**
+  - **Placing roof tiles:** compute every vertex directly as (distance down the slope, thickness) → world position. Stacked rotation matrices produced a flat wall of tiles.
+  - **Gloss washes out colour:** a bright HDRI reflecting off roughness-0.6 faces turned the red tiles pale pink, so darkening the base colour barely helped. Roughness 0.9 with specular 0.15 fixed it. Diagnose with a pixel probe across rounds before changing the colour again.
+- **Grade: C+ → B-.** What's still wrong: the ring sits forward of the posts, the frame is cleaner than his, and at 7k tris it's over the Roblox 2–3k budget.

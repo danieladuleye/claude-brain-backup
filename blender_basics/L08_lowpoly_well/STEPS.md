@@ -154,3 +154,12 @@ Workflow: pick a colour in the viewport (Material Preview), Edit Mode, select in
 
 ## Refs saved here
 ref_p2_turntable_1..6.png (finished well turntable), ref_p3_final_2/6.png, ref_p3_end_1585/1590.png (final renders), ref_p3_render_1395.png, ref_p3_viewport_stone_variation.png, ref_p3_fill_sun_world.png (fill sun + world nodes), ref_p3_eevee_settings.png, ref_p3_roof_tile_colour_steps.png (light/dark tile assignment).
+
+### Corrections from the Part 3 transcript (faster-whisper)
+- **Bevels do exist, but only on a few pieces:** the winch handle is "the usual bevelled cube"; the rope/drum ends get Ctrl+B with a few segments; the rope rings are "a cylinder with a bevel around the top and the bottom" for a smooth look. Tiles, ground disc and wood frame are not bevelled in these parts.
+- **Pebbles:** after duplicating he rotates each one on Z (and varies it) so copies don't look the same.
+- **Light strengths: 2.0 (key, the only one that casts the visible shadow), 0.4 and 0.2.** All three keep default shadow settings, no contact shadows.
+- **AO Distance = 7** (the default 0.2 does almost nothing; too high over-darkens contact areas). Soft Shadows "always on" in EEVEE.
+- **Roughness:** he raises it on the roof to remove shine. Rope is "fairly yellowy but bright". He picks colours from references and mentions complementary colours.
+- **Variation workflow:** a new slot based on an existing material, renamed (e.g. "brown red dark"), tone nudged, then L-select a couple of tiles and Assign. Only a few tiles per variant.
+- **HDRI:** world strength about 0.8; swapping the HDRI changes the mood, so rebalance the light strengths after.

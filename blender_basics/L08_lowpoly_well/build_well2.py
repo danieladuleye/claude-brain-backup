@@ -8,11 +8,12 @@ def mat(n, h, r=0.6):  # part 3: plain Principled, specular 0.5, roughness 0.5-0
     m = bpy.data.materials.new(n); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
     b.inputs['Base Color'].default_value = lin(h); b.inputs['Roughness'].default_value = r; return m
 # his shades, assigned per piece by hand (stone main #72767C + lighter/darker/mauve/navy as in his viewport frame)
-STONES = [mat('Stone', '#6F7B86'), mat('StoneLight', '#87919B'), mat('StoneDark', '#58626F'), mat('StoneMauve', '#85717F'), mat('StoneNavy', '#3C4355')]
+STONES = [mat('Stone', '#6F7B86'), mat('StoneLight', '#87919B'), mat('StoneDark', '#58626F'), mat('StoneMauve', '#8C8189'), mat('StoneNavy', '#3C4355')]
 SW = (6, 3, 2, 2, 1)
 WOOD = mat('Wood', '#8E5A30', 0.655); WOODD = mat('WoodDark', '#6E4426', 0.655)
-ROOF = [mat('BrownRed', '#C9604F'), mat('BrownRedLight', '#DB7F6C'), mat('BrownRedDark', '#8E3F38')]
-SAND = mat('Ground', '#E3AC80', 0.8); ROPE = mat('Rope', '#D9A75E', 0.7)
+ROOF = [mat('BrownRed', '#A8483F', 0.9), mat('BrownRedLight', '#BA5849', 0.9), mat('BrownRedDark', '#6E3431', 0.9)]
+for m in ROOF: m.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0.15
+SAND = mat('Ground', '#D9A57A', 0.8); ROPE = mat('Rope', '#D9A75E', 0.7)
 rnd = random.Random(8)
 
 # ---- part 1: stone ring (bricks bevel 0.131 as he does; bent strip; 4 courses)
@@ -67,12 +68,12 @@ def beam(name, size, loc, rot=(0, 0, 0), cuts=3, upturn=0.0, m=WOOD):
     me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); me.materials.append(m)
     ob = bpy.data.objects.new(name, me); sc.collection.objects.link(ob); ob.location = loc; ob.rotation_euler = rot; return ob
 px = 8.3; H = 15.5
-frame = [beam('PostL', (1.3, 1.3, H), (-px, 0, H / 2 - 0.4)), beam('PostR', (1.3, 1.3, H), (px, 0, H / 2 - 0.4)),
+frame = [beam('PostL', (1.3, 1.3, H), (-px, 0, H / 2 - 0.4), (0, math.radians(2.5), 0)), beam('PostR', (1.3, 1.3, H), (px, 0, H / 2 - 0.4), (0, math.radians(-1.5), 0)),
          beam('TopBeam', (2 * px + 4.0, 1.5, 1.1), (0, 0, H), cuts=6, upturn=1.2),
          beam('RidgeBeam', (2 * px + 1.0, 1.0, 0.8), (0, 0, H - 1.6), cuts=4, m=WOODD),
          beam('Windlass', (2 * px + 2.4, 0.8, 0.8), (0, 0, 9.8), cuts=4),
          beam('BraceTL', (0.65, 0.65, 3.0), (-px + 1.2, 0, H - 2.4), (0, math.radians(45), 0), cuts=1), beam('BraceTR', (0.65, 0.65, 3.0), (px - 1.2, 0, H - 2.4), (0, math.radians(-45), 0), cuts=1),
-         beam('CrankArm', (0.5, 0.5, 2.2), (px + 1.9, 0, 9.0), cuts=1, m=WOODD), beam('CrankGrip', (1.3, 0.45, 0.45), (px + 2.4, 0, 8.1), cuts=0, m=WOODD),
+         beam('CrankArm', (0.5, 0.5, 2.2), (px + 1.9, 0, 9.0), cuts=1, m=WOODD), beam('CrankGrip', (1.5, 0.6, 0.6), (px + 2.4, 0, 8.1), cuts=0, m=WOODD),
          beam('PlankLean', (1.4, 0.35, 4.2), (-px - 0.3, -2.4, 1.9), (math.radians(-18), 0, math.radians(8)), cuts=1, m=WOODD),
          beam('Footing', (1.6, 1.6, 1.2), (px, 0.2, 0.6), cuts=0, m=WOODD)]
 # part 3: rope coil on the windlass + hanging rope
@@ -89,21 +90,21 @@ def shingle(w, h, seed):
     pts = [(-w / 2, 0), (w / 2, 0), (w / 2, h - (cut if r.random() < 0.5 else 0)), (w / 2 - cut, h), (-w / 2 + cut * r.uniform(0, 1), h), (-w / 2, h - cut * r.uniform(0, .8))]
     vs = [bm.verts.new((x, y, 0)) for x, y in pts]; f = bm.faces.new(vs)
     ex = bmesh.ops.extrude_face_region(bm, geom=[f]); top = [g for g in ex['geom'] if isinstance(g, bmesh.types.BMVert)]
-    for v in top: v.co.z += 0.32
+    for v in top: v.co.z += 0.45
     bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-3); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     return bm
 roof_bm = bmesh.new(); roof_mi = []
 span = 2 * px + 1.2; slope_len = 6.2; pitch = math.radians(48)
 for side in (-1, 1):
     for row in range(4):
-        n = 8; tw = span / n
+        n = 7; tw = span / n
         for k in range(n + (row % 2)):
             seed = side * 1000 + row * 50 + k; r = random.Random(seed)
             sb = shingle(tw * r.uniform(0.92, 1.05), 1.95 * r.uniform(0.92, 1.08), seed)
             x = -span / 2 + (k + (0.0 if row % 2 else 0.5)) * tw + r.uniform(-.1, .1)
             d = 0.25 + row * 1.45                     # distance down the slope from the ridge
             ridge = H - 0.2; cp, sp = math.cos(pitch), math.sin(pitch)
-            tilt = r.uniform(-.06, .1); lift = r.uniform(0, .12)
+            tilt = r.uniform(-.1, .18); lift = r.uniform(0, .3)
             for v in sb.verts:                      # tile local: x along ridge, y = down-slope (0..h), z = thickness
                 lx, ly = v.co.x, v.co.y; lz = v.co.z + lift + ly * tilt
                 s_ = d + ly                         # distance down the slope
@@ -138,7 +139,7 @@ nt.links.new(env.outputs['Color'], nt.nodes['Background'].inputs['Color']); nt.n
 def sun(n, col, e, rot):
     s = bpy.data.objects.new(n, bpy.data.lights.new(n, 'SUN')); s.data.color = lin(col)[:3]; s.data.energy = e; s.data.angle = math.radians(11.4)
     s.rotation_euler = [math.radians(a) for a in rot]; sc.collection.objects.link(s)
-sun('Key', '#FFF1DB', 2.0, (50, 0, 35)); sun('Fill', '#9AB7FF', 0.4, (60, 0, -140))
+sun('Key', '#FFF1DB', 2.0, (40, 0, -60)); sun('Fill', '#9AB7FF', 0.4, (60, 0, -140))
 sc.render.engine = 'BLENDER_EEVEE_NEXT'; sc.eevee.taa_render_samples = 64; sc.eevee.use_raytracing = True
 try: sc.eevee.use_shadows = True
 except Exception: pass
@@ -148,6 +149,6 @@ cam = bpy.data.objects.new('Cam', bpy.data.cameras.new('Cam')); sc.collection.ob
 def shot(name, loc, tgt):
     cam.location = loc; cam.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
     sc.render.filepath = os.path.join(out, name + '.png'); bpy.ops.render.render(write_still=True)
-shot('v2_front34', (-16, -54, 25), (0, 0, 7.0)); shot('v2_side34', (44, -30, 24), (0, 0, 5.8))
+shot('v2_front34', (-22, -50, 25), (0, 0, 7.0)); shot('v2_side34', (44, -30, 24), (0, 0, 5.8))
 print('TRIS', sum(len(p.vertices) - 2 for o in sc.objects if o.type == 'MESH' and o is not disc for p in o.data.polygons))
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(out, 'well_v2.blend'))
