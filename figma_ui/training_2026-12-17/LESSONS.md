@@ -79,3 +79,24 @@ What I learned:
 - Comic titles are never one straight text line. Split the word into letters, give each a small tilt (2 to 4 degrees) and a stepped baseline, and put a dark offset copy behind each for the extrusion.
 - Rows read as 3D because the white outline is thin on top and left and thick on bottom and right, with a black slab shadow under it.
 Gaps left: S rank letter shape, faint all over checker inside the panel, softer hex lines.
+
+## t3c_ui Quests UI (X post), v1, self score 8.6
+Source: t3c_ui, Quests UI showcase, https://x.com/t3c_ui/status/2015900119343005836 (Figma page "Tutorial 12 - X showcase: Quests UI (t3c_ui)", REF frame locked, REF overlay toggle inside the build). Found through gfxcomet's video "this anime ui style is TAKING OVER roblox" (https://www.youtube.com/watch?v=nSOs8jIYNiA), which features it.
+Build: builds/t3c-quests-v1.png
+Style: glow-edge dark crimson anime frame. Lessons:
+- The frame itself is quiet: near black red body (#1f0f0f to #160808), 1.5px grey border at about 55% opacity, 8 to 12px corners. The punch comes from the content (bright red title bars, white-tipped progress bars) and one glowing red rim on the top edge (2px line plus a 6px blurred copy).
+- Header blade = one long polygon with a vertical gradient sampled from the ref (#fc96e2 rim, #ef487e, #e31f47, #cb173c, then a hard drop to #750229 and #49000f at the bottom). Multiply a dark red on the left, screen a pink on the right, then add black tapered brush swooshes (quadratic crescents) running up into the tip.
+- Ribbon strip: canvas-drawn X stitch pattern on both edges, red centre with a blurred light sheen, alpha-gradient mask to fade the tail.
+- Progress bars: dark track with inner shadow, fill gradient deep red to bright red to pink to white at the very end, plus a red glow. Reads as "energy".
+- Selected list item: red tinted fill, lighter border, white node on the timeline. Unselected: same layout, darker title bar, empty node. Last row fades out with an alpha mask to show the list scrolls.
+- Font: Nunito Black matched exactly (12px cap at 16.8px). Measure cap height and width with pixel scans, then solve for size.
+- Check alignment with a 50% REF overlay inside the build frame before scoring.
+Gaps: painted texture on the blade (bokeh, streaks) is flatter than the ref; scroll icon is simpler; reward cards use placeholder art.
+
+## More references found (to build next)
+- gfxcomet, "how to design an anime header ui (full tutorial)": https://www.youtube.com/watch?v=wRs0udbxiyY. Method: pencil base shape, gradient, inner shadow in overlay, white overlay highlight shapes, black soft light shadow shapes, inner glow and edge glow, outer glow, grunge texture in colour dodge, fire and brush effects.
+- gfxcomet, anime button: https://www.youtube.com/watch?v=apT3HmsHxy4 ; Anime Quests UI: https://www.youtube.com/watch?v=txuNpKtYZno
+- ui-resources.com/tutorials, a curated list: Kek Pixel UI, Kek Beginner's Guide, Kek Importing Masterclass, whosajid colors and spacing, gfxcomet anime button and header, Auvality pixel hotbar and anime header, PineappleDev hover animations, Fartmiser pixel UI, Stuxfian colour changing, Raggy Towel bar shapes.
+- Airtame, "How to make INSANE Shop UI in Roblox using Figma | FREE": https://www.youtube.com/watch?v=1UAl_vH7g-I
+- UI pack previews to study from public posts only (no buying): RoAssets (@RoAssetsRBLX) simulator UI pack preview, PurpleDev (@angeisthere) "Steal An Egg UI Pack" animated preview.
+- Edd Coates, Game UI Database (gameuidatabase.com): screenshots of shipped game UI by category, good for frame styles.
