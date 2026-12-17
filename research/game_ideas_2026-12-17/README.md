@@ -102,3 +102,14 @@ Daniel cut the flip shop and asked for a deeper read of the charts plus l_eif's 
   2. Be the Tooth Fairy. Only a horror take exists.
   3. Firework only if it ships before Dec 31.
 - Full write-up: Roblox ideas trend prediction v12.md
+
+## v13 (Dec 17 evening): plot loops that grow while you're away
+
+Daniel cut kite and Tooth Fairy. New core rule: every idea needs the Grow a Garden / Steal a Brainrot / Steal an Egg loop (collect, place on your plot, offline growth or earnings, visibly growing collection, strong comeback reason, relaxing).
+
+- Pick: Grow a Diamond Mine. Ore seeds from a mine cart, planted on your plot, grow into glowing blocks offline and pay cash per second. Grow Crystals did 62.5M visits with this loop (Dec 2024) and is dead now, so the lane is empty. Block-style sandboxes are rising (24K and 12K average) with weak ratings.
+- Idea 2: Bake a Giant Cookie. Cookies are hot (Eat 1 Million Cookies 98.1%, rising).
+- Idea 3: Terraform Your Planet. Plant grass on Mars 13M visits in a month but 63% rating.
+- Lesson: Grow-a-X copies on a loved noun (crystals, candy) made tens of millions of visits, then faded in a few months. That suits a 2 to 3 month cash game.
+- Lesson: when a trend has high clicks and low ratings (Mars grass, block sandboxes), the gap is a keep loop.
+- Sources: https://www.rotrends.com/game/6951473456 https://www.rotrends.com/game/10777472158 https://www.rotrends.com/game/10776404377 https://www.rotrends.com/game/10775760200
