@@ -102,13 +102,17 @@ for side in (-1, 1):
             sb = shingle(tw * r.uniform(0.92, 1.05), 1.95 * r.uniform(0.92, 1.08), seed)
             x = -span / 2 + (k + (0.0 if row % 2 else 0.5)) * tw + r.uniform(-.1, .1)
             d = 0.25 + row * 1.45                     # distance down the slope from the ridge
-            M = (Matrix.Translation((x, side * d * math.cos(pitch), H - 0.55 - d * math.sin(pitch) + 0.12 * row + 0.05 * row * 0 + 0.18 * (4 - row) * 0.0))
-                 @ Matrix.Rotation(side * (math.pi / 2 - pitch), 4, 'X') @ Matrix.Rotation(math.pi if side > 0 else 0, 4, 'Z')
-                 @ Matrix.Rotation(r.uniform(-.07, .07), 4, 'Y') @ Matrix.Rotation(r.uniform(-.05, .05), 4, 'Z') @ Matrix.Rotation(r.uniform(-.03, .09), 4, 'X') @ Matrix.Translation((0, 0, r.uniform(0, .12))))
-            # follow the upturned top beam (his lattice bend)
-            for v in sb.verts:
-                v.co = M @ v.co
-                t = v.co.x / (span / 2); v.co.z += 1.2 * max(0, abs(t) - 0.5) ** 2 / 0.25 * 0.3
+            ridge = H - 0.2; cp, sp = math.cos(pitch), math.sin(pitch)
+            tilt = r.uniform(-.06, .1); lift = r.uniform(0, .12)
+            for v in sb.verts:                      # tile local: x along ridge, y = down-slope (0..h), z = thickness
+                lx, ly = v.co.x, v.co.y; lz = v.co.z + lift + ly * tilt
+                s_ = d + ly                         # distance down the slope
+                wx = x + lx
+                wy = side * (s_ * cp + lz * sp)
+                wz = ridge - s_ * sp + lz * cp + 0.22 * row
+                t = wx / (span / 2); wz += 0.35 * max(0, abs(t) - 0.5) ** 2 / 0.25
+                v.co = Vector((wx, wy, wz))
+            if side < 0: bmesh.ops.reverse_faces(sb, faces=sb.faces)
             mi = r.choices(range(3), weights=(6, 2, 2))[0]
             tmp = bpy.data.meshes.new('t'); sb.to_mesh(tmp); sb.free()
             for p in tmp.polygons: p.material_index = mi
