@@ -133,3 +133,21 @@ Stud style recipe:
 - Rarity text uses gradient fills (Legendary gold, Rare magenta, Common grey) under the white name and percent.
 
 Gaps: pets are simple cube placeholders (the ref uses detailed cube pets); my body is darker than the ref's see-through slate; my button text stroke is heavier than the ref.
+
+## Frames study 3: sharp anime frame (Ryzen "Weapon Upgrade UI"), v1, self score 8.7
+
+Source: Ryzen (@ryzenxd475358) on X, "Weapon Upgrade UI, a stylized anime-inspired interface... Designed in Figma", Dec 13 2026, https://x.com/ryzenxd475358/status/2132297471384854876 (public image, media HZdxN5FXgAAE_iE, only 1028x599 so measurements are coarse).
+Rebuilt the whole window: jagged red banner header, hex close, two weapon cards with notched tags, red chevrons, requirements strip, Upgrade button. Figma page "Tutorial 13 - Frames study".
+
+Sharp anime recipe:
+- Body: charcoal #252525 to #1c1c1c, radius 12, stacked border = 1px black, 2px red #c22414, 1.5px black. Very faint big halftone dots fading from the top right and bottom left corners (about 5% white), and one wide soft diagonal light streak.
+- Banner header: a jagged lightning polygon (17 points, sharp tips at the left and a long taper into the frame's top edge on the right), 7px black miter outline. Fill split hard in the middle: bright red #e8401f to #b31600 on top, maroon #6e0d03 to #540b02 below. Thin light red inner rim, diagonal white streaks at 8 to 12%, halftone on the left, all masked to the banner shape.
+- Title: Montserrat ExtraBold, white on the top half and grey #c4c4c4 to #a9a9a9 below (hard split gradient), thin dark red outline, hard dark drop shadow, tilted -1 degree.
+- Close: pointy top hexagon with rounded corners, orange red rim, inner face split light/dark like the banner, white X with black stroke.
+- Tags: arrow tipped label with a small square cap on the left, dark grey or red, split gradient again.
+- Cards and slots: slightly lighter charcoal than the body, black outline, 1.5px grey inner line.
+- Numbers in neon green gradient with black stroke. Chevrons red with a red outer glow.
+
+Takeaway: the "split gradient" (light top half, dark bottom half with a hard stop) is what makes this anime style read as sharp. It is on the banner, title, tags and close.
+
+Gaps: swords thinner than the ref's chunky ones; ref has a darker swoosh behind the header on the body; damage text a bit lighter than the ref.
