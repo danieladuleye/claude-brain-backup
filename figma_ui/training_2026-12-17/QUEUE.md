@@ -11,6 +11,12 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 - Quality bar: his V4 delete/equip buttons (Figma page "Claude - Kek Cartoony Trace", read-only).
 - Figma file: "Claude Training 2". Builds go on page "Tutorial 13 - Frames study".
 
+## Paused (Dec 17, 2026, on Daniel's word)
+Daniel stopped the Figma training to switch to game idea research. Nothing below was deleted. Resume from here when he says go.
+- Where I stopped: "Stud pack index + right HUD v1" on Tutorial 13 at (91000,2050), half built. Done: background, platforms, Index window with blue header, book icon, X button, Epic label, 4 item cells with crates, rarity tabs (Epic selected), 2X Money and 2X Luck rainbow buttons, Starter Pack gift and OWNED.
+- Still to add: bottom XP bar with Level 0 and 0/100 XP, +5/+10/+25 Levels buttons, X3 Multiplier text, boost icons (vault luck, arrows-ring, coin). Then capture, compare with "REF Funzy Stud UI pack index + right HUD (YouTube pXALtlZkVEI 0:46)" at (91000,1500), score, push as Study 34.
+- After that: Funzy stock shop at 1:38, then the list below.
+
 ## Up next (in order)
 2. Funzy Stud UI pack preview: https://www.youtube.com/watch?v=pXALtlZkVEI
 3. AssetDesk Simulator UI pack preview: https://www.youtube.com/watch?v=03hRMSDYfEg
