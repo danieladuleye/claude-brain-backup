@@ -5,7 +5,9 @@ description: Plan and prompt AI-generated anime / animated video with Kling 4.5 
 
 # AI anime video (Kling 4.5 preview, researched 2026-12-16)
 
-**Evidence level:** all claims come from the vendor's reseller (Higgsfield), restated by aggregators. The "#1 animation leaderboard (1,174 pts, 72.7% win rate)" is Higgsfield's own arena, so treat it as marketing until Daniel's own test beats the alternatives. Release date is reported as 2026-12-14 (one source says 12-11) and it is a PREVIEW.
+**CONFLICT (2026-12-16):** reseller pages (Higgsfield, Nereo, AlphaSignal) describe a Kling 4.5 preview, but a second research pass could not confirm it: one aggregator says Kuaishou has not announced it. Kling 4.0 is confirmed (3-30 s, first + optional last frame, up to 10 reference images and 5 reference videos, native audio; about $0.17/s at 720p and $0.25/s at 1080p via Segmind). Plan prompts for 4.0 and treat 4.5 as "maybe, verify on Kling's own site before paying". Sora is shut down (announced 2026-03-24). Best local option: Wan 2.2 in ComfyUI (5B fits 8 GB; templates `video_wan2_2_5B_ti2v`, `..._14B_i2v`, `..._14B_flf2v`; Apache 2.0); LTX-2.5 and Hunyuan 1.5 don't fit 8 GB. Full report: `research/deep_dive/11_ai_anime_video_generation.md` (10-step setup plan with approval flags).
+
+**Evidence level:** all 4.5 claims below come from the vendor's reseller (Higgsfield), restated by aggregators. The "#1 animation leaderboard (1,174 pts, 72.7% win rate)" is Higgsfield's own arena, so treat it as marketing until Daniel's own test beats the alternatives. Release date is reported as 2026-12-14 (one source says 12-11) and it is a PREVIEW.
 
 ## What it is (Kling 4.5 preview)
 - 3-45 s per clip (4.0: 30 s). Native audio in the same pass: dialogue (18+ languages), singing, music, SFX. Audio cannot be turned off, so write "no music" in the prompt for silence.

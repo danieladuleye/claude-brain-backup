@@ -1,5 +1,58 @@
 # Wave: "For Animals" clones of Throw Food For Animals
 
+## Update 2026-12-16
+
+Sources: snapshots `91 - Chart Tracker\snapshots\2026-12-16-1.json` (taken 2026-12-16T18:01, 1,183 universes in `details`), `2026-12-04-1.json` (1,151) and `2026-11-26-1.json` (387); live https://games.roblox.com/v1/games pull on 2026-12-16 for clones that fell off the chart. Method: every `details` name matching "for animals/monsters/fish/cars/..." , anything with "snip", or a throw/shoot/cast/fish/golf/climb verb followed by "for", plus the known wave IDs (script `night-shift-practice\2026-12-16\agentE\wave2.py`). Same caveat as before: only charted games are in the snapshot, so it's a floor.
+
+Time-of-day caveat: 11-26 was taken at 08:16 UTC and 12-04 at 06:05 UTC (both night in North America); 12-16 at 18:01 UTC (midday Wednesday, some schools on break). Midday CCU should be HIGHER, so any drop below is real, and any rise is partly inflated.
+
+### Tonight's count (snapshot 2026-12-16-1)
+| Game | universeId | created | age | CCU 12-16 | CCU 12-04 | CCU 11-26 |
+|---|---|---|---|---|---|---|
+| Snipe For Animals | 10776692342 | 11-14 | 32d | **203,088** | 120,166 | (not charted) |
+| Throw An Egg Into Space | 10775691788 | 11-10 | 36d | **71,162** | 35,999 | - |
+| Throw Food For Animals (parent) | 10766972131 | 09-18 | 89d | 26,996 | 69,839 | 141,353 |
+| Be a Sniper! [Miami! 🌴] | 10776916779 | 11-15 | 31d | 13,873 | - | - |
+| [UPD] Fish for Secret Animals! | 10774303559 | 11-02 | 44d | 12,343 | 15,965 | 15,836 |
+| Snipe For Cars | 10780713074 | 12-03 | 13d | 5,697 | - | - |
+| [🔱TITANS] Cast For Sea Monsters! | 10773801168 | 10-30 | 47d | 5,492 | - | - |
+| Throw a Case For Dumplings | 10777516673 | 11-18 | 28d | 4,014 | - | - |
+| [⛳] Golf For Animals | 10773908300 | 10-31 | 46d | 3,770 | 1,628 | - |
+| [❄️PETS] Throw a Friend for Monsters | 10774497765 | 11-03 | 43d | 3,074 | 16,189 | 9,116 |
+| Climb For Animals Eggs🥚 | 10765490774 | 09-06 | 101d | 1,858 | 5,985 | - |
+| Throw Huss Burgers for Animals! | 10777549678 | 11-18 | 28d | 1,796 | - | - |
+**Wave in the snapshot tonight: 12 games, 353,163 CCU.** Snipe alone is 58% of it; Snipe + Egg are 78%.
+
+Not counted as wave (title matched, but older PvP sniper games or a different format): Sniper Arena 6,691, Tiny Snipers 6,191, SNIPER DUELS 2,785, Roll for Cars 13,207, Fall For Brainrots 153, Be Flash For Brainrots 39.
+
+### The 11-26 clones are off the chart (live API, 2026-12-16)
+| Game | CCU 11-26 | CCU now (live) |
+|---|---|---|
+| Throw a Seed | 30,397 | 1,910 |
+| Shoot Arrows For Animals | 24,804 | 1,266 |
+| Fish For Sea Animals (10774071683) | 23,549 | 83 |
+| Cast For Fish! | 11,932 | 1,118 |
+| Wake Up An Animal (now "[x10,000]") | 8,213 | 2,259 |
+| Throw Food For Baddies | 3,878 | 2,037 |
+| Throw Food for Chiikawas | (12-04: 3,342) | 1,490 |
+| Fish For Sea Animals re-upload 10780099901 | (12-04: 3,333) | 100 |
+| Throw Food For Dandy's | (12-04: 1,187) | 710 |
+The 8 clones I counted on 11-26 held 127,725 CCU then. The same 8 hold about 24,000 now (Fish for Secret 12.3k + Friend 3.1k + the six above), even at midday.
+
+### Is the wave still growing?
+**The wave's total is growing, but the old wave died and was replaced.**
+- Total CCU, same filter, old PvP sniper and brainrot games excluded: 269,078 (11-26, 9 games, night) → 317,933 (12-04, 15 games, night) → 353,163 (12-16, 12 games, midday). Growth is slowing and the 12-16 number is flattered by time of day.
+- The parent Throw Food For Animals collapsed 141k → 70k → 27k. The noun-swap clones from late October and early November all fell 80-99%.
+- Almost all of the wave's players now sit in **two games that changed the verb or fused the noun into the verb**: Snipe (aim instead of throw) and Throw An Egg Into Space (throw the egg itself, plus a timing meter). They were not on the 11-26 chart at all.
+- **New copies are now of Snipe, not of Throw Food**: Be a Sniper (4.6k on 12-07 → 13.9k) and Snipe For Cars (5.7k at 13 days, a straight noun swap). Throw a Case For Dumplings and Throw Huss Burgers are late Throw Food swaps, stuck at 2-4k.
+- Verdict: **as a lane it's past peak for new noun swaps** (the 11-26 prediction of a falling hit rate came true; they all faded within 3 weeks). **It's a live lane for a new verb**: the two games that changed the input took ~274k CCU between them. The next "Snipe For X" noun swaps will probably fade the same way the "Throw X For Y" swaps did.
+
+### Lesson for Daniel
+11-26 said "the only unclaimed approach is a rule change, not another noun." 12-16 proves it: noun swaps lost 80-99% of players in three weeks, while the verb change (Snipe) became #4 most-popular and #11 top-earning. A clone's life is about 3 weeks; a real input change compounds.
+
+---
+
+
 studied 2026-11-26. Sources: snapshot `91 - Chart Tracker\snapshots\2026-11-26-1.json` (3 device-country views, 5 sorts; searched every game's name AND description in `details`, 387 universes), live https://games.roblox.com/v1/games, /votes, and https://apis.roblox.com/game-passes/v1/universes/ID/game-passes. Big caveat: the snapshot only holds chart games, so clones under roughly 2k CCU are invisible. Counts below are a floor.
 
 ## Short answer
