@@ -14,3 +14,4 @@ Study: 1 fps frames (2513) in `study/frames`, per-minute sheets in `study/sheets
 - v2: Daniel's pasted dog image cloned into cards, Soft-light glimmers, his halftone at his scale. `v2_vs_kek.jpg`.
 - v3: glimmers placed by centre (rotation pivots top-left, which made them drift left), header = halftone | slanted bars (40 deg) | halftone, buttons thick+skinny bars at 35 deg, cards centred at 22 deg.
 - v4: card glimmers 70%, header left halftone softer (even grid at 60%), title 50px. compare_renders 17.6% (v1 18.9%); remaining = different dog art + upscale blur. `v4_vs_kek.jpg`.
+- v5: header halftones rotated -40 deg to follow the glimmer slant (Daniel). Rotation pivots top-left, so re-place by eye after rotating; keep dot size near his (patch ~340px wide).
