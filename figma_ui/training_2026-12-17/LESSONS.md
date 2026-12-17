@@ -48,3 +48,23 @@ Builds in builds/ are my own recreations (placeholder art and generic text). Ref
 - Measure, don't eyeball: draw the image on a canvas and scan rows and columns for colour runs (white outlines, button faces). Edge slopes and corner points come out exact, then build at 1:1 frame coords.
 - Toggle a 50% REF overlay inside the build frame to check alignment.
 - lawfio_ Notice dialog v1: 8.0. Persona style: slanted white-outlined black panel, layered lavender/blue/purple shards behind, halftone corners, slanted buttons with halftone ends, chunky "!" badge, italic serif title with black and white outlines. Gaps: custom title font, mascot placeholder, BG texture.
+
+## References (everything used so far, to revisit later)
+YouTube tutorials (watched in the browser only):
+- Kekuzav, "The Greatest Anime UI Tutorial on Roblox": https://www.youtube.com/watch?v=BeNTYzzQVcA (Figma page "Tutorial 3 - Kek Anime UI", v4 8.7)
+- Kekuzav, Stud UI: https://www.youtube.com/watch?v=gnIKtS3nUqo (Tutorial 4, v2 8)
+- Kekuzav, Cartoony UI: https://www.youtube.com/watch?v=z16zs2v-FNI (Tutorial 7, v2 8.7)
+- Warren Winters, reward popup: https://www.youtube.com/watch?v=deTwdYN-C7w (Tutorial 8, v2 8.5)
+- Warren Winters, Candy Crush style dialog: https://www.youtube.com/watch?v=2eGReLqBaEE (Tutorial 9, v1 in progress)
+- Warren Winters, more long Figma builds to do: Runeterra https://www.youtube.com/watch?v=5jInPShKIJ0, Gardenscapes https://www.youtube.com/watch?v=_s2VASzZELY, Ghost HQ https://www.youtube.com/watch?v=qDnUY_AhNjM
+- Ryvn, slanted UI: https://www.youtube.com/watch?v=kfBsdwsuIVo (Tutorial 5, too basic)
+- MrCrabDev, shop UI: https://www.youtube.com/watch?v=F8w-vTQ71fE (Tutorial 6, too basic)
+- luci, spin wheel UI in Figma: https://www.youtube.com/watch?v=Ruc4dNt-QpU (Tutorial 2, too basic)
+- RoXplode, "How to make Clean HUD Buttons on Figma | ROBLOX UI" (Tutorial 1, too basic)
+- From the brain repo's studied notes, still to build: XbgmvuXdu4g (anime ribbon headers), Pq5SDrDsAq8 (neon profile card), ojjxIkLI2VQ (sci-fi inventory), ZL6C0fi2qjc (AAA game UI in Figma), 0GOraNSc80M (3D notepad icon), 2Bup1qi4LvE (glossy coin), Ow2h6s11xjo (cel-shaded icons)
+X posts replicated:
+- lawfio_, Notice dialog: https://x.com/lawfio_/status/2132844518747799726 (Tutorial 10, v1 8.0)
+- asurauiux, Results screen: https://x.com/asurauiux/status/2119938324710502853 (Tutorial 11, in progress)
+X accounts worth following for references: asurauiux, lawfio_, zol_ui, jackdoesui, R9Builds, Niki_Interface, DevionUI, AltroUIUX, NarekArts, unouiux, mortaluiux
+Your own references: Rodeo spin wheel screenshot (Tutorial 2 page), your 3D icon pack (Tutorial 1 page), V4 delete/equip buttons ("Claude - Kek Cartoony Trace")
+Asset sources: ui-resources.com (halftones, sunbursts; check each creator's license), OpenGameArt CC0 placeholder characters
