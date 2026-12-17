@@ -360,3 +360,13 @@ Build: builds/roassets-sendgift-v1.png (Figma page Tutorial 13, frame "Send a Gi
 - Layout: gift icon and title top left, a small red X top right (smaller than the parent panel's X), a "Gifting: VIP" line, a darker inset search bar, and an empty state line centred in the body.
 - Error toast: red text with a dark outline on a dark band that fades out at both ends (a linear gradient with alpha 0 at the edges), placed right above the panel header.
 - Gaps: my popup X is too big and too red, and the store behind isn't scrolled to the VIP section like the reference.
+
+## Pack study 21: RoAssets Admin Panel with side tabs (8/10)
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 1:02).
+Build: builds/roassets-admin-v1.png (Figma page Tutorial 13, frame "Admin Panel v1").
+- Same panel shell as Store and Shop, recoloured: purple header (#d714ff to #b00af9 to #8708d8), darker purple edge, a gold crown as the breakout icon, and the same crown faint at about 22% as the header watermark.
+- Dark utility body: near black slate (#1b1d23) with a dark checker at about 35% instead of a bright fill. Admin and settings style screens read as "tools" this way.
+- Side tab list: 7 stacked 3D pill buttons (outline, darker lip, gradient body, shine), each with a small icon and a left aligned label. Unselected tabs are purple, the selected tab swaps to the yellow button colours. Same shape, only the palette changes.
+- Content area: title plus a muted subtitle, a dark inset text box with a character counter under its right corner, then a wide primary button (yellow) next to a narrower secondary one (blue), then muted helper text.
+- Watch generic text loops: my tab-resize loop also caught the "Announce" page title because it shared the tab's text. Filter by position or name the nodes.
+- Gaps: the pack's crown has gems and shading, and its tab icons are bigger and painted.
