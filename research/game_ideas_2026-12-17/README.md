@@ -41,3 +41,14 @@ Daniel's brief: short-lived cash games (2 to 3 months) that are updatable, with 
 - Stomp to Grow Giant! uses the player's own scaled avatar with skin, rigid add-ons and stomp effects, so no custom rigs.
 - Mine a Meteor: cores replaced by uniquely shaped space relics.
 - See "Roblox cash games variety check.md".
+
+## Dec 17 v6: failed copy check and familiar nouns
+
+Daniel said the v5 ideas had been done many times and that players won't click nouns like "meteor". Every idea now has to pass a failed copy check on RoTerminal.
+
+- Cut: Mine a Meteor (10 tries, best 1), Stomp to Grow Giant (12 stomp tries, best 24), +1 Magic Wand Forge (no proof of demand).
+- Rule: 8 or more tries with no winner means the lane is closed. A lane with a winner over 500 players is open to a better-made version, because in 3 of 3 identical-title pairs the dead copy launched first.
+- Nouns that carry lanes: cars, animals, footballers, dorm or home, cake. Nouns that don't: supercars, meteor, planet, gaming setup.
+- Pick: win cars from port containers, then race them on a 201m strip. Watch list: decorate a room, footballers, animals (banned list).
+- Leif (l_eif) lessons in leif_notes.md. His front page stream wasn't found; asked Daniel for the link.
+- Report: Roblox ideas failed copy check.md
