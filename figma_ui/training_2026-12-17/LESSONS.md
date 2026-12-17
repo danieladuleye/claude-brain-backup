@@ -273,3 +273,11 @@ Recipe:
 - Input: #150a21 fill, 3px inside stroke #914ac5, white bold text without outline.
 - Redeem: yellow tile #ffe24a > #fdcf2e > #f7af2b, lip #8e581f, stripe sheen 10%, label near-white #eef1f8 with heavy dark outline.
 - Error line: small red #e5525b text under the button.
+
+## Pack study 12: Rebirth panel + toasts (same RoAssets video, 0:25) - self score 8/10
+- Source: https://x.com/RoAssetsRBLX/status/2127156222067364109 , frame 0:25.6 (the panel opens with a pop animation, so step in 0.2-0.5 s until the frame is clean). Build: builds/roassets-rebirth-v1.png.
+- Same shell as the Codes panel, header swapped to purple: #ef5af2 > #df3fe7 > #cd29e7 > #b428ee > #9a1ed8, edge #520c8e, 8% stripe sheen, faded house watermark.
+- Layout: left sunburst box (121x157, rays masked to the box, radial fade + vignette) with the big icon; right side two "from -> to" cards (silver #e2e7fb > #9aa3c2, gold #ffe86a > #e1b158) with an arrow between; Requirements box with a gold progress bar; bottom row green Rebirth (#d6fe36 > #affd32 > #9fff74, lip #1b481a), grey OR, gold Skip with tiny sub-label and a price chip overlapping its top-right corner.
+- Toasts: dark bars that fade to 0 at both ends (horizontal alpha 0 > 0.88 > 0.88 > 0), red bold text with a dark stroke, thin white fading line under each.
+- New icon: circular rebirth arrow from two Figma ellipse arcs (arcData with innerRadius 0.52), white/silver and red halves, triangle head placed on the arc tangent. Reused it to replace the HUD's crude Rebirth icon.
+- Mask lesson repeated: rays drawn as triangles bleed out of the box until grouped with a mask rect as the bottom child.
