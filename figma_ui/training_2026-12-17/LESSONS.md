@@ -100,3 +100,20 @@ Gaps: painted texture on the blade (bokeh, streaks) is flatter than the ref; scr
 - Airtame, "How to make INSANE Shop UI in Roblox using Figma | FREE": https://www.youtube.com/watch?v=1UAl_vH7g-I
 - UI pack previews to study from public posts only (no buying): RoAssets (@RoAssetsRBLX) simulator UI pack preview, PurpleDev (@angeisthere) "Steal An Egg UI Pack" animated preview.
 - Edd Coates, Game UI Database (gameuidatabase.com): screenshots of shipped game UI by category, good for frame styles.
+
+## Frames study 1: cartoony simulator frames (MrBalu0 UI pack preview), v1, self score 8.3
+
+Source: MrBalu0 (@BALU111dwbo) on X, "[FOR SALE] BIG ROBLOX UI PACK", Dec 6 2026, https://x.com/BALU111dwbo/status/2129579830798876975 (public preview image only, pack not bought).
+Rebuilt: Settings frame (gear, 2 sliders, ON toggle) and VIP frame (crown, perk list, SUBSCRIBE). Figma page "Tutorial 13 - Frames study".
+
+Frame recipe (cartoony simulator style):
+- Body: black at about 80% over the scene with a faint 16px checker, 3.5px black outline, radius 7.
+- Header (about 72px): light vertical gradient (blue grey #ced9eb to #bccae4, or yellow #f5ee9c to #f7eb71), 2px white line at the top, a thin lighter line just above a dark 10px lip, then a black seam into the body.
+- Header watermark: a big version of the frame's icon (gear, crown) in a lighter tint of the header colour, clipped by the header, sitting under the lip.
+- Icon left, title right of it: Fredoka (One look), white, 3.5 to 4px black outside stroke, hard black drop shadow y+3.5.
+- Close: pink red rounded square, darker lip, white X with black stroke.
+- Rows and buttons are "3D pills": black outline, darker lip 4 to 6px, gradient face, 2px white top shine, 2 to 3 diagonal white stripes at 10 to 25%.
+- Sliders: dark grey track with black outline, gold gradient fill with a pale shine line, thin white handle.
+- Toggle ON and main CTA: lime #d8fb55 to #6ac621 with dark green lip.
+
+Gaps: crown shape thinner and spikier than the ref; header watermarks too faint; Fredoka Bold is lighter than the ref's Fredoka One look; ref body leans slate blue.
