@@ -1,0 +1,62 @@
+{
+ "code": "PY",
+ "comps": 20,
+ "err": {
+  "orig_to_mine_mean": 0.0,
+  "orig_to_mine_max": 0.0,
+  "mine_to_orig_max": 0.0
+ },
+ "walk": {
+  "PY": 0.0
+ },
+ "idle": {
+  "PY": 0.0
+ },
+ "tally": "{'body': 1, 'head': 8, 'tail': 1, 'fleg_R': 2, 'fleg_L': 2, 'bleg_R': 2, 'bleg_L': 2, 'ear_R': 1, 'ear_L': 1}",
+ "knees": [
+  {
+   "obj": "PY_Traced",
+   "joint": "fshin_L",
+   "seam_edges": 8,
+   "lower_open": 8,
+   "upper_open": 8,
+   "overlap": 0.425,
+   "shrink": 0.9
+  },
+  {
+   "obj": "PY_Traced",
+   "joint": "fshin_R",
+   "seam_edges": 8,
+   "lower_open": 8,
+   "upper_open": 8,
+   "overlap": 0.425,
+   "shrink": 0.9
+  },
+  {
+   "obj": "PY_Traced",
+   "joint": "bshin_L",
+   "seam_edges": 8,
+   "lower_open": 8,
+   "upper_open": 8,
+   "overlap": 0.484,
+   "shrink": 0.9
+  },
+  {
+   "obj": "PY_Traced",
+   "joint": "bshin_R",
+   "seam_edges": 8,
+   "lower_open": 8,
+   "upper_open": 8,
+   "overlap": 0.484,
+   "shrink": 0.9
+  }
+ ],
+ "pivots": {
+  "fshin_L": 0.337,
+  "fshin_R": 0.337,
+  "bshin_L": 0.336,
+  "bshin_R": 0.336
+ },
+ "verts": 509,
+ "orig_verts": 1177
+}

@@ -1,0 +1,561 @@
+[
+ {
+  "obj": "HR_Traced",
+  "crack": 1.843,
+  "frame": 112,
+  "clusters": 331,
+  "bones": [
+   "ear_L",
+   "ear_R",
+   "head"
+  ]
+ },
+ {
+  "obj": "ZB_Traced",
+  "crack": 1.096,
+  "frame": 62,
+  "clusters": 486,
+  "bones": [
+   "ear_R",
+   "head"
+  ]
+ },
+ {
+  "obj": "GP_Traced_Walk",
+  "crack": 1.065,
+  "frame": 0,
+  "clusters": 836,
+  "bones": [
+   "bleg_L",
+   "fleg_L"
+  ]
+ },
+ {
+  "obj": "ZB_Traced_Walk",
+  "crack": 0.733,
+  "frame": 2,
+  "clusters": 486,
+  "bones": [
+   "ear_R",
+   "head"
+  ]
+ },
+ {
+  "obj": "HR_Traced_Walk",
+  "crack": 0.69,
+  "frame": 4,
+  "clusters": 331,
+  "bones": [
+   "body",
+   "fleg_L"
+  ]
+ },
+ {
+  "obj": "GP_Traced",
+  "crack": 0.637,
+  "frame": 90,
+  "clusters": 836,
+  "bones": [
+   "body",
+   "ear_L",
+   "head"
+  ]
+ },
+ {
+  "obj": "FF_Model",
+  "crack": 0.096,
+  "frame": 176,
+  "clusters": 24,
+  "bones": [
+   "tail_1",
+   "tail_2"
+  ]
+ },
+ {
+  "obj": "FF_Model_Walk",
+  "crack": 0.063,
+  "frame": 6,
+  "clusters": 24,
+  "bones": [
+   "tail_1",
+   "tail_2"
+  ]
+ },
+ {
+  "obj": "PL_Model",
+  "crack": 0.041,
+  "frame": 104,
+  "clusters": 4,
+  "bones": [
+   "tail_1",
+   "tail_2"
+  ]
+ },
+ {
+  "obj": "PL_Model_Walk",
+  "crack": 0.025,
+  "frame": 4,
+  "clusters": 4,
+  "bones": [
+   "tail_1",
+   "tail_2"
+  ]
+ },
+ {
+  "obj": "Axolotl",
+  "crack": 0.0,
+  "frame": 80,
+  "clusters": 6,
+  "bones": [
+   "tail1",
+   "tail2"
+  ]
+ },
+ {
+  "obj": "Axolotl_Swim",
+  "crack": 0.0,
+  "frame": 16,
+  "clusters": 64,
+  "bones": [
+   "tail1",
+   "tail2"
+  ]
+ },
+ {
+  "obj": "BL_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BL_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BN_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BN_Traced_Hop",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BR_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BR_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BT_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "BT_Traced_Fly",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "Camel",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 4,
+  "bones": []
+ },
+ {
+  "obj": "Camel_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 4,
+  "bones": []
+ },
+ {
+  "obj": "CB_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CB_Traced_Walk.001",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CK_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CK_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CR_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CR_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CT_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 18,
+  "bones": []
+ },
+ {
+  "obj": "CT_Traced_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 18,
+  "bones": []
+ },
+ {
+  "obj": "CW_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "CW_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "DG_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "DG_Traced_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 48,
+  "bones": []
+ },
+ {
+  "obj": "EL_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "EL_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "FR_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 8,
+  "bones": []
+ },
+ {
+  "obj": "FR_Traced_Hop",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 8,
+  "bones": []
+ },
+ {
+  "obj": "GF_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 10,
+  "bones": []
+ },
+ {
+  "obj": "GF_Traced_Swim",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 10,
+  "bones": []
+ },
+ {
+  "obj": "GI_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "GI_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "GR_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "GR_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "GT_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "GT_Traced_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 120,
+  "bones": []
+ },
+ {
+  "obj": "HB_TungSahur",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "Hedgehog",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 236,
+  "bones": []
+ },
+ {
+  "obj": "Hedgehog_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 236,
+  "bones": []
+ },
+ {
+  "obj": "HM_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "HM_Traced_Move",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KG_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KG_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KO_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KO_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KT_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "KT_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "LN_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "LN_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "MM_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "MM_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "OS_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "OS_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "OW_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "OW_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "Penguin",
+  "crack": 0.0,
+  "frame": 92,
+  "clusters": 8,
+  "bones": [
+   "head"
+  ]
+ },
+ {
+  "obj": "Penguin_Walk",
+  "crack": 0.0,
+  "frame": 0,
+  "clusters": 8,
+  "bones": [
+   "head"
+  ]
+ },
+ {
+  "obj": "Pig",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 28,
+  "bones": []
+ },
+ {
+  "obj": "Pig_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 28,
+  "bones": []
+ },
+ {
+  "obj": "PR_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 62,
+  "bones": []
+ },
+ {
+  "obj": "PR_Traced_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 62,
+  "bones": []
+ },
+ {
+  "obj": "Rhino",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 12,
+  "bones": []
+ },
+ {
+  "obj": "Rhino_Walk",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 12,
+  "bones": []
+ },
+ {
+  "obj": "SL_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 14,
+  "bones": []
+ },
+ {
+  "obj": "SL_Traced_Move",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 14,
+  "bones": []
+ },
+ {
+  "obj": "SN_Traced",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 8,
+  "bones": []
+ },
+ {
+  "obj": "SN_Traced_Crawl",
+  "crack": 0.0,
+  "frame": null,
+  "clusters": 8,
+  "bones": []
+ },
+ {
+  "obj": "SX_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "SX_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "TR_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "TR_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "TU_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "TU_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "UN_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "UN_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "WF_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "WF_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "WH_Traced",
+  "crack": 0.0,
+  "clusters": 0
+ },
+ {
+  "obj": "WH_Traced_Walk",
+  "crack": 0.0,
+  "clusters": 0
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "obj": "PB_Traced",
+  "rig": "PB_Rig",
+  "action": "PB_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   240
+  ],
+  "bones": 26,
+  "verts": 332,
+  "islands": 24,
+  "touching_pairs": 30,
+  "height": 7.241,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 733,
+  "worst_edge_frame": 82,
+  "worst_edge_rest_pos": [
+   7.54,
+   532.23,
+   4.35
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.07669,
+  "jitter_ratio": 342.9,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 2.0,
+    "extrap": "HOLD",
+    "act": "PB_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "PB_Traced_Walk",
+  "rig": "PB_Rig_Walk",
+  "action": "PB_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   40
+  ],
+  "bones": 26,
+  "verts": 332,
+  "islands": 24,
+  "touching_pairs": 30,
+  "height": 7.241,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 733,
+  "worst_edge_frame": 16,
+  "worst_edge_rest_pos": [
+   15.16,
+   525.95,
+   1.87
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.08205,
+  "jitter_ratio": 7.9,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 12.0,
+    "extrap": "HOLD",
+    "act": "PB_Walk"
+   }
+  ]
+ }
+]

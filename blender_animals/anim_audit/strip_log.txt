@@ -1,0 +1,783 @@
+13:17:30 - tripo_addon - [task.py:25] - INFO - TaskManager timer started
+13:17:30 - tripo_addon - [task.py:32] - INFO - WebSocket server started on port 60600
+13:17:30 - tripo_addon - [task.py:78] - INFO - TaskManager registered
+13:17:30 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): only one usage of each socket address (protocol/network address/port) is normally permitted
+13:17:30 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\study_copy.blend"
+Fra:0 Mem:436.66M (Peak 438.63M) | Time:00:03.06 | Rendering 1 / 16 samples
+Fra:0 Mem:436.66M (Peak 438.63M) | Time:00:03.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_000.png'
+Time: 00:03.15 (Saving: 00:00.00)
+
+Fra:5 Mem:436.65M (Peak 436.65M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:5 Mem:436.65M (Peak 436.65M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_005.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:10 Mem:436.65M (Peak 436.65M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:10 Mem:436.65M (Peak 436.65M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_010.png'
+Time: 00:00.18 (Saving: 00:00.01)
+
+Fra:15 Mem:436.65M (Peak 436.65M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:15 Mem:436.65M (Peak 436.65M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_015.png'
+Time: 00:00.19 (Saving: 00:00.01)
+
+Fra:20 Mem:436.65M (Peak 436.65M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:20 Mem:436.65M (Peak 436.65M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_020.png'
+Time: 00:00.19 (Saving: 00:00.01)
+
+Fra:24 Mem:436.65M (Peak 436.65M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:24 Mem:436.65M (Peak 436.65M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_024.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+[Tripo3D] Log file: C:\Users\Eriol\AppData\Local\Temp\tripo3d_blender_bridge.log
+STRIP GR_Traced_Walk [0, 5, 10, 15, 20, 24]
+Fra:0 Mem:437.55M (Peak 438.52M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:0 Mem:437.55M (Peak 438.52M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_000.png'
+Time: 00:00.17 (Saving: 00:00.01)
+
+Fra:6 Mem:437.55M (Peak 437.55M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:6 Mem:437.55M (Peak 437.55M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_006.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:12 Mem:437.55M (Peak 437.55M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:12 Mem:437.55M (Peak 437.55M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_012.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:18 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:18 Mem:437.55M (Peak 437.55M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_018.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:26 Mem:437.55M (Peak 437.55M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:26 Mem:437.55M (Peak 437.55M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_026.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:30 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:30 Mem:437.55M (Peak 437.55M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_030.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP BR_Traced_Walk [0, 6, 12, 18, 26, 30]
+Fra:0 Mem:449.97M (Peak 453.97M) | Time:00:00.17 | Rendering 1 / 16 samples
+Fra:0 Mem:449.97M (Peak 453.97M) | Time:00:00.23 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_000.png'
+Time: 00:00.25 (Saving: 00:00.00)
+
+Fra:6 Mem:449.97M (Peak 449.97M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:6 Mem:449.97M (Peak 449.97M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_006.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:12 Mem:449.97M (Peak 449.97M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:12 Mem:449.97M (Peak 449.97M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_012.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:20 Mem:449.97M (Peak 449.97M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:20 Mem:449.97M (Peak 449.97M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_020.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+Fra:28 Mem:449.97M (Peak 449.97M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:28 Mem:449.97M (Peak 449.97M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_028.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:34 Mem:449.97M (Peak 449.97M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:34 Mem:449.97M (Peak 449.97M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_MM_Traced_Walk_034.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+STRIP MM_Traced_Walk [0, 6, 12, 20, 28, 34]
+Fra:0 Mem:461.90M (Peak 465.95M) | Time:00:00.11 | Rendering 1 / 16 samples
+Fra:0 Mem:461.90M (Peak 465.95M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_000.png'
+Time: 00:00.18 (Saving: 00:00.00)
+
+Fra:6 Mem:461.90M (Peak 461.90M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:6 Mem:461.90M (Peak 461.90M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_006.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:12 Mem:461.90M (Peak 461.90M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:12 Mem:461.90M (Peak 461.90M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_012.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:18 Mem:461.90M (Peak 461.90M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:18 Mem:461.90M (Peak 461.90M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_018.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:24 Mem:461.90M (Peak 461.90M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:24 Mem:461.90M (Peak 461.90M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_024.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:28 Mem:461.90M (Peak 461.90M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:28 Mem:461.90M (Peak 461.90M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_SX_Traced_Walk_028.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+STRIP SX_Traced_Walk [0, 6, 12, 18, 24, 28]
+Fra:2 Mem:473.90M (Peak 477.90M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:2 Mem:473.90M (Peak 477.90M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_002.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:8 Mem:473.90M (Peak 473.90M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:8 Mem:473.90M (Peak 473.90M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_008.png'
+Time: 00:00.21 (Saving: 00:00.01)
+
+Fra:14 Mem:473.90M (Peak 473.90M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:14 Mem:473.90M (Peak 473.90M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_014.png'
+Time: 00:00.17 (Saving: 00:00.01)
+
+Fra:18 Mem:473.90M (Peak 473.90M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:18 Mem:473.90M (Peak 473.90M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_018.png'
+Time: 00:00.18 (Saving: 00:00.01)
+
+Fra:24 Mem:473.90M (Peak 473.90M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:24 Mem:473.90M (Peak 473.90M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_024.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:30 Mem:473.90M (Peak 473.90M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:30 Mem:473.90M (Peak 473.90M) | Time:00:00.15 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_030.png'
+Time: 00:00.18 (Saving: 00:00.00)
+
+STRIP LN_Traced_Walk [2, 8, 14, 18, 24, 30]
+Fra:0 Mem:476.92M (Peak 477.94M) | Time:00:00.12 | Rendering 1 / 16 samples
+Fra:0 Mem:476.92M (Peak 477.94M) | Time:00:00.17 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_000.png'
+Time: 00:00.20 (Saving: 00:00.00)
+
+Fra:4 Mem:476.92M (Peak 476.92M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:4 Mem:476.92M (Peak 476.92M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_004.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:8 Mem:476.92M (Peak 476.92M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:8 Mem:476.92M (Peak 476.92M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_008.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:13 Mem:476.92M (Peak 476.92M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:13 Mem:476.92M (Peak 476.92M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_013.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:17 Mem:476.92M (Peak 476.92M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:17 Mem:476.92M (Peak 476.92M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_017.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:22 Mem:476.92M (Peak 476.92M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:22 Mem:476.92M (Peak 476.92M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_Walk_022.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP UN_Traced_Walk [0, 4, 8, 13, 17, 22]
+Fra:0 Mem:477.62M (Peak 477.62M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:0 Mem:477.62M (Peak 477.62M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_000.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:3 Mem:477.62M (Peak 477.62M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:3 Mem:477.62M (Peak 477.62M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_003.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:6 Mem:477.62M (Peak 477.62M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:6 Mem:477.62M (Peak 477.62M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_006.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:10 Mem:477.62M (Peak 477.62M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:10 Mem:477.62M (Peak 477.62M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_010.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+Fra:13 Mem:477.62M (Peak 477.62M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:13 Mem:477.62M (Peak 477.62M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_013.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:17 Mem:477.62M (Peak 477.62M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:17 Mem:477.62M (Peak 477.62M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WF_Traced_Walk_017.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+STRIP WF_Traced_Walk [0, 3, 6, 10, 13, 17]
+Fra:0 Mem:489.76M (Peak 493.77M) | Time:00:00.16 | Rendering 1 / 16 samples
+Fra:0 Mem:489.76M (Peak 493.77M) | Time:00:00.16 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_000.png'
+Time: 00:00.22 (Saving: 00:00.01)
+
+Fra:4 Mem:489.76M (Peak 489.76M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:4 Mem:489.76M (Peak 489.76M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_004.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:12 Mem:489.76M (Peak 489.76M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:12 Mem:489.76M (Peak 489.76M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_012.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:20 Mem:489.76M (Peak 489.76M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:20 Mem:489.76M (Peak 489.76M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_020.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:22 Mem:489.76M (Peak 489.76M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:22 Mem:489.76M (Peak 489.76M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_022.png'
+Time: 00:00.13 (Saving: 00:00.01)
+
+Fra:30 Mem:489.76M (Peak 489.76M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:30 Mem:489.76M (Peak 489.76M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_030.png'
+Time: 00:00.13 (Saving: 00:00.01)
+
+STRIP TR_Traced_Walk [0, 4, 12, 20, 22, 30]
+Fra:0 Mem:490.54M (Peak 490.54M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:0 Mem:490.54M (Peak 490.54M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_000.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+Fra:4 Mem:490.54M (Peak 490.54M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:4 Mem:490.54M (Peak 490.54M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_004.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:8 Mem:490.54M (Peak 490.54M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:8 Mem:490.54M (Peak 490.54M) | Time:00:00.66 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_008.png'
+Time: 00:00.69 (Saving: 00:00.00)
+
+Fra:12 Mem:490.54M (Peak 490.54M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:12 Mem:490.54M (Peak 490.54M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_012.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:16 Mem:490.54M (Peak 490.54M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:16 Mem:490.54M (Peak 490.54M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_016.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:18 Mem:490.54M (Peak 490.54M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:18 Mem:490.54M (Peak 490.54M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_KT_Traced_Walk_018.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+STRIP KT_Traced_Walk [0, 4, 8, 12, 16, 18]
+Fra:0 Mem:490.40M (Peak 490.40M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:0 Mem:490.40M (Peak 490.40M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_000.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:2 Mem:490.40M (Peak 490.40M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:2 Mem:490.40M (Peak 490.40M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_002.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:5 Mem:490.40M (Peak 490.40M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:5 Mem:490.40M (Peak 490.40M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_005.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:8 Mem:490.40M (Peak 490.40M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:8 Mem:490.40M (Peak 490.40M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_008.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:11 Mem:490.40M (Peak 490.40M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:11 Mem:490.40M (Peak 490.40M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_011.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:14 Mem:490.40M (Peak 490.40M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:14 Mem:490.40M (Peak 490.40M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_014.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+STRIP BT_Traced_Fly [0, 2, 5, 8, 11, 14]
+Fra:0 Mem:494.46M (Peak 498.45M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:0 Mem:494.46M (Peak 498.45M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_000.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:4 Mem:494.46M (Peak 494.46M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:4 Mem:494.46M (Peak 494.46M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_004.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:8 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:8 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_008.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:12 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:12 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_012.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:18 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:18 Mem:494.46M (Peak 494.46M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_018.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:20 Mem:494.46M (Peak 494.46M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:20 Mem:494.46M (Peak 494.46M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_020.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP Axolotl_Swim [0, 4, 8, 12, 18, 20]
+Fra:0 Mem:498.51M (Peak 502.53M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:0 Mem:498.51M (Peak 502.53M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_000.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:38 Mem:498.51M (Peak 498.51M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:38 Mem:498.51M (Peak 498.51M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_038.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:60 Mem:498.51M (Peak 498.51M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:60 Mem:498.51M (Peak 498.51M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_060.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:100 Mem:498.51M (Peak 498.51M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:100 Mem:498.51M (Peak 498.51M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_100.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:154 Mem:498.51M (Peak 498.51M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:154 Mem:498.51M (Peak 498.51M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_154.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:180 Mem:498.51M (Peak 498.51M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:180 Mem:498.51M (Peak 498.51M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Hedgehog_180.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+STRIP Hedgehog [0, 38, 60, 100, 154, 180]
+Fra:0 Mem:499.46M (Peak 499.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:0 Mem:499.46M (Peak 499.46M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_000.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:12 Mem:499.46M (Peak 499.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:12 Mem:499.46M (Peak 499.46M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_012.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:18 Mem:499.46M (Peak 499.46M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:18 Mem:499.46M (Peak 499.46M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_018.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:24 Mem:499.46M (Peak 499.46M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:24 Mem:499.46M (Peak 499.46M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_024.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:36 Mem:499.46M (Peak 499.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:36 Mem:499.46M (Peak 499.46M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_036.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:48 Mem:499.46M (Peak 499.46M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:48 Mem:499.46M (Peak 499.46M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_OS_Traced_048.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP OS_Traced [0, 12, 18, 24, 36, 48]
+Fra:0 Mem:500.23M (Peak 500.27M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:0 Mem:500.23M (Peak 500.27M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_000.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:40 Mem:500.23M (Peak 500.27M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:40 Mem:500.23M (Peak 500.27M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_040.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:88 Mem:500.23M (Peak 500.23M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:88 Mem:500.23M (Peak 500.23M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_088.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+Fra:120 Mem:500.23M (Peak 500.23M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:120 Mem:500.23M (Peak 500.23M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_120.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:150 Mem:500.23M (Peak 500.27M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:150 Mem:500.23M (Peak 500.27M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_150.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:170 Mem:500.23M (Peak 500.27M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:170 Mem:500.23M (Peak 500.27M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_UN_Traced_170.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP UN_Traced [0, 40, 88, 120, 150, 170]
+Fra:0 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:0 Mem:499.68M (Peak 499.68M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_000.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:5 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:5 Mem:499.68M (Peak 499.68M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_005.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:11 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:11 Mem:499.68M (Peak 499.68M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_011.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:16 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:16 Mem:499.68M (Peak 499.68M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_016.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:21 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:21 Mem:499.68M (Peak 499.68M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_021.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:27 Mem:499.68M (Peak 499.68M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:27 Mem:499.68M (Peak 499.68M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Camel_Walk_027.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+STRIP Camel_Walk [0, 5, 11, 16, 21, 27]
+Fra:0 Mem:511.94M (Peak 515.92M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:0 Mem:511.94M (Peak 515.92M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_000.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:5 Mem:511.94M (Peak 511.94M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:5 Mem:511.94M (Peak 511.94M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_005.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:10 Mem:511.94M (Peak 511.94M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:10 Mem:511.94M (Peak 511.94M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_010.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:15 Mem:511.94M (Peak 511.94M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:15 Mem:511.94M (Peak 511.94M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_015.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:20 Mem:511.94M (Peak 511.94M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:20 Mem:511.94M (Peak 511.94M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_020.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:25 Mem:511.94M (Peak 511.94M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:25 Mem:511.94M (Peak 511.94M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_HR_Traced_Walk_025.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+STRIP HR_Traced_Walk [0, 5, 10, 15, 20, 25]
+Fra:0 Mem:515.00M (Peak 516.00M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:0 Mem:515.00M (Peak 516.00M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_000.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:5 Mem:515.00M (Peak 515.00M) | Time:00:00.08 | Rendering 1 / 16 samples
+Fra:5 Mem:515.00M (Peak 515.00M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_005.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:9 Mem:515.00M (Peak 515.00M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:9 Mem:515.00M (Peak 515.00M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_009.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:14 Mem:515.00M (Peak 515.00M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:14 Mem:515.00M (Peak 515.00M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_014.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:19 Mem:515.00M (Peak 515.00M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:19 Mem:515.00M (Peak 515.00M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_019.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:23 Mem:515.00M (Peak 515.00M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:23 Mem:515.00M (Peak 515.00M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_ZB_Traced_Walk_023.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+STRIP ZB_Traced_Walk [0, 5, 9, 14, 19, 23]
+13:18:21 - tripo_addon - [task.py:61] - INFO - WebSocket server stop requested
+13:18:21 - tripo_addon - [task.py:68] - INFO - WebSocket thread will exit automatically (daemon)
+13:18:21 - tripo_addon - [task.py:86] - INFO - TaskManager unregistered
+
+Blender quit
+13:18:22 - tripo_addon - [task.py:25] - INFO - TaskManager timer started
+13:18:22 - tripo_addon - [task.py:32] - INFO - WebSocket server started on port 60600
+13:18:22 - tripo_addon - [task.py:78] - INFO - TaskManager registered
+13:18:22 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): only one usage of each socket address (protocol/network address/port) is normally permitted
+13:18:22 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\study_copy.blend"
+Fra:0 Mem:424.62M (Peak 424.62M) | Time:00:02.29 | Rendering 1 / 16 samples
+Fra:0 Mem:424.62M (Peak 424.62M) | Time:00:02.30 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_000.png'
+Time: 00:02.33 (Saving: 00:00.00)
+
+Fra:2 Mem:424.62M (Peak 424.62M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:2 Mem:424.62M (Peak 424.62M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_002.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:5 Mem:424.62M (Peak 424.62M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:5 Mem:424.62M (Peak 424.62M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_005.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:8 Mem:424.62M (Peak 424.62M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:8 Mem:424.62M (Peak 424.62M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_008.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:11 Mem:424.62M (Peak 424.62M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:11 Mem:424.62M (Peak 424.62M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_011.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:14 Mem:424.62M (Peak 424.62M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:14 Mem:424.62M (Peak 424.62M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BT_Traced_Fly_014.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+[Tripo3D] Log file: C:\Users\Eriol\AppData\Local\Temp\tripo3d_blender_bridge.log
+STRIP BT_Traced_Fly [0, 2, 5, 8, 11, 14]
+Fra:0 Mem:428.68M (Peak 432.67M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:0 Mem:428.68M (Peak 432.67M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_000.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:4 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:4 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_004.png'
+Time: 00:00.08 (Saving: 00:00.00)
+
+Fra:8 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:8 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_008.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:12 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:12 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_012.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:18 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:18 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_018.png'
+Time: 00:00.08 (Saving: 00:00.00)
+
+Fra:20 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:20 Mem:428.68M (Peak 428.68M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_Axolotl_Swim_020.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+STRIP Axolotl_Swim [0, 4, 8, 12, 18, 20]
+Fra:0 Mem:441.08M (Peak 445.07M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:0 Mem:441.08M (Peak 445.07M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_000.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:4 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:4 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_004.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:12 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:12 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_012.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:20 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:20 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_020.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:22 Mem:441.08M (Peak 441.08M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:22 Mem:441.08M (Peak 441.08M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_022.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:30 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:30 Mem:441.08M (Peak 441.08M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_TR_Traced_Walk_030.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+STRIP TR_Traced_Walk [0, 4, 12, 20, 22, 30]
+Fra:0 Mem:452.82M (Peak 456.79M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:0 Mem:452.82M (Peak 456.79M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_000.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+Fra:8 Mem:452.82M (Peak 452.82M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:8 Mem:452.82M (Peak 452.82M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_008.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:16 Mem:452.82M (Peak 452.82M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:16 Mem:452.82M (Peak 452.82M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_016.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:24 Mem:452.82M (Peak 452.82M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:24 Mem:452.82M (Peak 452.82M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_024.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:32 Mem:452.82M (Peak 452.82M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:32 Mem:452.82M (Peak 452.82M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_032.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:40 Mem:452.82M (Peak 452.82M) | Time:00:00.10 | Rendering 1 / 16 samples
+Fra:40 Mem:452.82M (Peak 452.82M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_WH_Traced_Walk_040.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+STRIP WH_Traced_Walk [0, 8, 16, 24, 32, 40]
+13:18:32 - tripo_addon - [task.py:61] - INFO - WebSocket server stop requested
+13:18:32 - tripo_addon - [task.py:68] - INFO - WebSocket thread will exit automatically (daemon)
+13:18:32 - tripo_addon - [task.py:86] - INFO - TaskManager unregistered
+
+Blender quit
+13:18:39 - tripo_addon - [task.py:25] - INFO - TaskManager timer started
+13:18:39 - tripo_addon - [task.py:32] - INFO - WebSocket server started on port 60600
+13:18:39 - tripo_addon - [task.py:78] - INFO - TaskManager registered
+13:18:39 - tripo_addon - [ws_server.py:66] - ERROR - Error in event loop: [Errno 10048] error while attempting to bind on address ('127.0.0.1', 60600): only one usage of each socket address (protocol/network address/port) is normally permitted
+13:18:39 - tripo_addon - [ws_server.py:77] - INFO - Event loop closed
+Blender 4.5.4 LTS (hash b3efe983cc58 built 2025-10-28 14:22:47)
+Read blend: "C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\study_copy.blend"
+Fra:0 Mem:436.66M (Peak 438.63M) | Time:00:01.72 | Rendering 1 / 16 samples
+Fra:0 Mem:436.66M (Peak 438.63M) | Time:00:01.72 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_000.png'
+Time: 00:01.76 (Saving: 00:00.00)
+
+Fra:5 Mem:436.65M (Peak 436.65M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:5 Mem:436.65M (Peak 436.65M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_005.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:10 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:10 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_010.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:15 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:15 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_015.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:20 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:20 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_020.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:24 Mem:436.65M (Peak 436.65M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:24 Mem:436.65M (Peak 436.65M) | Time:00:00.06 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_GR_Traced_Walk_024.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+[Tripo3D] Log file: C:\Users\Eriol\AppData\Local\Temp\tripo3d_blender_bridge.log
+STRIP GR_Traced_Walk [0, 5, 10, 15, 20, 24]
+Fra:0 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:0 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_000.png'
+Time: 00:00.09 (Saving: 00:00.00)
+
+Fra:6 Mem:437.55M (Peak 437.55M) | Time:00:00.05 | Rendering 1 / 16 samples
+Fra:6 Mem:437.55M (Peak 437.55M) | Time:00:00.08 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_006.png'
+Time: 00:00.10 (Saving: 00:00.00)
+
+Fra:10 Mem:437.55M (Peak 437.55M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:10 Mem:437.55M (Peak 437.55M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_010.png'
+Time: 00:00.11 (Saving: 00:00.00)
+
+Fra:18 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:18 Mem:437.55M (Peak 437.55M) | Time:00:00.09 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_018.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:26 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:26 Mem:437.55M (Peak 437.55M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_026.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+Fra:30 Mem:437.55M (Peak 437.55M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:30 Mem:437.55M (Peak 437.55M) | Time:00:00.10 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_BR_Traced_Walk_030.png'
+Time: 00:00.12 (Saving: 00:00.00)
+
+STRIP BR_Traced_Walk [0, 6, 10, 18, 26, 30]
+Fra:2 Mem:449.84M (Peak 453.84M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:2 Mem:449.84M (Peak 453.84M) | Time:00:00.14 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_002.png'
+Time: 00:00.17 (Saving: 00:00.00)
+
+Fra:8 Mem:449.84M (Peak 449.84M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:8 Mem:449.84M (Peak 449.84M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_008.png'
+Time: 00:00.14 (Saving: 00:00.00)
+
+Fra:14 Mem:449.84M (Peak 449.84M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:14 Mem:449.84M (Peak 449.84M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_014.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:18 Mem:449.84M (Peak 449.84M) | Time:00:00.06 | Rendering 1 / 16 samples
+Fra:18 Mem:449.84M (Peak 449.84M) | Time:00:00.11 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_018.png'
+Time: 00:00.13 (Saving: 00:00.00)
+
+Fra:24 Mem:449.84M (Peak 449.84M) | Time:00:00.09 | Rendering 1 / 16 samples
+Fra:24 Mem:449.84M (Peak 449.84M) | Time:00:00.13 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_024.png'
+Time: 00:00.16 (Saving: 00:00.00)
+
+Fra:30 Mem:449.84M (Peak 449.84M) | Time:00:00.07 | Rendering 1 / 16 samples
+Fra:30 Mem:449.84M (Peak 449.84M) | Time:00:00.12 | Rendering 16 / 16 samples
+Saved: 'C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\strips\_tmp_LN_Traced_Walk_030.png'
+Time: 00:00.15 (Saving: 00:00.00)
+
+STRIP LN_Traced_Walk [2, 8, 14, 18, 24, 30]
+13:18:48 - tripo_addon - [task.py:61] - INFO - WebSocket server stop requested
+13:18:48 - tripo_addon - [task.py:68] - INFO - WebSocket thread will exit automatically (daemon)
+13:18:48 - tripo_addon - [task.py:86] - INFO - TaskManager unregistered
+
+Blender quit

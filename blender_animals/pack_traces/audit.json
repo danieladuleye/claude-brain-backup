@@ -1,0 +1,206 @@
+[
+ {
+  "obj": "LM_Traced",
+  "rig": "LM_Rig",
+  "action": "LM_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   240
+  ],
+  "bones": 28,
+  "verts": 532,
+  "islands": 24,
+  "touching_pairs": 33,
+  "height": 5.447,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1192,
+  "worst_edge_frame": 8,
+  "worst_edge_rest_pos": [
+   5.12,
+   60.25,
+   0.52
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.00388,
+  "jitter_ratio": 35.1,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 2.0,
+    "extrap": "HOLD",
+    "act": "LM_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "LM_Traced_Walk",
+  "rig": "LM_Rig_Walk",
+  "action": "LM_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   32
+  ],
+  "bones": 28,
+  "verts": 532,
+  "islands": 24,
+  "touching_pairs": 33,
+  "height": 5.447,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1192,
+  "worst_edge_frame": 18,
+  "worst_edge_rest_pos": [
+   10.16,
+   60.25,
+   0.52
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.01538,
+  "jitter_ratio": 4.1,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 15.0,
+    "extrap": "HOLD",
+    "act": "LM_Walk"
+   }
+  ]
+ },
+ {
+  "obj": "PY_Traced",
+  "rig": "PY_Rig",
+  "action": "PY_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   180
+  ],
+  "bones": 27,
+  "verts": 509,
+  "islands": 20,
+  "touching_pairs": 26,
+  "height": 5.323,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1214,
+  "worst_edge_frame": 118,
+  "worst_edge_rest_pos": [
+   24.24,
+   143.47,
+   3.34
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.0049,
+  "jitter_ratio": 54.3,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 540.0,
+    "repeat": 3.0,
+    "extrap": "HOLD",
+    "act": "PY_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "PY_Traced_Walk",
+  "rig": "PY_Rig_Walk",
+  "action": "PY_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   24
+  ],
+  "bones": 27,
+  "verts": 509,
+  "islands": 20,
+  "touching_pairs": 26,
+  "height": 5.323,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1214,
+  "worst_edge_frame": 10,
+  "worst_edge_rest_pos": [
+   27.94,
+   141.38,
+   0.58
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.0708,
+  "jitter_ratio": 3.0,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 20.0,
+    "extrap": "HOLD",
+    "act": "PY_Walk"
+   }
+  ]
+ }
+]

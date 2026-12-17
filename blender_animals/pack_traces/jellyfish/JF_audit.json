@@ -1,0 +1,104 @@
+[
+ {
+  "obj": "JF_Traced",
+  "rig": "JF_Rig",
+  "action": "JF_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   192
+  ],
+  "bones": 26,
+  "verts": 283,
+  "islands": 13,
+  "touching_pairs": 14,
+  "height": 5.072,
+  "rest_low": -0.0,
+  "stretch_max": 1.043,
+  "stretch_p99": 1.032,
+  "stretch_min": 0.949,
+  "edges_over_1_5": 0,
+  "edges_total": 767,
+  "worst_edge_frame": 6,
+  "worst_edge_rest_pos": [
+   6.31,
+   540.54,
+   1.13
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 1.4199,
+  "ground_ref": 0.0,
+  "low_world_min": 1.0479,
+  "low_world_max": 1.4198,
+  "floor_sink": 0.0,
+  "floor_float": 1.4198,
+  "jitter_max": 0.00047,
+  "jitter_ratio": 1.6,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 384.0,
+    "repeat": 2.0,
+    "extrap": "HOLD",
+    "act": "JF_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "JF_Traced_Swim",
+  "rig": "JF_Rig_Swim",
+  "action": "JF_Swim",
+  "src": "nla",
+  "frames": [
+   0,
+   48
+  ],
+  "bones": 26,
+  "verts": 283,
+  "islands": 13,
+  "touching_pairs": 14,
+  "height": 5.072,
+  "rest_low": -0.0,
+  "stretch_max": 1.1,
+  "stretch_p99": 1.09,
+  "stretch_min": 0.85,
+  "edges_over_1_5": 0,
+  "edges_total": 767,
+  "worst_edge_frame": 12,
+  "worst_edge_rest_pos": [
+   12.85,
+   540.88,
+   3.64
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 1.8482,
+  "ground_ref": 0.0,
+  "low_world_min": 1.2763,
+  "low_world_max": 1.8482,
+  "floor_sink": 0.0,
+  "floor_float": 1.8482,
+  "jitter_max": 0.01136,
+  "jitter_ratio": 4.7,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 10.0,
+    "extrap": "HOLD",
+    "act": "JF_Swim"
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+# fix_HR.py - face-soup crack fix: coincident verts get identical weights (head/mane/tail no longer shear apart).
+# Idempotent. exec inside a Blender file containing the animal; sets result.
+import bpy
+D = "C:/Users/Eriol/claude-brain-backup/blender_animals/anim_audit/fixes/"
+exec(open(D + "cracklib.py").read())
+result = []
+for n in "HR_Traced,HR_Traced_Walk".split(","):
+    o = bpy.data.objects.get(n)
+    result.append(weld_weights(o) if o else dict(obj=n, skipped="missing"))

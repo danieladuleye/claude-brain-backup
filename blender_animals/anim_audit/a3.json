@@ -1,0 +1,485 @@
+[
+ {
+  "obj": "BT_Traced",
+  "rig": "BT_Rig",
+  "action": "BT_Hover",
+  "src": "nla",
+  "frames": [
+   0,
+   40
+  ],
+  "bones": 7,
+  "verts": 446,
+  "islands": 39,
+  "touching_pairs": 57,
+  "height": 3.233,
+  "rest_low": -0.0,
+  "stretch_max": 2.293,
+  "stretch_p99": 1.034,
+  "stretch_min": 0.269,
+  "edges_over_1_5": 10,
+  "edges_total": 1034,
+  "worst_edge_frame": 22,
+  "worst_edge_rest_pos": [
+   10.46,
+   54.48,
+   0.41
+  ],
+  "separations": 4,
+  "sep_list": [
+   {
+    "a": "isl0(n10 @ 9.12,54.38,1.07)",
+    "b": "isl25(n24 @ 10.38,54.45,1.02)",
+    "gap": 0.148,
+    "frame": 0
+   },
+   {
+    "a": "isl0(n10 @ 9.12,54.38,1.07)",
+    "b": "isl26(n24 @ 7.86,54.45,1.02)",
+    "gap": 0.148,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 9.12,54.26,1.00)",
+    "b": "isl23(n30 @ 10.50,54.45,1.27)",
+    "gap": 0.078,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 9.12,54.26,1.00)",
+    "b": "isl24(n30 @ 7.73,54.45,1.27)",
+    "gap": 0.078,
+    "frame": 0
+   }
+  ],
+  "sink": 0.0,
+  "float_": 1.6554,
+  "ground_ref": 0.0,
+  "low_world_min": 1.548,
+  "low_world_max": 1.6554,
+  "floor_sink": 0.0,
+  "floor_float": 1.6554,
+  "jitter_max": 0.0056,
+  "jitter_ratio": 2.3,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 12.0,
+    "extrap": "HOLD",
+    "act": "BT_Hover"
+   }
+  ]
+ },
+ {
+  "obj": "BT_Traced_Fly",
+  "rig": "BT_Rig_Fly",
+  "action": "BT_Fly",
+  "src": "nla",
+  "frames": [
+   0,
+   16
+  ],
+  "bones": 7,
+  "verts": 446,
+  "islands": 39,
+  "touching_pairs": 57,
+  "height": 3.233,
+  "rest_low": -0.0,
+  "stretch_max": 2.515,
+  "stretch_p99": 1.054,
+  "stretch_min": 0.194,
+  "edges_over_1_5": 10,
+  "edges_total": 1034,
+  "worst_edge_frame": 2,
+  "worst_edge_rest_pos": [
+   16.46,
+   54.48,
+   0.41
+  ],
+  "separations": 6,
+  "sep_list": [
+   {
+    "a": "isl0(n10 @ 15.12,54.38,1.07)",
+    "b": "isl25(n24 @ 16.38,54.45,1.02)",
+    "gap": 0.197,
+    "frame": 0
+   },
+   {
+    "a": "isl0(n10 @ 15.12,54.38,1.07)",
+    "b": "isl26(n24 @ 13.86,54.45,1.02)",
+    "gap": 0.197,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 15.12,54.26,1.00)",
+    "b": "isl23(n30 @ 16.50,54.45,1.27)",
+    "gap": 0.104,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 15.12,54.26,1.00)",
+    "b": "isl24(n30 @ 13.73,54.45,1.27)",
+    "gap": 0.104,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 15.12,54.26,1.00)",
+    "b": "isl25(n24 @ 16.38,54.45,1.02)",
+    "gap": 0.083,
+    "frame": 0
+   },
+   {
+    "a": "isl1(n8 @ 15.12,54.26,1.00)",
+    "b": "isl26(n24 @ 13.86,54.45,1.02)",
+    "gap": 0.083,
+    "frame": 0
+   }
+  ],
+  "sink": 0.0,
+  "float_": 1.6143,
+  "ground_ref": 0.0,
+  "low_world_min": 1.4014,
+  "low_world_max": 1.6143,
+  "floor_sink": 0.0,
+  "floor_float": 1.6143,
+  "jitter_max": 0.03664,
+  "jitter_ratio": 5.0,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 30.0,
+    "extrap": "HOLD",
+    "act": "BT_Fly"
+   }
+  ]
+ },
+ {
+  "obj": "Hedgehog",
+  "rig": "HH_Rig",
+  "action": "HH_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   192
+  ],
+  "bones": 11,
+  "verts": 955,
+  "islands": 80,
+  "touching_pairs": 217,
+  "height": 2.99,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 2031,
+  "worst_edge_frame": 58,
+  "worst_edge_rest_pos": [
+   0.65,
+   207.39,
+   2.02
+  ],
+  "separations": 2,
+  "sep_list": [
+   {
+    "a": "isl0(n16 @ 1.25,205.45,1.11)",
+    "b": "isl75(n8 @ 1.80,204.65,0.40)",
+    "gap": 0.132,
+    "frame": 100
+   },
+   {
+    "a": "isl0(n16 @ 1.25,205.45,1.11)",
+    "b": "isl76(n8 @ 0.70,204.65,0.40)",
+    "gap": 0.132,
+    "frame": 100
+   }
+  ],
+  "sink": 0.0,
+  "float_": 0.0255,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0255,
+  "floor_sink": 0.0,
+  "floor_float": 0.0255,
+  "jitter_max": 0.04688,
+  "jitter_ratio": 393268.0,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 384.0,
+    "repeat": 2.0,
+    "extrap": "HOLD",
+    "act": "HH_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "Hedgehog_Walk",
+  "rig": "HH_Rig_Walk",
+  "action": "HH_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   16
+  ],
+  "bones": 11,
+  "verts": 955,
+  "islands": 80,
+  "touching_pairs": 217,
+  "height": 2.99,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 2031,
+  "worst_edge_frame": 0,
+  "worst_edge_rest_pos": [
+   5.22,
+   207.44,
+   1.97
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": 0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.00612,
+  "jitter_ratio": 2.2,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 1280.0,
+    "repeat": 80.0,
+    "extrap": "HOLD",
+    "act": "HH_Walk"
+   }
+  ]
+ },
+ {
+  "obj": "Pig",
+  "rig": "PG_Rig",
+  "action": "PG_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   144
+  ],
+  "bones": 15,
+  "verts": 400,
+  "islands": 19,
+  "touching_pairs": 20,
+  "height": 3.16,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 846,
+  "worst_edge_frame": 90,
+  "worst_edge_rest_pos": [
+   7.26,
+   247.02,
+   1.88
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0083,
+  "float_": 0.0152,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0083,
+  "low_world_max": 0.0152,
+  "floor_sink": 0.0083,
+  "floor_float": 0.0152,
+  "jitter_max": 0.04043,
+  "jitter_ratio": 339111.0,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 432.0,
+    "repeat": 3.0,
+    "extrap": "HOLD",
+    "act": "PG_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "Pig_Walk",
+  "rig": "PG_Rig_Walk",
+  "action": "PG_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   20
+  ],
+  "bones": 15,
+  "verts": 400,
+  "islands": 19,
+  "touching_pairs": 20,
+  "height": 3.16,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 846,
+  "worst_edge_frame": 0,
+  "worst_edge_rest_pos": [
+   12.6,
+   241.8,
+   2.34
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0862,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0862,
+  "floor_sink": 0.0,
+  "floor_float": 0.0862,
+  "jitter_max": 0.07582,
+  "jitter_ratio": 2.3,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 24.0,
+    "extrap": "HOLD",
+    "act": "PG_Walk"
+   }
+  ]
+ },
+ {
+  "obj": "Rhino",
+  "rig": "RH_Rig",
+  "action": "RH_Idle",
+  "src": "nla",
+  "frames": [
+   0,
+   160
+  ],
+  "bones": 16,
+  "verts": 534,
+  "islands": 40,
+  "touching_pairs": 52,
+  "height": 3.85,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1128,
+  "worst_edge_frame": 16,
+  "worst_edge_rest_pos": [
+   99.8,
+   4.28,
+   2.22
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0,
+  "floor_sink": 0.0,
+  "floor_float": 0.0,
+  "jitter_max": 0.0,
+  "jitter_ratio": 2.0,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 3.0,
+    "extrap": "HOLD",
+    "act": "RH_Idle"
+   }
+  ]
+ },
+ {
+  "obj": "Rhino_Walk",
+  "rig": "RH_Rig_Walk",
+  "action": "RH_Walk",
+  "src": "nla",
+  "frames": [
+   0,
+   40
+  ],
+  "bones": 16,
+  "verts": 534,
+  "islands": 40,
+  "touching_pairs": 52,
+  "height": 3.85,
+  "rest_low": 0.0,
+  "stretch_max": 1.0,
+  "stretch_p99": 1.0,
+  "stretch_min": 1.0,
+  "edges_over_1_5": 0,
+  "edges_total": 1128,
+  "worst_edge_frame": 0,
+  "worst_edge_rest_pos": [
+   105.2,
+   4.28,
+   2.22
+  ],
+  "separations": 0,
+  "sep_list": [],
+  "sink": 0.0,
+  "float_": 0.0657,
+  "ground_ref": 0.0,
+  "low_world_min": -0.0,
+  "low_world_max": 0.0657,
+  "floor_sink": 0.0,
+  "floor_float": 0.0657,
+  "jitter_max": 0.03312,
+  "jitter_ratio": 5.8,
+  "loop_pop": 0.0,
+  "nla": [
+   {
+    "track": "NlaTrack",
+    "mute": false,
+    "strip_mute": false,
+    "start": 0.0,
+    "end": 480.0,
+    "repeat": 12.0,
+    "extrap": "HOLD",
+    "act": "RH_Walk"
+   }
+  ]
+ }
+]

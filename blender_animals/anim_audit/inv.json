@@ -1,0 +1,1628 @@
+[
+{
+"obj": "Axolotl",
+"arm": "AX_Rig",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Axolotl_Design"
+],
+"verts": 510,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Axolotl_Swim",
+"arm": "AX_Rig_Swim",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Axolotl_Design"
+],
+"verts": 574,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BL_Traced",
+"arm": "BL_Rig",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Bull_Trace"
+],
+"verts": 569,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BL_Traced_Walk",
+"arm": "BL_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Bull_Trace"
+],
+"verts": 569,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BN_Traced",
+"arm": "BN_Rig",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Bunny_Trace"
+],
+"verts": 351,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BN_Traced_Hop",
+"arm": "BN_Rig_Hop",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Bunny_Trace"
+],
+"verts": 351,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BR_Traced",
+"arm": "BR_Rig",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Bear_Trace"
+],
+"verts": 388,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BR_Traced_Walk",
+"arm": "BR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Bear_Trace"
+],
+"verts": 388,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BT_Traced",
+"arm": "BT_Rig",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Bat_Trace"
+],
+"verts": 446,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "BT_Traced_Fly",
+"arm": "BT_Rig_Fly",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Bat_Trace"
+],
+"verts": 446,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Camel",
+"arm": "CM_Rig",
+"act": null,
+"rng": null,
+"bones": 14,
+"colls": [
+"Camel_Design"
+],
+"verts": 358,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Camel_Walk",
+"arm": "CM_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 14,
+"colls": [
+"Camel_Design"
+],
+"verts": 358,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CB_Traced",
+"arm": "CB_Rig.001",
+"act": null,
+"rng": null,
+"bones": 12,
+"colls": [
+"Crab_Trace"
+],
+"verts": 598,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CB_Traced_Walk",
+"arm": "CB_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 25,
+"colls": [
+"Capybara_Trace"
+],
+"verts": 584,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CB_Traced_Walk.001",
+"arm": "CB_Rig_Walk.001",
+"act": null,
+"rng": null,
+"bones": 12,
+"colls": [
+"Crab_Trace"
+],
+"verts": 598,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CK_Traced",
+"arm": "CK_Rig",
+"act": null,
+"rng": null,
+"bones": 12,
+"colls": [
+"Chicken_Trace"
+],
+"verts": 220,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CK_Traced_Walk",
+"arm": "CK_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 12,
+"colls": [
+"Chicken_Trace"
+],
+"verts": 220,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CR_Traced",
+"arm": "CR_Rig",
+"act": null,
+"rng": null,
+"bones": 28,
+"colls": [
+"Crocodile_Trace"
+],
+"verts": 570,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CR_Traced_Walk",
+"arm": "CR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 28,
+"colls": [
+"Crocodile_Trace"
+],
+"verts": 570,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CT_Traced",
+"arm": "CT_Rig",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Cat_Trace"
+],
+"verts": 520,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CT_Traced_Walk",
+"arm": "CT_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Cat_Trace"
+],
+"verts": 520,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CW_Traced",
+"arm": "CW_Rig",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Cow_Trace"
+],
+"verts": 436,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "CW_Traced_Walk",
+"arm": "CW_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Cow_Trace"
+],
+"verts": 436,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "DG_Traced",
+"arm": "DG_Rig",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Dog_Trace"
+],
+"verts": 466,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "DG_Traced_Walk",
+"arm": "DG_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Dog_Trace"
+],
+"verts": 514,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "EL_Traced",
+"arm": "EL_Rig",
+"act": null,
+"rng": null,
+"bones": 30,
+"colls": [
+"Elephant_Trace"
+],
+"verts": 428,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "EL_Traced_Walk",
+"arm": "EL_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 30,
+"colls": [
+"Elephant_Trace"
+],
+"verts": 428,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "FF_Model",
+"arm": "FF_Rig",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"Custom_FennecFox"
+],
+"verts": 410,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "FF_Model_AG_old",
+"arm": "FF_Rig_AG_old",
+"act": null,
+"rng": null,
+"bones": 17,
+"colls": [
+"AG_old"
+],
+"verts": 288,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FF_Model_v2_old",
+"arm": "FF_Rig_v2_old",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"AG_old"
+],
+"verts": 408,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FF_Model_v3_old",
+"arm": "FF_Rig_v3_old",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"AG_old"
+],
+"verts": 746,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FF_Model_Walk",
+"arm": "FF_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"Custom_FennecFox"
+],
+"verts": 410,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "FF_Model_Walk_AG_old",
+"arm": "FF_Rig_Walk_AG_old",
+"act": null,
+"rng": null,
+"bones": 17,
+"colls": [
+"AG_old"
+],
+"verts": 288,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FF_Model_Walk_v2_old",
+"arm": "FF_Rig_Walk_v2_old",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"AG_old"
+],
+"verts": 408,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FF_Model_Walk_v3_old",
+"arm": "FF_Rig_Walk_v3_old",
+"act": null,
+"rng": null,
+"bones": 29,
+"colls": [
+"AG_old"
+],
+"verts": 746,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "FR_Traced",
+"arm": "FR_Rig",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"Frog_Trace"
+],
+"verts": 216,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "FR_Traced_Hop",
+"arm": "FR_Rig_Hop",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"Frog_Trace"
+],
+"verts": 216,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GF_Traced",
+"arm": "GF_Rig",
+"act": null,
+"rng": null,
+"bones": 6,
+"colls": [
+"Goldfish_Trace"
+],
+"verts": 138,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GF_Traced_Swim",
+"arm": "GF_Rig_Swim",
+"act": null,
+"rng": null,
+"bones": 6,
+"colls": [
+"Goldfish_Trace"
+],
+"verts": 138,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GI_Traced",
+"arm": "GI_Rig",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Giraffe_Trace"
+],
+"verts": 334,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GI_Traced_Walk",
+"arm": "GI_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Giraffe_Trace"
+],
+"verts": 334,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GP_Traced",
+"arm": "GP_Rig",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"GuineaPig_Trace"
+],
+"verts": 2914,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GP_Traced_Walk",
+"arm": "GP_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"GuineaPig_Trace"
+],
+"verts": 2914,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GR_Traced",
+"arm": "GR_Rig",
+"act": null,
+"rng": null,
+"bones": 22,
+"colls": [
+"Gorilla_Trace"
+],
+"verts": 433,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GR_Traced_Walk",
+"arm": "GR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 22,
+"colls": [
+"Gorilla_Trace"
+],
+"verts": 433,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GT_Traced",
+"arm": "GT_Rig",
+"act": null,
+"rng": null,
+"bones": 25,
+"colls": [
+"Goat_Trace"
+],
+"verts": 466,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "GT_Traced_Walk",
+"arm": "GT_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 25,
+"colls": [
+"Goat_Trace"
+],
+"verts": 586,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "HB_TungSahur",
+"arm": "HB_Rig",
+"act": "HB_Idle",
+"rng": [
+1.0,
+25.0
+],
+"bones": 10,
+"colls": [
+"HandBuilt_TungSahur"
+],
+"verts": 184,
+"hide": false,
+"vis": false,
+"strips": false
+},
+{
+"obj": "Hedgehog",
+"arm": "HH_Rig",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Hedgehog_Design"
+],
+"verts": 955,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Hedgehog_Walk",
+"arm": "HH_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Hedgehog_Design"
+],
+"verts": 955,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "HM_Traced",
+"arm": "HM_Rig",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"Hamster_Trace"
+],
+"verts": 340,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "HM_Traced_Move",
+"arm": "HM_Rig_Move",
+"act": null,
+"rng": null,
+"bones": 9,
+"colls": [
+"Hamster_Trace"
+],
+"verts": 340,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "HR_Traced",
+"arm": "HR_Rig",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Horse_Trace"
+],
+"verts": 1109,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "HR_Traced_Walk",
+"arm": "HR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Horse_Trace"
+],
+"verts": 1109,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KG_Traced",
+"arm": "KG_Rig",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Kangaroo_Trace"
+],
+"verts": 324,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KG_Traced_Walk",
+"arm": "KG_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Kangaroo_Trace"
+],
+"verts": 324,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KO_Traced",
+"arm": "KO_Rig",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Koala_Trace"
+],
+"verts": 232,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KO_Traced_Walk",
+"arm": "KO_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Koala_Trace"
+],
+"verts": 232,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KT_Traced",
+"arm": "KT_Rig",
+"act": null,
+"rng": null,
+"bones": 31,
+"colls": [
+"Kitsune_Trace"
+],
+"verts": 916,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "KT_Traced_Walk",
+"arm": "KT_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 31,
+"colls": [
+"Kitsune_Trace"
+],
+"verts": 916,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "LN_Traced",
+"arm": "LN_Rig",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Lion_Trace"
+],
+"verts": 620,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "LN_Traced_Walk",
+"arm": "LN_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Lion_Trace"
+],
+"verts": 620,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "MM_Traced",
+"arm": "MM_Rig",
+"act": null,
+"rng": null,
+"bones": 30,
+"colls": [
+"Mammoth_Trace"
+],
+"verts": 626,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "MM_Traced_Walk",
+"arm": "MM_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 30,
+"colls": [
+"Mammoth_Trace"
+],
+"verts": 626,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "OS_Traced",
+"arm": "OS_Rig",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Ostrich_Trace"
+],
+"verts": 238,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "OS_Traced_Walk",
+"arm": "OS_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Ostrich_Trace"
+],
+"verts": 238,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "OW_Traced",
+"arm": "OW_Rig",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Owl_Trace"
+],
+"verts": 304,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "OW_Traced_Walk",
+"arm": "OW_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 10,
+"colls": [
+"Owl_Trace"
+],
+"verts": 304,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Penguin",
+"arm": "PN_Rig",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Penguin_Design"
+],
+"verts": 262,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Penguin_Walk",
+"arm": "PN_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Penguin_Design"
+],
+"verts": 262,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Pig",
+"arm": "PG_Rig",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Pig_Design"
+],
+"verts": 336,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Pig_Walk",
+"arm": "PG_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Pig_Design"
+],
+"verts": 336,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "PL_Model",
+"arm": "PL_Rig",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Custom_Platypus"
+],
+"verts": 422,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "PL_Model_AG_old",
+"arm": "PL_Rig_AG_old",
+"act": null,
+"rng": null,
+"bones": 14,
+"colls": [
+"AG_old"
+],
+"verts": 216,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "PL_Model_v2_old",
+"arm": "PL_Rig_v2_old",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"AG_old"
+],
+"verts": 356,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "PL_Model_Walk",
+"arm": "PL_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Custom_Platypus"
+],
+"verts": 422,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "PL_Model_Walk_AG_old",
+"arm": "PL_Rig_Walk_AG_old",
+"act": null,
+"rng": null,
+"bones": 14,
+"colls": [
+"AG_old"
+],
+"verts": 216,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "PL_Model_Walk_v2_old",
+"arm": "PL_Rig_Walk_v2_old",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"AG_old"
+],
+"verts": 356,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "PR_Traced",
+"arm": "PR_Rig",
+"act": null,
+"rng": null,
+"bones": 8,
+"colls": [
+"Parrot_Trace"
+],
+"verts": 301,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "PR_Traced_Walk",
+"arm": "PR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 8,
+"colls": [
+"Parrot_Trace"
+],
+"verts": 301,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "R6_Cheer",
+"arm": "R6Arm_Cheer",
+"act": "R6_Cheer_ref.001",
+"rng": [
+0.0,
+36.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_CrouchIdle",
+"arm": "R6Arm_CrouchIdle",
+"act": "R6_CrouchIdle_ref",
+"rng": [
+0.0,
+48.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_CrouchWalk",
+"arm": "R6Arm_CrouchWalk",
+"act": "R6_CrouchWalk_ref.001",
+"rng": [
+0.0,
+36.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Idle",
+"arm": "R6Arm_Idle",
+"act": "R6_Idle_ref.002",
+"rng": [
+0.0,
+108.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Jump",
+"arm": "R6Arm_Jump",
+"act": "R6_Jump_ref.002",
+"rng": [
+0.0,
+18.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Punch",
+"arm": "R6Arm_Punch",
+"act": "R6_Punch_ref.001",
+"rng": [
+0.0,
+27.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Run",
+"arm": "R6Arm_Run",
+"act": "R6_Run_ref",
+"rng": [
+0.0,
+20.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Walk",
+"arm": "R6Arm_Walk",
+"act": "R6_Walk_ref",
+"rng": [
+0.0,
+26.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "R6_Wave",
+"arm": "R6Arm_Wave",
+"act": "R6_Wave_ref.001",
+"rng": [
+0.0,
+72.0
+],
+"bones": 6,
+"colls": [
+"Scene Collection"
+],
+"verts": 727,
+"hide": false,
+"vis": true,
+"strips": false
+},
+{
+"obj": "Rhino",
+"arm": "RH_Rig",
+"act": null,
+"rng": null,
+"bones": 16,
+"colls": [
+"Rhino_Design"
+],
+"verts": 470,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Rhino_v6_old",
+"arm": "RH_Rig_v6_old",
+"act": null,
+"rng": null,
+"bones": 16,
+"colls": [
+"AG_old"
+],
+"verts": 446,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "Rhino_Walk",
+"arm": "RH_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 16,
+"colls": [
+"Rhino_Design"
+],
+"verts": 470,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "Rhino_Walk_v6_old",
+"arm": "RH_Rig_Walk_v6_old",
+"act": null,
+"rng": null,
+"bones": 16,
+"colls": [
+"AG_old"
+],
+"verts": 446,
+"hide": false,
+"vis": false,
+"strips": true
+},
+{
+"obj": "RP_Model_Walk",
+"arm": "RP_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"RedPanda"
+],
+"verts": 536,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SH_Model",
+"arm": "SH_Rig",
+"act": null,
+"rng": null,
+"bones": 28,
+"colls": [
+"Custom_Sheep"
+],
+"verts": 702,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SH_Model_Walk",
+"arm": "SH_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 28,
+"colls": [
+"Custom_Sheep"
+],
+"verts": 702,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SL_Traced",
+"arm": "SL_Rig",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Seal_Trace"
+],
+"verts": 208,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SL_Traced_Move",
+"arm": "SL_Rig_Move",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Seal_Trace"
+],
+"verts": 208,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SN_Traced",
+"arm": "SN_Rig",
+"act": null,
+"rng": null,
+"bones": 6,
+"colls": [
+"Snail_Trace"
+],
+"verts": 212,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SN_Traced_Crawl",
+"arm": "SN_Rig_Crawl",
+"act": null,
+"rng": null,
+"bones": 6,
+"colls": [
+"Snail_Trace"
+],
+"verts": 212,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SX_Traced",
+"arm": "SX_Rig",
+"act": null,
+"rng": null,
+"bones": 25,
+"colls": [
+"Sphinx_Trace"
+],
+"verts": 1155,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "SX_Traced_Walk",
+"arm": "SX_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 25,
+"colls": [
+"Sphinx_Trace"
+],
+"verts": 1155,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "TR_Traced",
+"arm": "TR_Rig",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Triceratops_Trace"
+],
+"verts": 641,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "TR_Traced_Walk",
+"arm": "TR_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 26,
+"colls": [
+"Triceratops_Trace"
+],
+"verts": 641,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "TU_Traced",
+"arm": "TU_Rig",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Turtle_Trace"
+],
+"verts": 220,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "TU_Traced_Walk",
+"arm": "TU_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 11,
+"colls": [
+"Turtle_Trace"
+],
+"verts": 220,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "UN_Traced",
+"arm": "UN_Rig",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Unicorn_Trace"
+],
+"verts": 808,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "UN_Traced_Walk",
+"arm": "UN_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Unicorn_Trace"
+],
+"verts": 808,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "WF_Traced",
+"arm": "WF_Rig",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Wolf_Trace"
+],
+"verts": 562,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "WF_Traced_Walk",
+"arm": "WF_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 27,
+"colls": [
+"Wolf_Trace"
+],
+"verts": 562,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "WH_Traced",
+"arm": "WH_Rig",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Whale_Trace"
+],
+"verts": 178,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "WH_Traced_Walk",
+"arm": "WH_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 7,
+"colls": [
+"Whale_Trace"
+],
+"verts": 178,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "ZB_Traced",
+"arm": "ZB_Rig",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Zebra_Trace"
+],
+"verts": 1724,
+"hide": false,
+"vis": true,
+"strips": true
+},
+{
+"obj": "ZB_Traced_Walk",
+"arm": "ZB_Rig_Walk",
+"act": null,
+"rng": null,
+"bones": 15,
+"colls": [
+"Zebra_Trace"
+],
+"verts": 1724,
+"hide": false,
+"vis": true,
+"strips": true
+}
+]
