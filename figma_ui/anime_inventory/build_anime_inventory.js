@@ -11,31 +11,39 @@ let rid = 1;
 const rpc = (m, p) => new Promise((res, rej) => { const b = JSON.stringify({ jsonrpc: "2.0", id: rid++, method: m, params: p });
   const q = http.request({ host: "127.0.0.1", port: 3056, path: "/mcp", method: "POST", headers: { "content-type": "application/json", accept: "application/json", "content-length": Buffer.byteLength(b) } },
     (r) => { let s = ""; r.on("data", (c) => (s += c)); r.on("end", () => { try { res(JSON.parse(s)); } catch (e) { rej(new Error(s.slice(0, 200))); } }); }); q.on("error", rej); q.end(b); });
-async function call(n, a) { const r = await rpc("tools/call", { name: n, arguments: a }); const t = r.result.content.map((c) => c.text || "").join("");
+async function call(n, a) { try { return await call0(n, a); } catch (e) {
+    if (!/took too long/.test(e.message) || !["create_nodes", "import_svg", "import_asset"].includes(n)) throw e;
+    const nm = (a.nodes && a.nodes[0] && a.nodes[0].name) || a.name; const sc = a.parentId;
+    for (let t = 0; t < 8; t++) { await new Promise((r) => setTimeout(r, 3000));
+      try { const f = await call0("find_nodes", sc ? { scope: sc, name: nm, limit: 50 } : { name: nm, limit: 50 }); const ns = (f.nodes || []).filter((x) => x.name === nm); if (ns.length) return { id: ns[ns.length - 1].id }; } catch (e2) {} }
+    throw e; } }
+async function call0(n, a) { const r = await rpc("tools/call", { name: n, arguments: a }); const t = r.result.content.map((c) => c.text || "").join("");
   if (r.result.isError) throw new Error(n + ": " + t); try { return JSON.parse(t); } catch { return t; } }
 function idOf(o) { if (!o || typeof o !== "object") return null; if (typeof o.id === "string" && /\d+:\d+/.test(o.id)) return o.id;
   for (const k of ["node", "nodes", "created", "result", "results"]) { const v = o[k]; if (v) { const r = idOf(Array.isArray(v) ? v[0] : v); if (r) return r; } } return null; }
 
 const F = { family: "Fredoka One", style: "Regular" };
-const poly = (pts) => "M" + pts.map((p) => p.join(",")).join(" L") + " Z";
+const poly = (pts) => typeof pts === "string" ? pts : "M" + pts.map((p) => p.join(",")).join(" L") + " Z";
+const SHP = Object.fromEntries(JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "study", "shapes.json"))).map((x) => [x.name, x.svg]));
 // skewed panel (top edge shifted right vs bottom), measured off his final frame
-const BASE = [[430, 270], [1572, 258], [1515, 826], [322, 834]];
-const RIM = BASE.map(([x, y]) => [x + 18, y + 18]);   // blue shows on the right and bottom edges like his
-const TAB = [[360, 200], [822, 200], [864, 312], [408, 312]];
-const EQUIP = [[1150, 746], [1404, 746], [1371, 848], [1117, 848]];
+const BASE = SHP.Base;
+const RIM = SHP.Blue_Rim, SHADOW = SHP.Outer_Shadow;   // blue shows on the right and bottom edges like his
+const TAB = SHP.Title_Tab;
+const EQUIP = SHP.Equip;
 const svgOf = (pts, fill, stroke, sw) => `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080"><path d="${poly(pts)}" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"` : ""}/></svg>`;
 
 (async () => {
   await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {} });
   if (!process.argv[4]) { const ref = await call("import_asset", { path: REF, parentId: PAGE, x: OX, y: 1300, width: 1920, height: 1080, name: "REF anime Units 15:49" });
   await call("set_properties", { nodeId: idOf(ref), props: { locked: true } }); }
-  const root = idOf(await call("create_nodes", { parentId: PAGE, nodes: [{ type: "FRAME", name: "Anime Units Inventory (" + (process.argv[4] || "v1") + ")", x: OX, y: 0, width: 1920, height: 1080, fills: "#111111", clipsContent: true }] }));
+  const root = idOf(await call("create_nodes", { parentId: PAGE, nodes: [{ type: "FRAME", name: "Anime Units Inventory (" + (process.argv[4] || "v1") + ")", x: OX, y: Number(process.env.OY || 1600), width: 1920, height: 1080, fills: "#111111", clipsContent: true }] }));
   const svg = async (name, pts, fill, stroke, sw, props) => { const r = await call("import_svg", { svg: svgOf(pts, fill, stroke, sw), parentId: root, name, x: 0, y: 0 });
     const id = idOf(r); if (props) await call("set_properties", { nodeId: id, props }); return id; };
 
   // 05:35 glow: blue copy of the base, PS blur 159 -> Figma layer blur ~80, under everything
   // layer blur on an imported SVG frame doesn't render; a 0/0 drop shadow on the shape does (same as his outer glow)
   await svg("BaseGlow", RIM, "#1E92FF", null, 0, { effects: [{ type: "DROP_SHADOW", color: "#1E92FFCC", offset: { x: 0, y: 0 }, radius: 90, spread: 10 }] });
+  await svg("Backing", SHADOW, "#000000", null, 0);
   await svg("Accent", RIM, "#1E92FF", "#000000", 6);                     // 02:45 offset copy -> thick blue L edges
   const base = await svg("MainBase", BASE, "#1B1B1B", "#000000", 6);     // 00:40 skewed base #1B1B1B
   // 02:00 halftone corners: white dots, very low opacity = his inverted (dark) dots, bottom-left and top-right
