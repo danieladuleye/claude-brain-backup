@@ -98,10 +98,10 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
   // 9:00 title inverted: panel-colour text with a thick white stroke
   await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "Title", characters: "Inventory", x: 205, y: 160, fontSize: 56, fontName: M, fills: "#140A1C", strokes: "#FFFFFF", strokeWeight: 6, strokeAlign: "OUTSIDE" }] });
   // 11:00 close splat (pen path)
-  // 12:44-14:00 close: one pen shape twice - white copy behind (rot -5, scale 1.02, shifted), red on top with gradient, white X
-  await svg("CloseWhite", svgDoc(`<path d="${SH.Close_White.svg_abs || SH.Close_White.svg}" fill="#FFFFFF"/>`), { effects: [glow("#00000080", 6)] });
-  await svg("CloseRed", svgDoc(`<path d="${SH.Close_Red.svg}" fill="url(#cg)"/>`, lin("cg", [[0, "#F351C3"], [0.33, "#F942A8"], [0.66, "#F72D65"], [1, "#F60D1E"]], 0, 1)));
-  { let bx = SH.Close_X.box_build; if (typeof bx === "string") bx = JSON.parse(bx.replace(/'/g, '"')); if (Array.isArray(bx)) bx = { x: bx[0], y: bx[1], w: bx[2], h: bx[3] }; await call("create_nodes", { parentId: root, nodes: [{ type: "TEXT", name: "CloseX", characters: "X", x: bx.x - 10, y: bx.y - 14, width: bx.w + 20, fontSize: 58, fontName: M, textAlignHorizontal: "CENTER", fills: "#FFFFFF" }] }); }
+  // close: Daniel's call - reuse our own cartoony close button (Kek cartoony v5, node 10:1842) instead of Kek's splat
+  { const r = await call("clone_nodes", { nodeIds: ["10:1842"], parentId: root });
+    const cid = idOf(r) || (r.clones && r.clones[0] && r.clones[0].id);
+    await call("set_properties", { nodeId: cid, props: { x: 1186, y: 160, name: "Close" } }); }
   // 18:45-20:00 Kek button (study/BUTTONS.md): flat colour + hand-painted white wash (=white polygon) + slash,
   // Overlay -9 deg deepen, inverted-satin light band, Bevel Down as inner shadows, #1A0A22 spread outline, #F020E0 glow
   const BC = { green: "#30F83C", pink: "#E030D8", yellow: "#F8C030", red: "#F04050", orange: "#F89040", blue: "#40A0F0" };
@@ -117,7 +117,7 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
       <linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
       <radialGradient id="sb"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs>
       <path d="M${P(0, 0)} L${P(178, 0)} L${P(150, 58)} L${P(0, 58)} Z" fill="url(#wv)"/>
-      <path d="M${P(185, 0)} L${P(191, 0)} L${P(163, 58)} L${P(157, 58)} Z" fill="url(#sl)"/>
+      <path d="M${P(188, 6)} L${P(207, 6)} L${P(183, 58)} L${P(164, 58)} Z" fill="url(#sl)"/>
       <ellipse cx="${(95 * sx).toFixed(1)}" cy="${(50 * sy).toFixed(1)}" rx="${(70 * sx).toFixed(1)}" ry="${(9 * sy).toFixed(1)}" fill="url(#sb)"/></svg>` });
     await call("create_nodes", { parentId: face, nodes: [{ type: "RECTANGLE", name: "SideDeepen", x: 0, y: 0, width: w, height: h, blendMode: "OVERLAY",
       fills: { type: "GRADIENT_LINEAR", gradientTransform: [[0.988, 0.156, 0], [-0.156, 0.988, 0.08]], gradientStops: [{ position: 0, color: "#00000000" }, { position: 1, color: "#0000002E" }] } }] });
@@ -144,8 +144,5 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
     { type: "TEXT", name: "PillTier" + i, characters: t, x: 1760, y: y - 12, fontSize: 18, fontName: M, fills: "#FFFFFF", strokes: "#1A0A22", strokeWeight: 3, strokeAlign: "OUTSIDE" }]; }) });
   // placeholders for art I don't have (character render, unit portraits)
   // placeholders (cut from his final frame): character render + unit portrait in every slot
-  for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) {
-    const id = idOf(await call("import_asset", { path: path.join(A, "kek_anime_assets", "placeholder_portrait.png"), parentId: scroll, name: `Placeholder_Portrait_${r}_${c}`, x: 270 + c * 153.5 - FX + 6, y: 382 + r * 152 - FY + 6, width: 116, height: 116 }));
-    await call("set_properties", { nodeId: id, props: { cornerRadius: 5, opacity: 0.9 } }); }
   console.log(JSON.stringify({ root }));
 })().catch((e) => { console.error(e.message); process.exit(1); });
