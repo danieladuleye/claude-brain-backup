@@ -34,3 +34,10 @@ Daniel's brief: short-lived cash games (2 to 3 months) that are updatable, with 
 - `Roblox cash games with live ops.md`: the v4 report. Picks: Stomp to Grow Giant!, Mine a Meteor, Build a Snowman Army. Includes the live ops kit and a 12-week calendar.
 - `trend_notes/tizzy_teachings.md`: 24 Tizzy videos with YouTube and transcript links, sorted into 10 themes.
 - `trend_notes/live_events_admin_abuse_lifecycle.md`: admin abuse schedules, measured CCU effects, spend levers, cash game lifecycle and revenue ranges, signals for spotting trends early.
+
+## Dec 17 v5: variety check
+- Daniel: snowmen all look the same, collectibles need visual variety. Build a Snowman Army cut.
+- New idea 3: +1 Magic Wand Forge (the +1 Forge family sits at 450 to 1,200 players; wands plus spells give the most variety with no rigs).
+- Stomp to Grow Giant! uses the player's own scaled avatar with skin, rigid add-ons and stomp effects, so no custom rigs.
+- Mine a Meteor: cores replaced by uniquely shaped space relics.
+- See "Roblox cash games variety check.md".
