@@ -169,3 +169,21 @@ Clean / medieval recipe:
 Takeaway: serif type plus torn edges plus a muted palette gives 80 percent of this look. The last 20 percent is a detailed, etched hero illustration.
 
 Gaps: my revolvers are cleaner and chunkier than the ref's engraved ones; card guns are smaller; stat boxes miss the faint grunge fill.
+
+## Frames study 5: fine line sci-fi chamfer frame (anita, "cyberpunkish whole game ui commission"), v1, self score 8.8
+
+Source: anita (@anqtas) on X, "cyberpunkish whole game ui commission", Dec 16 2026, https://x.com/anqtas/status/2133282638060507207 (public images; I rebuilt the Lore screen, media HZrxQJSWoAAQCkn, 1114x634; the Character screen HZrxQJYWAAAelWZ and HP bar HZrxQJnWYAA1xiL are queued).
+Rebuilt: level hex badge, name, class line, gold XP bar, 4 tabs with active state, currency, the big Lore panel with title, rule and diamond, subtitle, three text fields with labels, rules and counters, corner spurs, ticks, dots and the corner triangle. Figma page "Tutorial 13 - Frames study".
+
+Fine line / sci-fi recipe:
+- Panel border is three thin parallel lines 4px apart (1.6px each), outer brightest: sage #aeb69f, #939b85, #858d77. Chamfer only two corners (top left about 27px, bottom right about 24px); each inner line's chamfer shrinks by about 0.42 x the offset so the lines stay parallel.
+- Details sell it: the outer line overshoots the chamfer by a few px (little spurs), a "+" tick on the top right corner, a "+" tick on the bottom left, three small squares under the bottom left, and a solid sage triangle just outside the bottom right.
+- Fill: dark olive gradient #242a22 to #0e130e, with very faint wide diagonal stripes (32px bands every 58px, white about 2%, rotated -30), masked to the chamfer shape.
+- Type: Roboto Mono for everything small (10 to 11px, sage greys #8a907f to #b9bfae), Rajdhani Bold for titles and money. No outlines, no shadows. That calm flat type is what makes it read as "pro clean".
+- Fields: near black fill, 1.4px grey line with a tiny 7px chamfer; the focused field gets a second outer line and brighter stroke. Labels sit on a rule line that runs to the panel edge.
+- Tabs: very dark fill, thin grey border plus an inner line; the active tab just gets lighter lines and a diamond under it.
+- Only one warm accent: the gold XP bar (#d8c160 to #e4c552) with a slanted right end.
+
+Takeaway: this style is all restraint. Thin repeated lines, two chamfered corners, tiny decorative marks, mono type. No glow, no gradients on text.
+
+Gaps: tabs in the ref have chamfered double borders; ref body text is slightly larger; I skipped the game HUD bits behind the panel.
