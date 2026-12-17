@@ -389,3 +389,14 @@ Builds: builds/roassets-admin-v2.png, roassets-shop-v2.png, roassets-upgrades-v2
 - Swapped: Admin header crown, the four Shop crates, Upgrades lucky block, crown and luck clover, plus the X2 Luck clover on all 10 HUD frames in one loop.
 - Result: the panels jump about half a point each because the icons now match the pack's painted look. Admin 8.5, Shop 8.5, Upgrades 8.5.
 - Lesson: make the icon library first, then the panels. Every panel I built before the library had weaker icons.
+
+## Pack study 22: Rainbow Store (Limited crate card + Starter Pack)
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 , frame 0:44.5 (store scrolled to the Limited crate offer).
+Build: builds/roassets-rainbowstore-v1.png. Score 8/10.
+- Limited card: 6-stop diagonal rainbow (purple, pink, yellow, green, cyan, blue) + white checker at 18% + white top sheen fading to 0. Dark plum outline (#2b1638) instead of black keeps it soft.
+- Drop table row: big crate, white arrow, then 5 small tiles that grow in size as the odds drop (65%, 25%, 8.99%, 1%, 0.01%). The rarest tile is taller and gold, the rest are 50% dark glass so the rainbow shows through. Odds sit centred on the tile's top edge.
+- Two buy buttons (3 crates / 1 crate) with a tiny purple gift button on the top-right corner and a tilted red strikethrough old-price tag on the top-left. These little overlaps are what make it look "designed".
+- Starter Pack card: orange gradient, cream ribbon bow behind the crate (two tilted ellipse loops + darker holes + knot), timer top-right, tilted yellow "VALUE!" over the price button.
+- New library icon: glossy cash stack (isometric slab, paper edge lines on the sides, yellow strap wrapping top and side, gloss sliver on the top edge). Also swapped into the X2 Money slot on all 11 HUD frames.
+- Gotcha: cloning a tinted image group (image + COLOR blend layer) into a new parent broke the blend and rendered a flat blob. Build real vector icons instead of cloning tint groups.
+- Gaps: REF has a soft sunburst behind the bow and a red basket breakout icon (mine reuses the backpack).
