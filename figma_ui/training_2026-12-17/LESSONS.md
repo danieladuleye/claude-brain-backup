@@ -262,3 +262,14 @@ Recipe:
 - Inactive boosts are shown faded (about 55% opacity), active one at full colour.
 - Reused Daniel's pasted icons (Ref_backpack, Ref_ticket, Ref_book, Ref_cash, Ref_star, RefPNG_gift) as scaled clones.
 - Gap: their icons are painted 3D renders. Vectors cannot match that; next time pull matching free renders from ui-resources or a free icon pack.
+
+## Pack study 11: Codes panel (same RoAssets video, 0:36) - self score 8.5/10
+- Source: same post as Pack study 10, https://x.com/RoAssetsRBLX/status/2127156222067364109 , frame at 0:36. Build: builds/roassets-codes-v1.png.
+- Method that unlocked video frames: the X video draws to a canvas untainted, so seek -> drawImage -> contact sheet of 16 frames (every 4 s) to pick panels, then paint one frame full size over the page, screenshot, and drag-drop that screenshot into Figma as a locked REF. Colours sampled straight from the canvas with getImageData.
+- Panels in the video: Store, Send a Gift, Shop, Upgrades, Season Pass, Rebirth, Index, Codes, Free Reward, rainbow Store, Settings, Admin Panel.
+- Panel recipe (410x280): near-black border #060e15 r7 > yellow header 55px (#feda3f > #ffca29 > #fbaf0e > #e08a0a) on a 4px brown edge #88511c > 22% white top shine > big faded check watermark on the right (#fff3a0 at 55%, round caps) > body is a dark checker (#101217 / #181a20, 12px squares, done as a tiled IMAGE fill made from a 24px canvas PNG) with a soft top and bottom shade.
+- Verified badge icon breaks out of the top-left corner (24-point star, r33/r28, blue gradient, white check on a dark under-stroke).
+- Close button: pink tile #ff2a86 > #e7375e, lip #a0123a.
+- Input: #150a21 fill, 3px inside stroke #914ac5, white bold text without outline.
+- Redeem: yellow tile #ffe24a > #fdcf2e > #f7af2b, lip #8e581f, stripe sheen 10%, label near-white #eef1f8 with heavy dark outline.
+- Error line: small red #e5525b text under the button.
