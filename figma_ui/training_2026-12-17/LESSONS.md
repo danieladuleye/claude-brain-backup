@@ -370,3 +370,14 @@ Build: builds/roassets-admin-v1.png (Figma page Tutorial 13, frame "Admin Panel 
 - Content area: title plus a muted subtitle, a dark inset text box with a character counter under its right corner, then a wide primary button (yellow) next to a narrower secondary one (blue), then muted helper text.
 - Watch generic text loops: my tab-resize loop also caught the "Announce" page title because it shared the tab's text. Filter by position or name the nodes.
 - Gaps: the pack's crown has gems and shading, and its tab icons are bigger and painted.
+
+## Icon study: glossy painted icons v2 (crown, crate, lucky block, clover)
+Source/inspiration: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (crown, crate and lucky block icons seen in the Admin, Shop and Upgrades frames). Built from scratch as vectors, no tracing of the pack art.
+Build: builds/glossy-icons-v2.png (Figma page Tutorial 13, frame "Glossy icons v2 (painted pass)").
+What made these read as "painted" instead of recoloured clones:
+- Crown: back points drawn first in a darker gold so the crown has depth, front body is a vertical gradient (light top, deep orange bottom), one big soft white shine on the left point, a separate band with 5 round gems (each gem = dark rim + bright core + tiny white dot), pearls on every tip.
+- Isometric cube (crate, lucky block): three faces with fixed points top (100,30),(170,62),(100,94),(30,62); top face lightest, left mid, right darkest. One thick silhouette outline (sw 8) on a merged shape beats outlining each face. Inset bevel = the same face shrunk 10 to 12 percent in a lighter tint.
+- Text on a cube face: skew it with relativeTransform [[1,0,tx],[0.457,1,ty]] (minus for the other face) so the "?" sits on the plane.
+- Clover: one heart leaf path rotated 4 times at 45, 135, 225, 315 degrees around the centre, green gradient, darker vein lines, small white oval glints, short curved stem.
+- Every icon gets a ground shadow ellipse (dark, ~35 percent, wide and flat) under it. It sells the 3D more than anything else.
+Score: 8/10. Gap vs pro packs: no inner rim light on the bottom edge, gems could use a second highlight.
