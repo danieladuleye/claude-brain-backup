@@ -441,3 +441,13 @@ Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and
 - Helpers made: __sunburst(par,cx,cy,R,n,col,a) and __rebirthIcon(par,x,y,size,opacity,colours), reusable for any wheel or reward card.
 - Gaps: their header icon is a bit chunkier and tilted, and their lucky block icon is flatter. Otherwise very close.
 - Build: builds/wanders-studs-rebirth-v1.png
+
+## Pack study 24: Wanders Workshop studs pack, Season Pass frame (8.5/10)
+- Source: same video as study 23, https://www.youtube.com/watch?v=Hai4Dal29Ao (Season Pass at 0:36).
+- Same frame shell as the Rebirth frame, header recoloured purple. Reusing a shell across a pack is how sellers keep 30 frames consistent: one body, one header style, swap the header colour per screen (red rebirth, purple pass, green shop).
+- Layout: header with Quests and Claim All pill buttons; info row (premium buy pill with robux price, gold "Tier 3" and XP text, purple XP bar, "Reach Tier 25" box); two reward rows (premium gold, free blue) with big row labels on the left; a clipped track so tiles cut off at both ends (shows it scrolls); numbered tier badges sitting on a dark track line between the rows; page count and three skip buttons at the bottom.
+- Tiles: vertical gradient, sunburst wedges at 12%, label top centre, quantity bottom right, big padlock over premium items.
+- Gold text trick: make the text with __txt, then replace fills with a yellow to orange vertical gradient. Gradient text reads as "currency / level".
+- Bug I hit: finding the lock with /lock/i also matched "LUCKY BLOCK" text. Match exact node names, never loose regex, when both labels and assets live in one frame.
+- New helper: __ticketIcon(par,x,y,size,rot), a gold ticket with notched sides and a star.
+- Build: builds/wanders-studs-seasonpass-v1.png
