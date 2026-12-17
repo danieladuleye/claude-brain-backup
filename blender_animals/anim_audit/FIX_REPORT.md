@@ -8,7 +8,7 @@ Copy: `fixed.blend` (from brainrot_study.blend + `fixes/run_all.py`). Audits: `b
 - **Knee/hock/elbow tearing (20 animals)**: `kneelib.split_joint` replaces the single 50/50 ring with a rigid joint. The mesh is split at the seam, each block is weighted 100% to its own bone (weight sums kept, paw groups untouched), the lower block's top is extruded up into the upper block as a hidden overlap cap (shrunk 0.9 to fit inside), and both holes are capped. Nothing can stretch, and folding opens no gap. Pivots were already on the seam in the fold plane. The offset was only lateral (x), which does not affect the fold.
 - **Wolf**: the 19 duplicate `*.001` vertex groups (no bones) were folded into the base groups and removed.
 - **Idle loop pops DG, CR, CW, LN, WF**: `looplib.close_loop` sets every fcurve's last key equal to its first. Pop is now 0.0.
-- **Triceratops hips**: the bleg heads were moved up into the hip. This did NOT close the gap (0.173, unchanged), so the separating islands (n56 @ x+-2.45) are not the thigh pivot problem. Still open.
+- **Triceratops paws (fixed 2026-12-17)**: the 0.17-0.21 gaps were the four paw blocks hinging open at the ankle (level-paw rotation about a pivot at the block edge), not the hip. `fixes/pawblend.py` grades paw weights shin (top) to paw (sole); islandlib rescan now shows 0 separations on TR_Traced and TR_Traced_Walk, sole still at z~0.
 
 ## Before / after
 
@@ -67,8 +67,8 @@ Copy: `fixed.blend` (from brainrot_study.blend + `fixes/run_all.py`). Audits: `b
 
 ## Not done / still open
 
-- TR hind thigh separation (0.17): not fixed. Bat wings and hover pop (0.58), ostrich peck neck, hedgehog face/feet, frog eyes/jaw, axolotl toes, kitsune tail block (0.07): not attempted.
-- Pig/Rhino above z=0 at rest (0.87/0.57): not fixed. Capybara walk / crab action split: not done.
+- Bat wings and hover pop (0.58), ostrich peck neck, hedgehog face/feet, frog eyes/jaw, axolotl toes, kitsune tail block (0.07): not attempted.
+- Pig/Rhino rest z re-measured 2026-12-17: Pig, Rhino, Pig_Walk, Rhino_Walk all at z=0 (the Static copies are separate objects). Capybara walk / crab action split: not done.
 - BR walk: the hock no longer stretches, but the hind shin+paw still swings almost horizontal at peak lift (IK lift height in the walk spec). It needs a lower foot lift in walks.py.
 
 ## Files
