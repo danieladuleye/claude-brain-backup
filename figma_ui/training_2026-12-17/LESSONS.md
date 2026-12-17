@@ -518,3 +518,15 @@ Build: builds/brainrot-pack-store-v1.png (Figma page Tutorial 13, frame "Brainro
 - Headline words get gradient fills: yellow-to-orange for NEW!/OP!, full rainbow for the featured item name.
 - Placeholder art: my own isometric cardboard cube helper (front, top and side faces, tape strip, navy outline), no assets from the pack.
 - Gaps: the ref's cubes have rounder edges and real lighting, my scene background is a flat placeholder, and the multiplier tags sit a bit low.
+
+## Study 31: Brainrot game UI pack, settings window + side HUD (8/10)
+Source: spuqe, "Roblox Ultimate Brainrot Game UI Pack ( File + Download )", https://www.youtube.com/watch?v=Q0ZDMAIqsHg (frame 0:47)
+Build: builds/brainrot-pack-settings-hud-v1.png (Figma page Tutorial 13, frame "Brainrot pack settings + HUD v1")
+- Same window recipe as study 30 but the header is dark gray instead of yellow, so the pack can colour-code windows (yellow = store, gray = settings) while keeping one shape language.
+- Settings rows: near-black slabs with a 2px mid-gray stroke, icon + big label on the left, a fixed-width toggle on the right. ON = lime gradient, OFF = red gradient, both with the shine strip and dark border. Every toggle is the same width so the column lines up.
+- Long labels ("Low Quality Mode") drop to a smaller size instead of making the row taller.
+- Redeem row is double height: ticket icon, title, tiny gray hint line, dark input with a thin light border, Claim button in the toggle column.
+- Side HUD: 2x3 grid of dark slate squares (gradient #3A4452 to #252C36, black border plus a thin lighter inner line), big colourful icon on top, white stroked label along the bottom. Red "!" badge with a white ring sits on the corner.
+- Currency: lime-green gradient number with heavy dark stroke, chunky lime plus buttons, small white "Friend Boost" line under it.
+- Gotcha: S1('#111') short hex breaks (NaN colour). Always pass 6-digit hex. A failed vector setup leaves an orphan node on the page, so append to the parent first, then set paths and paints.
+- Gaps: the ref icons are bigger and overlap the labels more; my floor is a flat placeholder grid.
