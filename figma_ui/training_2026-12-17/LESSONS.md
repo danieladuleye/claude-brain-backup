@@ -451,3 +451,14 @@ Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and
 - Bug I hit: finding the lock with /lock/i also matched "LUCKY BLOCK" text. Match exact node names, never loose regex, when both labels and assets live in one frame.
 - New helper: __ticketIcon(par,x,y,size,rot), a gold ticket with notched sides and a star.
 - Build: builds/wanders-studs-seasonpass-v1.png
+
+## Pack study 25: Wanders Workshop studs pack, HUD (8/10)
+- Source: same video, https://www.youtube.com/watch?v=Hai4Dal29Ao (HUD at 0:46).
+- HUD button recipe (stud style): rounded square (r 12) with a vertical two tone gradient, dark 4px outline, a hard dark copy offset 5px down as the shadow, 2px white rim at 30% inset 5px, a top shine (white 45% to 0) on the upper 30%, icon breaking slightly out of the top, and the label in white with a dark outside stroke overlapping the bottom edge.
+- Sizes: main buttons (Shop, Rebirth) 82px, secondary (Index, Pass, Quest) 66px, offset into a second column. Red "!" notification circle with white ring on the top right corner.
+- Top centre: hanging objects (clock on a strap, wheel on a gold hanger) with a big outlined label and a small green pill under each (CLAIM, FREE SPIN). Hanging them from the top edge makes them feel physical.
+- Bottom: cash counter on a black to clear gradient strip, green gradient number, small green + button, gold "Friend Boost" line; hotbar slots in the centre; multiplier stack bottom right.
+- New icons: cart (basket path, grid lines, chrome handle, two wheels), quest scroll (paper, two wooden rolls, red "!"), clock and 8 segment wheel.
+- Gotcha: my __txt helper only takes a hex string for colour; pass '#ffffff' then overwrite fills with a gradient after.
+- Gaps: their hotbar icons fill the slots more, their book and bag icons are more painted.
+- Build: builds/wanders-studs-hud-v1.png
