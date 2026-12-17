@@ -1,0 +1,703 @@
+{
+ "BL_Traced": {
+  "size": 1024,
+  "secs": 4.9,
+  "walks": [
+   "BL_Traced_Walk"
+  ]
+ },
+ "BR_Traced": {
+  "size": 1024,
+  "secs": 10.2,
+  "walks": [
+   "BR_Traced_Walk"
+  ]
+ },
+ "BT_Traced": {
+  "size": 512,
+  "secs": 12.1,
+  "walks": [
+   "BT_Traced_Fly"
+  ]
+ },
+ "CB_Traced": {
+  "size": 256,
+  "secs": 13.5,
+  "walks": [
+   "CB_Traced_Walk",
+   "CB_Traced_Walk.001"
+  ]
+ },
+ "CK_Traced": {
+  "size": 256,
+  "secs": 14.4,
+  "walks": [
+   "CK_Traced_Walk"
+  ]
+ },
+ "CR_Traced": {
+  "size": 1024,
+  "secs": 19.8,
+  "walks": [
+   "CR_Traced_Walk"
+  ]
+ },
+ "CW_Traced": {
+  "size": 512,
+  "secs": 22.0,
+  "walks": [
+   "CW_Traced_Walk"
+  ]
+ },
+ "EL_Traced": {
+  "size": 1024,
+  "secs": 27.4,
+  "walks": [
+   "EL_Traced_Walk"
+  ]
+ },
+ "FR_Traced": {
+  "size": 128,
+  "secs": 28.6,
+  "walks": [
+   "FR_Traced_Hop"
+  ]
+ },
+ "GI_Traced": {
+  "size": 1024,
+  "secs": 35.4,
+  "walks": [
+   "GI_Traced_Walk"
+  ]
+ },
+ "GP_Traced": {
+  "size": 512,
+  "secs": 37.1,
+  "walks": [
+   "GP_Traced_Walk"
+  ]
+ },
+ "GR_Traced": {
+  "size": 1024,
+  "secs": 42.7,
+  "walks": [
+   "GR_Traced_Walk"
+  ]
+ },
+ "GT_Traced": {
+  "size": 256,
+  "secs": 44.2,
+  "walks": [
+   "GT_Traced_Walk"
+  ]
+ },
+ "HR_Traced": {
+  "size": 1024,
+  "secs": 47.8,
+  "walks": [
+   "HR_Traced_Walk"
+  ]
+ },
+ "KG_Traced": {
+  "size": 512,
+  "secs": 49.9,
+  "walks": [
+   "KG_Traced_Walk"
+  ]
+ },
+ "KO_Traced": {
+  "size": 1024,
+  "secs": 56.3,
+  "walks": [
+   "KO_Traced_Walk"
+  ]
+ },
+ "KT_Traced": {
+  "size": 256,
+  "secs": 57.9,
+  "walks": [
+   "KT_Traced_Walk"
+  ]
+ },
+ "LN_Traced": {
+  "size": 1024,
+  "secs": 63.2,
+  "walks": [
+   "LN_Traced_Walk"
+  ]
+ },
+ "MM_Traced": {
+  "size": 1024,
+  "secs": 68.2,
+  "walks": [
+   "MM_Traced_Walk"
+  ]
+ },
+ "OS_Traced": {
+  "size": 128,
+  "secs": 69.4,
+  "walks": [
+   "OS_Traced_Walk"
+  ]
+ },
+ "OW_Traced": {
+  "size": 1024,
+  "secs": 74.9,
+  "walks": [
+   "OW_Traced_Walk"
+  ]
+ },
+ "PG_Traced": {
+  "size": 128,
+  "secs": 75.7,
+  "walks": [
+   "PG_Traced_Walk"
+  ]
+ },
+ "PR_Traced": {
+  "size": 1024,
+  "secs": 81.8,
+  "walks": [
+   "PR_Traced_Walk"
+  ]
+ },
+ "SN_Traced": {
+  "size": 512,
+  "secs": 88.4,
+  "walks": [
+   "SN_Traced_Crawl"
+  ]
+ },
+ "SX_Traced": {
+  "size": 1024,
+  "secs": 92.8,
+  "walks": [
+   "SX_Traced_Walk"
+  ]
+ },
+ "TR_Traced": {
+  "size": 1024,
+  "secs": 97.5,
+  "walks": [
+   "TR_Traced_Walk"
+  ]
+ },
+ "TU_Traced": {
+  "size": 256,
+  "secs": 98.8,
+  "walks": [
+   "TU_Traced_Walk"
+  ]
+ },
+ "UN_Traced": {
+  "size": 512,
+  "secs": 100.7,
+  "walks": [
+   "UN_Traced_Walk"
+  ]
+ },
+ "WF_Traced": {
+  "size": 256,
+  "secs": 102.1,
+  "walks": [
+   "WF_Traced_Walk"
+  ]
+ },
+ "WH_Traced": {
+  "size": 1024,
+  "secs": 108.5,
+  "walks": [
+   "WH_Traced_Walk"
+  ]
+ },
+ "ZB_Traced": {
+  "size": 512,
+  "secs": 109.9,
+  "walks": [
+   "ZB_Traced_Walk"
+  ]
+ },
+ "LM_Traced": {
+  "size": 256,
+  "secs": 111.1,
+  "walks": [
+   "LM_Traced_Walk"
+  ]
+ },
+ "PY_Traced": {
+  "size": 1024,
+  "secs": 116.7,
+  "walks": [
+   "PY_Traced_Walk"
+  ]
+ },
+ "JF_Traced": {
+  "size": 128,
+  "secs": 117.9,
+  "walks": [
+   "JF_Traced_Swim"
+  ]
+ },
+ "PB_Traced": {
+  "size": 1024,
+  "secs": 124.6,
+  "walks": [
+   "PB_Traced_Walk"
+  ]
+ },
+ "CP_Traced": {
+  "size": 256,
+  "secs": 126.5,
+  "walks": [
+   "CP_Traced_Walk"
+  ]
+ },
+ "DOG_Traced": {
+  "size": 1024,
+  "secs": 132.2,
+  "walks": [
+   "DOG_Traced_Walk"
+  ]
+ },
+ "CAT_Traced": {
+  "size": 1024,
+  "secs": 137.8,
+  "walks": [
+   "CAT_Traced_Walk"
+  ]
+ },
+ "Agarrinilapallini_Traced": {
+  "size": 256,
+  "secs": 151.1,
+  "walks": []
+ },
+ "Avocadiniguffo_Traced": {
+  "size": 2048,
+  "secs": 170.1,
+  "walks": []
+ },
+ "Ballerinacappuccina_Traced": {
+  "size": 2048,
+  "secs": 191.4,
+  "walks": []
+ },
+ "Ballerinolololo_Traced": {
+  "size": 512,
+  "secs": 193.6,
+  "walks": []
+ },
+ "Bambinicrostini_Traced": {
+  "size": 2048,
+  "secs": 212.7,
+  "walks": []
+ },
+ "Bananadancana_Traced": {
+  "size": 1024,
+  "secs": 218.3,
+  "walks": []
+ },
+ "Bananinikittini_Traced": {
+  "size": 2048,
+  "secs": 239.3,
+  "walks": []
+ },
+ "Bananitadolphinita_Traced": {
+  "size": 2048,
+  "secs": 264.0,
+  "walks": []
+ },
+ "Blueberrinnioctopusini_Traced": {
+  "size": 2048,
+  "secs": 18.3,
+  "walks": []
+ },
+ "Bombardirocrocodilo_Traced": {
+  "size": 2048,
+  "secs": 33.9,
+  "walks": []
+ },
+ "Bombombinigusini_Traced": {
+  "size": 2048,
+  "secs": 49.2,
+  "walks": []
+ },
+ "Bonecaambalabu_Traced": {
+  "size": 512,
+  "secs": 51.3,
+  "walks": []
+ },
+ "Brrbrrpatapim_Traced": {
+  "size": 1024,
+  "secs": 55.4,
+  "walks": []
+ },
+ "Burbaloniluliloli_Traced": {
+  "size": 512,
+  "secs": 57.3,
+  "walks": []
+ },
+ "Cactohipopotamo_Traced": {
+  "size": 512,
+  "secs": 69.8,
+  "walks": []
+ },
+ "Cappuccinoassassino_Traced": {
+  "size": 512,
+  "secs": 71.7,
+  "walks": []
+ },
+ "Chefcrabracadabra_Traced": {
+  "size": 256,
+  "secs": 73.2,
+  "walks": []
+ },
+ "Chicleteirabicicleteira_Traced": {
+  "size": 2048,
+  "secs": 87.7,
+  "walks": []
+ },
+ "Chicleteirinabicicleteirina_Traced": {
+  "size": 2048,
+  "secs": 101.9,
+  "walks": []
+ },
+ "Chillinchili_Traced": {
+  "size": 1024,
+  "secs": 106.0,
+  "walks": []
+ },
+ "Chimpanzinibananini_Traced": {
+  "size": 2048,
+  "secs": 125.0,
+  "walks": []
+ },
+ "Cocofantoelefanto_Traced": {
+  "size": 2048,
+  "secs": 140.9,
+  "walks": []
+ },
+ "Dragoncannelloni_Traced": {
+  "size": 2048,
+  "secs": 155.4,
+  "walks": []
+ },
+ "Esoksekolah_Traced": {
+  "size": 2048,
+  "secs": 172.0,
+  "walks": []
+ },
+ "Espressosignora_Traced": {
+  "size": 2048,
+  "secs": 188.4,
+  "walks": []
+ },
+ "Fluriflura_Traced": {
+  "size": 2048,
+  "secs": 204.2,
+  "walks": []
+ },
+ "Frigocamelo_Traced": {
+  "size": 2048,
+  "secs": 227.5,
+  "walks": []
+ },
+ "Ganganzellitrulala_Traced": {
+  "size": 1024,
+  "secs": 231.8,
+  "walks": []
+ },
+ "Gangsterfootera_Traced": {
+  "size": 1024,
+  "secs": 237.0,
+  "walks": []
+ },
+ "Garamararam_Traced": {
+  "size": 512,
+  "secs": 239.3,
+  "walks": []
+ },
+ "Girafaceleste_Traced": {
+  "size": 1024,
+  "secs": 244.0,
+  "walks": []
+ },
+ "Glorbofruttodrillo_Traced": {
+  "size": 1024,
+  "secs": 4.3,
+  "walks": []
+ },
+ "Gorillowatermelondrillo_Traced": {
+  "size": 1024,
+  "secs": 8.8,
+  "walks": []
+ },
+ "Illuminatotriangolo_Traced": {
+  "size": 512,
+  "secs": 11.2,
+  "walks": []
+ },
+ "Jobjobjobsahur_Traced": {
+  "size": 2048,
+  "secs": 29.7,
+  "walks": []
+ },
+ "Karkerkarkurkur_Traced": {
+  "size": 2048,
+  "secs": 46.8,
+  "walks": []
+ },
+ "Lagrandecombinasion_Traced": {
+  "size": 1024,
+  "secs": 51.4,
+  "walks": []
+ },
+ "Lavaccasaturnosaturnita_Traced": {
+  "size": 1024,
+  "secs": 55.9,
+  "walks": []
+ },
+ "Lerulerulerule_Traced": {
+  "size": 1024,
+  "secs": 60.1,
+  "walks": []
+ },
+ "Lionelcactuseli_Traced": {
+  "size": 512,
+  "secs": 62.2,
+  "walks": []
+ },
+ "Lirililarila_Traced": {
+  "size": 512,
+  "secs": 64.4,
+  "walks": []
+ },
+ "Lostralaleritos_Traced": {
+  "size": 1024,
+  "secs": 69.4,
+  "walks": []
+ },
+ "Madudung_Traced": {
+  "size": 256,
+  "secs": 71.0,
+  "walks": []
+ },
+ "Matteo_Traced": {
+  "size": 2048,
+  "secs": 86.3,
+  "walks": []
+ },
+ "Meowl_Traced": {
+  "size": 2048,
+  "secs": 100.3,
+  "walks": []
+ },
+ "Noomyexamen_Traced": {
+  "size": 2048,
+  "secs": 115.8,
+  "walks": []
+ },
+ "Nyanninicattalini_Traced": {
+  "size": 512,
+  "secs": 117.9,
+  "walks": []
+ },
+ "Odindindindun_Traced": {
+  "size": 2048,
+  "secs": 132.1,
+  "walks": []
+ },
+ "Orangutiniananassini_Traced": {
+  "size": 2048,
+  "secs": 146.2,
+  "walks": []
+ },
+ "Orcaleroorcala_Traced": {
+  "size": 2048,
+  "secs": 162.9,
+  "walks": []
+ },
+ "Pakrahmatmamat_Traced": {
+  "size": 2048,
+  "secs": 184.8,
+  "walks": []
+ },
+ "Pakrahmatmatina_Traced": {
+  "size": 2048,
+  "secs": 204.2,
+  "walks": []
+ },
+ "Quesadillacrocodila_Traced": {
+  "size": 2048,
+  "secs": 15.7,
+  "walks": []
+ },
+ "Rhinotoasterino_Traced": {
+  "size": 2048,
+  "secs": 32.6,
+  "walks": []
+ },
+ "Sixseven_Traced": {
+  "size": 1024,
+  "secs": 36.9,
+  "walks": []
+ },
+ "Smurfogatto_Traced": {
+  "size": 256,
+  "secs": 38.8,
+  "walks": []
+ },
+ "Strawberrelliflamingelli_Traced": {
+  "size": 512,
+  "secs": 41.3,
+  "walks": []
+ },
+ "Svininabombardino_Traced": {
+  "size": 1024,
+  "secs": 48.8,
+  "walks": []
+ },
+ "Swagsoda_Traced": {
+  "size": 2048,
+  "secs": 66.3,
+  "walks": []
+ },
+ "Talpadifero_Traced": {
+  "size": 2048,
+  "secs": 85.0,
+  "walks": []
+ },
+ "Tatatatasahur_Traced": {
+  "size": 512,
+  "secs": 87.8,
+  "walks": []
+ },
+ "Tigroligrefrutonni_Traced": {
+  "size": 512,
+  "secs": 90.1,
+  "walks": []
+ },
+ "Tirilikalikatirilikalako_Traced": {
+  "size": 2048,
+  "secs": 118.7,
+  "walks": []
+ },
+ "Torrtuginnidragonfrutini_Traced": {
+  "size": 2048,
+  "secs": 135.3,
+  "walks": []
+ },
+ "Tralalerotralala_Traced": {
+  "size": 512,
+  "secs": 147.6,
+  "walks": []
+ },
+ "Tralalitatralala_Traced": {
+  "size": 512,
+  "secs": 149.6,
+  "walks": []
+ },
+ "Triplitotralaleritos_Traced": {
+  "size": 2048,
+  "secs": 176.8,
+  "walks": []
+ },
+ "Trippitroppi_Traced": {
+  "size": 512,
+  "secs": 179.0,
+  "walks": []
+ },
+ "Trippitroppitroppatrippa_Traced": {
+  "size": 256,
+  "secs": 180.6,
+  "walks": []
+ },
+ "Trulimerotrulicina_Traced": {
+  "size": 2048,
+  "secs": 195.7,
+  "walks": []
+ },
+ "Tungsahur_Traced": {
+  "size": 2048,
+  "secs": 215.3,
+  "walks": []
+ },
+ "Worl_Traced": {
+  "size": 2048,
+  "secs": 232.2,
+  "walks": []
+ },
+ "Yessmyexamen_Traced": {
+  "size": 2048,
+  "secs": 250.3,
+  "walks": []
+ },
+ "Zibrazubrazibralini_Traced": {
+  "size": 512,
+  "secs": 2.6,
+  "walks": []
+ },
+ "GF_Traced": {
+  "size": 256,
+  "secs": 1.2,
+  "walks": [
+   "GF_Traced_Swim"
+  ]
+ },
+ "SL_Traced": {
+  "size": 1024,
+  "secs": 7.3,
+  "walks": [
+   "SL_Traced_Move"
+  ]
+ },
+ "1x1x1x1_Traced": {
+  "size": 2048,
+  "secs": 26.0,
+  "walks": []
+ },
+ "Cachorritomelonito_Traced": {
+  "size": 2048,
+  "secs": 45.8,
+  "walks": []
+ },
+ "Pandaccinibananini_Traced": {
+  "size": 2048,
+  "secs": 72.6,
+  "walks": []
+ },
+ "Pipikiwi_Traced": {
+  "size": 2048,
+  "secs": 96.6,
+  "walks": []
+ },
+ "Pipipotato_Traced": {
+  "size": 2048,
+  "secs": 116.0,
+  "walks": []
+ },
+ "Pothotspot_Traced": {
+  "size": 2048,
+  "secs": 141.4,
+  "walks": []
+ },
+ "Strawberryelephant_Traced": {
+  "size": 512,
+  "secs": 145.2,
+  "walks": []
+ },
+ "Timcheese_Traced": {
+  "size": 2048,
+  "secs": 165.7,
+  "walks": []
+ },
+ "Tralaledon_Traced": {
+  "size": 2048,
+  "secs": 190.0,
+  "walks": []
+ },
+ "Trictracbarabum_Traced": {
+  "size": 2048,
+  "secs": 216.0,
+  "walks": []
+ }
+}
