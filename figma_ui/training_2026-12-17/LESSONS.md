@@ -1,0 +1,42 @@
+# Figma training, Dec 16 to 17 2026 (Claude, built in Daniel's Chrome)
+
+File: "Claude Training 2". One page per tutorial ("Tutorial N - ..."), each with a locked REF frame, then v1, v2... and a notes text.
+Builds in builds/ are my own recreations (placeholder art and generic text). Reference screenshots stay in Figma only, not here.
+
+## Scores so far (harsh, 10 = indistinguishable from the ref)
+- Kek anime inventory v4: 8.7 (gap: title swoosh shards)
+- Kek cartoony inventory v2: 8.7
+- Kek stud UI v2 with Daniel's pasted icons: 8
+- Rodeo spin wheel v1 (from Daniel's screenshot): 8
+- Warren Winters reward popup v2: 8.5
+- MrCrabDev shop v1: 8.8 (but Daniel says this level of tutorial is too basic)
+- Ryvn slanted banner 9, kill feed 8 (too basic)
+- Warren Winters candy dialog v1: half built
+
+## Which tutorials are worth it
+- Keep: Kekuzav (anime, cartoony, stud), Warren Winters (pro F2P mobile UI, full Figma, 20 to 60 min: Candy Crush 2eGReLqBaEE, Runeterra 5jInPShKIJ0, Gardenscapes _s2VASzZELY, Ghost HQ qDnUY_AhNjM, reward popup deTwdYN-C7w).
+- Too basic for Daniel: RoXplode HUD buttons, luci spin wheel, Ryvn, MrCrabDev, generic gacha/shop videos.
+- Always check the final result of a tutorial first. If it is not at Kek level, skip it.
+
+## Craft lessons
+- Depth comes from stacking: rim (vertical gradient + drop shadow) under face (radial hi/mid/lo + inner shadows) under a gloss ellipse and a small sparkle.
+- Inner shadow with zero offset works as an inner glow; an offset inner shadow in a darker hue adds the bottom shade.
+- Candy or burst stripes: angular gradient with paired stops at nearly the same position (hard edges). Use an odd stop count so the seam does not show.
+- Overlay a tint layer (white to mid to dark, OVERLAY around 0.6) to unify a busy striped base.
+- Halftones: real halftone images from ui-resources.com beat drawn dots. White dots, OVERLAY, about 0.5 opacity, clipped. Check each creator's license before shipping.
+- Thin white outer outline, white text with black stroke for Roblox UI. No Fredoka One.
+- Restraint: no crowding, no oversaturation. Text never wraps.
+- Spin wheel: plain triangle pointer above the rim, no stand or sunburst behind it, bulbs on the band centre line.
+- Daniel's pasted 3D icons (Tutorial 1 page) are the icon style to match: thick navy outline, lit top face, darker sides, diagonal glass shine.
+
+## Workflow lessons (Figma through Chrome)
+- Figma MCP Starter limit runs out fast. Building via window.figma in Daniel's Chrome works.
+- Always target pages by id and call setCurrentPageAsync. The current page can silently revert and new nodes land on the wrong page.
+- upload_image drops onto the page the Figma UI shows, and only on empty canvas (not the toolbar). Reload the tab after switching pages before dropping.
+- Setting vectorPaths on an existing vector shifts it. Re-position from absoluteBoundingBox afterwards.
+- YouTube study: watch in the browser only (no downloads). Transcript: open the panel, copy segment textContent into an overlay article, then read page text. Frames: pause, seek, draw the video frame onto a fixed canvas overlay, screenshot.
+- Gauntlet loop: reference, study, build, compare side by side, score harshly, iterate.
+
+## Next
+- Finish candy dialog v1 (glyphs, close X, End Game button, softer stripes).
+- Replicate recent pro Roblox UI showcases from X (Roblox dev community), Kek level or above only.
