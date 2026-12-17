@@ -1,0 +1,21 @@
+[00:00] Building has never been easier in Roblox Studio.
+[00:02] All we have to do is select Poly Map, select Move,
+[00:04] select the parts we wanna move.
+[00:06] And look at this, guys,
+[00:07] these are just three ordinary parts in Roblox Studio,
+[00:10] and look, they literally function like a mesh now.
+[00:12] We can also click Add Poly,
+[00:14] and now we can just freely add polys to the model.
+[00:16] This is great for making cartoony, wacky paths,
+[00:19] but you can also use this
+[00:20] to make basically whatever you want.
+[00:22] This is just a great option to have in Studio.
+[00:24] And of course, we can move these new parts
+[00:26] the same as we could the old ones.
+[00:27] We can even raise the middle and lower the end
+[00:30] to have a cool elevated and lowered section of the path.
+[00:32] Of course, you can put a lot more effort
+[00:33] and basically do whatever you want with the tool.
+[00:35] I'm just showing off the fun I'm having with it.
+[00:37] And of course, shout out to Stravant
+[00:39] for making this awesome plugin.

@@ -1,0 +1,310 @@
+[00:00] AI anime fight scenes are perfect now.
+[00:18] Fights have always been one of the biggest barriers
+[00:20] in making AI anime, and Clean 4.5 just changed that.
+[00:25] And you can try Clean 4.5 for free on Kickstarter.
+[00:29] The link is in the first line of description.
+[00:32] Now I'm a live action director in Tokyo
+[00:34] and I switched to making AI anime full-time
+[00:37] for brands and clients since the industry shifted.
+[00:40] So I tested every tool out there
+[00:42] trying to get fight scenes perfect.
+[00:44] And it would actually still involve VFX
+[00:48] and going shot by shot to get every little detail right.
+[00:52] But that stops today.
+[00:54] But before you just jump in and type in fight,
+[00:57] the first thing you need to know
+[00:59] is how to talk to a model.
+[01:01] Now, if you just type in anime fight scene,
+[01:04] you will get decent results,
+[01:06] probably better than what you're normally used to
+[01:08] getting with the other models.
+[01:09] But you won't be using the model
+[01:12] to its absolute best performance.
+[01:14] Because a lot of you are fans trying to be filmmakers
+[01:17] without having the language of film in your brain.
+[01:21] So let's fix that.
+[01:22] So if you're looking at a fight scene,
+[01:23] what you're looking at is actually called sakuga.
+[01:26] Anime fans use it for those moments
+[01:29] when the animation suddenly gets more fluid and detailed
+[01:33] than the rest of the show.
+[01:35] And the model understands what you mean
+[01:38] when you use this word.
+[01:39] Sakuga is made up of four things.
+[01:42] Impact frames, smear frames, camera movement,
+[01:46] and camera angles.
+[01:47] Mainly impact frames and smear frames.
+[01:50] But the camera movement and camera angles
+[01:52] are also important to get those dynamic looking fights.
+[01:57] Understanding these and how to use them
+[02:00] to talk to the model
+[02:01] is the key of getting the results on screen now.
+[02:04] Then comes the details.
+[02:06] Take a look on how long the prompt is
+[02:09] for the fight scene you're looking at.
+[02:12] Now we're gonna break down this fight prompt line by line
+[02:15] so you can know exactly how to direct the model yourself.
+[02:19] Think of it like a pitch for the model
+[02:21] to understand what you're getting at.
+[02:23] How long the scene is,
+[02:25] who's fighting, and the feeling you want.
+[02:27] This also is where you describe the look.
+[02:30] Is it 2D hand drawn?
+[02:32] Is it 3D?
+[02:33] Is it a mix of both?
+[02:34] Or is it based on a certain reference?
+[02:36] Like for example, Samurai Champloo.
+[02:38] But before the details,
+[02:40] the model needs to know what kind of fight it's making.
+[02:44] Now the next section is the character section.
+[02:47] Now this is where you describe each person
+[02:50] that's in the fight.
+[02:51] Person A and Person B.
+[02:53] The hair, the outfits, the weapons.
+[02:55] So the model knows exactly who's in every shot.
+[02:59] This matters a lot,
+[03:00] especially if you're not uploading any references.
+[03:03] Now next is the location.
+[03:05] And I've been saying the location
+[03:07] is just a character without a name.
+[03:09] And this is really true.
+[03:11] So think about exactly the location
+[03:13] that you want this fight to take place.
+[03:15] And where everyone stands in it,
+[03:17] give the model a map.
+[03:18] So the geography stays the same from shot to shot.
+[03:23] Next was what we call this first frame.
+[03:25] In AI anime, we call them start frames.
+[03:27] You want to set up the shot first
+[03:30] because that's going to determine
+[03:31] how dynamic your fight is from the beginning to the end.
+[03:36] It's going to set the pace for the whole thing.
+[03:38] If you don't do this,
+[03:39] the model will take control and start directing itself.
+[03:42] And what do I always say about models?
+[03:45] They always go for the average, the mean.
+[03:48] They're not really humans.
+[03:49] They don't know what to do.
+[03:50] They know they can do it,
+[03:52] but they don't know what it should look like.
+[03:55] So if you want the best out of the model,
+[03:57] you need to be able to describe
+[03:59] exactly how the shot looks.
+[04:00] That brings me to the optics,
+[04:01] or basically the options of what the shot
+[04:05] could possibly look like.
+[04:07] It's the lens.
+[04:08] It tells the model how wide or tight each shot is.
+[04:11] You can write it in degrees or millimeters
+[04:13] and the model understands both.
+[04:15] I use millimeters because I come
+[04:17] from the filmmaking background
+[04:19] and I understand exactly what it means.
+[04:21] So for example, super wide is more like an eight millimeter.
+[04:26] Wide is 16 to 24.
+[04:29] And this is where things close to the camera look huge
+[04:32] and the background stretches away.
+[04:34] Like what you're seeing me on now
+[04:36] as I get closer to the camera,
+[04:38] because I have a wide angle lens on this camera.
+[04:42] Medium is about 35 millimeters to 50 millimeters
+[04:46] and it's close to how the human eye normally see things.
+[04:49] So if you just walk around, walk on the street,
+[04:51] that's exactly how a 50 millimeter lens will look.
+[04:55] Now we have a long 85 millimeter or 100 millimeter lens
+[05:00] and it's tight, flat,
+[05:02] and it pulls the background close behind the character.
+[05:05] So you get that very shallow depth of field
+[05:07] or bokeh look as you can see here.
+[05:11] And if you're curious how to use this better,
+[05:12] I will show you a video where I explain
+[05:13] you the detail at the end.
+[05:15] Next, we have the camera life section
+[05:18] because in a fight scene,
+[05:19] the camera is also a character moving,
+[05:23] recording exactly what is happening.
+[05:25] And it's how the camera moves and reacts during the fight.
+[05:28] So you can direct it like a real camera operator
+[05:31] inside of a fight.
+[05:32] Hand held shake gives you that kind of raw intention.
+[05:37] A jolt on every hit
+[05:39] makes the hits feel a little bit harder.
+[05:42] Whip pans turn the camera from one character to another.
+[05:46] Crash zooms, pull the camera in to the actual action
+[05:51] and running and falling with the fighter
+[05:53] or static shots where nothing moves and everything is calm.
+[05:58] And these are some of the most used camera moves in anime.
+[06:01] So we're gonna do the same in AI anime
+[06:04] to bring the aesthetic forward.
+[06:06] And also normally what they do
+[06:07] is the camera holds perfectly still on the impact frame
+[06:11] so the hit lands harder.
+[06:13] But it's totally up to you how you wanna do it.
+[06:15] It's just, these are maybe the most common things
+[06:18] to do and to use.
+[06:20] Now next are the shots
+[06:21] and this is where your anime is really decided.
+[06:24] The heart of the prompt.
+[06:25] You did all that work from the beginning just to get here
+[06:28] cause now the model knows exactly what you mean.
+[06:31] It's time to actually direct it.
+[06:32] And what I like to do and what everyone does
+[06:34] that gets any decent results with AI
+[06:37] is they go shot by shot.
+[06:40] Now if you type in anime fight, you get something
+[06:43] but if you like what you're seeing on screen now
+[06:45] they were all types shots by shots.
+[06:50] Normally for quicker movements, the shorter the better.
+[06:54] For long drawn out movements, you kinda wanna extend that
+[06:57] and you will get a feel for it as you continue
+[07:00] to animate using this model.
+[07:03] In this line here, it tells you three things.
+[07:05] What happens, where the camera is
+[07:08] and what the camera does, right?
+[07:10] And this is where you use the four Sakuga elements.
+[07:14] The impact frames, the smears, the camera movement
+[07:17] and the camera angles all go right here shot by shot.
+[07:21] And using all four will make your fight more dynamic
+[07:23] than everyone else using these tools.
+[07:25] For example, inverted white on black frames.
+[07:28] Do you see this a lot in anime
+[07:29] where the characters are black
+[07:30] and everything else is white
+[07:31] or the character's white and everything else is black
+[07:34] and it kind of flips back and forth
+[07:36] or they do three flat colors, right?
+[07:39] White and red, white and red is a very popular one
+[07:41] especially for the Sainin manga or whatever
+[07:44] that tries to get a little bit darker with it.
+[07:47] Or you could swap the whole background for four solid colors.
+[07:50] And normally the camera holds dead still as they clash.
+[07:53] Now that you know the language you use
+[07:55] for the impact frames,
+[07:56] we're gonna move on to smear frames here.
+[07:58] Now, smear frames are what makes
+[08:00] the fast motion really fast.
+[08:02] Instead of drawing everything in between
+[08:04] the animator stretches the body or weapon
+[08:07] onto a blur shape so the eye fills the speed.
+[08:10] So for example, you write things like
+[08:12] body stretches into a smear.
+[08:14] That's one of the things you could do.
+[08:16] Or the weapon smears across the frame after images,
+[08:20] rubbery off model limbs, two frame motion blur.
+[08:24] Two frame meaning the blur only lasts two frames
+[08:27] so you get a quick streak instead of a blurry mess.
+[08:31] And this is exactly how the animation director
+[08:33] plans to fight on the storyboard.
+[08:36] Now next is the physics here
+[08:38] because you could do all this
+[08:40] but it doesn't know exactly the weight of everything.
+[08:43] So how heavy the fighter feels,
+[08:45] the debris that falls around the fight,
+[08:47] how things crack and break and how the water
+[08:50] or sand or dust move.
+[08:52] And this is what makes the hit feels real
+[08:55] instead of floaty because that was a huge problem
+[08:58] with all the other things
+[08:59] who had to really prompt it heavy.
+[09:01] But if you understand exactly what you want here,
+[09:05] you can type it in this physics section.
+[09:07] Now the next part is the lighting.
+[09:10] Now a lot of people normally skip it
+[09:12] and if you skip it,
+[09:13] the model will go back to whatever it thinks is okay
+[09:16] but we don't want okay, we want extraordinary.
+[09:19] So just be aware of the time of day of the fight.
+[09:21] That's number one.
+[09:22] You can also tell it what glows
+[09:24] like the weapon or power lighting up the face around it.
+[09:29] And once you tell it that character A glows like this
+[09:32] when their ability is used, it's there forever.
+[09:35] Now next is the audio.
+[09:36] It's always an afterthought of people.
+[09:38] So this is the music and sound effects
+[09:40] and what plays when you hear on every hit.
+[09:43] And where it goes completely silent.
+[09:45] You can prompt for silence or you can prompt for music.
+[09:48] You can prompt for just sound effects.
+[09:50] It all depends on the vibe you're trying to get with here.
+[09:53] Now next is the style, okay?
+[09:55] This is the look of the anime itself.
+[09:57] Now we've already locked in
+[09:59] what it looks like above with our references and everything
+[10:01] but what we're doing here is we're locking in
+[10:03] all the little things that you probably don't know
+[10:06] or notice when you're watching an anime
+[10:08] like the line art, the shading, the background, the timing.
+[10:12] This is where you tell the animation on ones, twos
+[10:15] or threes for part of the fight, for half to fight
+[10:18] for certain situations.
+[10:20] And that's what gives it a real anime snap
+[10:23] that you normally see.
+[10:24] So if you tell it every hit is drawn on ones
+[10:27] it will be 24 frames a second.
+[10:30] So you will be able to see the full hand, the full face
+[10:33] the full leg, whatever you're doing.
+[10:35] If it's drawn on twos, then that's 12 drawings per second.
+[10:39] And if it's drawn on threes, that's eight drawings a second.
+[10:42] If you really want that motion depending on the hit
+[10:45] depending on what you're going for
+[10:47] you want it to be drawn on ones.
+[10:48] If what's happening is you don't really want them to see
+[10:51] and you really want that smear
+[10:53] on twos or threes would be better.
+[10:55] And the last important part is the positive constraints.
+[10:59] And these are your rules for your whole scene.
+[11:01] For example, like the subject always sits
+[11:04] in the lower thirds or the action runs on a diagonal.
+[11:10] Every spoken line is in Japanese, things like that.
+[11:14] Whatever you want to throw in that you want them to do
+[11:17] or you want them to remember for every little shot
+[11:20] you would write that in here.
+[11:22] What I want you to do is to go to Higgs field
+[11:24] and open Claude and connect via MCP.
+[11:27] Because that way you can give this template to Claude
+[11:31] and then you can make changes via voice
+[11:34] or maybe you could type it,
+[11:35] it depends on what you want to do.
+[11:36] So every single fight that you type in follows this pattern
+[11:41] so you can get the best results
+[11:43] for this model every single time.
+[11:46] You should have great results the first time
+[11:47] but look at what you actually spit out
+[11:50] and see where it could be possibly better.
+[11:53] What is off here?
+[11:54] What is off about that shot?
+[11:55] Look at it over and over and then go back into Claude
+[11:59] and say, hey Claude, I think this shot could be faster
+[12:02] or I think this shot needs a different.
+[12:04] I have an idea change it to this
+[12:06] and then that way you can do everything from Claude
+[12:09] and you don't even need to actually open Higgs field
+[12:11] when you do it.
+[12:12] And now I'm gonna show you exactly a fit for the slop.
+[12:15] Sometimes when you use the smear frame idea
+[12:19] one of the limitations of the model
+[12:21] is they can get a little too smeary
+[12:23] as you can see in this image right here.
+[12:25] So what you wanna do is you wanna take this image
+[12:28] upload it to Nana Banana
+[12:30] and also upload maybe a character reference or two
+[12:33] if you want to and tell it to fix the parts
+[12:36] that are a little too smeared.
+[12:37] And then you take that frame
+[12:39] and you plug that right back in to the animation.
+[12:44] So when you're editing
+[12:45] no one can even tell what got fixed in post.
+[12:49] And you guys know that I am a super gung-ho person
+[12:53] about editing and how important it is.
+[12:56] And this is one of the strategies that you can use.
+[12:58] So that's how you make AI anime fights moving forward
+[13:02] that actually hits.
+[13:03] So try clean 4.5 for free on Higgs Field
+[13:07] links in the first line of the description
+[13:09] and use code HiggsGIF underscore 75
+[13:14] for up to 75% off right now.
+[13:18] So now if you want to learn the camera angles
+[13:20] I was talking about before
+[13:21] to take this even farther click this video
+[13:25] where I explain exactly how to do that.

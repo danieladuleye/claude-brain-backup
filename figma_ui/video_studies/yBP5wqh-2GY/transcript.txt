@@ -1,0 +1,83 @@
+[00:00] how to make professional Roblox models with AI. So right now, your models most likely look like
+[00:08] this or something like this. You're probably not happy with them. They probably have bad proportions.
+[00:14] They're made with basic shapes, like these random cylinders. It's like an oval circle,
+[00:22] more cylinders, and like some cones for the wrists, just overall looks terrible. There's
+[00:28] Z fighting and it just doesn't look good. But after this video, your models will look
+[00:35] something like this. You probably have seen this style before. This is in a game called Steel and
+[00:40] Egg. Then here's another like studded voxel type of style. Again, here's another voxel type of style,
+[00:48] more studded animals and more studded animals. This isn't the only style you can make by doing
+[00:53] this method. You can literally do any style, but this is just the style I chose to showcase
+[01:01] because it's really popular. But with this method, your models will not be glitchy.
+[01:05] You can make them look however you want. So you could either make them look like studded style,
+[01:10] like voxel style, or you could make them realistic. Anything you want, cartoony, realistic,
+[01:17] all of it. You can do it with this method. Good proportions and looks professional. So how exactly
+[01:23] do you do this? Well, there's two methods. The first method is with Claude plus forged UI.
+[01:29] Now you don't need to use Claude. You can use another AI like codecs, which is chat GBTs
+[01:34] coding AI, or you can use Claude. I personally use Claude, so I chose to put Claude on here.
+[01:41] This is the easiest method because it's the easiest to set up the best results in my experience
+[01:47] come from this method. And it saves you a lot of time because you rarely need to tweak anything
+[01:52] if you give it reference images. Claude is really good at like prompting Forge.
+[02:00] If you give it reference images, it can prompt forged through MCP. And Forge will give you
+[02:05] really good outputs. And these are the reasons why I chose that to be method number one.
+[02:10] So first, you're going to want to set up Forge. There will be a link in the top of the
+[02:14] description for Forge. You can make an account for free and start with 10,000 credits. So you
+[02:19] can even just test this out for free and see if you like this method more than the second method,
+[02:25] which I'm about to get to later in the video. But yeah, just go ahead and make an account on Forge.
+[02:30] You can test it for free with 10,000 credits, which will get you quite a bit of models.
+[02:35] So once you set up your Forge account on the left side of the screen,
+[02:40] something like this will show you want to click Forge MCP right here, then something like this
+[02:46] will pop up where you want to choose which AI you're using. I chose Claude and then you'll just
+[02:54] click Connect Claude and it will take you from there. It takes like 10 seconds to set it up.
+[02:59] So you can either connect it to an AI or you can just make the models inside of the website.
+[03:05] Both work really great. I personally like to connect it to my AI to make the models because
+[03:13] that just makes it less work for me. But both ways give you really good outputs.
+[03:18] So once you have that set up, you're going to want to click on the second link in the description,
+[03:23] which will be this Google Doc, which has the prompts for both the first method and the second
+[03:30] method. You can make the models with MCP connected to Claude, which works even better than this way.
+[03:37] In my opinion, it works way better. Also, you don't have to do as much work.
+[03:41] So after everything's set up, you're going to want to go to this link in the description
+[03:45] for the Google Doc. OK, so after you're on the Google Doc, you're going to see method one
+[03:49] prompt here up at the top and you're just going to want to copy this whole thing and paste it
+[03:56] into your Claude. Now, if you're not using Claude, you can replace where it says high Claude
+[04:01] with whatever AI you're using. And then you just want to go through and fill out
+[04:07] these blank spaces. For example, you would put one sentence about what game you're making right
+[04:13] here. You would put you would list the models that you need right here and you would attach
+[04:19] reference images. That's very important that you attach reference images when you're telling it
+[04:24] to make a model. You can describe it however you want. But if you don't attach images,
+[04:29] it really doesn't fully understand what you want. It can guess. But if you attach images,
+[04:35] it knows for sure. So after you send this prompt to Claude and you fill out everything
+[04:41] and you made sure to attach images, reference images, your Claude will start to use Forged UI
+[04:50] to make your models. Now, if you're not happy with one of the models that Claude made,
+[04:55] you can tell it what to fix and it will just relay that information back to Forge and fix
+[05:01] exactly what you told it to. Next is method two. So this method takes a little bit longer set up.
+[05:08] It is still Claude or whatever AI use paired with Blender. If you don't have Blender,
+[05:15] I'll put a link to Blender in the description as well.
+[05:19] Go ahead and download that if you would rather do this method. So it takes a little longer set
+[05:24] up. The results are good after you fine tune it. So what I mean by that is with this method,
+[05:31] Forged UI is a tool that can make really good models. So it kind of already has all the fine
+[05:40] tuning done for you. The models may not be perfect the first time. But in my experience,
+[05:46] it's been a lot quicker to just give one prompt and get what I'm looking for compared to with
+[05:53] Blender. One of the good things about this method though is that Blender is free. So like with Forged
+[05:59] UI, you get 10,000 credits for free, but after you run out, you will have to pay for it. Blender
+[06:04] is permanently free. So that's one of the good parts. First step is to connect Blender to Claude
+[06:11] or whatever AI use. So this video is about two minutes long and it's really easy to understand.
+[06:17] This is the same video I used to connect my Blender to Claude whenever I first started,
+[06:23] whenever I first did this method. So this video works. It's easy to understand. It's about two
+[06:28] minutes long. A link to that will be in the description as well. So after you have that
+[06:33] set up, you want to go back to the Google Doc and scroll down to the method to prompt.
+[06:39] Okay, so back on the dock, I'm going to scroll down and here's the method to prompt. So you're
+[06:44] going to copy this again and paste it into your AI and replace Claude with whatever AI that you're
+[06:52] using. And then you're just going to fill out all these details. One sentence about your game,
+[06:58] whatever models you need, and the reference images. Again, I want to make this very clear.
+[07:04] It is very, very, very, very important that you attach reference images. It can like 10X the
+[07:11] quality of the output the AI gives you. Like it's like a night and day difference when you
+[07:17] add reference images. It's very important you need to add reference images. So in my experience
+[07:22] with this method, after the models are made, they may not be perfect. With my experience,
+[07:27] I've had to go back and forth with the AI to like refine the models in Blender,
+[07:34] which is fine because Blender is free. So that kind of makes up for it. But yeah,
+[07:39] you will have to go back and forth with your AI a few times to get the models how you actually
+[07:45] want them most likely. So you can keep going back and forth with your AI describing the
+[07:50] changes you want. And eventually it will be the way you want it to. But this is very important.
+[07:55] The more reference images, the better. If you guys have any questions about anything I went
+[08:00] over in this video, please leave a comment and I'll try to respond to you. And if I can't,
+[08:04] somebody else will. Other than that, please leave a like and subscribe. It helps me a lot and peace.

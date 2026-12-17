@@ -1,0 +1,9 @@
+[00:00] Your imported Roblox UI looks flat, let's bring it to life.
+[00:04] In Figma, select all four buttons and add smoothing frame wisp.
+[00:09] Select the Rebirth image and add Lean.
+[00:12] Select its button to preview the tilt.
+[00:15] Give the shop Index and Settings icons jump.
+[00:18] Select all four text layers and add Gleam for that shine.
+[00:24] Select every button and test the full demo.
+[00:27] Open, Convert, choose Optimized and copy the code.
+[00:33] Paste it into Roblox Studio. Now your buttons are alive.

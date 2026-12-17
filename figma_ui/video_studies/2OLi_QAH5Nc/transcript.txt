@@ -1,0 +1,45 @@
+[00:00] Alright guys, we have one of the biggest announcements for UI in Roblox Studio, or for Roblox.
+[00:09] So yeah, take a look right here, this article, Studio Beta UI Particles.
+[00:15] Now, beta just means it is not possible to use inside of a live game.
+[00:21] Just yet, let's take a look. I will show you guys like a few examples,
+[00:25] but hopefully this video is not too long because this is not like a tutorial video.
+[00:33] I will possibly make one after if you guys want that, but yeah, let's take a look.
+[00:40] So key takeaways, particle emitter 2D is a new UI modifier that lets you emit fully customizable
+[00:48] 2D particles from any GUI object to add sparkle feedback and polish to your UI.
+[00:56] Let's take a look at a rather practical example. So here, go for file, beta features right here.
+[01:06] Just make sure you have the UI particles enabled right here.
+[01:11] And if we take a look at my Playbill stats UI, you can see I have a burst
+[01:18] like sparkle particle right here. And if we take a look, you can see we have a burst frame inside.
+[01:27] We in fact have particle emitter 2D as you can see. And functionally, this works very similar,
+[01:37] if not identical to our normal particles. So right here, you can see I have bit echo star.
+[01:46] If you are a VFX artist, for example, you are going to be very well versed with these particles
+[01:53] much more than I am. So there's that. But let's take a look. If I test out my UI,
+[02:02] so let me go hide. Let's take a look at the stats. So here we go. And you can see the particles
+[02:12] emit and burst out. Now, you guys should know this UI is actually available for free for you.
+[02:21] GFXcomma.com right here, you can see Playbill stats 2.0. This version does not have the
+[02:28] 2D particle yet. I will update the item. I will update it very soon. But let's take a look right
+[02:35] here. SRUI, it is completely for free. And yeah, check out Get All Access. You guys can
+[02:43] support my work because obviously, these videos don't get enough views to make me enough
+[02:52] to pay bills, right? So check it out. Everything I make for Roblox right here, you get all of my
+[02:59] icon packs. Let's see here goes icon pack. My GIFs icon pack, which I've just updated with the
+[03:07] Christmas gift boxes right here. So GFXcomma.com, check it out. Back to our UI. We see all of our
+[03:16] animations, right? Anyways, now think of all of the things you can make with 2D particles.
+[03:26] For example, I've seen people test it out and experiment by making vignettes effects like
+[03:36] flaming vignettes effects, right? For example, in a game, if you are hit with like, you know,
+[03:43] a fire or ice ability, you have the vignette effects on screen. That is a pretty good
+[03:52] example. Now let's keep reading the article. So spreadsheets obviously control the particles,
+[03:59] everything we are already aware of, how to enable it, adding your first particles,
+[04:06] very simple default sparkles, some cool effects like a sparkle burst right here and flipbook
+[04:16] textures. Now flipbooks is what interests me the most about 2D particles because we can
+[04:25] draw assets, we can draw animations and have them play out on our UI. So if this is interesting to
+[04:33] you guys, for me it is because this is like the convergence of arts with drawing and UI
+[04:43] in terms of like, you know, actual game elements, right? So we have emission region as well,
+[04:52] motion and physics. Wow, that's really cool. So we have speed, low speed, acceleration,
+[05:03] and we have drag as well. Pairs over lifetime. Very cool. Take a look. Squash and blend. So you can see
+[05:17] it creates some pretty cool moving backgrounds without like an actual 3D space, right?
+[05:27] So hopefully you guys could all see the possibilities with the new 2D right here.
+[05:37] So yeah, what do you guys think? I want you to, I want you guys to drop your thoughts and your
+[05:43] comments down below. Anything, any kind of tutorial you want to see from me. Also, let me know
+[05:53] because I want to make stuff that you guys want to see. Once again, if you want to support my work,
+[05:58] gdfxcomma.com and I will keep these videos going for you guys and adding more assets.
+[06:04] I appreciate you. Stay tuned.
