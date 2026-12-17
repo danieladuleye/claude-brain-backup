@@ -72,3 +72,10 @@ Pick: a fix and flip shop, riding the Flip for Profit wave (16,696 players on De
 ## Dec 17 v9: reading the numbers to call what blows up next
 
 Daniel cut the flip shop and asked for a deeper read of the charts plus l_eif's front page stream. Built a curve method from 31 RoTerminal games (early rise, peaking, event spike; best tell is Monday to Tuesday growth after a weekend) and added outside signals (Pretrend theme counts, Roblox 2026 Replay, RoLearn trending study). Picks: Be a K-pop Star (Be a [role] breakout plus the early K-pop theme) and Cheat Every Obby (Be a Cheater's 95% like fantasy moved into the early "Obby but" format). Leif's stream was found on Twitch ("researching top 100 roblox games", Dec 14) but no replay or transcript could be read. RoTerminal started refusing automated reads around 5 PM ET on Dec 17. Full report: "Roblox ideas trend prediction v9.md"; raw notes in v9_research_notes/.
+
+## Dec 17 v10: Confiscate Everything! (school setting, new verb)
+
+- Daniel cut v9: K-pop needs licensed Korean vocals (music in general is fine), obbies give no reason to return.
+- Lesson: Roblox's search feed (apis.roblox.com/search-api/omni-search) gives live player counts for 40 games per word. Checking 25 words showed almost every simple "Verb a Noun" idea already has 5 to 15 recent attempts at 0 to 30 players (abduct, tow, dentist, rodeo, cheat at X). Test: is the setting rising, and did copies fail because they were straight copies?
+- Pick: Confiscate Everything! School games under 4 weeks old hold 1.6K to 10K (Be a teacher! 10,390; Cheat During The Test 3,674; No More School! 3,592); straight teacher copies died (75, 17); no title uses "confiscate".
+- Full write-up: Roblox ideas trend prediction v10.md in this folder.
