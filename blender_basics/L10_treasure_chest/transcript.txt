@@ -1,0 +1,480 @@
+0:00 hello and welcome to gabot Media I'm
+0:01 grant Abbott and in this short series
+0:03 we'll be learning how to make the
+0:04 treasure chest animate some coins
+0:06 falling down and maybe some other things
+0:08 in this particular episode we're making
+0:10 the treasure chest and this is not for
+0:12 complete beginners it's for those that
+0:14 have a bit more confidence with modeling
+0:15 but looking for things to practice with
+0:17 so if you've done my beginners intro
+0:18 course or maybe the C Shack or the well
+0:21 then you'll be ready to take this one on
+0:23 you can find links in the description
+0:24 and just check out my playlist on this
+0:26 channel if that's not quite enough then
+0:28 I would thoroughly recommend the CG
+0:30 boost course links again in the
+0:31 description and lastly do comment below
+0:33 with any thoughts that you might have
+0:34 and additions you might like me to add
+0:37 and you can get across to the discord
+0:38 server and share your work there so
+0:40 we'll start in the basic scene and we'll
+0:42 select the default cube is the scale in
+0:44 the X and just bring it out very
+0:46 slightly into edit mode now I want to
+0:48 mirror this in the x-axis and the y-axis
+0:51 the easiest way to do that is to press n
+0:53 on your keyboard across to edit and
+0:56 there's the auto mirror tool now if you
+0:58 haven't got this enabled you need to go
+0:59 to edit preferences add-ons type in Auto
+1:04 and there's the auto mirror just make
+1:07 sure that's ticked it's really useful
+1:09 because now we can go to that autumn at
+1:11 all and we want to mirror in the x-axis
+1:13 so I press Auto mirror now for going to
+1:16 edit mode you can see it's cut in half
+1:18 and if I go across to my modifiers under
+1:20 the spanner or wrench you can see that
+1:23 it's got a mirror modifier with the
+1:25 x-axis and clipping is enabled I also
+1:29 want to mirror in the Y so I'll go to
+1:30 the y-axis but I want to change the
+1:33 orientation to negative because that way
+1:35 it will be at the front here and I'll be
+1:37 able to edit it at the front I can now
+1:39 press Auto mirror and you can see it's
+1:41 cut it in half again so I only have to
+1:44 model one quarter anything is I've got
+1:46 two mirrors I'll delete one and that
+1:49 will obviously delete that mirror but if
+1:51 I go to my first one tick the Y as well
+1:54 it's now one mirror with an x and y on
+1:56 okay so I want to create these
+1:58 indentations here and here
+2:00 so I press ctrl R to do a loop cut wheel
+2:03 up to do two and double left-click I
+2:07 want to do one down here and that can be
+2:09 in the middle so double left-click and
+2:12 down here so control our and I'll move
+2:14 this across so it's basically a square
+2:16 here and then left click I'll go to face
+2:19 mode with three select this face each
+2:22 extrude and pull it inwards and select
+2:25 this face each extrude and pull that
+2:27 inwards as well now to do the top is a
+2:29 tiny bit tricky to get your head round I
+2:31 think the easiest way is to select the
+2:32 top faces e to extrude up just a touch
+2:35 see you've got a few more vertices to
+2:38 play with then I'll take these two G to
+2:41 grab in the Zed and move that up and
+2:43 then to edge mode select these two gg to
+2:47 edge slide so we'll slide along way edge
+2:50 like that and we created the top now we
+2:53 need to create that sort of indentation
+2:54 in here so if I select these three I can
+2:58 extrude and scale it does go inwards
+3:01 like this but that's fine for the moment
+3:03 because then we can scale in the X and
+3:05 bring it back out and it doesn't have to
+3:07 be precise just there's fine now you can
+3:10 see we've got slight issues with the
+3:12 distance and we can easily do this by
+3:15 eye by pressing G then Y and pull that
+3:18 in or G shift X and we can pull it in
+3:21 the z axis at the same time as well so
+3:24 we want roughly the same indentation as
+3:25 we've got here and here and I'll go to
+3:29 edge mode with to select that edge there
+3:31 G then said and pull that down so it's
+3:34 fairly level again we can be fairly
+3:36 rough here because we're going to
+3:38 distort the shape later on so I want to
+3:39 cut in here so that we've got a similar
+3:41 thing in here going on in here this time
+3:43 I'm going to press K for the knife tool
+3:45 so K you get this green dot which will
+3:48 snap to edges and vertices it highlights
+3:51 red when you get to a vertex and that's
+3:53 because I dearly want to be cutting on
+3:55 vertices so I'll cut from here across to
+3:58 here and across there and then when you
+4:02 finished press ENTER and I've got this
+4:03 cut yes I've got a triangle there don't
+4:06 worry about it too much if I go to
+4:08 Facebook now select this face and press
+4:09 e to extrude I can pull that in and
+4:11 we've got our very basic chest shape I'm
+4:15 going to modify the shape now using the
+4:17 proportional edit so I'll click on that
+4:18 and you need to just go around selecting
+4:21 edges or faces and pull them out too
+4:25 create a sort of stylized look if you
+4:28 have an is proportional edit before the
+4:30 circle will dictate how much of the
+4:32 surrounding / topology will be affected
+4:34 and you can change the circle width by
+4:36 the middle mouse button just have a play
+4:38 and see how you get on it will all make
+4:40 sense for what select edge loops its old
+4:43 left click and I can scale the bottom
+4:45 ones in getting a bit or like the shape
+4:48 that I want so just pull your shape
+4:50 around until you're happy I like to make
+4:53 it into a bit more of a ball
+5:04 and there we go
+5:05 now I want the top to overlap the base
+5:08 to give it a bit more character I also
+5:11 want the top to be separate so I can
+5:12 lift the lid on the chest so let's go
+5:16 into wireframe mode is that on my
+5:18 keyboard go across the wireframe and now
+5:20 I can box select those top faces I can
+5:24 then press P to separate by selection
+5:26 now that's one separate object I need to
+5:29 go into object mode and then select that
+5:31 to go into edit mode with that new shape
+5:33 let's go back to solid mode with Zed and
+5:36 then solid mode and I'll isolate this
+5:38 object with /on my number you can go up
+5:41 to view and local view if you want to
+5:44 use that command without a numpad okay
+5:47 so we need to select the bottom edges so
+5:49 I'll alt click select those e to extrude
+5:52 and scale try not to overlap each other
+5:55 like this so the vertices we don't want
+5:58 hitting each other so somewhere around
+5:59 there is good and we can sort those
+6:01 vertices out I go into one select them
+6:04 and gg to slide them along
+6:05 I've still got proportional edits on but
+6:08 when I press GG the proportional edit
+6:10 doesn't take any effect so somewhere
+6:13 around there probably we wanted a
+6:14 similar size to the rest of them edge
+6:16 mode again select those edges I'll come
+6:18 out of proportional edits so we don't
+6:19 get confused so just that tool up there
+6:21 e to extrude and pull it up so in the
+6:25 z-axis somewhere around there and I'm
+6:28 going to be lazy and I'm going to fill
+6:30 this in rather than trying to match up
+6:32 this shape to the other inside so I'll
+6:34 select just this one 8 to extrude in the
+6:37 Y and e to extrude and the Y again and
+6:39 then I can select this edge and press F
+6:42 then F to fill those two in and now we
+6:45 sort of grid filled ok so that's the top
+6:47 of the chest so this inside bit will be
+6:49 wouldn't let space for slush again to go
+6:52 to the base I'll come out to edit mode
+6:54 select the base and forward slash to go
+6:56 into isolation mode ok so this needs a
+6:59 bit more editing I'll go into edit mode
+7:01 and I'll delete these faces on the top
+7:03 here I want to give a bit of thickness
+7:05 to the wood outside here and make these
+7:08 solid just let's go to edge mobile to e
+7:10 to extrude and pull that out in the
+7:13 y-axis so it's level
+7:16 with this one so I've grabbed that in
+7:17 the Y again and this one here e to
+7:20 extrude and X and then bring that into
+7:23 the center there now we can merge these
+7:25 two vertices by going to vertices with
+7:28 one select needs to alt M merge it
+7:31 Center
+7:31 now I need to fill in this the easiest
+7:34 way as I see it get is to go to top view
+7:35 with seven on my numpad or the Cartesian
+7:37 coordinates over here grab this vertex
+7:39 and press e to extrude now if I go to
+7:42 edge mode I've got this one and this one
+7:43 I can fill in with F this one and this
+7:48 one with F and just select this one and
+7:51 press F and that will fill out the last
+7:52 one in I'll just line this one up so G
+7:55 then Y and line that up and go to edge
+7:58 mode select these two edges e to extrude
+8:00 in the z-axis and just above the base
+8:03 and you think you'd be able to press F
+8:05 now to fill but you can't you have to
+8:07 actually press one go to vertex mode II
+8:10 to extrude in the Y pull that into the
+8:13 middle and now we've got the face and it
+8:15 knows where we want to fill so I can
+8:16 select these two press F to fill this
+8:18 makes my wood very chunky and there's
+8:21 not a lot of space for all my gold coins
+8:23 gems so I might edit this shape slightly
+8:26 again
+8:30 I might make all this wooden and then
+8:33 this bit metal we'll see what looks okay
+8:35 in the end so if I come back out of
+8:37 isolation mode we've got our chests in
+8:39 two halves and that's great
+8:40 and we want the top half to overlap the
+8:43 bottom half very slightly so if I click
+8:45 on the top half and scale it up a bit to
+8:48 somewhere around there just so they're
+8:50 not completely tieing up together okay
+8:53 you might be happy with your shape now
+8:54 and there's one thing that I think would
+8:56 make it look a tiny bit better and
+8:57 that's putting a bevel on these very
+8:59 sharp edges around here I'm going to
+9:01 join them back together for this so I'll
+9:03 select both of them with shift left
+9:04 click and ctrl J to join now here you
+9:07 might notice in the bottom right that I
+9:09 didn't press ctrl i'd only press J by
+9:11 accident but I sort this out later they
+9:14 still have all the insides they just
+9:16 overlapping at the moment but we can
+9:17 easily animate it later the reason I
+9:19 want to join them together is so that I
+9:21 can set the bevel is all one object and
+9:23 then just separate them afterwards also
+9:25 I can set the colors as all one object
+9:27 and again separate them afterwards and
+9:29 they'll keep those properties I find
+9:32 it's just a bit quicker but you can keep
+9:33 them separate if you like so into edit
+9:35 mode and I'll select the edges that I
+9:37 want to bevel so into edge mode with two
+9:39 and select those edges a quicker way to
+9:43 select edges is to control left click
+9:46 and it will find the shortest route from
+9:48 the last one selected so ctrl left click
+9:50 here
+9:52 this one control left click down here in
+9:54 here this one up to the top here and
+9:57 these two so getting all the outside
+10:01 edges this one I'll undo that because
+10:05 there was a short route there so I'll
+10:06 come and do these individually okay so
+10:10 we've got all these edges that we want
+10:12 to bevel now I can press control B to
+10:14 bevel them and I can get a rough idea of
+10:16 what that's going to look like and
+10:17 that's great but I'm going to undo that
+10:18 instead I'm going to come up to item and
+10:21 use the mean bevel weight and that's on
+10:24 the edges data because we got edges
+10:26 selected so I'll put that up to 1 and
+10:28 now if I add a modifier
+10:30 I'll just minimize the mirror for now
+10:31 and add a bevel modifier
+10:34 at first it bevels everything but
+10:36 actually for some reason the ctrl J
+10:38 didn't work that's fine because I can
+10:40 easily join them together now so I'll go
+10:42 back to object mode because you have to
+10:44 be an object mode to join select the top
+10:46 one first and the bottom one last
+10:47 because that's got the bevel so that's
+10:49 the one I want to copy and ctrl J so at
+10:52 the moment all the edges are beveled
+10:54 I'll go back to edit mode and you can
+10:56 see that also with the ones that got
+10:58 selected I need to up the mean bevel so
+11:01 now they all turn blue and in the bevel
+11:03 I can change the limit method to wait so
+11:07 it's the same as the main bevel weight
+11:09 here if I click on weight it will only
+11:11 bevel the ones that have a mean bevel
+11:14 weight that's a good idea to have a good
+11:15 look around and check there's no
+11:17 overlapping faces or anything like that
+11:20 and it all looks like it's worked ok you
+11:23 can change the offset here if you feel
+11:24 that's a bit thick and it will stop and
+11:26 won't go any further at one point and
+11:28 that's the overlap I'm talking about if
+11:30 you look at these ones here I think they
+11:32 want to sort of overlap each other
+11:34 it may not be those ones in fact but
+11:36 somewhere around there trying to overlap
+11:38 each other in fact probably down the
+11:39 base here and we've got the clamp
+11:41 overlap on if I uncheck that you can see
+11:44 it overlapping each other like that so
+11:46 there's the offset if I put the clamp
+11:48 overlap back on it will only go to a
+11:50 certain distance and not Beyond and
+11:52 that's actually quite helpful you can go
+11:54 in and edit some of these and give them
+11:56 less of a bevel weight and I'll have
+11:58 less influence of your bevel but I'm
+12:00 happy with this I think it looks great
+12:01 back into object mode
+12:03 and we got our chests last thing to do
+12:05 is the lock on the front so I'll
+12:06 right-click in the middle here let's get
+12:08 the front view shift a to add mesh cube
+12:11 scale it down a touch it's a big chunky
+12:13 lock on the front bear scale it in the Y
+12:16 I'll just quickly go into isolation mode
+12:18 into edit mode and delete the back face
+12:21 so to face mode delete the back face so
+12:24 I'll be needing that piece it's going to
+12:25 overlap the other object back out of
+12:27 isolation mode and let's start moving
+12:29 this into position so I'll scale down
+12:33 the bottom a bit G then Y move it
+12:35 backwards until it intersects with the
+12:38 back there grab the front edge G then Y
+12:41 move that out and this one G then Y and
+12:45 move it backwards I might put a loop cut
+12:47 around the middle and then I can bring
+12:49 this section back G then Y so we can
+12:52 have a look around there I think it
+12:54 needs a bit of bevel as well I'm just
+12:55 gonna do this manually this time so
+12:57 select the edges that I think need a
+12:59 bevel in fact I can select all of them
+13:01 and I just don't want to bevel this edge
+13:03 live around here so if I press alt shift
+13:06 left click of that it can deselect it
+13:09 now I can press control B and do my
+13:12 bevel so somewhere around there looks
+13:15 good and just tidy the shape up a bit so
+13:17 I'm just H sliding I'm adding a bit of
+13:20 distortion which I'll do to the chest as
+13:22 well in a second just so it looks like
+13:24 it's got a bit more character and looks
+13:27 a bit more interesting so it needs a
+13:29 keyhole I find the easiest way to do
+13:32 that is go to front view K for knife
+13:34 tool and just draw in a lock
+13:38 I haven't done too many points and if
+13:41 you're worried about quads you can
+13:42 easily select two of these and press J
+13:44 to join
+13:47 so there's a funny triangle in here it
+13:50 doesn't make too much difference but we
+13:52 might want to select these to impress J
+13:54 to join and these to impress J to join
+13:56 and then we could actually go in and
+13:59 select these two and ctrl X will
+14:01 dissolve those edges there's a slight
+14:04 anomaly here because these polygons are
+14:06 slightly different angles it doesn't
+14:08 matter too much though because it's a
+14:10 low poly so we can select this face and
+14:12 this face in face mode e to extrude and
+14:15 pull it back and just before it starts
+14:17 overlapping the other shape and we'll
+14:19 shade that a darker color than this one
+14:21 in a moment so the last thing to do with
+14:24 both the shapes is to go around giving
+14:27 it a bit of distortion so I'll select on
+14:28 the chest into edit mode and with
+14:32 proportional edit on one to go to vertex
+14:34 and just move it about but the problem
+14:37 is its meringue across the other side
+14:38 and it's not really adding any character
+14:40 so at this stage this is a very
+14:43 destructive process this but we're going
+14:45 to apply the mirror and the bevel so you
+14:48 have to make sure you're very happy with
+14:49 everything and it's a good idea to save
+14:51 your work at this point so into object
+14:53 mode start with the top one mirror first
+14:56 apply and bevel apply back into edit
+14:59 mode now we can select our edges and
+15:01 just create a bit of distortion
+15:10 ok so it's a bit more wibbly-wobbly
+15:12 which I think looks a bit more fun and
+15:15 certainly gives it more character with
+15:17 the lock I think it needs to come out a
+15:19 bit further away so I'll select the
+15:21 front faces
+15:22 I've got these two selected already I'll
+15:24 go into face mode and press ctrl+ to get
+15:27 those ones as well G then Y and move
+15:30 those outwards I'll have to bring down
+15:32 my proportional edit or I could turn it
+15:33 off course there about there I can
+15:36 actually select these two now and press
+15:37 G then why and with those backwards I'll
+15:39 turn off my proportional edit though G
+15:41 then why pull those backwards until it
+15:43 overlaps so some around there that's
+15:46 probably a bit too far out actually
+15:47 so let's hunt to that and smarten up a
+15:50 bit more G than y probably about there
+15:52 not sure why I went that far out the
+15:54 first time and that looks a bit better
+15:58 now very ugly look last thing to do and
+16:02 I'll click on the chest for this into
+16:04 edit mode is to add some notches so I'll
+16:06 click on this edge here so edge mode
+16:08 with to control B to bevel and that
+16:12 creates a bevel like this I'll use my
+16:15 wheel and that will create a cut down
+16:18 the middle I'll zoom into this a touch
+16:20 and press one to go to vertex mode GG to
+16:23 edge slide that into the other one and
+16:25 GG to edge tool I've had into the other
+16:27 one now I've got a dink in my chest so
+16:31 put those randomly around the place try
+16:33 not to line them up to the other side
+16:35 though that's why we need to apply the
+16:36 mirror
+16:37 so again into edge mode select one of
+16:39 the edges and try make sure it's on one
+16:42 of the actual edges of the object
+16:43 control B to bevel introvert X mode GG
+16:47 and edge slide those two and we got
+16:50 another Dinkley
+16:55 and I've just checked and I had not
+16:57 you've got
+16:58 Oh John I thought I'd put that on
+16:59 earlier so when you add to slide GG edge
+17:02 slide and if I press G again they've not
+17:06 actually merged together but if I have
+17:07 Auto emerge on and now press G and GG to
+17:11 slide it the other one they are one
+17:12 vertex so I'll need to select all alt m
+17:15 to merge by distance and we've got five
+17:18 removed that's probably the one sign
+17:19 pushed together earlier and now they
+17:21 should start Auto emerging so if I
+17:23 select this edge here and press control
+17:26 V to bevel back to vertex GG gg yep
+17:32 they're merging don't forget the back
+17:35 side
+17:42 you
+17:45 and lastly the lock do the same
+17:48 this one's a bit interesting because it
+17:50 was on a pole
+17:51 it's beveled in a strange way so I'll
+17:52 have to take this one and I can actually
+17:54 snap it to the other one
+17:54 by turning snapping on up here and to
+17:57 vertex and now if I select this G it
+18:01 will snap to the other one like this and
+18:03 this one as well I might snap this one
+18:06 to this one just to tidy it up a bit so
+18:08 we haven't got a strange triangle in
+18:10 here I know we've got n guns all over
+18:12 the place you don't actually have to
+18:14 worry about those even when you export
+18:16 to a game engine it will convert it all
+18:17 the triangles anyway
+18:23 I'll turn snapping off and I'll move
+18:25 these in different directions so they're
+18:27 slightly off-kilter and it also gives
+18:29 the lock a bit more of an interesting
+18:31 cut-up low-poly feel okay so that's the
+18:34 chest modeling in the next episode I'll
+18:36 talk a bit about the animation process
+18:37 and the gold coins and let me know of
+18:40 anything else you need me to put in
+18:42 there thanks for watching and I'll see
+18:44 you next time

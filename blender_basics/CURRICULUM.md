@@ -20,7 +20,7 @@ Order:
 6. **Structures in Blender:** modular buildings and kits.
 7. **Complex, weird and unique pieces:** creatures, odd props, from pictures only.
 
-Next lesson: L05, a stylised nature asset.
+Next lesson: L11. Done so far: L05 barrel, L06 tree, L07 rocks, L08 well, L09 hand-painted plank, L10 treasure chest (hand-painted).
 
 ## File rule (Daniel, 2026-12-17)
 All lessons live in ONE file: `lessons.blend`, one collection per lesson. Build scripts render to out/; `add_lesson.py` appends or replaces one lesson collection in it (merge_lessons.py was the one-time initial merge). No per-lesson .blend files.
