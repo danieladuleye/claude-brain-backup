@@ -187,3 +187,20 @@ Fine line / sci-fi recipe:
 Takeaway: this style is all restraint. Thin repeated lines, two chamfered corners, tiny decorative marks, mono type. No glow, no gradients on text.
 
 Gaps: tabs in the ref have chamfered double borders; ref body text is slightly larger; I skipped the game HUD bits behind the panel.
+
+## Frames study 6: glossy candy icon tiles (Drew)
+
+Source: https://x.com/DrewSama_/status/2132759606715924873 (Drew @DrewSama_, "UI. Work for commission.", Dec 15 2026). Studied from the 1920x1080 preview only.
+Build: builds/glossy-icons-v1.png (Figma page Tutorial 13, frame at 13000,1200). Self score 8.2/10.
+
+Tile anatomy (249x229 tile, measured with a pixel sampler):
+- Bloom: chamfered copy 4px bigger, tile colour at 85%, layer blur 24, plus a tight copy at blur 6.
+- 3px near black outline (#0b0c10), chamfer about 20.
+- Rim: vertical gradient top orange glint, light tint, main, then a hue shifted bottom stop (cyan rim ends purple, pink ends blue). That shift is what reads as "holographic".
+- 7px in: saturated bevel band (main to deep), 1.5px light hairline on its edge.
+- 17px in: 2px dark line, then the panel (in1 to in2 vertical, radial lift behind the icon, dark vignette, 14 faint sunburst wedges masked to the panel).
+- White 4 point glints on the top left and bottom right corners.
+- Icon sits high and big (about 150px), with a dark outline stroke 6 to 7px OUTSIDE and a darker 7px extrude copy behind.
+- Label: Lilita One, cap height about 40px, fitted per word (long words get a smaller size so the width stays under about 190px), dark outline 7px outside, red copy -3px and blue copy +3px under the white fill = chromatic split. Label overlaps the bottom rim.
+- Background: #20232a with 2.5px darker grid lines (#181b22) every 39.4px. Footer: 8px white rounded rules either side of a logo.
+Lesson: glossy candy icons are 80% the tile recipe and colour logic, 20% the icon. The icon is where painted 3D (facet borders, rim light, iridescence) separates pro from good.
