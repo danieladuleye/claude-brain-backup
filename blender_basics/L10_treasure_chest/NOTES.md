@@ -26,3 +26,8 @@ Multiply dark in creases, from per-texel distance to sharp edges computed in 3D)
 Shape reads as his chest from the 3/4 view and the texture is properly hand-painted, no flat Blender colours.
 Still off: his lid is a touch taller and more lopsided; his keyhole is a zigzag, mine a rhombus; notches are subtler than his.
 Tris ~1.1k total - inside the Roblox 2-3k prop budget.
+
+## Scorer (render_score.py, image mode, round 4 front34 vs his final 3/4 viewport frame)
+Silhouette IoU 0.396, edge F1 0.09, FAIL. Not 1:1. Part of the gap is setup: his frame is a viewport grab from a different
+angle and zoom, and the scorer did not fit-scale the image. But the score does not support a "matches his shape" claim.
+To score properly: render my chest from his exact camera (lower, more side-on, wider in frame), then re-score.
