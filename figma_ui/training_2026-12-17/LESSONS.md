@@ -420,3 +420,14 @@ Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and
 - Lesson: build a header once with clean gradients and it reskins in one script. Keep a palette per theme (fire, battlepass, ice) instead of rebuilding.
 - Score: 7.5/10, same gaps as v1 (no painted fire texture, edges too clean).
 - Build: builds/gfxcomet-anime-header-v1b-battlepass.png
+
+## Tutorial: Airtame, rainbow pixel stud Shop (8/10)
+- Source: YouTube, Airtame, "How to make INSANE Shop UI in Roblox using Figma | FREE EXPORT", https://www.youtube.com/watch?v=1UAl_vH7g-I (final layout seen at 9:20). Note: the video also promotes a Figma to Studio plugin; I did not install or use it.
+- Style: retro pixel font (Press Start 2P for labels, Silkscreen Bold for the big title), rainbow header, stud and diamond textures, thick black outlines, translucent dark panel over the game.
+- Their process (summarised): frame with corner radius, dark fill at 50% opacity, black stroke so it doesn't blend in; header bar with a 7 stop rainbow linear gradient; flat drop shadow (blur 0) for depth; duplicate the shape without stroke and fill it with a tiled pattern image for the stud look.
+- My technique upgrade: generated the tile textures in code. A canvas in the Figma tab draws a 48px diamond quilt, a 32px square stud and a 40px baseplate stud, toBlob to PNG bytes, figma.createImage(bytes).hash, then use as IMAGE fill with scaleMode TILE. No downloads, fully my own, and reusable.
+- Pixel text recipe: white fill, black stroke OUTSIDE (4 to 8), DROP_SHADOW with radius 0 and offset y 3 to 7 for the chunky look. Big title letters placed one by one, each rotated a few degrees alternately.
+- Rotated text gotcha: Figma rotates around the top left corner. To rotate around the centre, set x = cx - (w/2 cos r + h/2 sin r), y = cy - (-w/2 sin r + h/2 cos r). Colour part of a string with setRangeFills (the green R on prices).
+- Scalloped badge: figma.createStar with pointCount 24 and innerRadius 0.9 reads as a scallop, 18 points at 0.86 is too spiky.
+- Gaps vs ref: their SHOP letters have a slight bevel, their header pattern is smaller and softer, and their basket is chunkier.
+- Build: builds/airtame-rainbow-shop-v1.png
