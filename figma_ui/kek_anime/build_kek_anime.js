@@ -12,7 +12,14 @@ const rpc = (m, p) => new Promise((res, rej) => { const b = JSON.stringify({ jso
     (r) => { let s = ""; r.on("data", (c) => (s += c)); r.on("end", () => { try { res(JSON.parse(s)); } catch (e) { rej(new Error(s.slice(0, 200))); } }); }); q.on("error", rej); q.end(b); });
 const TF = (deg) => { const r = deg * Math.PI / 180, c = Math.cos(r), sn = Math.sin(r); return [[c, sn, 0.5 - 0.5 * c - 0.5 * sn], [-sn, c, 0.5 + 0.5 * sn - 0.5 * c]]; };
 const fixG = (n) => { for (const k of ["fills", "strokes"]) { const f = n[k]; if (f && f.type === "GRADIENT_LINEAR" && f.stops) n[k] = { type: "GRADIENT_LINEAR", gradientTransform: TF(f.angle === 90 ? 90 : f.angle), gradientStops: f.stops }; } return n; };
-async function call(n, a) { if (a && a.nodes) a.nodes.forEach(fixG); const r = await rpc("tools/call", { name: n, arguments: a }); const t = r.result.content.map((c) => c.text || "").join("");
+async function call(n, a) { try { return await call0(n, a); } catch (e) {
+    // creates that time out still land: find the first created node by name instead of failing the build
+    if (!/took too long/.test(e.message) || !["create_nodes", "import_svg", "import_asset"].includes(n)) throw e;
+    const nm = (a.nodes && a.nodes[0] && a.nodes[0].name) || a.name;
+    for (let t = 0; t < 6; t++) { await new Promise((r) => setTimeout(r, 3000));
+      try { const f = await call0("find_nodes", { scope: a.parentId, name: nm, limit: 50 }); const ns = (f.nodes || []).filter((x) => x.name === nm); if (ns.length) return { id: ns[ns.length - 1].id }; } catch (e2) {} }
+    throw e; } }
+async function call0(n, a) { if (a && a.nodes) a.nodes.forEach(fixG); const r = await rpc("tools/call", { name: n, arguments: a }); const t = r.result.content.map((c) => c.text || "").join("");
   if (r.result.isError) throw new Error(n + ": " + t); try { return JSON.parse(t); } catch { return t; } }
 function idOf(o) { if (!o || typeof o !== "object") return null; if (typeof o.id === "string" && /\d+:\d+/.test(o.id)) return o.id;
   for (const k of ["node", "nodes", "created", "result", "results"]) { const v = o[k]; if (v) { const r = idOf(Array.isArray(v) ? v[0] : v); if (r) return r; } } return null; }
@@ -116,8 +123,7 @@ const TIER = [["#E0305A", "#5A0F22"], ["#F8B655", "#6B3A08"], ["#B6FF52", "#2F5A
       <linearGradient id="wv" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.72"/><stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.62"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.3"/><stop offset="0.74" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
       <linearGradient id="sl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
       <radialGradient id="sb"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs>
-      <path d="M${P(0, 0)} L${P(178, 0)} L${P(150, 58)} L${P(0, 58)} Z" fill="url(#wv)"/>
-      <path d="M${P(188, 6)} L${P(207, 6)} L${P(183, 58)} L${P(164, 58)} Z" fill="url(#sl)"/>
+      <path d="M${P(0, 0)} L${P(197, 0)} L${P(197, 58)} L${P(0, 58)} Z" fill="url(#wv)"/>
       <ellipse cx="${(95 * sx).toFixed(1)}" cy="${(50 * sy).toFixed(1)}" rx="${(70 * sx).toFixed(1)}" ry="${(9 * sy).toFixed(1)}" fill="url(#sb)"/></svg>` });
     await call("create_nodes", { parentId: face, nodes: [{ type: "RECTANGLE", name: "SideDeepen", x: 0, y: 0, width: w, height: h, blendMode: "OVERLAY",
       fills: { type: "GRADIENT_LINEAR", gradientTransform: [[0.988, 0.156, 0], [-0.156, 0.988, 0.08]], gradientStops: [{ position: 0, color: "#00000000" }, { position: 1, color: "#0000002E" }] } }] });
