@@ -290,3 +290,13 @@ Recipe:
 - Toggle "OFF": washed pink tile (#ffc6c0 > #f2a7a2), white label with a muted stroke.
 - Stepper: red minus tile, dark purple value box with #8835bb border, gold plus tile.
 - Rule of the pack: every panel shares one shell (black border, checker body, 52-56px gradient header with stripe sheen and a faded watermark of its icon, breakout icon top-left, pink X). Only the header colour and icon change per panel. Build the shell once as a component.
+
+## Pack study 14: RoAssets Season Pass panel
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:21.5). Build: builds/roassets-seasonpass-v1.png. Self score 8/10.
+- Same shell as the other panels, header swapped to yellow (#ffe24a > #fed21d > #fac92a > #f6ad11 > #c57912, edge #8c5722) with a gold ticket breakout icon.
+- Grid: yellow column-header tiles (Lvl., 6..10), a row label cell on the left (FREE blue tile, PREMIUM peach-to-orange tile with a crown), then 96x88 item cells with 3px gaps. Free cells are grey glass, premium cells are brown glass, so the tier reads at a glance.
+- Each cell: small white label on top with a dark stroke, the item render centred, a green check bottom-right. Claimed cells get a 22% black dim, not a colour change.
+- A half-cut column on the left sells "this scrolls" better than a scrollbar alone. Keep the thin scrollbar under the grid too.
+- Footer bar: "Lvl 100" with the number in gold, a white XP bar with an orange fill, then gold SKIP and green CLAIM tiles.
+- Recolouring image clones (tickets, cash): tint with a COLOR blend layer over a masked clone instead of editing fills. Works on PNG rects and vectors alike.
+- Gap left: the item renders. The pack uses painted 3D clover, cash stack, wheel and mystery box. Mine are flat-ish clones. Next time pull renders from a free pack or ui-resources instead.
