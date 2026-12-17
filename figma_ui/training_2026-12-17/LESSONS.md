@@ -351,3 +351,12 @@ Build: builds/roassets-shop-v1.png (Figma page Tutorial 13, frame "Shop v1").
 - Footer: a darker strip across the panel bottom with the restock timer in orange. It reads as part of the panel, not a separate box.
 - Thin scrollbar on the right edge, track darker than the body, grey thumb.
 - Gaps: my crate is a tinted clone and paler than the pack's glossy orange box. The robux coin icon is a tinted stand-in.
+
+## Pack study 20: RoAssets Send a Gift popup over the Store (7.5/10)
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:06).
+Build: builds/roassets-sendgift-v1.png (Figma page Tutorial 13, frame "Send a Gift v1").
+- A child popup sits on top of the parent panel with no dim layer. The pack relies on the popup's strong colour and its drop shadow to separate it, so don't add a dark overlay just because it's a modal. I added one first and it made the build less like the reference.
+- Popup recipe: dark purple outline, vertical purple gradient (#de2bff to #b40af9 to #8a0af2), a faint white checker at about 35%, a 2px white inner top line, then a black drop shadow offset down.
+- Layout: gift icon and title top left, a small red X top right (smaller than the parent panel's X), a "Gifting: VIP" line, a darker inset search bar, and an empty state line centred in the body.
+- Error toast: red text with a dark outline on a dark band that fades out at both ends (a linear gradient with alpha 0 at the edges), placed right above the panel header.
+- Gaps: my popup X is too big and too red, and the store behind isn't scrolled to the VIP section like the reference.
