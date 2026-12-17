@@ -492,3 +492,16 @@ Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select
 - Background: radial rays from the wheel centre plus a hard diagonal split, red left and near-black right, with bright red slabs and a thin paper line crossing the dark side. Rays need to be faint on the dark side (I put a 50 percent dark overlay above the rays but below the slabs).
 - Ransom words over a busy background need every letter on its own tile (paper tile + black letter, first letter red tile + paper letter). Letters without tiles disappear.
 - Gaps vs ref: placeholder figures instead of rendered emote poses, smaller chibi head than the ref.
+
+## Study 29: RoXplode clean neon HUD button (8/10)
+Source: RoXplode, "How to make Clean HUD Buttons on Figma | ROBLOX UI", https://www.youtube.com/watch?v=Pq5SDrDsAq8 (ref frame 0:08, steps sampled at 1:00, 2:30, 3:20, 4:10, 7:30, 10:00, 12:20)
+Build: builds/roxplode-clean-hud-button-v1.png (Figma page Tutorial 13, frame "RoXplode clean HUD button v1")
+- Layer order the video uses: background first, then an outer stroke rect (stroke Inside), then the dark panel, stripes, stars, corner brackets, dot pattern, icon, label.
+- The rim is a flat light blue (#5EC6F2-ish) at about 4.5% of the button size. No dark gap between rim and panel; a thin dark inner line is enough.
+- Stripes: two wide, slightly lighter diagonal bands (about 20% and 17% of width) slanted like "/", each with a thin darker line on its right edge. Built as clipped polygons instead of rotated rects so the slant is exact.
+- Dots: halftone fields that fade from the top-left and bottom-right corners toward the middle (dot size scales with distance). Never a flat even grid.
+- Corner brackets: only top-left and bottom-right, long arms (about 30% of size), tiny corner radius, round caps, pale blue (#BDE8FB).
+- 4-point stars: flat colour, fat arms (quad curves with control at 26% of radius), slightly rotated, a big plus a small one in opposite corners.
+- Variants: same frame, swap the hue set (rim, panel top/bottom, dot, bracket, star) for green, gray and gold. Icon is white-to-tint gradient with a coloured glow and a 1px dark drop. Label (Lilita One, white, dark outside stroke) straddles the bottom rim.
+- Gotchas: figma.createVector() comes with a default black stroke, so set strokes=[] on every fill vector. Build gears by unioning a circle with rotated teeth rects (rotation via relativeTransform around the centre), then subtract the hole.
+- Self-score: main button 8.5 vs ref (shape, rim, stars, brackets match; dots a bit dense, stripes slightly too visible). Set of four 8 (my own extension of the video's final Profile/Store/Settings row).
