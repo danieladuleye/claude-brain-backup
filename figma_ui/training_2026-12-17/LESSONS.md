@@ -400,3 +400,15 @@ Build: builds/roassets-rainbowstore-v1.png. Score 8/10.
 - New library icon: glossy cash stack (isometric slab, paper edge lines on the sides, yellow strap wrapping top and side, gloss sliver on the top edge). Also swapped into the X2 Money slot on all 11 HUD frames.
 - Gotcha: cloning a tinted image group (image + COLOR blend layer) into a new parent broke the blend and rendered a flat blob. Build real vector icons instead of cloning tint groups.
 - Gaps: REF has a soft sunburst behind the bow and a red basket breakout icon (mine reuses the backpack).
+
+## Tutorial: anime header UI, fire style (gfxcomet)
+Source: gfxcomet, "how to design an anime header ui (full tutorial)", https://www.youtube.com/watch?v=wRs0udbxiyY (27:37, Photoshop). Chapters: 0:00 constructing the layout, 1:16 base coloring, 4:45 shading and depth, 7:28 creative elements, 11:00 detailing and glow, 17:04 final touches, 23:19. Final frame studied at 26:38. Also at 0:02 a purple Battlepass header example (same technique, other palette).
+Build: builds/gfxcomet-anime-header-v1.png and -detail.png (Figma page Tutorial 13, "Anime header v1"). Score 7.5/10.
+Process from the video, translated to Figma vectors:
+1. Silhouette first, in white: one long slab with a concave left end, a thin tapered blade above it, a hooked wing on the right, and a dark crescent slash cutting between them. Several separate fragments, not one shape, is what makes it read "anime".
+2. Base colour: horizontal gradient deep red to orange to yellow, bright yellow inner edge (stroke INSIDE) and an orange outer glow (drop shadow, 0 offset, radius ~20).
+3. Shading clipped inside the shape (Figma: mask group): red band through the middle with layer blur, light at the top, 3 to 4 white diagonal streaks at -35 degrees (~20% opacity), white rim along the bottom edge.
+4. Creative elements: thin flame swooshes that cross the edges. They must taper to a point at BOTH ends (path ends at its start point) and fade to 0 alpha at both ends of the gradient, otherwise they look like bananas.
+5. Detail: thin wavy heat lines inside the shape at ~28% (stands in for his ripple and grunge textures), embers (tiny glowing dots, clustered under the banner), a 4-point sparkle star with double glow on the left end.
+6. Panel: black rounded rect, edge stroke with a gradient that is bright cream at the ends and dim in the middle, plus a soft orange glow rising from the bottom.
+Gap vs REF: his fire texture and burnt ragged edges come from smudge brushes and grunge overlays in Photoshop. In Figma the next step would be a ui-resources.com fire or grunge texture clipped in with Color Dodge or Overlay.
