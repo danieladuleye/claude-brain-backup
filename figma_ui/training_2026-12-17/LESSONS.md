@@ -473,3 +473,12 @@ Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select
 - Stickers (WHO IS NEXT?, PICK ONE) are ransom text on bordered paper pads.
 - Big vertical outlined title reads top to bottom (rotation -90), and a thin black edge strip carries repeated small text.
 - Gaps vs ref: the ref character is a 3D render, mine is a flat blocky placeholder; ref ransom letters are wilder (outlined glyphs, more fonts); I swapped the kanji for letters because no CJK font loaded.
+
+## Pack study 27: AssetDesk comic style main menu (7.5/10)
+Source: AssetDesk, "Roblox Anime UI Kit: comic style main menu, character select and emote wheel", https://www.youtube.com/watch?v=aW6CpiUEjtQ, frame 0:03. Build: builds/assetdesk-comic-mainmenu-v1.png (my own text, placeholder chibi character, generic star emblem instead of the seller's logo).
+- Same kit language as the character select, but the halves swap: red curtain on the left (vertical stripes made from transparent-black-transparent gradient bars every 38px plus a thin light highlight), black and white zigzag starburst on the right.
+- Zigzag burst: 26 concentric 16 point stars, radius step 34, inner ratio 0.8, alternating black and paper fills. Fewer, fatter rings (my first try, step 62) looked clumsy. Dense thin rings is what sells it.
+- Selected menu item = white card with black ransom letters, sitting on a black slab on a jagged red burst, with a red arrow pointing in from the right. Unselected items = white ransom letters on black chunks, alternating 1.5 degree tilts.
+- Boundary between halves is a black band plus a red line, both diagonal.
+- Black character parts vanish on the black zigzag. A thin paper coloured outline (2.5 to 3px, outside) on the hair, hoodie and arms fixes it.
+- Gaps vs ref: the chibi is a flat placeholder vs a 3D render, and the ref's ransom letters have more font variety.
