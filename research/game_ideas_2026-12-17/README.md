@@ -52,3 +52,13 @@ Daniel said the v5 ideas had been done many times and that players won't click n
 - Pick: win cars from port containers, then race them on a 201m strip. Watch list: decorate a room, footballers, animals (banned list).
 - Leif (l_eif) lessons in leif_notes.md. His front page stream wasn't found; asked Daniel for the link.
 - Report: Roblox ideas failed copy check.md
+
+## Dec 17 v7: progression check and an animal pick
+
+Daniel wants visible progression and a loop that isn't repetitive, and he opened animal ideas back up.
+
+- The charting "For Animals" games share one loop: fixed line, catch goes into a pen slot that earns, train range, better tool, farther zones. New zones and admin abuse events keep them fresh.
+- Progression check: something on your plot gets visibly bigger; sessions differ through luck, choice, skill or other players; goals for day 1, 7 and 30; weekly zone updates.
+- New top pick: net sea animals for your own aquarium (Throw a Net for Sea Animals 832 and breaking out, Grow an Aquarium 1,941 after 5 months). Cars pick is second.
+- Closed animal lanes: lasso, ride, dart, dinosaurs, dragons (12 tries each, none over 213).
+- Report: Roblox ideas progression check.md
