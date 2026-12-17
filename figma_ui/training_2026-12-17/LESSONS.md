@@ -117,3 +117,19 @@ Frame recipe (cartoony simulator style):
 - Toggle ON and main CTA: lime #d8fb55 to #6ac621 with dark green lip.
 
 Gaps: crown shape thinner and spikier than the ref; header watermarks too faint; Fredoka Bold is lighter than the ref's Fredoka One look; ref body leans slate blue.
+
+## Frames study 2: stud style frame (Fury_UI "New Stud Ui"), v1, self score 8.4
+
+Source: Fury (@Fury_UI) on X, "New Stud Ui, what can i improve?", Nov 22 2026, https://x.com/Fury_UI/status/2124390774972481763 (public image, media HXtaC6_bUAAux98).
+Rebuilt: the Hatch EGG frame (header, close, stud panel, Possible Pets pill, 3 pet slots with placeholder cube pets, Auto Hatch / Hatch x1 / Hatch x3). Figma page "Tutorial 13 - Frames study".
+
+Stud style recipe:
+- Stud tile: 36px canvas tile, one 24px rounded square (r5) with a white 10% face, a 2px white 35% stroke on the top and left edges, and a black 22% copy offset 2px down right. Tile it at 0.42 to 0.5 scale over gradients (header, panel, close, buttons). Keep it subtle on light panels (about 60%).
+- Header: wide pill bar (r22), sky blue #28bbfa to #0293dd, 1px lighter line above a darker lip #007fbd, 4.5px black outline. Eggs sit left and right of the title and the title overlaps them.
+- Close: big red rounded square (#ff4d63 to #c8121f) with studs, dark red lip, huge white X with 5px black stroke.
+- Body: black at about 80 to 60% (fades lower so the scene shows through), squared top, rounded bottom r26, 4.5px black outline.
+- Content panel: light stud panel, near white #eef6f6 at the top to strong blue #1188fb at the bottom, 4.5px black outline, small radius.
+- Buttons are flat bricks, not pills: r3, white top line, a lighter band just above a darker bottom edge (inverse bevel), studs at 50%.
+- Rarity text uses gradient fills (Legendary gold, Rare magenta, Common grey) under the white name and percent.
+
+Gaps: pets are simple cube placeholders (the ref uses detailed cube pets); my body is darker than the ref's see-through slate; my button text stroke is heavier than the ref.
