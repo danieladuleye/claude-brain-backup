@@ -229,3 +229,17 @@ Measured recipe (pixel sampled):
 - Chevron bar: hexagon pill, pale olive gradient (#eef6d7 highlight, #a9b380 body, #485028 shadow band), dark #394015 chevrons every 18.4px with a 1px light drop line. Outer hexagon outline plus lines out to two small squares.
 - Hotbar: [ ] brackets, 10 slots 65x66, pitch 73.6, chamfer TL/BR 11, near-black olive gradient (#2a2d24 to #0a0c09), selected slot lighter (#4e5541 top) with a brighter 2px border and gold mono label. Pentagon number tabs under each slot.
 - Lesson: in sci-fi HUDs the "detail" is mostly 1px outlines offset from the main shape (double frames, end caps, terminals). The main shapes stay simple.
+
+## Style study 9: pixel grunge Inventory (joshua, Kek inspired), v1, self score 7.6
+
+Source: joshua (@j9shwa) on X, "first pixel ui ever in my life inspo @kekuzav made in figma", Feb 18 2026, https://x.com/j9shwa/status/2024290663731179926 (public image, media HBe5oVNWsAAjOWy, 1199x649). Found via X media search "pixel ui roblox figma".
+Build: builds/pixel-grunge-inventory-v1.png. Figma page "Tutorial 13 - Frames study", 1:1 at 1199x649. Everything is vector; items, character and background are my placeholders.
+Recipe:
+- Torn paper frame: three jagged polygons. Black outline (amp 5), white paper edge (amp 4, 2.5px steps), then the gray body inset 5px (amp 2.2). Generate the jag by walking the rect perimeter in small steps and pushing each point out by a seeded random offset.
+- Body: radial gray #6a6a6a center to #3e3e3e edge, plus Figma NOISE effect (MONOTONE, size 1.2, density 0.6, black 35%). Noise is what sells "grunge". Effect object takes type, noiseType, noiseSize, density, color, visible (no blendMode key).
+- Blood: seeded splatter = 4 to 8 irregular core blobs plus 50 to 90 tiny specks thrown outward, #6b1717 at 88%, a darker core pass, clipped to the panel body by a mask (mask must be the bottom child of the group).
+- Pixel fonts available in Figma: Pixelify Sans (Bold for title and labels), Silkscreen, Press Start 2P, Jersey 10 to 25, Tiny5, VT323, Micro 5, Handjet.
+- Title: Pixelify Sans Bold 42, white, 3px black outside stroke, 3px hard drop shadow (radius 0).
+- Tabs: grungy torn smudge behind the word. Active is a white smudge with dark text; inactive is a near-black smudge with white text and black outline.
+- Slots: 64x65, black 2px, inner 1px #bebebe rim, dark gradient, items fill the slot. Green check badges overlap the top-right corner.
+- What I lost: the ref uses painted art (mountain painting, armor renders, avatar render). Vector placeholders score low on those. Next time drop in real free renders or ui-resources art and keep vectors for frames, tabs and type.
