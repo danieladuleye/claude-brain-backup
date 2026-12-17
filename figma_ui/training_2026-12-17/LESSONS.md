@@ -541,3 +541,15 @@ Build: builds/brainrot-pack-settings-hud-v1.png (Figma page Tutorial 13, frame "
   - A soft blurred light blob behind each reward (white, 40% opacity, 18 blur) is what makes the ref crates pop. Without it they look pasted on.
   - Keep the window fully inside the frame with a margin; letting the left column bleed off the edge cut the tier tickets in half.
 - Still weak: crates are flat isometric boxes, the ref uses rounded glossy blocks; header lacks the ref's darker diagonal band.
+
+## Vault icon library (from now on, no more hand drawn icons)
+- Source: danieladuleye/roblox-assets-vault, "UI and Icons/Downloaded Free Kits/dev-supply-facet-icons.zip" (dev-supply free facet icon kit, 24 SVGs on a 256 canvas, navy #0e0c36 outline). Read only, the vault is never modified.
+- Figma: locked frame "Vault icons (dev-supply facet, roblox-assets-vault)" on Tutorial 13. Each icon is a component named vault/<name>; builds use instances.
+- In the library now: coin, diamond, star, clock, sword, target, hammer, book-clover, cursor, arrows-ring, luck (green), luck-gold and luck-diamond (recolored from the green luck with the kit's own gold and blue ramps), egg-clover, chest-diamonds.
+- How they got in: SVG polygons rebuilt as Figma vectors, one vector per facet. Each facet gets a 1.2px stroke in its own fill colour so no hairline seams show between facets.
+- Recolor trick: the kit uses fixed 8-step ramps (green 0f4c2b..e4ffc0, gold 7f2713..fffbe0, blue 0f2e76..e6f8ff). Swapping ramp for ramp gives clean colour variants of any icon.
+- Placement: icon at about 75% of the tile, breaking 4px out of the top edge, label still on the bottom. Reads far more premium than flat hand drawn glyphs.
+
+## Rework: Brainrot pack settings + HUD v2 (vault icons)
+- Build: builds/brainrot-pack-settings-hud-v2-vault-icons.png. Store = vault coin, Index = book-clover, Rebirth = arrows-ring, Rewards = chest-diamonds.
+- Invite and Trade still use my hand drawn glyphs and now look obviously weaker next to the kit icons; the kit has no person or swap icon. Next: find a free person/trade icon in the vault or kit before redrawing.
