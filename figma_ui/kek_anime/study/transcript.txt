@@ -1,0 +1,387 @@
+[00:00] Hello guys, welcome to another tutorial.
+[00:02] My name is Kek and today in this video
+[00:04] I'm going to be showing you how to
+[00:05] create this anime UI [music] in Roblox.
+[00:08] I'm using the software Photoshop.
+[00:09] However, you could use Figma, Affinity
+[00:11] or other softwares that you'd like.
+[00:13] Remember, do you have to follow step by
+[00:15] step? Don't miss out on any part of this
+[00:17] video. Also, this video can be a bit too
+[00:19] fast or slow, so please use this
+[00:21] playback speed modifiers to speed it up
+[00:23] or slow it down for your own viewing
+[00:24] comfort. Um, there's also a lot of
+[00:26] zooming in and out in this video, so you
+[00:28] might feel some sort of epilepsy issues
+[00:30] or some sort of dizziness, so please
+[00:32] slow it down or speed it up however
+[00:33] you'd like. I've also linked some
+[00:35] chapters in the description of this
+[00:37] video, so please use them as well. And
+[00:40] leave some comments if you have any
+[00:41] questions and I'll get back to you. So
+[00:43] anyways, let's get right into the video.
+[00:48] Starting off, I'm just creating some
+[00:49] random shapes, seeing what looks nice.
+[00:51] It's going to be the core foundation of
+[00:53] our UI. And you just have to play around
+[00:56] with it. See what [music] works. And
+[00:59] yeah, this all comes from experience or
+[01:01] some references. [music] It's nothing
+[01:03] complicated. Just a lot of mixing and
+[01:05] matching here and there, creating some
+[01:07] random shapes, blending, adding colors
+[01:09] and gradients and whatnot, seeing what
+[01:12] works. So yeah.
+[01:24] In this portion of the tutorial, I've
+[01:26] started using some inner glows and outer
+[01:28] glows and just all the blending options
+[01:30] that Photoshop has available so that I
+[01:32] can create this sort of texture or the
+[01:34] style that I want. Um some of the best
+[01:38] blending modes for these inner glows and
+[01:40] outer glows is overlay or color dodge or
+[01:43] linear dodge and and there's a lot of
+[01:45] other um options. Just using the proper
+[01:48] angles and color tools and gradients and
+[01:52] just having a good sense of color is
+[01:54] very important for this part of the
+[03:45] So, here I've just pretty much finished
+[03:47] [music] the entire um outline. line and
+[03:50] you know stylizing the outline of the
+[03:52] core foundation of the UI. And now I'm
+[03:56] going to get started on the search bar.
+[03:58] As you can see, just going to make like
+[04:00] a black layer, black rectangle, and then
+[04:03] lower the opacity on that [music]
+[04:04] rectangle. Now I'm making the search
+[04:06] icon. You can also use this um [music]
+[04:09] you can find it on Google or somewhere
+[04:11] else, but I can just create it myself
+[04:12] cuz it's pretty simple to make. Um, you
+[04:15] can also just write some text to the
+[04:17] right side of it, like a placeholder
+[04:19] search, um, text and then play around
+[04:22] with random stuff. I've just added a
+[04:24] render from a online search on Google.
+[04:28] Um, you can use any render that you
+[04:30] want. I think this one was taken from
+[04:32] anime last stand or some other game. I'm
+[04:35] not sure which one, but I just Googled
+[04:36] it. So, yeah. Um, now I'm going to get
+[04:39] started on the top header. Um, I've just
+[04:43] made a random shape, warped it around,
+[04:45] and now I'm using the pen tool to
+[04:47] somehow sketch a nice little looking um,
+[04:51] sharp header, and [music] I'm still
+[04:53] refining it, seeing what's going to look
+[04:55] nice, stretching it around, distorting
+[04:57] it. And I think this is what I decide
+[05:00] on. Not exactly sure, but
+[05:03] um, yeah, that's pretty much it for
+[05:04] headers. You just have to play around,
+[05:06] see what works. Now, I'm still refining
+[05:08] it. And that's my [music] final
+[05:09] silhouette of the header, I think. And
+[05:13] now I'm just putting in the um
+[05:16] designs. Some small effects here and
+[05:19] there. Going to see what looks nice. Um
+[05:21] they will be warped around, distorted.
+[05:24] And yeah, that's pretty much it. Nothing
+[05:27] more to really say about it. It's not
+[05:29] difficult. This is just uh timeconuming.
+[05:33] You have to put thought into it. Yeah,
+[05:35] I'm still just moving around the shapes
+[05:37] that I put inside of it. Now I'm adding
+[05:39] gradients to it. Little shine effects
+[05:41] here and there that I kind of remove
+[05:42] later on in the video cuz I didn't like
+[05:44] them. But yeah, it's just in general
+[05:48] going to be all of this stuff where I
+[05:50] experiment [music] with different
+[05:51] things, adding different um textures
+[05:53] from my free UI pack that you can find
+[05:56] in the description and all these sort of
+[06:00] different techniques that I've learned
+[06:02] over the course of my Photoshop journey.
+[06:06] So yeah,
+[07:28] I just wanted to point out how I'm
+[07:29] playing with so many different textures,
+[07:31] [music] like anything that most people
+[07:33] don't even think about using. It's just
+[07:35] so that we can maybe stumble upon
+[07:37] something insane that people have never
+[07:40] done before. Um, I've never seen a
+[07:42] texture like this being used in [music]
+[07:43] a header like the one that I'm doing
+[07:45] right now, this little claw icon or
+[07:46] whatever this is. And yeah, I just put
+[07:49] it there and then I duplicated it and I
+[07:52] clipped it to the header and I made sort
+[07:54] of a reflection of it and then a shadow
+[07:56] and it looks beautiful. And then we can
+[07:58] also import the header separately on top
+[08:01] of the original UI and then put it on
+[08:03] top of the search bar to make it look
+[08:06] like it's going on top of it which looks
+[08:08] really nice as [music] you can see. So,
+[08:10] it's just going to be a little z-index
+[08:12] thing in studio. And yeah, now I'm
+[08:15] playing around with different colors on
+[08:17] the header, seeing what looks nice. Um,
+[08:19] later on in the video, I probably remove
+[08:22] these extra colors, like the yellow and
+[08:24] green ones on the left and right sides.
+[08:26] But, nonetheless, they still look
+[08:28] beautiful. So, if you would like to keep
+[08:29] them, you're very free to do so.
+[09:06] The text was looking a bit off to me
+[09:08] personally. So, what I've tried to do is
+[09:10] I've tried to change the color of it
+[09:11] from the generic white and black that
+[09:14] you see on most anime UIs to completely
+[09:17] black. And yeah, I did an I basically
+[09:21] inverted the colors. Instead of making
+[09:23] it white text and then a black stroke, I
+[09:26] changes to a black text and a white
+[09:27] stroke. Um, it's not purely black and
+[09:30] white. As you can see, the text color is
+[09:33] around the same as the color of the
+[09:36] background of that main UI. So, it all
+[09:39] looks very consistent and beautiful. And
+[09:41] now I'm just going to be filling in the
+[09:43] descriptions on the left and right sides
+[09:45] for the units. And we're going to see
+[09:47] what looks nice and adorable. Um, the
+[09:50] main idea is to make sure that it's not
+[09:52] only good for um UI, but also for UX.
+[09:57] However, in this video, just because I
+[09:59] wanted to get this style across, I've
+[10:01] not focused on UX as much. Um, there
+[10:03] will be some problems with this specific
+[10:06] UI UX when I'm done with it. But
+[10:09] remember that this is only [music] for
+[10:12] learning how to replicate the style of
+[10:14] the UI, not per se the um UX. So yeah,
+[10:20] I've also made these vectors um in
+[10:23] [music] the past or I've somehow photo
+[10:26] batched them together, you know, colored
+[10:28] them from simple icons or maybe got them
+[10:31] from a free vector pack on Pinterest or
+[10:34] anywhere else. So in this video, pretty
+[10:37] much every vector that you're going to
+[10:38] see is something that I created a long
+[10:40] time ago or something else. But yeah,
+[10:43] that's where the vectors come from.
+[10:44] However, you could use some um free
+[10:46] vectors that we have available in our
+[10:48] Discord server, discord.gg/uguen.
+[11:28] Heat. Heat.
+[11:43] I've now started working on the close
+[11:45] button of this UI. You're going to see a
+[11:47] lot of experimenting going on in this um
+[11:50] specific button. Um that's how it is
+[11:52] with pretty much all aspects of your UI.
+[11:55] You shouldn't be trying to get it all
+[11:57] done [music] with within um you know a
+[11:59] few days or anything. Just take your
+[12:01] time with it. Enjoy the process. Um
+[12:05] don't let yourself be restrained by
+[12:08] anything. Your entire creative process
+[12:10] should feel very interesting, full of
+[12:13] passion and creativity. It's not you
+[12:15] know you [music] feeling sad or
+[12:19] restricted to anything.
+[14:21] Now creating the extra buttons next to
+[14:24] the search bar like the sorting button
+[14:26] or the filter button.
+[14:28] It's just going to be like a rectangle
+[14:30] with some curving and then trying out
+[14:33] different effects, making glow on it. As
+[14:35] you can see, I'm trying to make it look
+[14:38] very pristine and elegant. And [music]
+[14:40] yeah, now I'm making the filter icon.
+[14:43] It's just pretty much some shapes. And
+[14:44] then, you know, I've made it black. And
+[14:47] then I've added a sort of stroke to it.
+[14:49] And then I've changed the mode of that
+[14:51] stroke to overlay. Now it looks like
+[14:52] it's part of that entire button. that
+[14:55] looks like a sort of art piece itself.
+[14:58] I'm now adding like the unit inventory
+[15:00] capacity, how many units the player has,
+[15:03] and I'll be playing around with its
+[15:04] position a lot. I'll be moving [music]
+[15:05] it right, left, bottom, up, and down,
+[15:08] just seeing what looks nice. So, yeah,
+[15:10] that's pretty much going to be the
+[15:12] entire thing for the next few minutes.
+[16:11] As you can see, now I'm creating like
+[16:12] different effects on the main UI on the
+[16:14] left side And it's just going to be like
+[16:17] these stripes or shine effects to see so
+[16:19] if something looks nice. And it really
+[16:21] depends. I might really reduce the
+[16:23] opacity or I might, you know, make it a
+[16:26] bit brighter.
+[18:48] I'm now starting to create the buttons
+[18:50] for the UI. They're going to be used
+[18:52] everywhere. Um, for example, the unequip
+[18:55] all or equip best buttons [music] for a
+[18:57] TD games inventory. And yeah, I've just
+[19:00] made a basic shape. Now I'm cutting it
+[19:02] out, seeing if it looks nice, putting
+[19:03] text on top of it. I added a gradient
+[19:06] overlay to it and then I added an inner
+[19:08] glow. And yeah, now I'm just carving out
+[19:11] some nice little glows to see if the
+[19:14] shine is going to look nice or if I can
+[19:16] make it look more crystalline or
+[19:18] crystallized or make it look more
+[19:20] clickable in a sense. Anything that's
+[19:23] more glowy or bright is tend to get more
+[19:27] clicks and everything that is like dark
+[19:30] and contrasted is good for like dramatic
+[19:32] stuff but not for buttons which is what
+[19:34] most of UI is about anyways. So yeah,
+[19:37] I'm still just trying out different
+[19:38] things. Um adding outlow to it to give
+[19:41] it a sort of a shine effect so that
+[19:42] people would want to click on it. And
+[19:44] yeah, it's all again experimental stuff.
+[19:46] You just have to keep experimenting with
+[19:48] what you like and what you don't. And if
+[19:50] you decide on something looking nice,
+[19:52] then stick with it. And yeah, I just I'm
+[19:56] going to duplicate these buttons now and
+[19:58] change their colors. So I can just use
+[20:02] the human saturation modifier in
+[20:04] Photoshop. Your application might have
+[20:06] something similar like an adjustment
+[20:08] layer. So yeah, it's not complicated
+[20:10] stuff. Just keep your mind easy and
+[20:12] simple and go with the flow.
+[20:53] Heat. Heat.
+[21:15] I'm now creating the statistics of this
+[21:18] unit on the right side. As you can see,
+[21:20] I'm going to be using the vectors that
+[21:21] I've created before a long time ago. And
+[21:24] yeah, I'm just going to be resizing them
+[21:26] and sharpening them or making them
+[21:28] smoother and then putting text next to
+[21:30] them. I'm using the font monserret extra
+[21:33] bold which is my favorite text on Roblox
+[21:35] [clears throat] and pretty much
+[21:36] everywhere else. And yeah, it's just
+[21:38] going to be like this entire thing with
+[21:40] experimenting and whatnot. Now, um what
+[21:42] you're going to do or what I'm going to
+[21:44] do is I'm going to remove the
+[21:46] transparency of the boxes. [music] And
+[21:48] then I'm going to add a sort of a sort
+[21:51] of a stroke that I can also add a
+[21:53] gradient on. So, a gradient on the color
+[21:56] beneath the main container and then a
+[21:59] stroke and then a gradient on top of
+[22:01] that stroke as you can see now.
+[22:04] So, I'm going to make the vector bigger
+[22:06] than the box itself to give it a sort of
+[22:08] a nice cartoony dynamic look. Add a
+[22:10] little tear label on top. And now I'm
+[22:12] adding a gradient on the stroke that I
+[22:14] mentioned before and a gradient on the
+[22:16] color beneath. And then I'm just going
+[22:19] to go ahead duplicate it and position it
+[22:21] properly. And then I'm going to change
+[22:24] the color of the other containers and
+[22:26] the other strokes to make it all um very
+[22:31] versatile and sort of nice on the
+[22:33] viewer. So yeah,
+[24:43] Now I started working on the Unix list
+[24:45] on the left side inside the container.
+[24:47] There's just going to be boxes [music]
+[24:49] with curves on them um with strokes and
+[24:52] a little white outline on them. That's
+[24:54] going to be for selection. If you're
+[24:57] scrolling through the frame in gaming
+[24:59] while you're playing the game, you can
+[25:01] click on it or hover on top of it for
+[25:03] this white selection [music] sort of
+[25:05] outline to come on top and give it a
+[25:08] very nice sort of effect to make it more
+[25:11] bouncy [music] or enjoyable to use.
+[25:46] So, um, right around now, my entire PC
+[25:50] crashed out of nowhere. And then when I
+[25:52] tried to open up the file, it gave me
+[25:54] this error that you can see on your
+[25:56] screen. I tried everything and it just
+[25:58] didn't work out. So I'd recommend every
+[26:00] single person to remember to always
+[26:02] autosave and whatnot. Um since I lost
+[26:04] the file, I felt very sad because I was
+[26:06] also going to give it away. But hence I
+[26:09] just went with a screenshot that I had
+[26:12] saved. So here it goes.
+[27:44] From here on, I'm just adding some
+[27:46] [music] text to the um units boxes. And
+[27:51] the main thing that we have to
+[27:53] understand when we're making actual UI,
+[27:55] not like a showcase UI like this one,
+[27:57] [music] is that you want the text to
+[28:00] have enough space to scale easily if
+[28:04] there's a very big name to be written.
+[28:06] For example, I'm putting something like
+[28:08] X assassin, right? But if you were to
+[28:11] put something [music] more longer, for
+[28:13] example, the ultimate executioner or
+[28:16] something like that, you would have to
+[28:18] put it uh you would have to make the
+[28:20] text in a way that it would work even
+[28:23] with a long name sort of. So what you
+[28:25] can do is make it a bit smaller. um
+[28:28] remove or reduce this uh number of units
+[28:31] in a row or like a column from six to
+[28:35] five so [music] that you can make the
+[28:37] boxes a bit bigger and then you will
+[28:38] have more room to make the text also a
+[28:41] bit bigger. So yeah, that's probably
+[28:43] your best bet. Apart from that, um you
+[28:47] have to put the vectors in a very sweet
+[28:50] position so that they don't collide with
+[28:52] the text and whatnot, which is going to
+[28:55] look very bad or give it a very bad um
+[28:57] sort of look. Yeah, that's pretty much
+[29:00] all I'm doing here. I'm going to
+[29:01] duplicate the rows that I've made and
+[29:04] I'm going to change [music] the colors
+[29:06] of them or the gradients of them. Um
+[29:09] highlighting different tiers or rarities
+[29:11] of the units. For example, the top one
+[29:12] is mythical, second one is legendary,
+[29:15] third one could be uncommon or so on.
+[30:10] So guys, now I'm done with my UI. Even
+[30:12] though I lost the file, I still have
+[30:14] like the units file at least that I made
+[30:16] on top of a lowquality screenshot. And
+[30:20] yeah, if you felt like a sort of drop in
+[30:22] quality, that's just because I lost the
+[30:24] file. And um yeah, this is the final
+[30:27] result and it came out very nicely. Um,
+[30:30] I would like to highlight the fact that
+[30:32] I will indeed still be giving away the
+[30:34] UI that uh the file included and
+[30:37] everything. It's because a very sweet
+[30:39] friend of mine recreated the entire UI
+[30:41] for me in Affinity. So, we're going to
+[30:44] be putting it up on our Gumroad for
+[30:46] sale. Please join our Discord server,
+[30:51] You can learn a lot of new stuff there
+[30:52] and we have a lot of resources which
+[30:54] will help you a lot. So, yeah. Um, good
+[30:57] luck guys and remember that this is not
+[31:00] something that you can learn overnight.
+[31:02] You will have to spend hours and days
+[31:04] into your craft until you can completely
+[31:07] master it. And yeah, good luck and see
+[31:10] you soon. Bye-bye.
