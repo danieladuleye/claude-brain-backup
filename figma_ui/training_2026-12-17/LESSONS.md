@@ -381,3 +381,11 @@ What made these read as "painted" instead of recoloured clones:
 - Clover: one heart leaf path rotated 4 times at 45, 135, 225, 315 degrees around the centre, green gradient, darker vein lines, small white oval glints, short curved stem.
 - Every icon gets a ground shadow ellipse (dark, ~35 percent, wide and flat) under it. It sells the 3D more than anything else.
 Score: 8/10. Gap vs pro packs: no inner rim light on the bottom edge, gems could use a second highlight.
+
+## Icon swap pass: glossy icons into the RoAssets panels (v2)
+Source: same RoAssets pack video, https://x.com/RoAssetsRBLX/status/2127156222067364109
+Builds: builds/roassets-admin-v2.png, roassets-shop-v2.png, roassets-upgrades-v2.png
+- Built each icon once in an "icon library" frame, then cloned it into panels: clone, clear the frame fill, turn off clipping, remove the ground shadow (panels have their own depth), rescale by target width, centre on the old icon's bbox, hide (not delete) the old icon.
+- Swapped: Admin header crown, the four Shop crates, Upgrades lucky block, crown and luck clover, plus the X2 Luck clover on all 10 HUD frames in one loop.
+- Result: the panels jump about half a point each because the icons now match the pack's painted look. Admin 8.5, Shop 8.5, Upgrades 8.5.
+- Lesson: make the icon library first, then the panels. Every panel I built before the library had weaker icons.
