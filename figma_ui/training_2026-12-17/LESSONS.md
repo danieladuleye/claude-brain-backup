@@ -557,3 +557,12 @@ Build: builds/brainrot-pack-settings-hud-v1.png (Figma page Tutorial 13, frame "
 ## Rework: RoXplode clean HUD buttons v2 (vault icons)
 - Build: builds/roxplode-clean-hud-button-v2-vault-icons.png. STORE = vault coin, QUESTS = vault target, both at about 62% of the button so they sit between the brackets and above the label.
 - Profile and Settings keep flat white glyphs: the kit has no person or gear. Mixing one colourful 3D icon per coloured button with flat glyphs on the neutral ones still reads as a set, because the button colour carries the theme.
+
+## Study 33: Stud pack shop + HUD (8.5/10)
+- Source: Funzy, "Stud UI Pack - Animated & Fully Scripted Roblox Simulator UI", https://www.youtube.com/watch?v=pXALtlZkVEI, frame 0:17.
+- Build: builds/stud-pack-shop-hud-v1.png (Figma "Stud pack shop + HUD v1", Tutorial 13).
+- Vault assets used: dev-supply facet icons from danieladuleye/roblox-assets-vault (luck clover for the X2 card, 2X luck card and the watermark pattern; arrows-ring for Rebirth; book-clover for Index).
+- One stud button recipe now drives every element (tabs, header, cards, HUD tiles, price and OWNED buttons): 3px near black outline, a lighter rim, a 3 stop face gradient (light, base, dark), stud texture at 13%, two diagonal white sheen bands (22% and 10%), a 22% dark band along the bottom. Colour sets: red, blue, green, yellow, purple.
+- Card backgrounds: the same icon repeated big at 12 to 16% opacity is the watermark. Reusing the card's own hero icon keeps it on theme for free.
+- Selected tab is taller and wider than its neighbours (68 vs 57) instead of a different colour treatment.
+- Still weak: Pass ticket is pale on the yellow tile, cash stack is simpler than the ref art, tab labels could be a touch bigger.

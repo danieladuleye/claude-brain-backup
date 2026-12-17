@@ -28,6 +28,7 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 - Swap hand drawn icons in older studies where a kit icon fits
 
 ## Done
+- Study 33 Funzy stud shop + HUD (8.5/10)
 - RoXplode HUD v2 with vault coin and target
 - Vault icon library built in Figma (15 icons); Brainrot HUD v2 reworked with vault icons
 - Study 32 Funzy stud season pass (8/10) (latest first)
