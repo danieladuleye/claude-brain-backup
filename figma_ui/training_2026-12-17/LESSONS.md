@@ -281,3 +281,12 @@ Recipe:
 - Toasts: dark bars that fade to 0 at both ends (horizontal alpha 0 > 0.88 > 0.88 > 0), red bold text with a dark stroke, thin white fading line under each.
 - New icon: circular rebirth arrow from two Figma ellipse arcs (arcData with innerRadius 0.52), white/silver and red halves, triangle head placed on the arc tangent. Reused it to replace the HUD's crude Rebirth icon.
 - Mask lesson repeated: rays drawn as triangles bleed out of the box until grouped with a mask rect as the bottom child.
+
+## Pack study 13: Settings panel (same RoAssets video, 0:54) - self score 8.5/10
+- Source: https://x.com/RoAssetsRBLX/status/2127156222067364109 , frame 0:54. Build: builds/roassets-settings-v1.png.
+- Header swapped to silver: #d8e2f4 > #c0cfe8 > #a8bad5 > #8a9bc0 > #7a8ab0, edge #384463, faded gear watermark. Blue gear icon (#6ab0ff > #2467d2 > #17447c) breaks out of the corner like the other panels.
+- Setting rows (410x53, 8px gaps): dark purple edge #5a0a8a, body #d43cff > #c906fc > #c41df8 > #870fd9, 1.5px light border #d18af0, right side darkened 15%, 7% stripe sheen, white label with dark stroke on the left.
+- Slider: #190522 track with #5e0c90 border, gold fill (#ffd24a > #f6b217 > #c48221) with a 30% top shine, gold star knob sitting on the fill end, percent right-aligned.
+- Toggle "OFF": washed pink tile (#ffc6c0 > #f2a7a2), white label with a muted stroke.
+- Stepper: red minus tile, dark purple value box with #8835bb border, gold plus tile.
+- Rule of the pack: every panel shares one shell (black border, checker body, 52-56px gradient header with stripe sheen and a faded watermark of its icon, breakout icon top-left, pink X). Only the header colour and icon change per panel. Build the shell once as a component.
