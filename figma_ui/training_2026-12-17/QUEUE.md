@@ -22,7 +22,8 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 9. Polish passes: header fire texture, notice dialog and candy dialog
 10. Rodeo Royale spin wheel from Daniel's pasted screenshot, with placeholders (waits until he says go)
 
-## Done (latest first)
+## Done
+- Study 32 Funzy stud season pass (8/10) (latest first)
 - 31 spuqe Brainrot pack settings window + side HUD (8/10)
 - 30 spuqe Brainrot pack store panel (8/10)
 - 29 RoXplode clean neon HUD buttons (8/10)
@@ -32,3 +33,8 @@ Kept by Claude so the work survives a session change. Notes only. Finished items
 - Wanders Workshop studs pack: Rebirth (8.5), Season Pass, HUD (8)
 - Airtame rainbow pixel stud shop (8/10)
 - Earlier: Kek anime inventory v4 (8.7), cartoony inventory v2 (8.7), Warren Winters reward popup v2 (8.5), battlepass and others, see LESSONS.md
+
+
+## Asset sources (read only, never modify)
+- danieladuleye/roblox-assets-vault: UI and Icons/Downloaded Free Kits/ (dev-supply facet icons SVG, dev-supply free buttons). Use these instead of hand drawn icons.
+- danieladuleye/roblox-projects-vault: card art and preview PNGs for placeholders.

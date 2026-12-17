@@ -530,3 +530,14 @@ Build: builds/brainrot-pack-settings-hud-v1.png (Figma page Tutorial 13, frame "
 - Currency: lime-green gradient number with heavy dark stroke, chunky lime plus buttons, small white "Friend Boost" line under it.
 - Gotcha: S1('#111') short hex breaks (NaN colour). Always pass 6-digit hex. A failed vector setup leaves an orphan node on the page, so append to the parent first, then set paths and paints.
 - Gaps: the ref icons are bigger and overlap the labels more; my floor is a flat placeholder grid.
+
+## Study 32: Stud pack season pass window (8/10)
+- Source: Funzy, "Stud UI Pack - Animated & Fully Scripted Roblox Simulator UI", https://www.youtube.com/watch?v=pXALtlZkVEI, frame 1:15 (season pass). Also worth a pass: shop 0:17, index 0:46, stock shop 1:38.
+- Build: builds/stud-pack-season-pass-v1.png (Figma "Stud pack season pass v1", Tutorial 13).
+- Layout: yellow studded header with a ticket breaking out of the top left corner, column header row (Lvl, 1-4), two tier rows (FREE blue, PREMIUM yellow) with crate cells, a full width bottom bar for level, XP bar and two action buttons.
+- Lessons:
+  - Stud texture reads as stud only when every panel (header, cells, bar) carries it, with a 1px darker shade pass offset down.
+  - Locked cells: small padlock tucked into the bottom right corner, not a dark overlay. Keeps the reward readable.
+  - A soft blurred light blob behind each reward (white, 40% opacity, 18 blur) is what makes the ref crates pop. Without it they look pasted on.
+  - Keep the window fully inside the frame with a margin; letting the left column bleed off the edge cut the tier tickets in half.
+- Still weak: crates are flat isometric boxes, the ref uses rounded glossy blocks; header lacks the ref's darker diagonal band.
