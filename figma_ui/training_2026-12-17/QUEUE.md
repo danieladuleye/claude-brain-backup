@@ -1,0 +1,33 @@
+# Figma UI training queue
+
+Kept by Claude so the work survives a session change. Notes only. Finished items move to "Done" with their LESSONS.md study number.
+
+## Standing rules (from Daniel)
+- Pro level only (Kekuzav level or above). Sources: X/Twitter showcases, UI pack preview videos, high-quality tutorials. Study frame by frame, rebuild one to one, score harshly, iterate.
+- Cover many styles: stud, anime/comic, cartoony, clean/neon, frames of every kind.
+- Push lessons and builds here regularly. Record source link, creator, title and frame for every piece.
+- Only my own builds go in the repo. No creators' screenshots, no full transcripts, no sellers' logos.
+- No buying packs or gumroad files, no sign-ups or spending on ui-resources.com without asking, no plugin installs from videos.
+- Quality bar: his V4 delete/equip buttons (Figma page "Claude - Kek Cartoony Trace", read-only).
+- Figma file: "Claude Training 2". Builds go on page "Tutorial 13 - Frames study".
+
+## Up next (in order)
+1. spuqe Brainrot UI pack preview: https://www.youtube.com/watch?v=Q0ZDMAIqsHg
+2. Funzy Stud UI pack preview: https://www.youtube.com/watch?v=pXALtlZkVEI
+3. AssetDesk Simulator UI pack preview: https://www.youtube.com/watch?v=03hRMSDYfEg
+4. Artinex Anime UI kit preview: https://www.youtube.com/watch?v=9tsquymKC6k
+5. LFT free mega UI pack preview: https://www.youtube.com/watch?v=gi0qkxH6jYw
+6. X/Twitter Roblox UI showcases (search the dev community for recent Figma UI posts), one rebuild per post
+7. More RoXplode tutorials (same channel as study 29) if they hold the quality bar
+8. AssetDesk comic credits panel at 0:30 of https://www.youtube.com/watch?v=aW6CpiUEjtQ (optional)
+9. Polish passes: header fire texture, notice dialog and candy dialog
+10. Rodeo Royale spin wheel from Daniel's pasted screenshot, with placeholders (waits until he says go)
+
+## Done (latest first)
+- 29 RoXplode clean neon HUD buttons (8/10)
+- 28 AssetDesk comic emote wheel (8/10)
+- 27 AssetDesk comic main menu (7.5/10)
+- 26 AssetDesk comic character select (8/10)
+- Wanders Workshop studs pack: Rebirth (8.5), Season Pass, HUD (8)
+- Airtame rainbow pixel stud shop (8/10)
+- Earlier: Kek anime inventory v4 (8.7), cartoony inventory v2 (8.7), Warren Winters reward popup v2 (8.5), battlepass and others, see LESSONS.md
