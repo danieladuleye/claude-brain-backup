@@ -40,3 +40,11 @@ Builds in builds/ are my own recreations (placeholder art and generic text). Ref
 ## Next
 - Finish candy dialog v1 (glyphs, close X, End Game button, softer stripes).
 - Replicate recent pro Roblox UI showcases from X (Roblox dev community), Kek level or above only.
+
+## X showcase replicas (Roblox dev community, recent posts)
+- How I find them: X search like `(#RobloxUI OR "ui showcase" OR "ui commission") roblox min_faves:250 filter:media since:2026-08-01` (Top tab), collect posts with images, render a thumbnail grid, keep only Kek-level work.
+- Strong recent artists seen: lawfio_, asurauiux (commissions open), zol_ui, jackdoesui, R9Builds, Niki_Interface.
+- Pull the post image at full size (name=4096x4096) straight into Figma with createImageAsync as a locked REF.
+- Measure, don't eyeball: draw the image on a canvas and scan rows and columns for colour runs (white outlines, button faces). Edge slopes and corner points come out exact, then build at 1:1 frame coords.
+- Toggle a 50% REF overlay inside the build frame to check alignment.
+- lawfio_ Notice dialog v1: 8.0. Persona style: slanted white-outlined black panel, layered lavender/blue/purple shards behind, halftone corners, slanted buttons with halftone ends, chunky "!" badge, italic serif title with black and white outlines. Gaps: custom title font, mascot placeholder, BG texture.
