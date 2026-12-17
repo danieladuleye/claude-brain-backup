@@ -17,3 +17,12 @@ Daniel asked to always use roterminal.co for charts, study each game individuall
 - Key finding: old evergreen games sit in the 500 to 1k band as a floor; new 2026 games mostly pass through it on the way down. Plan for a 2 to 5k launch spike in a lane with a proven floor, then settle.
 - Not measured: device and country splits (roterminal.co API only), game loops (no descriptions on its pages).
 - roterminal.co tips: every page has a .md version (/charts/{name}.md, /g/{universeId}.md, /trends/{word}.md, /search.md?q=). Universe ids are not place ids.
+
+## Dec 17 v3: ideas from live trends
+
+Daniel said the earlier picks were empty-lane ideas with only a title and loop. This round starts from the trend families that hold players on roterminal.co and judges each idea on money, day 7 to 10 return, spending and friend invites.
+
+- `Roblox ideas from live trends.md`: the report. Top 3: Roll a Rescue Crew (job sims plus roll an army), Grow a Kaiju (grow family plus destruction), Build a Getaway Car (road trip co op plus build a machine).
+- `trend_notes/trend_families_and_curves.md`: player totals, 7 day growth, curve shapes and copy survival per family (live reads Dec 17).
+- `trend_notes/monetization_teardowns.md`: pass ladders, dev products and Top Earning ranks for about 30 games.
+- `trend_notes/retention_spend_virality.md`: what brings players back on day 7 and 10, what triggers purchases, and Roblox's invite and referral rules.
