@@ -340,3 +340,14 @@ Build: builds/roassets-upgrades-v1.png (Figma page Tutorial 13, frame "Upgrades 
 - Header: green striped title bar with a big breakout arrow icon on the left, a faint arrow watermark on the right, red X, and a dark money box hanging under the bar.
 - Shadow: a warm brown shadow reads flat on yellow. Near black at about 60% with a 6px blur matches the pack better.
 - Gaps: painted 3D icons (lucky block cube, gold crown with gems, clover) still beat my recoloured clones.
+
+## Pack study 19: RoAssets Shop crate list (8/10)
+Source: RoAssets UI pack preview video, https://x.com/RoAssetsRBLX/status/2127156222067364109 (frame 0:09.4, list scrolled to the top; 0:10 is mid scroll).
+Build: builds/roassets-shop-v1.png (Figma page Tutorial 13, frame "Shop v1").
+- The shell is a clone of the Store panel: same pink header, basket breakout icon and red X. Only the title changes, plus a yellow Restock button left of the X.
+- A list panel is a clipped frame holding rows. Each row: dark outline, slate gradient body, faint dark checker, a 1px white top line, then a rarity tile on the left.
+- Rarity colour goes in two places: the tile background (white, blue, purple, gold) and the small rarity label under the name. The name stays white.
+- Text layout per row: name top left (big), rarity under it, a 2 line description right aligned top right, "Nx available" in orange bottom left, and two buttons bottom right (yellow Robux price, green cash price).
+- Footer: a darker strip across the panel bottom with the restock timer in orange. It reads as part of the panel, not a separate box.
+- Thin scrollbar on the right edge, track darker than the body, grey thumb.
+- Gaps: my crate is a tinted clone and paler than the pack's glossy orange box. The robux coin icon is a tinted stand-in.
