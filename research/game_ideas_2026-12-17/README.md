@@ -140,3 +140,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v25_my_speaker_shop.md: gaming cafe already shipped (28M visits); lesson: check visits of faded hits; pick My Speaker Shop (car audio install, work then hire)
 - v26 (Dec 18): Run a Cinema! after speaker shop cut as niche. Lesson: every broad noun is taken in Dec 2026; live waves are Run a ___! (Run a Restaurant 143M) and Build an AI (40.6K playing, 34 days). See v26_run_a_cinema.md
 - v26b (Dec 18): Run a Cinema! passed; round 2 checked 8 more broad places, none passed. See v26b_shortlist_and_round2.md
+- v27 (Dec 18): Run a Dojo! (Football Academy loop remade on martial arts). See v27_run_a_dojo.md
