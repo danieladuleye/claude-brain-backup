@@ -21,6 +21,8 @@ if SP["LEGS"]:
 else:                                   # legless body plan: whole-island owners only, no knees / paws
     ob, rig, tl = build_rig(CODE, [(k, h, t, p) for k, (h, t, p) in B.items()], lambda i, c, mn, mx: SP["OWNER"](list(mn), list(mx)))
     rig["tally"] = str(tl)
+    for up_, (sh_, cy_) in SP.get("KNEES", {}).items():   # FK knees without IK/level paws (legs whose own block reaches the ground)
+        add_joint(ob, rig, up_, sh_, cy_)
 PAWFIX = fix_paws(ob, SP["LEGS"]) if SP["LEGS"] else 0
 rig["ground"] = 0.0
 if SP.get("POST_RIG"): SP["POST_RIG"](ob, rig)
