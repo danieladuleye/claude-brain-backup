@@ -125,3 +125,6 @@ Daniel cut diamond mine (mining repetitive, The Forge fell from near 1M), cookie
 - Lesson: collect-only games fall once the base is full (Kick for Footballers 25.1K peak to 2.4K in a month). An endless second use (matches) is the fix.
 - Lesson: "Snipe for X" has about 40 copies, most dead within weeks.
 - Sources: https://www.rotrends.com/game/10776692342 https://www.rotrends.com/game/10775691788 https://www.rotrends.com/game/10777424285 https://www.rotrends.com/game/10766972131
+
+## v15 (Dec 17 evening)
+Full restart after Daniel called v14 slop. Rule learned: be the first version of a new input or situation; copies of the same input die (lasso, clean). Picks: Animal Control Simulator, Catch a Fairy. File: Roblox ideas trend prediction v15.md
