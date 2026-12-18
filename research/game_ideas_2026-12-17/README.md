@@ -136,3 +136,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 
 - v19 (Dec 18): every "Steal a ___" and "___ for ___" lane tested is flooded with dead copies; winners pair a proven collectible with a brand new verb (Snipe, Throw Into Space, Spider Arms). Source: apis.roblox.com omni search, roterminal.co Up and Coming.
 - v19 pick: Steal a Pixel Hero. Anime Pixel Legends is #1 on Roblox (1.24M CCU, made Nov 5); no game yet puts pixel heroes on the steal plot loop (Roblox search, Dec 18). Source: roterminal.co/g/10774764208
+- v24_my_gaming_cafe.md: airport rejected (too spacious); My Cookie Factory work-then-hire study; pick My Gaming Cafe (Build an Internet Cafe up 25 to 75%)
