@@ -28,3 +28,37 @@ Source: apis.roblox.com omni search, plus roterminal.co Up and Coming and theme 
 
 ## What that means for you
 Most of the proven collectibles are on your banned list (eggs, animals, pets, packs), and brainrot is the other big one. An idea you would bet on probably needs either a new verb spotted on day one of its rise, or a loved collectible you are willing to unban.
+
+## Golden ratio pick (Dec 18, after "find the golden ratio"): Steal a Pixel Hero
+
+### Why now
+- Anime Pixel Legends (FairsGames, made Nov 5) is the #1 game on Roblox: 1,236,314 playing, peak 1.54M on Dec 11, 221.4M visits, about $2.5M a month, 60 min sessions, 93% likes. Its daily players were up 9,858% week over week on Dec 10, so the wave is about a week old. #1 in the Philippines and Thailand, rated for all ages. Source: roterminal.co/g/10774764208 (monetization and audience tabs), read Dec 18.
+- Its copies so far are fighters, RPGs and tower defense: Anime Pixel Defense 18.3K, Pixel Z 1.9K, Pixel Shinobi 2K, Pixel Shippuden 533, Anime Pixel Fighters 106. Source: Roblox search "pixel heroes", Dec 18.
+- No game puts pixel heroes on the Steal a Brainrot plot loop. Searches for "steal a pixel", "steal pixel heroes" and "pixel anime tycoon" return no such game. This is the one lane I found that is hot and empty at the same time.
+- It matches your friend's tip that pixel styles are rising, and it uses the proven steal format: Steal a Brainrot 78K, Steal an Egg 520K, and Steal an Anime Pack 42.7K (the 3D anime version, made Aug 14, 300+ units, 1.1M favorites).
+
+### The blend
+| Ingredient | From | In Steal a Pixel Hero |
+|---|---|---|
+| Hottest noun | Anime Pixel Legends, #1 | Original pixel heroes in rarity tiers |
+| Proven loop | Steal a Brainrot, Steal an Egg | Grab heroes from the center portal, run to your plot, they earn cash every second, steal from other bases |
+| Visible growth and offline earnings | Grow a Garden | Your base fills with glowing heroes and earns while you're away |
+| Live events | APL world boss, Tizzy's admin abuse | Hero Rain and a server boss your placed heroes fight, plus odds boosts |
+| Cheap endless content | pixel style | Each new hero is a flat pixel sprite: no rig, clearly different, a new batch every week |
+| Social flex | steal games | A Mythic or Secret hero with an aura from your VFX vault on your base, and revenge steals |
+
+### Scores
+1. **Name click:** Verb a Noun with the noun that is #1 on Roblox this week. Strong.
+2. **Thumbnail:** a glowing Mythic pixel hero being carried off a rival's base, with a gold mutation burst. Strong.
+3. **Money:** luck boosts, 2x cash, a longer base lock, VIP, auto collect, mutation odds, and paid admin abuse moments. APL makes about $2.5M a month on 149 R$ median passes. Strong.
+4. **Comeback reason:** offline cash, weekly hero drops, timed Mythic spawns, boss times, revenge steals. Strong.
+5. **Visible progress:** the base fills up and glows rarer. Strong.
+6. **Playtime:** a steal loop plus boss fights; APL holds 60 min. Good.
+7. **Playthrough and QPTR:** you grab your first hero within about 10 seconds of spawning. Strong.
+
+Explode: the noun is #1 right now and the title tells the whole game. Last: weekly heroes, mutations, bosses and stealing. Earn: time, luck and status, the same as the top steal games.
+
+### Honest risks
+- **Timing:** every lane I tested got copied within days of its first hit. This wins only if it ships in about two weeks while the pixel wave is still climbing.
+- **Heroes must be original:** many pixel copies use real anime characters (Goku, Naruto), which invites takedowns.
+- **Audience:** anime leans toward boys, but APL is #1 across 60 countries and rated for all ages.
