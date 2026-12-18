@@ -229,3 +229,18 @@ def hover_root(rig, action, N, fn, fcurves_of):
                 v = Mi @ Vector((0, 0, fn(f / N)))
                 fc.keyframe_points.insert(f, v[fc.array_index]).interpolation = "LINEAR"
             fc.update()
+
+def pedal_legs(g, f, crank_deg, C, r, hips, Lt, Ls, foot_up=0.1, legs=("R", "L")):
+    """CYCLISTS: 2-bone IK so each sole sits on its pedal while the crank turns. Works in the rig's Y-up/Z-back frame.
+    crank_deg = crank rotation applied with g.rotate('crank', ..., 'pitch') (negative = pedalling forward).
+    C=(y,z) crank centre, r = crank radius, hips = {side: (y, z)}. Right pedal starts at the top, left at the bottom.
+    Thigh = leg_<s>, shin = shin_<s> (add them with KNEES)."""
+    w = math.radians(-crank_deg)
+    for s in legs:
+        a = w + (0.0 if s == "R" else math.pi)
+        py, pz = C[0] + r * math.cos(a) + foot_up, C[1] - r * math.sin(a)        # pedal top (forward = -z)
+        hy, hz = hips[s]; vy, vz = py - hy, pz - hz; D = max(abs(Lt - Ls) + 1e-3, min(Lt + Ls - 1e-3, math.hypot(vy, vz)))
+        phi = math.atan2(-vz, -vy)                                                   # angle from straight down toward forward
+        alpha = math.acos(max(-1, min(1, (Lt * Lt + D * D - Ls * Ls) / (2 * Lt * D))))
+        knee = math.acos(max(-1, min(1, (Lt * Lt + Ls * Ls - D * D) / (2 * Lt * Ls))))
+        g.rotate("leg_" + s, f, math.degrees(phi + alpha), "pitch"); g.rotate("shin_" + s, f, -math.degrees(math.pi - knee), "pitch")
