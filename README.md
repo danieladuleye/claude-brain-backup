@@ -17,3 +17,4 @@ To update this backup, run `sync.ps1 "message"`. It mirrors everything here, com
 - v23 (Dec 18): every 16+ genre checked (crash physics, fishing, realistic sims). Crash wave peaks fast and needs heavy tech; fishing crowded. Build an Airport stays the pick. See research/game_ideas_2026-12-17/v23_16plus_genres.md
 - v28_simple_loops_scan.md: Dec 18 scan of simple loops; food factory wave, Build an AI, weapon wave, 20 nouns taken
 - v29_build_your_mini_golf.md: Dec 18, Build Your Mini Golf idea plus barber, cleaning, soccer and builder lane numbers
+- v30_christmas_project_ranked.md: Dec 18, small Christmas project ranked: Prison Guard Sim, Run a Cinema!, Build Your Mini Golf!; job sim wave numbers
