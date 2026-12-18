@@ -36,6 +36,8 @@ a, werr = gl_.walk(rw, CODE + "_Walk", wk["N"], wk["phases"], extra=wk.get("sig"
 if wk.get("post"): wk["post"](rw, a)
 idl = SP["IDLE"]
 ierr = ins["idle"](rig, CODE + "_Idle", idl["N"], idl["keys"], breathe=idl.get("breathe", 1.2), period=idl.get("period", 60), extra=idl.get("extra"), lift=idl.get("lift"))
+if wk.get("hover"): hover_root(rw, a, wk["N"], wk["hover"], gl_.fcurves_of)
+if idl.get("hover"): hover_root(rig, bpy.data.actions[CODE + "_Idle"], idl["N"], idl["hover"], gl_.fcurves_of)
 for r_, a_ in ((rig, CODE + "_Idle"), (rw, CODE + "_Walk")):
     act = bpy.data.actions[a_]; gl_.install(r_, act, 480)
 result = dict(code=CODE, pawfix=PAWFIX, tally=rig.get("tally"), walk_err=round(werr, 4) if werr is not None else None, idle_err=ierr if not isinstance(ierr, float) else round(ierr, 4),

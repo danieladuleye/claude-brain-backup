@@ -216,3 +216,16 @@ def split_up(ob, parent, child, cut_y, zone=0.07, xr=None):
         if a < 1: v[dl][gp.index] = 1 - a
         if a > 0: v[dl][gc.index] = a
     bm.to_mesh(ob.data); bm.free(); ob.data.update()
+
+def hover_root(rig, action, N, fn, fcurves_of):
+    """FLIERS: throw away the ground-lock and key the root at a true hover height fn(t) (world studs above rest).
+    Ground-lock on a flier makes every bank/roll bob the whole body up (lowest wingtip pinned to the floor)."""
+    from mathutils import Vector
+    pb = rig.pose.bones["root"]; Mi = (rig.matrix_world.to_3x3() @ pb.bone.matrix_local.to_3x3()).inverted()
+    for fc in fcurves_of(action):
+        if fc.data_path == 'pose.bones["root"].location':
+            fc.keyframe_points.clear()
+            for f in range(N + 1):
+                v = Mi @ Vector((0, 0, fn(f / N)))
+                fc.keyframe_points.insert(f, v[fc.array_index]).interpolation = "LINEAR"
+            fc.update()
