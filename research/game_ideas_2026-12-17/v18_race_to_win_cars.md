@@ -37,6 +37,8 @@ Working shape: you rev engines in a quick shift on green minigame, each good rev
 
 Title check (Roblox search, Dec 18): "Build an Engine" is already taken twice by the copy wave, and "Rev It! Engine Clicker" has 0 playing. A search for "monster engine" shows no game with that name. Working titles to test: Build a Monster Engine, or Rev Every Engine. Source: https://apis.roblox.com/search-api/omni-search?searchQuery=monster%20engine&sessionId=91&pageType=all
 
+Your vaults (read only, Dec 18): roblox-assets-vault has smoke.zvfx, ground and circle VFX that fit exhaust smoke and rev bursts, and roblox-projects-vault has a Drift Car place. There are no engine models, so engines would come from Toolbox or a free pack, which is fine because they are static models with no rigs.
+
 Quick scores (out of 10): name click 7 (hot noun, title untested), thumbnail 8 (a flaming rocket engine next to a lawnmower), money 8 (faster revs, x2 cash, luck, rare engine packs), comeback 7 (offline cash, daily engine shop), visible progress 9 (a plot of roaring engines), playtime 6 (the rev minigame could get repetitive, the biggest risk), playthrough and QPTR 7. Explode: yes, rides a rising noun. Last: medium, depends on the minigame staying fresh. Earn: yes.
 Sources: https://roterminal.co/g/10779609311 , https://roterminal.co/g/10780711325 , https://apis.roblox.com/search-api/omni-search?searchQuery=collect%20engines&sessionId=87&pageType=all
 
