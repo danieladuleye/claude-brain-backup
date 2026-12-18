@@ -1,0 +1,152 @@
+# brlib.py - hand rigging for brainrot traces, the SAME method as the approved pack pets (camel_rig.py / roblox-pet-modelling):
+#   few bones placed by hand at measured joints; every welded island goes WHOLE to one region bone (cosmetic bits ride their part);
+#   limbs that bend are split at a narrow ring (knee / elbow, blend band 0.1) exactly like camel legs;
+#   motion = hand-designed key poses per character (kp curves), written through gaitlib.Gait (world-axis, LINEAR), ground-locked.
+#   Per-character spec lives in brainrots/<Code>.py. Check: seam_report() (max gap opened at any joint over the cycle) + playback strips.
+import bpy, math, numpy as np
+from mathutils import Vector, kdtree
+WF = r"C:\Users\Eriol\Videos\brainrot_reverse_engineer\walk_fix"
+exec(open(WF + r"\gaitlib.py").read(), globals())
+exec(open(r"C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\fixes\islandlib.py").read().split("def scan")[0], globals())
+S_ = math.sin; P2 = 2 * math.pi
+
+def wipe(code):
+    for n in (code + "_Rig", code + "_Rig_Walk", code + "_Traced_Walk", code + "_Rig_Hop"):
+        o = bpy.data.objects.get(n)
+        if o: bpy.data.objects.remove(o, do_unlink=True)
+    for a in list(bpy.data.actions):
+        if a.name in (code + "_Idle", code + "_Walk", code + "_Hop"): bpy.data.actions.remove(a)
+    ob = bpy.data.objects.get(code + "_Traced")
+    if ob:
+        for m in list(ob.modifiers):
+            if m.type == "ARMATURE": ob.modifiers.remove(m)
+        ob.vertex_groups.clear(); ob.parent = None
+        if ob.animation_data: ob.animation_data_clear()
+
+def dump(code):
+    """islands of the trace in LOCAL frame (Y up, -Z forward): index, verts, bbox, centre. Use it to place joints."""
+    ob = bpy.data.objects[code + "_Traced"]; G, co = islands(ob.data)
+    out = []
+    for i, g in enumerate(G):
+        P = co[g]; out.append(dict(i=i, n=len(g), mn=[round(x, 2) for x in P.min(0)], mx=[round(x, 2) for x in P.max(0)], c=[round(x, 2) for x in P.mean(0)]))
+    allp = co; return dict(bbox=[[round(x, 2) for x in allp.min(0)], [round(x, 2) for x in allp.max(0)]], islands=sorted(out, key=lambda d: -d["n"]))
+
+def build_rig(code, bones, assign, rings=(), band=0.1):
+    """bones: list of (name, head, tail, parent). assign(i, c, mn, mx) -> bone name for island i (whole island).
+    rings: list of (upper, lower, axis, cut, side_test) - verts of islands assigned to `upper` past `cut` along axis ('y' down / 'x' out)
+           blend into `lower` over +-band/2 (the camel knee ring)."""
+    wipe(code)
+    ob = bpy.data.objects[code + "_Traced"]; me = ob.data; G, co = islands(me)
+    arm = bpy.data.armatures.new(code + "_Rig"); rig = bpy.data.objects.new(code + "_Rig", arm)
+    for c in ob.users_collection: c.objects.link(rig)
+    rig.matrix_world = ob.matrix_world.copy(); rig.show_in_front = True
+    for o in bpy.context.selected_objects: o.select_set(False)
+    bpy.context.view_layer.objects.active = rig; rig.select_set(True); bpy.ops.object.mode_set(mode="EDIT")
+    eb = arm.edit_bones
+    for n, h, t, p in bones:
+        b = eb.new(n); b.head = h; b.tail = t; b.roll = 0
+        if p: b.parent = eb[p]
+    bpy.ops.object.mode_set(mode="OBJECT")
+    vg = {n: ob.vertex_groups.new(name=n) for n, *_ in bones if n != "root"}
+    owner = {}
+    for i, g in enumerate(G):
+        P = co[g]; b = assign(i, P.mean(0), P.min(0), P.max(0))
+        owner[i] = b; vg[b].add([int(v) for v in g], 1.0, "REPLACE")
+    for up, lo, ax, cut, test in rings:
+        k = {"y": 1, "x": 0, "z": 2}[ax[-1]]; sgn = -1 if ax.startswith("-") else 1
+        for i, g in enumerate(G):
+            if owner[i] != up: continue
+            for v in g:
+                p = co[int(v)]
+                if test and not test(p): continue
+                t = min(1.0, max(0.0, (sgn * (p[k] - cut)) / band + 0.5))     # 0 before the ring .. 1 past it
+                if t > 0.001:
+                    vg[lo].add([int(v)], t, "REPLACE")
+                    if t < 0.999: vg[up].add([int(v)], 1 - t, "REPLACE")
+                    else: vg[up].remove([int(v)])
+    for m in list(ob.modifiers):
+        if m.type == "ARMATURE": ob.modifiers.remove(m)
+    ob.modifiers.new("Armature", "ARMATURE").object = rig
+    counts = {}
+    for b in owner.values(): counts[b] = counts.get(b, 0) + 1
+    return ob, rig, counts
+
+def walk_copy(code, dx=4.5):
+    ob = bpy.data.objects[code + "_Traced"]; rig = bpy.data.objects[code + "_Rig"]
+    rw = rig.copy(); rw.data = rig.data.copy(); rw.name = code + "_Rig_Walk"
+    for c in rig.users_collection: c.objects.link(rw)
+    mw = ob.copy(); mw.data = ob.data.copy(); mw.name = code + "_Traced_Walk"
+    for c in ob.users_collection: c.objects.link(mw)
+    mw.modifiers["Armature"].object = rw
+    M = rw.matrix_world.copy(); M.translation.x += dx; rw.matrix_world = M; mw.matrix_world = M.copy()
+    rw.animation_data_clear(); return mw, rw
+
+def kp(t, keys, ease=True):
+    """cyclic key-pose curve: keys = [(t0, v0), (t1, v1), ...] with t in [0,1); smoothstep between keys (ease) or linear."""
+    ks = sorted(keys); n = len(ks)
+    for j in range(n):
+        t0, v0 = ks[j]; t1, v1 = ks[(j + 1) % n]
+        if j == n - 1: t1 += 1.0
+        tt = t if t >= t0 else t + 1.0
+        if t0 <= tt <= t1:
+            u = (tt - t0) / max(t1 - t0, 1e-6)
+            if ease: u = u * u * (3 - 2 * u)
+            return v0 + (v1 - v0) * u
+    return ks[0][1]
+
+def write(rig, name, N, fn, reps, lock=False):
+    """fn(g, f, t) keys one frame through Gait (rotate(bone,f,deg,'pitch'|'roll'|'yaw'), move(bone,f,(x,y,z)) in WORLD units)."""
+    g = Gait(rig, N)
+    for f in range(N + 1): fn(g, f, f / N)
+    a = g.write(name); err = None
+    if lock: err = ground_lock(rig, a, N)
+    install(rig, a, N * reps)
+    return a, err
+
+def seam_report(code, which="both", frames=None):
+    """max distance opened between touching islands of DIFFERENT bones (a 'flying part' detector). rest contacts < 0.05."""
+    out = {}
+    for suffix, rname in (("_Traced", "_Rig"), ("_Traced_Walk", "_Rig_Walk")):
+        if which == "idle" and suffix != "_Traced": continue
+        if which == "walk" and suffix != "_Traced_Walk": continue
+        ob = bpy.data.objects.get(code + suffix)
+        if not ob: continue
+        G, co = islands(ob.data); lab = np.zeros(len(co), int)
+        for i, g in enumerate(G): lab[g] = i
+        kd = kdtree.KDTree(len(co))
+        for i, p in enumerate(co): kd.insert(p, i)
+        kd.balance()
+        pairs = []
+        for i, p in enumerate(co[::3]):
+            ii = i * 3
+            for _, j, d in kd.find_range(co[ii], 0.04):
+                if lab[j] != lab[ii]: pairs.append((ii, j))
+        if not pairs: continue
+        pairs = pairs[::max(1, len(pairs) // 3000)]
+        sc = bpy.context.scene; act = None
+        N = 96
+        if ob.animation_data is None:
+            rig = bpy.data.objects[code + rname]
+            ad = rig.animation_data
+            if ad and ad.nla_tracks:
+                for tr in ad.nla_tracks:
+                    for st in tr.strips: N = int(st.action.frame_range[1])
+        fr = frames or list(range(1, N + 1, max(1, N // 12)))
+        worst = 0.0; wf = None
+        for f in fr:
+            sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); ev = ob.evaluated_get(dg); m = ev.to_mesh()
+            V = np.array([v.co[:] for v in m.vertices]); ev.to_mesh_clear()
+            if len(V) != len(co): continue
+            d = max(float(np.linalg.norm(V[a] - V[b])) for a, b in pairs)
+            if d > worst: worst, wf = d, f
+        out[suffix] = dict(max_gap=round(worst, 3), frame=wf)
+    return out
+
+def lift_legs(g, f, t, phases, stance, lift, tuck=0.0):
+    """short legs: raise each leg during its swing (fk_walk 'lift'), optionally tuck the foot (pitch) - no ice skating."""
+    for up, ph in phases.items():
+        u = (t - ph) % 1
+        if u >= stance:
+            fo = math.sin(math.pi * (u - stance) / (1 - stance))
+            g.move(up, f, (0, 0, lift * fo))
+            if tuck: g.rotate(up, f, tuck * fo, "pitch")
