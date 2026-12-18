@@ -11,6 +11,12 @@ My last check before reporting killed my own pick. Its exact loop has already be
 - Fish for Cars, Throw a Rope for Cars, Dig For Cars, Race a Supercar!, Car Race for Eggs! all exist too.
 By your rule (dead copies of the same idea count against it), it fails. The bigger lesson: since Roll for Cars launched on Oct 9, plot makers have copied the car noun with every input (roll, snipe, throw, dig, fish, rope, race). A hot noun gets flooded within weeks, and only the first one or two games per noun survive. So the winning move is to be first onto a noun that is just starting to heat up, not to join one that is already hot. Sources: https://apis.roblox.com/search-api/omni-search?searchQuery=car%20garage%20collect%20race&sessionId=85&pageType=all and https://apis.roblox.com/search-api/omni-search?searchQuery=fish%20for%20cars&sessionId=86&pageType=all
 
+What the risers list shows right after that check (roterminal Rising tab, Dec 18):
+- Flip for Profit (created Nov 20) is at 22,156 playing: buy marketplace items with a truck, repair, resell. That is the fix and flip idea from v8. Someone else got there first, so that lane is now owned.
+- Kaiju is heating: Kaiju Alpha (Nov 19) 5,497 playing with 140K favorites, and the first plot version, Summon a Kaiju Army (Dec 7), has 37 playing. A strong be powerful fantasy that nobody has done well as a plot game yet, but kaiju need rigged, animated monsters, which breaks your no rigs rule.
+- Build an engine (Nov 30, 1,298 playing) and Crash Down a Hill (Nov 25, 4,520) keep the vehicle and engine wave going, but both are sims, not plot games.
+Sources: https://roterminal.co/g/10778051662 , https://roterminal.co/g/10777882925 , https://roterminal.co/g/10782091899
+
 The rest of this file is the study and the car case as I wrote it before that check. The study (Parts 1 and 2) still holds.
 
 ## Why Firework was dropped
