@@ -17,6 +17,17 @@ What the risers list shows right after that check (roterminal Rising tab, Dec 18
 - Build an engine (Nov 30, 1,298 playing) and Crash Down a Hill (Nov 25, 4,520) keep the vehicle and engine wave going, but both are sims, not plot games.
 Sources: https://roterminal.co/g/10778051662 , https://roterminal.co/g/10777882925 , https://roterminal.co/g/10782091899
 
+## The one lead left: engines (a lead to check, not a finished pick)
+I ran the new test (is the noun heating right now, and has nobody made the plot version yet) across roterminal's theme chart (Dec 18). Engines pass it:
+- Engines is the second fastest rising theme (up 353%). Advanced Engine Simulator (created Nov 28) has 10,857 playing and 9.1M visits; Bike Engine (Dec 3) 18,176; Build an engine (Nov 30) 1,298; Plane Engine 611; Engine Lab Simulator 373 and up 542%.
+- All of them are single engine sims: build one engine, rev it, tune it, top the dyno. A Roblox search for "collect engines" (top 25) shows no game where you collect many engines and place them on a plot.
+- The honest flag: the leader, Advanced Engine Simulator, already unlocks 17 engines and pays cash while you are away. So the plot and collection would be the new part, and the copy wave that hit cars can hit engines within weeks, so it would have to ship in about 2 weeks.
+
+Working shape: you rev engines in a quick shift on green minigame, each good rev throws out cash and sometimes a new engine, and every engine you win goes on your plot, where it idles, roars and earns offline. The ladder runs lawnmower, scooter, V8, V12, jet, rocket, then silly ones (dragon heart, black hole drive). Each new engine is one model, one sound and stats, so variety is cheap; no rigs. Rare engines shoot flames and shake the plot, which is the flex.
+
+Quick scores (out of 10): name click 7 (hot noun, title untested), thumbnail 8 (a flaming rocket engine next to a lawnmower), money 8 (faster revs, x2 cash, luck, rare engine packs), comeback 7 (offline cash, daily engine shop), visible progress 9 (a plot of roaring engines), playtime 6 (the rev minigame could get repetitive, the biggest risk), playthrough and QPTR 7. Explode: yes, rides a rising noun. Last: medium, depends on the minigame staying fresh. Earn: yes.
+Sources: https://roterminal.co/g/10779609311 , https://roterminal.co/g/10780711325 , https://apis.roblox.com/search-api/omni-search?searchQuery=collect%20engines&sessionId=87&pageType=all
+
 The rest of this file is the study and the car case as I wrote it before that check. The study (Parts 1 and 2) still holds.
 
 ## Why Firework was dropped
