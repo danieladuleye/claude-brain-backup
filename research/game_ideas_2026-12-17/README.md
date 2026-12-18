@@ -129,3 +129,4 @@ Daniel cut diamond mine (mining repetitive, The Forge fell from near 1M), cookie
 ## v15 (Dec 17 evening)
 Full restart after Daniel called v14 slop. Rule learned: be the first version of a new input or situation; copies of the same input die (lasso, clean). Picks: Animal Control Simulator, Catch a Fairy. File: Roblox ideas trend prediction v15.md
 - v16 (Dec 17 evening): Animal Control explained (small street of calls next to your plot), scored on click, thumbnail, money, comeback, progress, playtime, QPTR; robot, AI copy, rocket, drone, PC, tow lanes checked and dropped. See v16_animal_control_scored.md
+- v17 (Dec 18): Light a Firework to the Moon, firework lane rising with no plot loop; For Animals wave fading. See v17_firework_to_the_moon.md
