@@ -38,7 +38,7 @@ def walk_sig(g, f, t):
     g.rotate("ear_R", f, 18 * hop - 10 * land, "yaw"); g.rotate("ear_L", f, -18 * hop + 10 * land, "yaw")
     for n, (sx, sf) in DIR.items():
         lifted = max(0.0, -sx * side)                     # petals on the lifting side swing out like a stepping leg
-        peel(g, f, n, 6 + 16 * land - 8 * hop + 14 * lifted)
+        peel(g, f, n, 2 + 5 * land - 3 * hop + 4 * lifted)        # small: neighbouring petals overlap, big swings open gaps
 def walk_post(rw, a):
     sys.modules["walks_mod"].add_root_height(rw, a, 24, lambda t: 0.55 * max(0.0, math.sin(2 * math.pi * 2 * t)) ** 1.3)
 WALK = dict(N=24, phases={}, sig=walk_sig, post=walk_post,
@@ -49,10 +49,10 @@ IKEYS = [(0, {}), (12, {}), (22, {"head": {"yaw": 24}, "chest": {"yaw": 6}}), (4
          (76, {}), (144, {})]
 def idle_fx(g, f, t):
     order = ["peel_F", "peel_FR", "peel_R", "peel_BR", "peel_B", "peel_BL", "peel_L", "peel_FL"]
-    for k, n in enumerate(order):                         # Mexican wave around the banana, f 76..112
-        u = (f - 76 - 4 * k) / 10.0
+    for k, n in enumerate(order):                         # soft ripple around the banana, f 76..112 (wide, so neighbours move together)
+        u = (f - 76 - 3 * k) / 18.0
         w = math.sin(math.pi * u) if 0 <= u <= 1 else 0.0
-        peel(g, f, n, 3 * S(P2 * f / 48 + k) + 26 * w)
+        peel(g, f, n, 1.5 * S(P2 * f / 48) + 7 * w)
     b = (f - 112) / 32.0                                  # happy double bounce f 112..144
     if 0 <= b <= 1:
         e = abs(math.sin(2 * math.pi * b))

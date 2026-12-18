@@ -11,7 +11,7 @@ exec(open(K + r"\petlib.py").read())
 wns = {}; exec(open(W + r"\walks.py").read(), wns); gl_ = wns["gl"]
 m_ = types.ModuleType("walks_mod"); m_.__dict__.update(wns); sys.modules["walks_mod"] = m_
 ins = {}; exec(open(W + r"\idles.py").read(), ins)
-SP = {"S": math.sin, "P2": 2 * math.pi, "gl": gl_, "ins": ins, "Vector": Vector, "math": math, "lift_legs": lift_legs, "kp": kp, "sys": sys}
+SP = {"S": math.sin, "P2": 2 * math.pi, "gl": gl_, "ins": ins, "Vector": Vector, "math": math, "lift_legs": lift_legs, "kp": kp, "sys": sys, "add_joint": add_joint}
 exec(open(PT + r"\brainrots\%s.py" % CODE).read(), SP)
 wipe(CODE)
 ob = bpy.data.objects[CODE + "_Traced"]
@@ -21,7 +21,9 @@ if SP["LEGS"]:
 else:                                   # legless body plan: whole-island owners only, no knees / paws
     ob, rig, tl = build_rig(CODE, [(k, h, t, p) for k, (h, t, p) in B.items()], lambda i, c, mn, mx: SP["OWNER"](list(mn), list(mx)))
     rig["tally"] = str(tl)
+PAWFIX = fix_paws(ob, SP["LEGS"]) if SP["LEGS"] else 0
 rig["ground"] = 0.0
+if SP.get("POST_RIG"): SP["POST_RIG"](ob, rig)
 mw, rw = walk_copy(CODE)
 for pb in rw.pose.bones:
     for c in pb.constraints:
@@ -34,5 +36,5 @@ idl = SP["IDLE"]
 ierr = ins["idle"](rig, CODE + "_Idle", idl["N"], idl["keys"], breathe=idl.get("breathe", 1.2), period=idl.get("period", 60), extra=idl.get("extra"), lift=idl.get("lift"))
 for r_, a_ in ((rig, CODE + "_Idle"), (rw, CODE + "_Walk")):
     act = bpy.data.actions[a_]; gl_.install(r_, act, 480)
-result = dict(code=CODE, tally=rig.get("tally"), walk_err=round(werr, 4) if werr is not None else None, idle_err=ierr if not isinstance(ierr, float) else round(ierr, 4),
+result = dict(code=CODE, pawfix=PAWFIX, tally=rig.get("tally"), walk_err=round(werr, 4) if werr is not None else None, idle_err=ierr if not isinstance(ierr, float) else round(ierr, 4),
               seams=seam_report(CODE))

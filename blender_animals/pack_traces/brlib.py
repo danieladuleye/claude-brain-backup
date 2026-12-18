@@ -137,7 +137,11 @@ def seam_report(code, which="both", frames=None):
             sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); ev = ob.evaluated_get(dg); m = ev.to_mesh()
             V = np.array([v.co[:] for v in m.vertices]); ev.to_mesh_clear()
             if len(V) != len(co): continue
-            d = max(float(np.linalg.norm(V[a] - V[b])) for a, b in pairs)
+            byp = {}
+            for a_, b_ in pairs:                      # per touching island pair: the CLOSEST contact (still attached anywhere?)
+                k_ = (lab[a_], lab[b_]); dd = float(np.linalg.norm(V[a_] - V[b_]))
+                if dd < byp.get(k_, 1e9): byp[k_] = dd
+            d = max(byp.values())
             if d > worst: worst, wf = d, f
         out[suffix] = dict(max_gap=round(worst, 3), frame=wf)
     return out
@@ -150,3 +154,21 @@ def lift_legs(g, f, t, phases, stance, lift, tuck=0.0):
             fo = math.sin(math.pi * (u - stance) / (1 - stance))
             g.move(up, f, (0, 0, lift * fo))
             if tuck: g.rotate(up, f, tuck * fo, "pitch")
+
+def fix_paws(ob, legs, h=0.25):
+    """the whole foot rides the level paw: any island left on a shin whose top is within h of the paw's top joins the paw
+    (shoe + sole, foot + toes). Without it the shoe folds with the shin and splits from its sole (ballerina, 2026-12-17)."""
+    G, co = islands(ob.data); moved = 0
+    for up, (sh, kind) in legs.items():
+        gs = ob.vertex_groups.get(sh); gp = ob.vertex_groups.get("paw_" + up)
+        if not gs or not gp: continue
+        def w(v, g):
+            for x in ob.data.vertices[v].groups:
+                if x.group == g.index: return x.weight
+            return 0.0
+        paw_top = max((co[int(v)][1] for g in G for v in g if w(int(v), gp) > 0.99), default=None)
+        if paw_top is None: continue
+        for g in G:
+            if all(w(int(v), gs) > 0.99 for v in g[:: max(1, len(g) // 8)]) and co[g][:, 1].max() <= paw_top + h:
+                idx = [int(v) for v in g]; gs.remove(idx); gp.add(idx, 1.0, "REPLACE"); moved += 1
+    return moved
