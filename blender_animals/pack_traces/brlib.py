@@ -172,3 +172,21 @@ def fix_paws(ob, legs, h=0.25):
             if all(w(int(v), gs) > 0.99 for v in g[:: max(1, len(g) // 8)]) and co[g][:, 1].max() <= paw_top + h:
                 idx = [int(v) for v in g]; gs.remove(idx); gp.add(idx, 1.0, "REPLACE"); moved += 1
     return moved
+
+def split_up(ob, parent, child, cut_y, zone=0.07, xr=None):
+    """fused head/torso: verts of `parent` ABOVE cut_y go to `child` (narrow 2*zone blend band, like add_joint but upward).
+    xr=(xmin,xmax) limits the split to that x range. Run in POST_RIG (before walk_copy) so both meshes get it."""
+    import bmesh
+    gp = ob.vertex_groups[parent]; gc = ob.vertex_groups.get(child) or ob.vertex_groups.new(name=child)
+    bm = bmesh.new(); bm.from_mesh(ob.data); dl = bm.verts.layers.deform.verify()
+    sel = lambda: [v for v in bm.verts if gp.index in v[dl] and v[dl][gp.index] > 0.4 and (xr is None or xr[0] <= v.co.x <= xr[1])]
+    for py in (cut_y, cut_y + zone, cut_y - zone):
+        lv = sel(); faces = list({f for v in lv for f in v.link_faces}); edges = list({e for f in faces for e in f.edges})
+        bmesh.ops.bisect_plane(bm, geom=faces + edges + lv, plane_co=(0, py, 0), plane_no=(0, 1, 0))
+    for v in sel():
+        y = v.co.y; a = 1.0 if y >= cut_y + zone - 1e-4 else (0.0 if y <= cut_y - zone + 1e-4 else 0.5 + 0.5 * (y - cut_y) / zone)
+        del v[dl][gp.index]
+        if gc.index in v[dl]: del v[dl][gc.index]
+        if a < 1: v[dl][gp.index] = 1 - a
+        if a > 0: v[dl][gc.index] = a
+    bm.to_mesh(ob.data); bm.free(); ob.data.update()

@@ -148,12 +148,13 @@ def _phase(kind, i, rank=None):
     return 0.0 if left else 0.5
 
 def walk_motion(g, st, info, H):
+    CODE_ = st.get("code")
     N = st["N"]; kind = st["kind"]; amp = st["amp"]
     for f in range(N + 1):
         t = f / N
-        bob = st["bob"] * H
+        bob = st["bob"]
         if kind in ("hover", "fly", "slither"):
-            g.move("body", f, (0, 0, bob * (1 + S_(P2 * t)) * 0.5 + 0.02 * H)); g.rotate("body", f, st["sway"] * S_(P2 * t), "roll"); g.rotate("body", f, 2.5 * S_(P2 * (t - 0.25)), "pitch")
+            g.move("body", f, (0, 0, bob * H * (1 + S_(P2 * t)) * 0.5 + 0.02 * H)); g.rotate("body", f, st["sway"] * S_(P2 * t), "roll"); g.rotate("body", f, 2.5 * S_(P2 * (t - 0.25)), "pitch")
         elif kind == "hop":
             air = max(0.0, S_(P2 * t)); g.move("body", f, (0, 0, bob * H * air)); g.rotate("body", f, -8 * S_(P2 * t), "pitch")
         elif kind == "wheel":
@@ -174,6 +175,9 @@ def walk_motion(g, st, info, H):
                 elif kind == "wheel": g.rotate(b, f, st["stride"] * S_(P2 * (t + ph)), "pitch")
                 else: g.rotate(b, f, amp * st["stride"] * S_(P2 * (t + ph)), "pitch")
             elif base == "foot": g.rotate(b, f, 8 * S_(P2 * (t - 0.1)), "pitch")
+            elif base == "arm" and info.get(i.get("parent"), {}).get("role", "").startswith("arm"):
+                ps = -1 if info[i["parent"]].get("side") == "L" else 1
+                g.rotate(b, f, 0.45 * amp * st["arm"] * ps * S_(P2 * (t - 0.12)), "pitch")        # forearm / hand lags and bends
             elif base == "arm":
                 if kind == "quad": g.rotate(b, f, st["stride"] * S_(P2 * (t + _phase("quad", i))), "pitch")
                 elif kind == "scuttle": g.rotate(b, f, st["arm"] * S_(P2 * (t * 2 + (0 if s < 0 else 0.5))), "roll")
@@ -191,10 +195,11 @@ def walk_motion(g, st, info, H):
                 g.rotate(b, f, -st["head"] * S_(P2 * 2 * t), "pitch"); g.rotate(b, f, -st["head"] * 1.5 * S_(P2 * t), "yaw")
             elif base == "torso": pass
             else:
-                ph2 = (abs(hash(b)) % 100) / 100.0
-                g.rotate(b, f, 4 * S_(P2 * (t - 0.15 - 0.3 * ph2)), "pitch"); g.rotate(b, f, 3 * S_(P2 * (t - 0.4 - 0.3 * ph2)), "yaw")
+                g.rotate(b, f, 3 * S_(P2 * (t - 0.15)), "pitch"); g.rotate(b, f, 2 * S_(P2 * (t - 0.4)), "yaw")
+        extras(CODE_, "walk", g, f, t, st, info, H)
 
 def idle_motion(g, st, info, H):
+    CODE_ = st.get("code")
     N = 96; idle = st["idle"]
     for f in range(N + 1):
         t = f / N
@@ -206,7 +211,9 @@ def idle_motion(g, st, info, H):
         if idle in ("swim", "bank"): g.rotate("body", f, 7 * S_(P2 * t), "roll"); g.move("body", f, (0, 0, 0.03 * H * S_(P2 * t)))
         for b, i in info.items():
             r = i["role"]; base = r.split("_")[0]; s = -1 if i.get("side") == "L" else 1; ph = (abs(hash(b)) % 100) / 100.0
-            if base == "arm":
+            if base == "arm" and info.get(i.get("parent"), {}).get("role", "").startswith("arm"):
+                g.rotate(b, f, 6 * S_(P2 * (t - 0.15)), "pitch")
+            elif base == "arm":
                 a = {"wave": 38, "dance": 30, "chest": 24, "claws": 22}.get(idle, 3)
                 if idle == "wave" and s > 0: g.rotate(b, f, -50 + 25 * S_(P2 * 3 * t), "roll")
                 elif idle == "chest": g.rotate(b, f, -60 * max(0, S_(P2 * 2 * t)), "pitch")
@@ -228,10 +235,64 @@ def idle_motion(g, st, info, H):
             elif base == "part":
                 amp_ = {"tentacles": 18, "trunk": 14, "tongue": 22, "jaw": 12, "neck": 10, "claws": 16}.get(idle, 3)
                 g.rotate(b, f, amp_ * S_(P2 * (t - ph)), "pitch"); g.rotate(b, f, amp_ * .6 * S_(P2 * (t - ph - .2)), "yaw")
+        extras(CODE_, "idle", g, f, t, st, info, H)
+
+
+# ---------------- signature moves (the funny, character-specific layer; overrides the listed bones/axes) ----------------
+SIG = {"Tatatatasahur": "rattle", "Tungsahur": "sway_slow",
+       "Chimpanzinibananini": "squish", "Pandaccinibananini": "squish", "Bananinikittini": "squish", "Bananitadolphinita": "squish",
+       "Ballerinacappuccina": "pirouette", "Espressosignora": "pirouette", "Ballerinolololo": "pirouette",
+       "Bananadancana": "shimmy", "Chillinchili": "shimmy", "Swagsoda": "shimmy", "Odindindindun": "shimmy",
+       "Cappuccinoassassino": "stealth", "Chefcrabracadabra": "snap", "Trippitroppi": "snap",
+       "Pakrahmatmamat": "stomp", "Pakrahmatmatina": "stomp", "Gangsterfootera": "stomp", "Bonecaambalabu": "stomp"}
+def extras(code, mode, g, f, t, st, info, H):
+    k = SIG.get(code)
+    if not k: return
+    tops = [b for b, i in info.items() if i["role"] in ("hat", "head")]
+    arms = [b for b, i in info.items() if i["role"].startswith("arm") and not info.get(i.get("parent"), {}).get("role", "").startswith("arm")]
+    if k == "rattle":                                   # boiling kettle: lid chatters in bursts, body shudders, steam-puff hops
+        burst = max(0.0, S_(P2 * 2 * t)) ** 2
+        for b in tops: g.rotate(b, f, 9 * burst * S_(P2 * 14 * t), "roll"); g.rotate(b, f, 7 * burst * S_(P2 * 11 * t + 1), "pitch")
+        g.rotate("body", f, 2.5 * burst * S_(P2 * 17 * t), "yaw")
+        if mode == "idle": g.move("body", f, (0, 0, 0.02 * H * burst * abs(S_(P2 * 9 * t))))
+    elif k == "squish":                                 # banana-bodied thing: leans and slumps, the whole fused body wobbles
+        g.rotate("body", f, 11 * S_(P2 * t), "roll"); g.rotate("body", f, 9 * S_(P2 * (t - .25)), "pitch")
+        g.move("body", f, (0, 0, 0.035 * H * (1 - abs(S_(P2 * t))) * (1 if mode == "walk" else .6)))
+        for b in tops: g.rotate(b, f, -14 * S_(P2 * (t - .25)), "pitch"); g.rotate(b, f, 8 * S_(P2 * t), "roll")
+    elif k == "pirouette":                              # ballerina: spins on her toes in idle, tiny bourree in walk, head tilts
+        if mode == "idle":
+            u = (t * 2) % 1.0; ease = u * u * (3 - 2 * u); spin = 360 * ease if t < 0.5 else 0
+            g.rotate("body", f, spin, "yaw"); g.move("body", f, (0, 0, 0.03 * H * (S_(math.pi * u) if t < 0.5 else 0)))
+            for b in arms: g.rotate(b, f, -70 * (S_(math.pi * u) if t < 0.5 else 0), "roll")
+        else:
+            g.move("body", f, (0, 0, 0.05 * H * abs(S_(P2 * 2 * t)))); g.rotate("body", f, 10 * S_(P2 * t), "yaw")
+        for b in tops: g.rotate(b, f, 8 * S_(P2 * t), "roll")
+    elif k == "shimmy":                                 # all-out dancer
+        g.rotate("body", f, 14 * S_(P2 * 2 * t), "yaw"); g.rotate("body", f, 8 * S_(P2 * 2 * t + 1.5), "roll")
+        g.move("body", f, (0, 0, 0.045 * H * abs(S_(P2 * 2 * t))))
+        for b in arms:
+            sd = -1 if info[b].get("side") == "L" else 1
+            g.rotate(b, f, sd * 40 * S_(P2 * 2 * t), "roll"); g.rotate(b, f, 35 * S_(P2 * 2 * t + (0 if sd < 0 else math.pi)), "pitch")
+    elif k == "stealth":                                # ninja: crouched creep, katanas sweep, head snaps to look
+        g.move("body", f, (0, 0, -0.05 * H)); g.rotate("body", f, -12, "pitch")
+        if mode == "idle":
+            for b in arms:
+                sd = -1 if info[b].get("side") == "L" else 1
+                g.rotate(b, f, sd * 70 * max(0.0, S_(P2 * t)), "roll")
+            for b in tops: g.rotate(b, f, 30 * (1 if S_(P2 * t) > 0.6 else (-1 if S_(P2 * t) < -0.6 else 0)), "yaw")
+    elif k == "snap":                                   # crab: claws clack open/shut, scuttle
+        for b in arms:
+            sd = -1 if info[b].get("side") == "L" else 1
+            g.rotate(b, f, 28 * max(0.0, S_(P2 * 3 * t + (0 if sd < 0 else 1.6))), "roll"); g.rotate(b, f, 20 * S_(P2 * 3 * t), "pitch")
+        g.rotate("body", f, 6 * S_(P2 * 2 * t), "yaw")
+    elif k == "stomp":                                  # chunky thing hammering the ground with a squash on landing
+        a = abs(S_(P2 * t)); g.move("body", f, (0, 0, 0.07 * H * (a ** 0.6))); g.rotate("body", f, 6 * S_(P2 * t), "roll")
+    elif k == "sway_slow":
+        g.rotate("body", f, 5 * S_(P2 * t), "roll"); g.rotate("body", f, 4 * S_(P2 * t + 1), "yaw")
 
 def build_char(code):
     ob, rig, roles, H = autorig(code)
-    st = style_of(code); roles2, info = reclass(ob, rig, roles, st["kind"])
+    st = dict(style_of(code)); st["code"] = code; roles2, info = reclass(ob, rig, roles, st["kind"])
     mw, rw = make_walk_copy(ob, rig, code)
     g = Gait(rig, 96); idle_motion(g, st, info, H); a = g.write(code + "_Idle"); install(rig, a, 480)
     gw = Gait(rw, st["N"]); walk_motion(gw, st, info, H); a2 = gw.write(code + "_Walk")

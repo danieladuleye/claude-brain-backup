@@ -9,6 +9,11 @@ exec(open(WF + r"\gaitlib.py").read(), globals())
 exec(open(r"C:\Users\Eriol\claude-brain-backup\blender_animals\anim_audit\fixes\islandlib.py").read().split("def scan")[0], globals())
 S_ = math.sin; P2 = 2 * math.pi
 
+def KD_(co):
+    kd = kdtree.KDTree(len(co))
+    for i, p in enumerate(co): kd.insert(p, i)
+    kd.balance(); return kd
+
 def analyse(ob):
     me = ob.data; G, co = islands(me)
     n = len(G); lab = np.zeros(len(me.vertices), int)
@@ -28,6 +33,7 @@ def autorig(code, size_for_tiny=0.12):
     ob = bpy.data.objects[code + "_Traced"]
     G, co, lab, mn, mx, cen, vol, contact = analyse(ob)
     n = len(G); H = co[:, 1].max() - co[:, 1].min(); ymin = co[:, 1].min()
+    kd = KD_(co)
     W = max(co[:, 0].max() - co[:, 0].min(), 0.1); xc = (co[:, 0].max() + co[:, 0].min()) / 2
     root_i = int(np.argmax(vol))
     ext = (mx - mn).max(1)
@@ -40,9 +46,16 @@ def autorig(code, size_for_tiny=0.12):
         a = q.pop(0)
         for b, w in sorted(adj[a].items(), key=lambda kv: -kv[1]):
             if b not in par: par[b] = a; order.append(b); q.append(b)
-    for i in range(n):                                    # floaters: attach to the nearest island
+    float_pivot = {}
+    for i in range(n):                                    # floaters: attach to the island with the nearest vertex
         if i not in par:
-            d = [(np.linalg.norm(cen[i] - cen[j]), j) for j in par]; par[i] = min(d)[1]; order.append(i)
+            best = (1e9, None, None)
+            for v in G[i][::max(1, len(G[i]) // 200)]:
+                for _, j, d in kd.find_n(co[int(v)], 12):
+                    if lab[j] != i and lab[j] in par and d < best[0]: best = (d, int(lab[j]), co[int(v)])
+            if best[1] is None:
+                d = [(np.linalg.norm(cen[i] - cen[j]), j) for j in par]; best = (0, min(d)[1], cen[i])
+            par[i] = best[1]; float_pivot[i] = best[2]; order.append(i)
     host = {}                                             # tiny details ride their parent's bone
     for i in order:
         host[i] = host[par[i]] if (i in tiny and par[i] is not None) else i
@@ -76,7 +89,7 @@ def autorig(code, size_for_tiny=0.12):
         else:
             pts = contact.get((i, par[i])) or []
             if host[par[i]] != par[i]: pts = []
-            piv = Vector(np.mean(pts, axis=0)) if pts else Vector(cen[i]) + Vector((0, 0.5 * (mx[i][1] - mn[i][1]), 0))
+            piv = Vector(np.mean(pts, axis=0)) if pts else (Vector(float_pivot[i]) if i in float_pivot else Vector(cen[i]) + Vector((0, 0.5 * (mx[i][1] - mn[i][1]), 0)))
             d = Vector(cen[i]) - piv
             if d.length < 0.06: d = Vector((0, 0.3, 0))
             e.head = piv; e.tail = piv + d.normalized() * max(0.12, min(d.length * 1.2, 1.5))
@@ -91,6 +104,17 @@ def autorig(code, size_for_tiny=0.12):
     vgs = {nm: ob.vertex_groups.new(name=nm) for nm in bone_of.values()}
     for i in range(n):
         vgs[bone_of[host[i]]].add([int(v) for v in G[i]], 1.0, "REPLACE")
+    BAND = 0.06 * max(H, W) * 0.5 + 0.03
+    for i in order:
+        if i == root_i or host[i] != i: continue
+        pb_, cb_ = bone_of[host[par[i]]], bone_of[i]
+        if pb_ == cb_: continue
+        P = co[G[par[i]]]
+        for v in G[i]:
+            d = float(np.sqrt(((P - co[int(v)]) ** 2).sum(1)).min())
+            if d < BAND:
+                w = 0.5 + 0.5 * (d / BAND) ** 2          # at the seam 50/50, fading to pure child bone
+                vgs[cb_].add([int(v)], w, "REPLACE"); vgs[pb_].add([int(v)], 1 - w, "REPLACE")
     for m in list(ob.modifiers):
         if m.type == "ARMATURE": ob.modifiers.remove(m)
     md = ob.modifiers.new("Armature", "ARMATURE"); md.object = rig
@@ -160,3 +184,34 @@ def build(code):
     name, err = animate_walk(rw, roles, H, code)
     return dict(code=code, bones=len(roles) + 2, roles=sorted(set(roles.values())), legs=sum(r.startswith("leg") for r in roles.values()),
                 arms=sum(r.startswith("arm") for r in roles.values()), ground_err=err)
+
+def build_hop(code, ob=None):
+    """bunny/rodent hop: all legs together, body arcs, no ground lock (feet planted on the landing frames)."""
+    ob, rig, roles, H = autorig(code)
+    mw, rw = make_walk_copy(ob, rig, code)
+    animate(rig, roles, H, code)
+    N = 24; g = Gait(rw, N)
+    for f in range(N + 1):
+        t = f / N; air = max(0.0, S_(P2 * t))
+        g.move("body", f, (0, 0, 0.28 * H * air)); g.rotate("body", f, -10 * S_(P2 * t) * (1 if air > 0 else 0.4), "pitch")
+        for k, (b, r) in enumerate(roles.items()):
+            ph = (k * 0.137) % 1.0
+            if r.startswith("leg"): g.rotate(b, f, 35 * air - 8 * max(0.0, -S_(P2 * t)), "pitch")
+            elif r.startswith("arm"): g.rotate(b, f, -30 * air, "pitch")
+            elif r == "head": g.rotate(b, f, 6 * S_(P2 * (t - 0.1)), "pitch")
+            else: g.rotate(b, f, 8 * S_(P2 * (t - 0.15 - ph * 0.3)), "pitch")
+    a = g.write(code + "_Hop"); install(rw, a, 480)
+    return dict(code=code, bones=len(roles) + 2, roles=sorted(set(roles.values())), legs=sum(r.startswith("leg") for r in roles.values()), arms=sum(r.startswith("arm") for r in roles.values()))
+
+
+def purge(code):
+    for n in (code + "_Rig", code + "_Rig_Walk", code + "_Traced_Walk", code + "_Rig_Hop"):
+        o = bpy.data.objects.get(n)
+        if o: bpy.data.objects.remove(o, do_unlink=True)
+    for a in list(bpy.data.actions):
+        if a.name in (code + "_Idle", code + "_Walk", code + "_Hop"): bpy.data.actions.remove(a)
+    ob = bpy.data.objects.get(code + "_Traced")
+    if ob:
+        for m in list(ob.modifiers):
+            if m.type == "ARMATURE": ob.modifiers.remove(m)
+        ob.vertex_groups.clear()
