@@ -1,6 +1,17 @@
-# v18: Race to Win Cars (built from a study of the front page, Dec 18)
+# v18: Front page study, and why Race to Win Cars was dropped (Dec 18)
 
 Read in Daniel's Chrome on roterminal.co (signed in, read only) on Dec 18 from 02:18 UTC, plus Roblox search and game descriptions. Numbers are players online at the time of reading.
+
+## Final check (Dec 18, about 03:05 UTC): Race to Win Cars is dropped
+My last check before reporting killed my own pick. Its exact loop has already been made and has died, more than once:
+- Collect Cars and Race (SuperModeGames, created Aug 1): roll rare cars, park them for offline cash, race and drift for income. 3.58M visits, 18K favorites, 2 playing now.
+- Race and Collect Cars (created Nov 17): race rivals and bosses, roll cars, parked cars earn offline. 0 playing.
+- Collect Cars and Race (Turbo Toast, created Oct 14): crates, dealership, drag races. 16 playing.
+- Throw Key for Cars (created Oct 29): win cars, park them on a plot for income. 9.2M visits, 526K favorites, 130 playing.
+- Fish for Cars, Throw a Rope for Cars, Dig For Cars, Race a Supercar!, Car Race for Eggs! all exist too.
+By your rule (dead copies of the same idea count against it), it fails. The bigger lesson: since Roll for Cars launched on Oct 9, plot makers have copied the car noun with every input (roll, snipe, throw, dig, fish, rope, race). A hot noun gets flooded within weeks, and only the first one or two games per noun survive. So the winning move is to be first onto a noun that is just starting to heat up, not to join one that is already hot. Sources: https://apis.roblox.com/search-api/omni-search?searchQuery=car%20garage%20collect%20race&sessionId=85&pageType=all and https://apis.roblox.com/search-api/omni-search?searchQuery=fish%20for%20cars&sessionId=86&pageType=all
+
+The rest of this file is the study and the car case as I wrote it before that check. The study (Parts 1 and 2) still holds.
 
 ## Why Firework was dropped
 Nobody dreams of lighting a firework. The fantasy has to be something a kid already wants: to be powerful, to own something rare, to get rich, to win. v18 starts from what the top games sell, not from a gap in the charts.
@@ -142,7 +153,7 @@ Ship one update every Saturday morning. Snipe For Animals updates on Saturdays a
 - Real car brands are licensed, so all cars need made up names and looks.
 - The collect and plot format itself is cooling this week. On roterminal's theme chart (Dec 18), Collecting is down 32%, Pets down 10%, Eggs down 4%, Vehicles down 8% and Cars only up 3%, while Pixel art (up 327%), Raids (335%), Heroes (220%), Road trip (163%), Apocalypse (100%) and Aliens (86%) rise. Inside Collecting, Pet Simulator 99 is down 25% and Sols RNG down 19%; Snipe For Cars (up 12,742%) and Steal an Anime Pack (up 36%) are the exceptions. So a car plot game works only if it rides the vehicle and engine games that are rising, and ships fast. Source: https://roterminal.co/explore/ideas
 - I checked the rising themes for a second lane (Dec 18, roterminal theme lists, read in your signed-in Chrome). Each jump is mostly one or two games. Pixel art, Raids and Heroes are almost all Anime Pixel Legends (1.23M playing, created Nov 5): you summon pixel anime heroes, build a team and fight raids. That is a summon and team battler owned by one giant, so no room. Road trip is Road to Area 51 (91K, created Nov 15) and Cross Country (17.6K, created Nov 20): crews of up to four drive a truck or wagon down a long road, loot, repair and fight zombies or aliens. Those break your rules (big map, friends, monsters), but they show the car itself is the hot object right now, which backs the car noun. Sources: https://roterminal.co/g/10776816185 and https://roterminal.co/g/10774764208
-- Direct competition check (Dec 18, Roblox search "drag race cars", top 40): almost all are realistic drag or track sims for car fans (Drag Drive Simulator 6,952 playing, ARRANCADA 3,437, Nitro Car 1,585, NitroLab 659, most under 200). None pairs racing with a plot you fill with won cars. So the exact hybrid is open, but drag racing alone is a hobbyist crowd, which is why the plot and collection have to carry it. Source: https://apis.roblox.com/search-api/omni-search?searchQuery=drag%20race%20cars&sessionId=84&pageType=all
+- Direct competition check (Dec 18, Roblox search "drag race cars", top 40): almost all are realistic drag or track sims for car fans (Drag Drive Simulator 6,952 playing, ARRANCADA 3,437, Nitro Car 1,585, NitroLab 659, most under 200). None pairs racing with a plot you fill with won cars. [Later corrected: the hybrid is not open, see the final check at the top.] Drag racing alone is a hobbyist crowd, which is why the plot and collection have to carry it. Source: https://apis.roblox.com/search-api/omni-search?searchQuery=drag%20race%20cars&sessionId=84&pageType=all
 
 ### Title tests
 Race to Win Cars, Win Their Car, Beat Them Take Their Car. Avoid "Race For Cars" because it reads like the dead generic racers. "Race" itself is a proven click word: Race Clicker has 1.58M likes and Legends Of Speed 1.14M, and no game is called Race to Win Cars yet (searched Dec 18). Since "for cars" titles are now crowded with faded copies, a title without "for cars" also helps it look new.
