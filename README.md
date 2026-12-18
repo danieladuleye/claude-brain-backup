@@ -12,3 +12,4 @@ Skills live in a separate repo, `claude-skills-backup`.
 To update this backup, run `sync.ps1 "message"`. It mirrors everything here, commits and pushes. Claude runs it after every session where it learns something.
 
 - v20 (Dec 18): 16+ tycoons. 24 business nouns tested, all have a leader plus dead copies. Being first on a noun is what wins (Build an AI). See research/game_ideas_2026-12-17/v20_16plus_tycoons.md
+- v21 (Dec 18): isometric tycoon. Gas station vs bus station vs airport; airport picked (content runway, weak leader). See research/game_ideas_2026-12-17/v21_isometric_airport.md
