@@ -138,3 +138,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v19 pick: Steal a Pixel Hero. Anime Pixel Legends is #1 on Roblox (1.24M CCU, made Nov 5); no game yet puts pixel heroes on the steal plot loop (Roblox search, Dec 18). Source: roterminal.co/g/10774764208
 - v24_my_gaming_cafe.md: airport rejected (too spacious); My Cookie Factory work-then-hire study; pick My Gaming Cafe (Build an Internet Cafe up 25 to 75%)
 - v25_my_speaker_shop.md: gaming cafe already shipped (28M visits); lesson: check visits of faded hits; pick My Speaker Shop (car audio install, work then hire)
+- v26 (Dec 18): Run a Cinema! after speaker shop cut as niche. Lesson: every broad noun is taken in Dec 2026; live waves are Run a ___! (Run a Restaurant 143M) and Build an AI (40.6K playing, 34 days). See v26_run_a_cinema.md
