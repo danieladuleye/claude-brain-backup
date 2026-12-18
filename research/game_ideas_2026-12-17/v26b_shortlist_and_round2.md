@@ -35,3 +35,20 @@ Lesson: anything broad that launched in Oct to Nov 2026 is already being made wi
 Hot right now, worth watching (not ideas, already made): Barber Empire 4.9K, Metro Tycoon 4.2K, Storage Hunters 6.3K, Run a Sari-Sari Store 2.9K, My Gun Store 2.3K.
 
 Takeaway: about 30 broad business nouns checked in total. Each one is either held by a live leader or has a pile of dead copies. Run a Cinema! is the only one with a faded old hit, weak new copies and a timing hook. The next pass probably comes from a different angle (a proven hot loop on a fresh broad noun, or a pixel style remix), not from more noun searches.
+
+## Round 4: new angle, hot loops on fresh nouns (Roblox games API, Dec 18 ~08:30 UTC)
+Hot loops studied:
+- Barber Empire (Oct 31, 39M visits, 4,973 playing, 1.88M favorites): cut hair with tools to match the customer's order, film and post cuts for followers, hire barbers, special customers, co-op. Loop = craft to match an order + followers + hire.
+- Build a Bakery (Dec 2025, 41.5M, 41K playing): cozy buy, make, stock, serve, hire helpers, visit friends.
+- LINE UP! Metro Tycoon (Oct 4, 26M, 4.2K): build stations and lines, move passengers, real world cities.
+- Don't Miss The Rocket! (Sep 21, 2.4M, 14K playing but only 908 favorites): idle hop to random planets that change your avatar.
+- Cross Country (Nov 20, 21.7M, 16.8K): 4 player zombie road trip.
+
+Barber Empire loop on fresh nouns:
+- Custom car shop: blocked. The car garage lane is full of hits: Junk Mechanics 80M, Car Flipper 66M, Mechanic Legends 31M (3.3K playing), Advanced Engine Simulator (Nov 28, 10K playing), Clean a Supercar (Nov 30, 1.1K). Also too close to the fix and flip and engine garage ideas Daniel cut.
+- Sneaker shop: resell games only (The Drop 179); make-sneakers copies at 0. Flopped copies.
+- Jewelry shop: every copy flopped (My Jewelry Store 51, Run a Jewelry shop 0, Jewelry Tycoon 7); Sell Watches! 408.
+
+Pixel trend check: Build Your Pixel World! 4,604 and Burn Every Pixel 5,015 playing, so pixel style is live. No pixel work-then-hire shop tycoon exists yet; Pixel Garden copies flopped (64, 13). Pixel style could be a cheap look for Run a Cinema! instead of a separate idea.
+
+Result: no second pass yet. Run a Cinema! is still the only one.
