@@ -113,3 +113,15 @@ Daniel cut kite and Tooth Fairy. New core rule: every idea needs the Grow a Gard
 - Lesson: Grow-a-X copies on a loved noun (crystals, candy) made tens of millions of visits, then faded in a few months. That suits a 2 to 3 month cash game.
 - Lesson: when a trend has high clicks and low ratings (Mars grass, block sandboxes), the gap is a keep loop.
 - Sources: https://www.rotrends.com/game/6951473456 https://www.rotrends.com/game/10777472158 https://www.rotrends.com/game/10776404377 https://www.rotrends.com/game/10775760200
+
+## v14 (Dec 17 evening): loops that stay fresh and let you flex
+
+Daniel cut diamond mine (mining repetitive, The Forge fell from near 1M), cookie and planet (one-time). New rules: action fresh over weeks, endless, social flex.
+
+- Pick: Build a Dream Team. Shots win footballers, stadium plot earns offline, your squad plays auto-matches vs other players' saved teams, league ladder, trading.
+- Idea 2: Sky Show (fireworks in everyone's sky, nightly vote), reuses Firework Incremental.
+- Idea 3: Claw Prize Room (Tokyo Claw Machine 146M visits, fading).
+- Lesson: today's giants use a skill action that varies every time (aim, timing meter, physics) to decide rarity: Snipe For Animals 204K avg, Throw An Egg Into Space 73K avg.
+- Lesson: collect-only games fall once the base is full (Kick for Footballers 25.1K peak to 2.4K in a month). An endless second use (matches) is the fix.
+- Lesson: "Snipe for X" has about 40 copies, most dead within weeks.
+- Sources: https://www.rotrends.com/game/10776692342 https://www.rotrends.com/game/10775691788 https://www.rotrends.com/game/10777424285 https://www.rotrends.com/game/10766972131
