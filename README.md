@@ -15,3 +15,4 @@ To update this backup, run `sync.ps1 "message"`. It mirrors everything here, com
 - v21 (Dec 18): isometric tycoon. Gas station vs bus station vs airport; airport picked (content runway, weak leader). See research/game_ideas_2026-12-17/v21_isometric_airport.md
 - v22 (Dec 18): Build an Airport, avatar camera. Planes exploding (Real Plane Damage 21K, +265%). Grow a Garden restock and mutations on an airport plot. See research/game_ideas_2026-12-17/v22_build_an_airport.md
 - v23 (Dec 18): every 16+ genre checked (crash physics, fishing, realistic sims). Crash wave peaks fast and needs heavy tech; fishing crowded. Build an Airport stays the pick. See research/game_ideas_2026-12-17/v23_16plus_genres.md
+- v28_simple_loops_scan.md: Dec 18 scan of simple loops; food factory wave, Build an AI, weapon wave, 20 nouns taken
