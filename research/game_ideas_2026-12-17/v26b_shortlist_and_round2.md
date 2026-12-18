@@ -16,3 +16,22 @@
 | Bowling | all under 31 playing | | | no demand |
 
 Lesson: anything broad that launched in Oct to Nov 2026 is already being made within weeks (prison, football, water park, ambulance). A pass now needs a broad place plus weak supply plus a timing hook, like cinema plus Dunesday.
+
+## Round 3: more broad places (Roblox omni search, Dec 18 ~08:10 UTC)
+| Place | Leader now (playing) | Copies | Verdict |
+|---|---|---|---|
+| Arcade | Build an Arcade 2 (45) | Run An Arcade! 0, Arcade Empire 15, 8 more dead | flopped copies |
+| Ski resort | Run a Ski Resort! (263, already in the Run-a wave), Ski Patrol Sim (1,402) | 15+ dead | taken |
+| Food truck | Run a Drive-Thru! (25) | 10+ dead | flopped copies |
+| Gym | Power Gym Tycoon (217), Gym Star Simulator (3,363) | Run a Gym! 0, 8 more dead | flopped copies |
+| Car dealership | Car Dealership Tycoon (1,450) | 6 dead | owned by leader |
+| Barber | Barber Empire (4,909) | Run a Barbershop! 54 | taken, hot |
+| Stadium | Clean The Stadium (719) | 10+ dead | flopped copies |
+| Toy store | none above 4 | Run a Toy store 1, Christmas one 0 | no demand |
+| Train station | LINE UP! Metro Tycoon (4,200) | Train Tycoon 311 | taken, hot |
+| Pawn shop | Storage Hunters (6,324), Thrift Empire (602) | Own a Pawn Shop 43 | taken (resell lane) |
+| Space station | Build A Rocket (1,658) | 10+ dead | flopped copies |
+
+Hot right now, worth watching (not ideas, already made): Barber Empire 4.9K, Metro Tycoon 4.2K, Storage Hunters 6.3K, Run a Sari-Sari Store 2.9K, My Gun Store 2.3K.
+
+Takeaway: about 30 broad business nouns checked in total. Each one is either held by a live leader or has a pile of dead copies. Run a Cinema! is the only one with a faded old hit, weak new copies and a timing hook. The next pass probably comes from a different angle (a proven hot loop on a fresh broad noun, or a pixel style remix), not from more noun searches.
