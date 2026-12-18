@@ -11,7 +11,7 @@ exec(open(K + r"\petlib.py").read())
 wns = {}; exec(open(W + r"\walks.py").read(), wns); gl_ = wns["gl"]
 m_ = types.ModuleType("walks_mod"); m_.__dict__.update(wns); sys.modules["walks_mod"] = m_
 ins = {}; exec(open(W + r"\idles.py").read(), ins)
-SP = {"S": math.sin, "P2": 2 * math.pi, "gl": gl_, "ins": ins, "Vector": Vector, "math": math, "lift_legs": lift_legs, "kp": kp, "sys": sys, "add_joint": add_joint, "split_up": split_up, "pedal_legs": pedal_legs}
+SP = {"S": math.sin, "P2": 2 * math.pi, "gl": gl_, "ins": ins, "Vector": Vector, "math": math, "lift_legs": lift_legs, "kp": kp, "sys": sys, "add_joint": add_joint, "split_up": split_up, "pedal_legs": pedal_legs, "rigid_part": rigid_part}
 exec(open(PT + r"\brainrots\%s.py" % CODE).read(), SP)
 wipe(CODE)
 ob = bpy.data.objects[CODE + "_Traced"]

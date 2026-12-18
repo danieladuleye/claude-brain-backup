@@ -230,17 +230,55 @@ def hover_root(rig, action, N, fn, fcurves_of):
                 fc.keyframe_points.insert(f, v[fc.array_index]).interpolation = "LINEAR"
             fc.update()
 
-def pedal_legs(g, f, crank_deg, C, r, hips, Lt, Ls, foot_up=0.1, legs=("R", "L")):
+def pedal_legs(g, f, crank_deg, C, r, hips, Lt, Ls, foot_up=0.1, foot_dz=0.0, legs=("R", "L")):
     """CYCLISTS: 2-bone IK so each sole sits on its pedal while the crank turns. Works in the rig's Y-up/Z-back frame.
     crank_deg = crank rotation applied with g.rotate('crank', ..., 'pitch') (negative = pedalling forward).
     C=(y,z) crank centre, r = crank radius, hips = {side: (y, z)}. Right pedal starts at the top, left at the bottom.
-    Thigh = leg_<s>, shin = shin_<s> (add them with KNEES)."""
+    Thigh = leg_<s>, shin = shin_<s>, foot = foot_<s> (add with KNEES: leg->shin at the knee, shin->foot at the ankle).
+    Lt = hip->knee, Ls = knee->ankle, foot_up = ankle height above the pedal centre."""
     w = math.radians(-crank_deg)
     for s in legs:
         a = w + (0.0 if s == "R" else math.pi)
-        py, pz = C[0] + r * math.cos(a) + foot_up, C[1] - r * math.sin(a)        # pedal top (forward = -z)
+        py, pz = C[0] + r * math.cos(a) + foot_up, C[1] - r * math.sin(a) + foot_dz   # ankle target: sole bottom ON the pedal top (forward = -z)
         hy, hz = hips[s]; vy, vz = py - hy, pz - hz; D = max(abs(Lt - Ls) + 1e-3, min(Lt + Ls - 1e-3, math.hypot(vy, vz)))
         phi = math.atan2(-vz, -vy)                                                   # angle from straight down toward forward
         alpha = math.acos(max(-1, min(1, (Lt * Lt + D * D - Ls * Ls) / (2 * Lt * D))))
         knee = math.acos(max(-1, min(1, (Lt * Lt + Ls * Ls - D * D) / (2 * Lt * Ls))))
-        g.rotate("leg_" + s, f, math.degrees(phi + alpha), "pitch"); g.rotate("shin_" + s, f, -math.degrees(math.pi - knee), "pitch")
+        t1, t2 = math.degrees(phi + alpha), -math.degrees(math.pi - knee)
+        g.rotate("leg_" + s, f, t1, "pitch"); g.rotate("shin_" + s, f, t2, "pitch")
+        g.rotate("foot_" + s, f, -(t1 + t2), "pitch")        # ankle keeps the whole foot level ON the pedal (long pack feet)
+        g.rotate("pedal_" + s, f, -crank_deg, "pitch")        # real pedals stay level on the turning crank
+
+
+def rigid_part(ob, rig, parent, child, head, tail, pick, whole_islands=True):
+    """Move a part onto its own bone with NO blend band (add_joint always bends a 0.07 zone -> deformed ankles/pedals).
+    whole_islands=True: only connected islands of <parent> whose every vert passes pick(co) move (e.g. a separate foot block).
+    False: every <parent> vert passing pick(co) moves (e.g. the pedal bar end of a crank). Call in POST_RIG."""
+    from mathutils import Vector
+    gp = ob.vertex_groups[parent]; gc = ob.vertex_groups.get(child) or ob.vertex_groups.new(name=child)
+    me = ob.data
+    own = {v.index for v in me.vertices if any(g.group == gp.index and g.weight > 0.4 for g in v.groups)}
+    if whole_islands:
+        nb = {i: [] for i in range(len(me.vertices))}
+        for e in me.edges: a, b = e.vertices; nb[a].append(b); nb[b].append(a)
+        seen, move = set(), set()
+        for i in own:
+            if i in seen: continue
+            comp, st = [], [i]; seen.add(i)
+            while st:
+                k = st.pop(); comp.append(k)
+                for j in nb[k]:
+                    if j not in seen: seen.add(j); st.append(j)
+            if all(k in own and pick(me.vertices[k].co) for k in comp): move.update(comp)
+    else:
+        move = {i for i in own if pick(me.vertices[i].co)}
+    for i in move:
+        for g in list(me.vertices[i].groups): ob.vertex_groups[g.group].remove([i])
+        gc.add([i], 1.0, "REPLACE")
+    if child not in rig.data.bones:
+        for o in bpy.context.selected_objects: o.select_set(False)
+        bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode="EDIT")
+        eb = rig.data.edit_bones; c = eb.new(child); c.head = Vector(head); c.tail = Vector(tail); c.roll = 0
+        c.parent = eb[parent]; c.use_connect = False
+        bpy.ops.object.mode_set(mode="OBJECT")
+    return len(move)

@@ -21,8 +21,16 @@ def OWNER(mn, mx):
     if mn[1] > -1.0 and mn[2] > -1.2: return "body"
     return "bike"
 LEGS = {}; CUTS = {}
+def POST_RIG(ob, rig):
+    # rigid ankles: the foot BLOCK rides its own bone (no bend band), kept level by pedal_legs
+    for sx, sd in ((1, "R"), (-1, "L")):
+        rigid_part(ob, rig, "shin_" + sd, "foot_" + sd, (sx * 0.56, -3.25, 0.1), (sx * 0.56, -3.25, -0.5), lambda c: c.y < -3.22)
+        # pedal bar on its own bone so it stays level like a real pedal (it used to tilt with the crank arm into the sole)
+        yb = -2.45 + (0.163 if sd == "R" else -0.163)
+        rigid_part(ob, rig, "crank", "pedal_" + sd, (sx * 0.8, yb, 0.48), (sx * 0.8, yb + 0.4, 0.48), lambda c, sx=sx: c.x * sx > 0.42, whole_islands=False)
+
 KNEES = {"leg_R": ("shin_R", -2.1), "leg_L": ("shin_L", -2.1)}
-CR = dict(C=(-2.45, 0.48), r=0.16, hips={"R": (-0.9, 0.1), "L": (-0.9, 0.1)}, Lt=1.2, Ls=1.39, foot_up=0.1)
+CR = dict(C=(-2.45, 0.48), r=0.163, hips={"R": (-0.9, 0.1), "L": (-0.9, 0.1)}, Lt=1.2, Ls=1.15, foot_up=0.495, foot_dz=0.13)
 GRIP = dict(arm_R={"pitch": 46, "roll": 21}, arm_L={"pitch": 46, "roll": -21})
 def grip(g, f):
     for b, kv in GRIP.items():
