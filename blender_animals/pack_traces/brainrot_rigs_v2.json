@@ -1,0 +1,1228 @@
+{
+ "1x1x1x1": {
+  "code": "1x1x1x1",
+  "bones": 31,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 3.887704451699392e-07
+ },
+ "Agarrinilapallini": {
+  "code": "Agarrinilapallini",
+  "bones": 7,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 2,
+  "ground_err": null
+ },
+ "Avocadiniguffo": {
+  "code": "Avocadiniguffo",
+  "bones": 14,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 2,
+  "ground_err": 3.967292343531881e-07
+ },
+ "Ballerinacappuccina": {
+  "code": "Ballerinacappuccina",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 5,
+  "ground_err": null
+ },
+ "Ballerinolololo": {
+  "code": "Ballerinolololo",
+  "bones": 24,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 8,
+  "ground_err": 3.818378786490939e-07
+ },
+ "Bambinicrostini": {
+  "code": "Bambinicrostini",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 2,
+  "ground_err": 3.9950481323103304e-07
+ },
+ "Bananadancana": {
+  "code": "Bananadancana",
+  "bones": 12,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 2.8137273488937353e-07
+ },
+ "Bananinikittini": {
+  "code": "Bananinikittini",
+  "bones": 13,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 2,
+  "ground_err": 2.82545215668506e-07
+ },
+ "Bananitadolphinita": {
+  "code": "Bananitadolphinita",
+  "bones": 19,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_R",
+   "part"
+  ],
+  "legs": 3,
+  "arms": 3,
+  "ground_err": 1.8149316360904777e-07
+ },
+ "Blueberrinnioctopusini": {
+  "code": "Blueberrinnioctopusini",
+  "bones": 10,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R"
+  ],
+  "legs": 6,
+  "arms": 0,
+  "ground_err": 3.161633230774896e-07
+ },
+ "Bombardirocrocodilo": {
+  "code": "Bombardirocrocodilo",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 4,
+  "ground_err": 1.8945635815725836e-07
+ },
+ "Bombombinigusini": {
+  "code": "Bombombinigusini",
+  "bones": 26,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 6,
+  "ground_err": 2.0563150826546917e-07
+ },
+ "Bonecaambalabu": {
+  "code": "Bonecaambalabu",
+  "bones": 11,
+  "roles": [
+   "foot",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 0,
+  "ground_err": null
+ },
+ "Brrbrrpatapim": {
+  "code": "Brrbrrpatapim",
+  "bones": 32,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 8,
+  "ground_err": 4.003634899163444e-07
+ },
+ "Burbaloniluliloli": {
+  "code": "Burbaloniluliloli",
+  "bones": 33,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 7,
+  "ground_err": 2.5711065632094687e-07
+ },
+ "Cachorritomelonito": {
+  "code": "Cachorritomelonito",
+  "bones": 50,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 36,
+  "arms": 2,
+  "ground_err": 3.738491614058148e-07
+ },
+ "Cactohipopotamo": {
+  "code": "Cactohipopotamo",
+  "bones": 22,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 0,
+  "ground_err": 1.4812103188432957e-07
+ },
+ "Cappuccinoassassino": {
+  "code": "Cappuccinoassassino",
+  "bones": 27,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 3.8475889141409425e-07
+ },
+ "Chefcrabracadabra": {
+  "code": "Chefcrabracadabra",
+  "bones": 26,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 10,
+  "ground_err": 3.2937498417595634e-07
+ },
+ "Chicleteirabicicleteira": {
+  "code": "Chicleteirabicicleteira",
+  "bones": 41,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 3.6578728668246185e-07
+ },
+ "Chicleteirinabicicleteirina": {
+  "code": "Chicleteirinabicicleteirina",
+  "bones": 37,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 3.865819735437981e-07
+ },
+ "Chillinchili": {
+  "code": "Chillinchili",
+  "bones": 21,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 4.170539114056737e-07
+ },
+ "Chimpanzinibananini": {
+  "code": "Chimpanzinibananini",
+  "bones": 19,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_R",
+   "part"
+  ],
+  "legs": 3,
+  "arms": 4,
+  "ground_err": 1.7015585740409733e-07
+ },
+ "Cocofantoelefanto": {
+  "code": "Cocofantoelefanto",
+  "bones": 24,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 3.193099473719485e-07
+ },
+ "Dragoncannelloni": {
+  "code": "Dragoncannelloni",
+  "bones": 33,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 12,
+  "ground_err": 8.984393673472368e-08
+ },
+ "Esoksekolah": {
+  "code": "Esoksekolah",
+  "bones": 17,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 4.926419023831841e-07
+ },
+ "Espressosignora": {
+  "code": "Espressosignora",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 5,
+  "ground_err": null
+ },
+ "Fluriflura": {
+  "code": "Fluriflura",
+  "bones": 21,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 2,
+  "ground_err": 2.8328085477369314e-07
+ },
+ "Frigocamelo": {
+  "code": "Frigocamelo",
+  "bones": 14,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 0,
+  "ground_err": 3.6736412312166067e-07
+ },
+ "Ganganzellitrulala": {
+  "code": "Ganganzellitrulala",
+  "bones": 36,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 10,
+  "ground_err": 5.320297304933774e-07
+ },
+ "Gangsterfootera": {
+  "code": "Gangsterfootera",
+  "bones": 30,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 16,
+  "ground_err": null
+ },
+ "Garamararam": {
+  "code": "Garamararam",
+  "bones": 8,
+  "roles": [
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 0,
+  "ground_err": 2.6353251314503723e-07
+ },
+ "Girafaceleste": {
+  "code": "Girafaceleste",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 12,
+  "arms": 1,
+  "ground_err": 3.7896191429354076e-07
+ },
+ "Glorbofruttodrillo": {
+  "code": "Glorbofruttodrillo",
+  "bones": 15,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 2.631740017022821e-07
+ },
+ "Gorillowatermelondrillo": {
+  "code": "Gorillowatermelondrillo",
+  "bones": 28,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 12,
+  "arms": 6,
+  "ground_err": 2.459599102166976e-07
+ },
+ "Illuminatotriangolo": {
+  "code": "Illuminatotriangolo",
+  "bones": 24,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 2,
+  "ground_err": null
+ },
+ "Jobjobjobsahur": {
+  "code": "Jobjobjobsahur",
+  "bones": 14,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 2.9161145675971056e-07
+ },
+ "Karkerkarkurkur": {
+  "code": "Karkerkarkurkur",
+  "bones": 24,
+  "roles": [
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 1,
+  "ground_err": 3.2115315207192907e-07
+ },
+ "Lagrandecombinasion": {
+  "code": "Lagrandecombinasion",
+  "bones": 39,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "part"
+  ],
+  "legs": 1,
+  "arms": 19,
+  "ground_err": 5.295991059028893e-07
+ },
+ "Lavaccasaturnosaturnita": {
+  "code": "Lavaccasaturnosaturnita",
+  "bones": 16,
+  "roles": [
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 2,
+  "ground_err": 4.1826564256552956e-07
+ },
+ "Lerulerulerule": {
+  "code": "Lerulerulerule",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 5.041749773226911e-07
+ },
+ "Lionelcactuseli": {
+  "code": "Lionelcactuseli",
+  "bones": 26,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 4,
+  "ground_err": 2.9488631980711943e-07
+ },
+ "Lirililarila": {
+  "code": "Lirililarila",
+  "bones": 52,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 18,
+  "ground_err": null
+ },
+ "Lostralaleritos": {
+  "code": "Lostralaleritos",
+  "bones": 18,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 2,
+  "ground_err": 1.3393061237820802e-07
+ },
+ "Madudung": {
+  "code": "Madudung",
+  "bones": 9,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 0,
+  "ground_err": 2.5656387947492476e-07
+ },
+ "Matteo": {
+  "code": "Matteo",
+  "bones": 24,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 8.427432618418607e-08
+ },
+ "Meowl": {
+  "code": "Meowl",
+  "bones": 11,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 0,
+  "ground_err": 2.6099024807990645e-07
+ },
+ "Noomyexamen": {
+  "code": "Noomyexamen",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 4.0148256630345713e-07
+ },
+ "Nyanninicattalini": {
+  "code": "Nyanninicattalini",
+  "bones": 21,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 5,
+  "ground_err": 3.731574054199882e-07
+ },
+ "Odindindindun": {
+  "code": "Odindindindun",
+  "bones": 34,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 10,
+  "ground_err": 8.118290679703932e-07
+ },
+ "Orangutiniananassini": {
+  "code": "Orangutiniananassini",
+  "bones": 38,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 8.34251849823886e-08
+ },
+ "Orcaleroorcala": {
+  "code": "Orcaleroorcala",
+  "bones": 34,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 8,
+  "ground_err": 2.607603448723239e-07
+ },
+ "Pakrahmatmamat": {
+  "code": "Pakrahmatmamat",
+  "bones": 11,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 0,
+  "ground_err": 5.398204052653455e-07
+ },
+ "Pakrahmatmatina": {
+  "code": "Pakrahmatmatina",
+  "bones": 11,
+  "roles": [
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 0,
+  "ground_err": 5.448029583021707e-07
+ },
+ "Pandaccinibananini": {
+  "code": "Pandaccinibananini",
+  "bones": 28,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 8,
+  "ground_err": 4.398189332732727e-07
+ },
+ "Pipikiwi": {
+  "code": "Pipikiwi",
+  "bones": 16,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 2,
+  "ground_err": 3.8215921449591406e-07
+ },
+ "Pipipotato": {
+  "code": "Pipipotato",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 2.6441117029207817e-07
+ },
+ "Pothotspot": {
+  "code": "Pothotspot",
+  "bones": 30,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 7,
+  "ground_err": 3.359658862223114e-08
+ },
+ "Quesadillacrocodila": {
+  "code": "Quesadillacrocodila",
+  "bones": 42,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 10,
+  "ground_err": 3.6267971381676034e-07
+ },
+ "Rhinotoasterino": {
+  "code": "Rhinotoasterino",
+  "bones": 29,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 4.0118754895956954e-07
+ },
+ "Sixseven": {
+  "code": "Sixseven",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 3.585915067105816e-07
+ },
+ "Smurfogatto": {
+  "code": "Smurfogatto",
+  "bones": 26,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "leg_R",
+   "part"
+  ],
+  "legs": 3,
+  "arms": 6,
+  "ground_err": 2.5814884452302067e-07
+ },
+ "Strawberrelliflamingelli": {
+  "code": "Strawberrelliflamingelli",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 2.857443917037017e-07
+ },
+ "Strawberryelephant": {
+  "code": "Strawberryelephant",
+  "bones": 30,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 3.0129785955068655e-07
+ },
+ "Svininabombardino": {
+  "code": "Svininabombardino",
+  "bones": 25,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 2,
+  "ground_err": 3.7864060686843004e-07
+ },
+ "Swagsoda": {
+  "code": "Swagsoda",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 4.139646705425548e-07
+ },
+ "Talpadifero": {
+  "code": "Talpadifero",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 4,
+  "arms": 4,
+  "ground_err": 3.003758308750548e-07
+ },
+ "Tatatatasahur": {
+  "code": "Tatatatasahur",
+  "bones": 13,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_R",
+   "part"
+  ],
+  "legs": 1,
+  "arms": 2,
+  "ground_err": 4.1363443870068295e-07
+ },
+ "Tigroligrefrutonni": {
+  "code": "Tigroligrefrutonni",
+  "bones": 19,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 2,
+  "ground_err": 3.8193721252355317e-07
+ },
+ "Timcheese": {
+  "code": "Timcheese",
+  "bones": 17,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 4,
+  "ground_err": 4.163171638538188e-07
+ },
+ "Tirilikalikatirilikalako": {
+  "code": "Tirilikalikatirilikalako",
+  "bones": 39,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 6,
+  "ground_err": 3.9482108604715904e-07
+ },
+ "Torrtuginnidragonfrutini": {
+  "code": "Torrtuginnidragonfrutini",
+  "bones": 56,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 16,
+  "ground_err": 3.6761866795131937e-07
+ },
+ "Tralaledon": {
+  "code": "Tralaledon",
+  "bones": 32,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 3.7266340768837836e-07
+ },
+ "Tralalerotralala": {
+  "code": "Tralalerotralala",
+  "bones": 35,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 8,
+  "ground_err": 2.341940330552461e-07
+ },
+ "Tralalitatralala": {
+  "code": "Tralalitatralala",
+  "bones": 39,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 12,
+  "ground_err": 3.9070590673873085e-07
+ },
+ "Trictracbarabum": {
+  "code": "Trictracbarabum",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R"
+  ],
+  "legs": 8,
+  "arms": 6,
+  "ground_err": 2.7600782459558104e-07
+ },
+ "Triplitotralaleritos": {
+  "code": "Triplitotralaleritos",
+  "bones": 27,
+  "roles": [
+   "foot",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 0,
+  "ground_err": 4.14716225805023e-07
+ },
+ "Trippitroppi": {
+  "code": "Trippitroppi",
+  "bones": 23,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "part"
+  ],
+  "legs": 0,
+  "arms": 12,
+  "ground_err": null
+ },
+ "Trippitroppitroppatrippa": {
+  "code": "Trippitroppitroppatrippa",
+  "bones": 21,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 6,
+  "ground_err": 4.295459348213626e-07
+ },
+ "Trulimerotrulicina": {
+  "code": "Trulimerotrulicina",
+  "bones": 55,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 8,
+  "arms": 14,
+  "ground_err": 3.904740424331976e-07
+ },
+ "Tungsahur": {
+  "code": "Tungsahur",
+  "bones": 18,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 2,
+  "arms": 4,
+  "ground_err": 4.0904720322032517e-07
+ },
+ "Worl": {
+  "code": "Worl",
+  "bones": 26,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 10,
+  "arms": 9,
+  "ground_err": 4.168502982793143e-07
+ },
+ "Yessmyexamen": {
+  "code": "Yessmyexamen",
+  "bones": 20,
+  "roles": [
+   "arm_L",
+   "arm_R",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 6,
+  "arms": 6,
+  "ground_err": 4.470648491405882e-07
+ },
+ "Zibrazubrazibralini": {
+  "code": "Zibrazubrazibralini",
+  "bones": 22,
+  "roles": [
+   "arm_L",
+   "head",
+   "leg_L",
+   "leg_R",
+   "part"
+  ],
+  "legs": 12,
+  "arms": 1,
+  "ground_err": 3.3207049909833586e-07
+ }
+}

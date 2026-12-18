@@ -1,0 +1,483 @@
+{
+ "Tatatatasahur": "done",
+ "1x1x1x1": {
+  "trace_faces_removed": 16,
+  "orig_faces_added": 32,
+  "orig_faces": 2076,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2076
+  }
+ },
+ "Avocadiniguffo": {
+  "trace_faces_removed": 1,
+  "orig_faces_added": 1,
+  "orig_faces": 2274,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2274
+  }
+ },
+ "Ballerinacappuccina": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 331,
+  "orig_faces": 2140,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2140
+  }
+ },
+ "Ballerinolololo": {
+  "trace_faces_removed": 88,
+  "orig_faces_added": 188,
+  "orig_faces": 2071,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2071
+  }
+ },
+ "Bambinicrostini": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 10,
+  "orig_faces": 1114,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1114
+  }
+ },
+ "Bananinikittini": {
+  "trace_faces_removed": 16,
+  "orig_faces_added": 52,
+  "orig_faces": 1114,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1114
+  }
+ },
+ "Bombardirocrocodilo": {
+  "trace_faces_removed": 8,
+  "orig_faces_added": 16,
+  "orig_faces": 1420,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1420
+  }
+ },
+ "Bombombinigusini": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 94,
+  "orig_faces": 1454,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1454
+  }
+ },
+ "Bonecaambalabu": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 22,
+  "orig_faces": 964,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 964
+  }
+ },
+ "Brrbrrpatapim": {
+  "trace_faces_removed": 7,
+  "orig_faces_added": 22,
+  "orig_faces": 1548,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1548
+  }
+ },
+ "Cachorritomelonito": {
+  "trace_faces_removed": 18,
+  "orig_faces_added": 74,
+  "orig_faces": 3424,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3424
+  }
+ },
+ "Cappuccinoassassino": {
+  "trace_faces_removed": 28,
+  "orig_faces_added": 116,
+  "orig_faces": 2198,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2198
+  }
+ },
+ "Chicleteirabicicleteira": {
+  "trace_faces_removed": 1,
+  "orig_faces_added": 0,
+  "orig_faces": 2726,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2726
+  }
+ },
+ "Chicleteirinabicicleteirina": {
+  "trace_faces_removed": 10,
+  "orig_faces_added": 32,
+  "orig_faces": 3100,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3100
+  }
+ },
+ "Chillinchili": {
+  "trace_faces_removed": 1,
+  "orig_faces_added": 1,
+  "orig_faces": 1650,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1650
+  }
+ },
+ "Chimpanzinibananini": {
+  "trace_faces_removed": 14,
+  "orig_faces_added": 36,
+  "orig_faces": 922,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 922
+  }
+ },
+ "Cocofantoelefanto": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 10,
+  "orig_faces": 1256,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1256
+  }
+ },
+ "Dragoncannelloni": {
+  "trace_faces_removed": 12,
+  "orig_faces_added": 30,
+  "orig_faces": 3394,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3394
+  }
+ },
+ "Espressosignora": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 331,
+  "orig_faces": 2146,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2146
+  }
+ },
+ "Fluriflura": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 54,
+  "orig_faces": 2030,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2030
+  }
+ },
+ "Frigocamelo": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 88,
+  "orig_faces": 528,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 528
+  }
+ },
+ "Ganganzellitrulala": {
+  "trace_faces_removed": 58,
+  "orig_faces_added": 200,
+  "orig_faces": 3262,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3262
+  }
+ },
+ "Karkerkarkurkur": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 28,
+  "orig_faces": 1816,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1816
+  }
+ },
+ "Lagrandecombinasion": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 104,
+  "orig_faces": 3359,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3359
+  }
+ },
+ "Lirililarila": {
+  "trace_faces_removed": 2,
+  "orig_faces_added": 72,
+  "orig_faces": 1432,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1432
+  }
+ },
+ "Lostralaleritos": {
+  "trace_faces_removed": 6,
+  "orig_faces_added": 0,
+  "orig_faces": 1200,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1200
+  }
+ },
+ "Matteo": {
+  "trace_faces_removed": 9,
+  "orig_faces_added": 20,
+  "orig_faces": 2022,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2022
+  }
+ },
+ "Noomyexamen": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 73,
+  "orig_faces": 4544,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 4544
+  }
+ },
+ "Nyanninicattalini": {
+  "trace_faces_removed": 1,
+  "orig_faces_added": 0,
+  "orig_faces": 948,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 948
+  }
+ },
+ "Orangutiniananassini": {
+  "trace_faces_removed": 14,
+  "orig_faces_added": 90,
+  "orig_faces": 3350,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3350
+  }
+ },
+ "Orcaleroorcala": {
+  "trace_faces_removed": 34,
+  "orig_faces_added": 112,
+  "orig_faces": 2064,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2064
+  }
+ },
+ "Pipikiwi": {
+  "trace_faces_removed": 22,
+  "orig_faces_added": 58,
+  "orig_faces": 2334,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2334
+  }
+ },
+ "Quesadillacrocodila": {
+  "trace_faces_removed": 14,
+  "orig_faces_added": 24,
+  "orig_faces": 3253,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3253
+  }
+ },
+ "Rhinotoasterino": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 80,
+  "orig_faces": 2476,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2476
+  }
+ },
+ "Sixseven": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 216,
+  "orig_faces": 1696,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1696
+  }
+ },
+ "Strawberrelliflamingelli": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 10,
+  "orig_faces": 1810,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1810
+  }
+ },
+ "Strawberryelephant": {
+  "trace_faces_removed": 4,
+  "orig_faces_added": 124,
+  "orig_faces": 1544,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1544
+  }
+ },
+ "Svininabombardino": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 20,
+  "orig_faces": 1258,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1258
+  }
+ },
+ "Swagsoda": {
+  "trace_faces_removed": 13,
+  "orig_faces_added": 113,
+  "orig_faces": 1667,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1667
+  }
+ },
+ "Tigroligrefrutonni": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 48,
+  "orig_faces": 1728,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1728
+  }
+ },
+ "Tirilikalikatirilikalako": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 2,
+  "orig_faces": 2515,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 2515
+  }
+ },
+ "Tralalerotralala": {
+  "trace_faces_removed": 68,
+  "orig_faces_added": 224,
+  "orig_faces": 1888,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1888
+  }
+ },
+ "Trictracbarabum": {
+  "trace_faces_removed": 17,
+  "orig_faces_added": 34,
+  "orig_faces": 920,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 920
+  }
+ },
+ "Triplitotralaleritos": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 32,
+  "orig_faces": 4244,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 4244
+  }
+ },
+ "Trippitroppi": {
+  "trace_faces_removed": 13,
+  "orig_faces_added": 40,
+  "orig_faces": 976,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 976
+  }
+ },
+ "Trulimerotrulicina": {
+  "trace_faces_removed": 20,
+  "orig_faces_added": 56,
+  "orig_faces": 1852,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1852
+  }
+ },
+ "Tungsahur": {
+  "trace_faces_removed": 0,
+  "orig_faces_added": 12,
+  "orig_faces": 1290,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 1290
+  }
+ },
+ "Worl": {
+  "trace_faces_removed": 9,
+  "orig_faces_added": 467,
+  "orig_faces": 3849,
+  "after": {
+   "trace_faces_far": 0,
+   "orig_faces_uncovered": 0,
+   "orig_faces": 3849
+  }
+ }
+}
