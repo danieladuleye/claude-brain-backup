@@ -104,7 +104,7 @@ def write(rig, name, N, fn, reps, lock=False):
     return a, err
 
 def seam_report(code, which="both", frames=None):
-    """max distance opened between touching islands of DIFFERENT bones (a 'flying part' detector). rest contacts < 0.05."""
+    """max opening (vs rest) of the closest contact between touching islands of DIFFERENT bones (a 'flying part' detector). rest contacts < 0.05."""
     out = {}
     for suffix, rname in (("_Traced", "_Rig"), ("_Traced_Walk", "_Rig_Walk")):
         if which == "idle" and suffix != "_Traced": continue
@@ -119,7 +119,7 @@ def seam_report(code, which="both", frames=None):
         pairs = []
         for i, p in enumerate(co[::3]):
             ii = i * 3
-            for _, j, d in kd.find_range(co[ii], 0.04):
+            for _, j, d in kd.find_range(co[ii], 0.3):     # blocks touch face-to-face: their vertices can be up to ~0.3 apart
                 if lab[j] != lab[ii]: pairs.append((ii, j))
         if not pairs: continue
         pairs = pairs[::max(1, len(pairs) // 3000)]
@@ -132,6 +132,32 @@ def seam_report(code, which="both", frames=None):
                 for tr in ad.nla_tracks:
                     for st in tr.strips: N = int(st.action.frame_range[1])
         fr = frames or list(range(1, N + 1, max(1, N // 12)))
+        # keep only ATTACHMENT contacts: islands on a parent + child bone whose rest contact sits at the child's pivot
+        # (an arm hanging beside the torso may legitimately swing away; the shoulder must not open)
+        rig_ = bpy.data.objects.get(code + rname); BB = rig_.data.bones if rig_ else {}
+        gname = {g.index: g.name for g in ob.vertex_groups}
+        def bone_of(vi):
+            gs = [(x.weight, gname.get(x.group)) for x in ob.data.vertices[int(vi)].groups if gname.get(x.group) in BB]
+            return max(gs)[1] if gs else None
+        ib = {i: bone_of(g[0]) for i, g in enumerate(G)}
+        def anc(b):
+            out_ = set(); pb_ = BB[b].parent if b in BB else None
+            while pb_: out_.add(pb_.name); pb_ = pb_.parent
+            return out_
+        rest = {}; keep = {}
+        for a_, b_ in pairs:
+            k_ = (lab[a_], lab[b_]); dd = float(np.linalg.norm(co[a_] - co[b_]))
+            if dd < rest.get(k_, 1e9): rest[k_] = dd; keep[k_] = (a_, b_)
+        good = set()
+        for k_, (a_, b_) in keep.items():
+            ba, bb = ib[k_[0]], ib[k_[1]]
+            if not ba or not bb or ba == bb: continue
+            child = ba if bb in anc(ba) else (bb if ba in anc(bb) else None)
+            if not child: continue
+            mid = (co[a_] + co[b_]) / 2
+            if np.linalg.norm(mid - np.array(BB[child].head_local[:])) < 0.8: good.add(k_)
+        pairs = [pq for pq in pairs if (lab[pq[0]], lab[pq[1]]) in good]
+        if not pairs: out[suffix] = dict(max_gap=0.0, frame=None, pairs=0); continue
         worst = 0.0; wf = None
         for f in fr:
             sc.frame_set(f); dg = bpy.context.evaluated_depsgraph_get(); ev = ob.evaluated_get(dg); m = ev.to_mesh()
@@ -141,9 +167,9 @@ def seam_report(code, which="both", frames=None):
             for a_, b_ in pairs:                      # per touching island pair: the CLOSEST contact (still attached anywhere?)
                 k_ = (lab[a_], lab[b_]); dd = float(np.linalg.norm(V[a_] - V[b_]))
                 if dd < byp.get(k_, 1e9): byp[k_] = dd
-            d = max(byp.values())
+            d = max(v_ - rest[k_] for k_, v_ in byp.items())   # how much each contact OPENED vs rest
             if d > worst: worst, wf = d, f
-        out[suffix] = dict(max_gap=round(worst, 3), frame=wf)
+        out[suffix] = dict(max_gap=round(worst, 3), frame=wf, pairs=len(good))
     return out
 
 def lift_legs(g, f, t, phases, stance, lift, tuck=0.0):

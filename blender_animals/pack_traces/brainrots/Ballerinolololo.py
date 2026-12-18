@@ -30,8 +30,8 @@ def arms(r, fr, p=0.0, pl=None):
     pl = p if pl is None else pl
     return {"arm_R": {"roll": -r, "pitch": p}, "arm_L": {"roll": r, "pitch": pl}, "farm_R": {"roll": -fr}, "farm_L": {"roll": fr}}
 ARAB = dict(arms(30, 10, 60, -40), leg_L={"pitch": -70}, shin_L={"pitch": 10}, body={"pitch": -16}, straw={"pitch": -6})
-IKEYS = [(0, {}), (10, {}), (24, ARAB), (44, ARAB), (54, dict(arms(70, 40))),
-         (60, dict(arms(80, 60))), (92, dict(arms(80, 60))),                               # arms up-ish for the entrechats
+IKEYS = [(0, {}), (10, {}), (24, ARAB), (44, ARAB), (54, dict(arms(35, 10))),
+         (60, dict(arms(40, 12))), (92, dict(arms(40, 12))),                               # arms up-ish for the entrechats
          (100, {}), (110, dict(arms(10, 20, 50, 50), body={"pitch": -32}, leg_R={"pitch": 18}, straw={"pitch": -14})),   # bow
          (126, dict(arms(10, 20, 50, 50), body={"pitch": -32}, leg_R={"pitch": 18}, straw={"pitch": -18})), (140, {}), (144, {})]
 def jumps(f):
