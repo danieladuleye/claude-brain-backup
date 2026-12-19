@@ -147,3 +147,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v35_name_first_pass.md: Dec 19 name first pass; every clickable name already made, often dead; suggests a better version of a rising 16+ hit
 - v36_stats_restart.md: Dec 19 stats restart; older players pick realistic versions of real things; closest is realistic 8 ball pool
 - v37_mid_tier_band.md: Dec 19 study of the 500 to 10K band; fishing launches keep landing 1.7K+; duels, vehicle sims and sports also hold the band
+- v38_band_lanes_after_fishing.md: Dec 19; mobile puzzle ports land 2.4K to 7.8K; unported puzzles all have dead copies; asked about the dead copies rule
