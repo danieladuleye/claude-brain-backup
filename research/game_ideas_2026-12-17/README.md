@@ -165,3 +165,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v53_phone_rich_markets.md: phone charts in rich vs poor markets, what trends where, bakery earns low per player
 - v54_smoothie_saturation_check.md: smoothie lane empty, Build a Bakery owns the hire plus recipe book formula, donut and diner weak
 - v55_dead_lanes_revived.md: 8 dead lanes revived into hits and what changed, smoothie past demand, car wash and movie theater lanes
+- v56_business_to_empire.md: empire rule, car wash cut (verb names missed), smoothie rechecked, honey cheese candy taken, energy drink thin
