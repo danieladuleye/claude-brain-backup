@@ -162,3 +162,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v50_sneaker_demand_check.md: sneaker demand check; thin on Roblox, options to widen to streetwear, ad test, or drop
 - v51_make_and_serve_shops.md: make-and-serve tycoon lane; ice cream, coffee, burger
 - v52_open_make_and_serve.md: fried chicken and smoothie lanes open, tacos and hot dogs thin, factory copies appearing weekly
+- v53_phone_rich_markets.md: phone charts in rich vs poor markets, what trends where, bakery earns low per player
