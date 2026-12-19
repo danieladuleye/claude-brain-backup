@@ -141,3 +141,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v26 (Dec 18): Run a Cinema! after speaker shop cut as niche. Lesson: every broad noun is taken in Dec 2026; live waves are Run a ___! (Run a Restaurant 143M) and Build an AI (40.6K playing, 34 days). See v26_run_a_cinema.md
 - v26b (Dec 18): Run a Cinema! passed; round 2 checked 8 more broad places, none passed. See v26b_shortlist_and_round2.md
 - v27 (Dec 18): Run a Dojo! (Football Academy loop remade on martial arts). See v27_run_a_dojo.md
+- v32_build_and_test_pass.md: Dec 19 fresh pass with the new check; pick is Build a Gun (engine sim format moved to guns)
