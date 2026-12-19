@@ -19,3 +19,5 @@ To update this backup, run `sync.ps1 "message"`. It mirrors everything here, com
 - v29_build_your_mini_golf.md: Dec 18, Build Your Mini Golf idea plus barber, cleaning, soccer and builder lane numbers
 - v30_christmas_project_ranked.md: Dec 18, small Christmas project ranked: Prison Guard Sim, Run a Cinema!, Build Your Mini Golf!; job sim wave numbers
 - v31_all_genres_deep_pass.md: Dec 19, all genre pass; Golf For Cars ranked first over the 3 benchmarks
+
+- research/game_design_learning_2026-12-19/: Dec 19, 53 game design video transcripts studied (Tizzy, Roblox Learn, studio founders, GMTK, Baszucki) plus every rule relearned; LEARNING.md and video_notes_53.md
