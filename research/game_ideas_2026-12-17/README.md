@@ -143,3 +143,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v27 (Dec 18): Run a Dojo! (Football Academy loop remade on martial arts). See v27_run_a_dojo.md
 - v32_build_and_test_pass.md: Dec 19 fresh pass with the new check; pick is Build a Gun (engine sim format moved to guns)
 - v33_dig_after_build_a_gun.md: Dec 19 dig with new and sponsored checks; nothing passed, every fresh noun already copied
+- v34_hard_to_copy_pass.md: Dec 19 hard to copy pass; closest is factory automation like Industrialist; backpack auto battler has dead Roblox copies
