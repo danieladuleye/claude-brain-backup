@@ -157,3 +157,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v45_paid_attraction_arcade.md: real paid attractions checked after skatepark cut; Build an Arcade with playable machines
 - v46_satisfying_core_first.md: new method from the satisfying core action; dominoes, marble race tower, bowling
 - v47_satisfying_round_2.md: round 2 from satisfying cores; siege, pinball, pottery
+- v48_player_fantasies.md: top 500 fantasy and noun study from the player side; sneakers, gaming setup, graffiti
