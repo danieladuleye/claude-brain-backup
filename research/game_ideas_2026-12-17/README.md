@@ -151,3 +151,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v39_match_everything.md: Dec 19 pick under the new live games rule; 3D triple match puzzle with a shop plot and server races
 - v40_brew_anything.md: Dec 19; drop anything into a cauldron, drink the potion, avatar changes; combine and use loop is rising (Weapon Craft, Make Anything!)
 - v41_baby_to_billionaire.md: Dec 19; fully UI life sim (BitLife style) with a shared town, server events and a family legacy plot; BloxBit proves the lane at 2.2K and growing
+- v42_teach_a_ragdoll_to_walk.md: low-asset pass after Baby to Billionaire was cut; physics meta and ragdoll learning pick
