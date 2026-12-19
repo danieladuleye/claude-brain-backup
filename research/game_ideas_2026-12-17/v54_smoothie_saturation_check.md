@@ -27,3 +27,12 @@ So the formula is proven at 38K; the opening is to bring it to a product the bak
 Risk: smoothie search demand is small (autocomplete has smoothie tycoon, smoothie simulator), and Build a Bakery could add drinks the way Create a Bakery did.
 
 Sources: Roblox omni search and games API (games.roblox.com/v1/games), roterminal.co/list/new, Dec 19 2026.
+
+## Update 21:10: index and jump-back-in added to the yardstick
+Daniel added two more parts of the appeal: an index to fill over time (fruits in Make Juices, cookie types in My Cookie Factory), and the option to jump back in and make the product yourself even after workers run the shop.
+
+Second search with "juice" name patterns found many juice games, nearly all dead: Juice Empire (three separate games, 0 players each), JUICE EMPIRE 0, Orange Juice Empire! 0, Build a Juice Empire 1, Sell Juice! (two, 0), Juice a Fruit 0, Shake a Juice 0, Make a Juice 8, Make Smoothies! 0, My Smoothie Stand 2, PETS Juice Simulator 0, Juice Factory 0. Most were made Oct to Dec 2026.
+Could not find a live game called Make Juices by search.
+Reading: lots of devs tried juice in the last three months and none broke out. Either they were low effort, or juice alone doesn't pull clicks. Signals that fruit and drinks can pull: Sell Lemons 5.5K, Grow a Fruit to Fight! 6.3K, Make Your Own Fruit 1.2K (merge seeds into new fruits, every fruit one of a kind), Sell Hot Cocoa 405.
+
+Smoothie bar against the full yardstick (8 points): start the loop yourself, hire workers, walk around your build, upgrades and tools and builds, money climbing, unlock recipes, fill a fruit and smoothie index, jump back in and blend by hand anytime. All eight fit. The risk is demand, not fit.
