@@ -149,3 +149,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v37_mid_tier_band.md: Dec 19 study of the 500 to 10K band; fishing launches keep landing 1.7K+; duels, vehicle sims and sports also hold the band
 - v38_band_lanes_after_fishing.md: Dec 19; mobile puzzle ports land 2.4K to 7.8K; unported puzzles all have dead copies; asked about the dead copies rule
 - v39_match_everything.md: Dec 19 pick under the new live games rule; 3D triple match puzzle with a shop plot and server races
+- v40_brew_anything.md: Dec 19; drop anything into a cauldron, drink the potion, avatar changes; combine and use loop is rising (Weapon Craft, Make Anything!)
