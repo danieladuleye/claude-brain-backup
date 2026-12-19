@@ -41,3 +41,10 @@ Goals: day 1, first rifle; day 7, sniper and LMG frames and the top of the serve
 10. Explode / Last / Earn: Explode yes (clear title and money shot: a huge custom gun shredding plates); Last medium to high (collection wall, leaderboard, weekly frames); Earn yes.
 
 Risks: Daniel cut engine garage on Dec 17, and this uses the same format. Gun lane ceiling so far is about 8.5K peak (My Gun Store). Roblox rules on realistic weapons need checking before release.
+
+## Update Dec 19, 05:55 UTC: Build a Gun is already being launched
+Daniel sent a Roblox search screenshot ("a few that exist"). Two of the results are sponsored, so their devs are buying ads this week:
+- Advanced Gun Modding, created Dec 16: "Build a gun part by part, tune it", 57 guns, 28 part slots. This is the engine sim format moved to guns, the same idea.
+- Build a Gun, created Dec 18: order parts, build, "test it on the range and beat your best score", customer orders, Weekly Cup. This is the same loop I wrote.
+Lesson: search the newest games and sponsored results too, not just player counts. A copy that came out this week with ads behind it counts as taken, because Daniel releases after Christmas.
+Recommendation: drop Build a Gun and dig for another idea.
