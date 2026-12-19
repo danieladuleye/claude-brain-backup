@@ -38,3 +38,8 @@ Demand for sneakers on Roblox is thin and unproven. The real-world culture is st
 1. Widen to streetwear customs: hoodies (bleach and tie dye), jeans (distressing, patches) and sneakers, worn as your full fit. Roblox players care a lot about outfits (Thrift Off 40.6K, catalog outfit favourites in the millions, fashion searches return many suggestions). Keeps the craft-plus-clout loop.
 2. Test Sneaker Customs cheaply first with a slice and a small Roblox ad spend to measure clicks (costs money).
 3. Drop it and keep searching.
+
+## Quick lane check for option 1 (omni search Dec 19)
+- Clothing design games exist but skew to dresses: Coded Fashion Show 2.6K (Dec 7), Design Clothing! 1.9K (2020), Dressmaker's Dream 953, Make Dresses 224, Make a Clothing Brand 72.
+- Streetwear and tie dye craft: nothing live (Tie Dye Tycoon 0, streetwear results are outfit idea hubs at 0 to 17).
+- Catalog Avatar Creator holds 80.3K, which shows how much players care about fits.
