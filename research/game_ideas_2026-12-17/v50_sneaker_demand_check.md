@@ -43,3 +43,21 @@ Demand for sneakers on Roblox is thin and unproven. The real-world culture is st
 - Clothing design games exist but skew to dresses: Coded Fashion Show 2.6K (Dec 7), Design Clothing! 1.9K (2020), Dressmaker's Dream 953, Make Dresses 224, Make a Clothing Brand 72.
 - Streetwear and tie dye craft: nothing live (Tie Dye Tycoon 0, streetwear results are outfit idea hubs at 0 to 17).
 - Catalog Avatar Creator holds 80.3K, which shows how much players care about fits.
+
+## Follow-up: avatar shoes vs other avatar items (Daniel: shoes are in the avatar store but barely anyone uses them)
+Roblox catalog API, top 30 all-time bestsellers per category, favourites as the public proxy (sales and wear counts are not public):
+- Shoes (bundles): median 28.3K, top 395K (Roblox's own free Sneakers).
+- Shirt accessories: median 43.1K, top 316K.
+- Hair: median 47.6K, top 2.82M.
+- Pants accessories: median 117K, top 345K.
+- Jackets: median 148K, top 584K.
+- Back accessories: median 196K, top 701K.
+- Face accessories: median 431K, top 2.30M.
+Shoes are the lowest of every category checked. That backs Daniel's read.
+
+## Does a craft game need players to wear the result?
+- No. In Barber Empire the haircuts go on NPC customers, not on the player. The pull is the satisfying cut, the customer's reaction and going viral.
+- But the theme still has to be one players already care about and search for. Barber pulls on its own (three barber games all hit millions of visits); sneakers do not (one search suggestion, the lowest catalog category).
+
+## Plain verdict
+Drop sneakers as the theme. Keep the craft-plus-customer-reaction loop for a theme players already search for and care about.
