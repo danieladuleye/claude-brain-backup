@@ -160,3 +160,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v48_player_fantasies.md: top 500 fantasy and noun study from the player side; sneakers, gaming setup, graffiti
 - v49_sneaker_customs_plan.md: full Sneaker Customs game plan (Daniel picked it Dec 19)
 - v50_sneaker_demand_check.md: sneaker demand check; thin on Roblox, options to widen to streetwear, ad test, or drop
+- v51_make_and_serve_shops.md: make-and-serve tycoon lane; ice cream, coffee, burger
