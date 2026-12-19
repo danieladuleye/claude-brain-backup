@@ -1,0 +1,12 @@
+import fs from 'fs';
+const dir='<HOME>/Documents/Assets/01 Projects/TrendWatch/snapshots/';
+const files=fs.readdirSync(dir).sort();
+const flat=o=>{const out=new Map();const w=v=>{if(Array.isArray(v))v.forEach(w);else if(v&&typeof v==='object'){const c=v.ccu??v.playerCount??v.playing;if(v.name&&c!=null)out.set(v.name.replace(/\[[^\]]*\]|\([^)]*\)|[^\x20-\x7e]/g,'').trim(),c);else Object.values(v).forEach(w)}};w(o);return out};
+const s=files.map(f=>[f.slice(0,13),flat(JSON.parse(fs.readFileSync(dir+f)))]);
+console.log('snapshots',s.length,s[0][0],s.at(-1)[0],'games in last',s.at(-1)[1].size);
+const last=s.at(-1),at=h=>s.find(x=>x[0].endsWith(last[0].slice(-2))&&x[0]===h);
+const same=s.filter(x=>x[0].slice(-2)===last[0].slice(-2));
+console.log('same-hour days',same.map(x=>x[0].slice(4,8)).join(' '));
+const rows=[...last[1]].map(([n,c])=>[n,c,same.map(x=>x[1].get(n))]);
+const biz=/shop|store|empire|factory|bakery|restaurant|cook|bake|make|sell|run a|own a|business|tycoon|cafe|salon|studio|barber|farm|boss|profit|customs|serve|kitchen|pizza|sushi|burger/i;
+for(const [n,c,h] of rows.filter(r=>biz.test(r[0])).sort((a,b)=>b[1]-a[1]).slice(0,45))console.log(String(c).padStart(7),n.slice(0,42).padEnd(43),h.map(x=>x==null?'-':(x/1000).toFixed(1)).join(' '));
