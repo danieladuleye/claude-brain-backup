@@ -163,3 +163,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v51_make_and_serve_shops.md: make-and-serve tycoon lane; ice cream, coffee, burger
 - v52_open_make_and_serve.md: fried chicken and smoothie lanes open, tacos and hot dogs thin, factory copies appearing weekly
 - v53_phone_rich_markets.md: phone charts in rich vs poor markets, what trends where, bakery earns low per player
+- v54_smoothie_saturation_check.md: smoothie lane empty, Build a Bakery owns the hire plus recipe book formula, donut and diner weak
