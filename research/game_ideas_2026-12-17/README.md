@@ -153,3 +153,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v41_baby_to_billionaire.md: Dec 19; fully UI life sim (BitLife style) with a shared town, server events and a family legacy plot; BloxBit proves the lane at 2.2K and growing
 - v42_teach_a_ragdoll_to_walk.md: low-asset pass after Baby to Billionaire was cut; physics meta and ragdoll learning pick
 - v43_ragdoll_loop_routes.md: 3 core loop routes for Teach a Ragdoll to Walk, recommended hybrid, rivals Fight and Quake
+- v44_build_your_skatepark.md: chart sweep of 149 new games by lane after ragdoll was dropped; build-and-ride lane, Build Your Skatepark pick
