@@ -144,3 +144,4 @@ Full restart after Daniel called v14 slop. Rule learned: be the first version of
 - v32_build_and_test_pass.md: Dec 19 fresh pass with the new check; pick is Build a Gun (engine sim format moved to guns)
 - v33_dig_after_build_a_gun.md: Dec 19 dig with new and sponsored checks; nothing passed, every fresh noun already copied
 - v34_hard_to_copy_pass.md: Dec 19 hard to copy pass; closest is factory automation like Industrialist; backpack auto battler has dead Roblox copies
+- v35_name_first_pass.md: Dec 19 name first pass; every clickable name already made, often dead; suggests a better version of a rising 16+ hit
