@@ -1,7 +1,9 @@
 # Memory Index
+- [Brainrot rig lessons](brainrot-rig-lessons.md) — approved spec method + flagged issues (feet lift, whole foot, small peel moves)
+- [Cross-check before doing](cross-check-before-doing.md) — STANDING RULE: before any task read memory/skills/examples/git notes, reuse the approved method; never invent a fresh generic system
 
 - [Blender MCP port conflict](blender-mcp-port-conflict.md) — timeouts on 9876 = two MCP add-ons on one port; `bpy.ops.mcp.stop_server()`; Studio "Export as .obj" = whole place
-- [Backup everything to GitHub](backup-everything-to-github.md) — after every session: skills repo + run claude-brain-backup\sync.ps1 (memory, vault, study notes)
+- [Backup everything to GitHub](backup-everything-to-github.md) — after every batch, not just at the end: game work + clips to the private roblox-projects-vault, memory + vault to claude-brain-backup (PUBLIC), skills repo
 - [Push skills to GitHub](push-skills-to-github.md) — every new/changed skill: commit + push ~/.claude/skills to danieladuleye/claude-skills-backup
 - [Learning list: 3D animation](learning-list-3d-animation.md) — Spider-Verse-style stylised 3D animation is queued to learn (after the pet pack)
 - [Pack pet design rules](pack-pet-design-rules.md) — custom animals: build on the closest PACK animal's construction + refs; petlib kit, texture/rig/anim rules
@@ -60,6 +62,7 @@
 - [Gojo moveset remake](gojo-moveset-remake.md) — Blue/Red/Purple rebuilt smooth in unsaved Place1 (2026-11-19); layout,…
 - [Build a Treehouse](build-a-treehouse.md) — PARKED 2026-11-23 for Rodeo; was the pick as of 2026-11-19 (Claude's call,…
 - [Chart study 2026-11-15](chart-study-2026-11-15.md) — Ruin Christmas dropped as repetitive; chart API method, why ragdolls are…
+- [Start Your Own Country!](start-your-own-country.md) — giant ruler game; loop rebuilt 2026-12-21 after playing Mini City and Build an Island, design doc is a proposal awaiting a yes
 - [Concept graveyard](roblox-concept-graveyard.md) — ideas already rejected or unapproved and why. Check before pitching.
 - [Reverse engineer skill](reverse-engineer-skill.md) — our own skill for any teardown/clone-the-style request (games, videos, UI,…
 - [Claude setup 2026-11-20](claude-setup-2026-11-20.md) — plugins, Ollama models on D:, official Roblox MCP, research reports in…
@@ -150,6 +153,14 @@
 - [Strategy shift 2026-12-04](strategy-shift-2026-12-04.md) — churn-and-grow: ship fast front-page EXPLODE games, profit each, fund the next.
 - [Video study index](video-study-index.md) — ALL 393 study videos in Videos\VIDEO_STUDY_INDEX.md; processed, none studied yet; do on his go-ahead
 - [Stylized means stylized, 1:1](stylized-means-stylized-1to1.md) — photo PBR = realistic, rejected; one asset at a time, iterate to 1:1 from all views; reverse engineer his Studio exports easiest→hardest
+- [Toy style = Mini City Tycoon](toy-style-mini-city-tycoon.md) — country-game buildings: few chunky shapes, bricks/tiles/planks go in the TEXTURE not the mesh; three kits rejected 2026-12-21; one structure at a time
+- [Country game asset plan](country-game-asset-plan.md) — toy models: cottage is the standard; kit, 150 model list, STATUS and PROGRESS live in the private vault under start-your-own-country/models
 - [Antigravity lessons 2026-12-14](antigravity-lessons-2026-12-14.md) — its post-mortem: one track at a time, crisp unbevelled pets, Figma = real Roblox UI, check animations frame by frame
 - [Pet rebuild rejected 2026-12-15](pet-rebuild-rejected-2026-12-15.md) — fennec/platypus + anim redo called ass: skipped the study procedure; build from the closest pack animal, check close-up
 - [Local transcription workaround](local-transcription-workaround.md) — YouTube captions 429 → faster-whisper venv + transcribe.py
+- [Review all angles](review-all-angles.md) — a matching front ortho outline + passing checks is not done; compare 3/4 and back views to the reference (mug handle, 2026-12-16)
+- [UI track direction](ui-track-direction.md) — trace real Roblox UI tutorials in every style in Figma, texture sites OK, pen tool, iterate; leave Duet's Figma file alone
+- [Asset index](asset-index.md) — where every UI asset, vector pack, texture, vault and ComfyUI/Ollama lives; check before making any icon or texture
+- [Blender: no default slop](blender-no-default-slop.md) - real texturing/shading, no bevel-everything, iterate until it matches
+- [Sheep wool rejections 2026-12-17](sheep-wool-rejections-2026-12-17.md) — 11 wool versions rejected: one crisp part, body-proportioned, reads fluffy; camel-style head hair; small jaw hinge
+- [Pack animals state 2026-12-17](pack-animals-state-2026-12-17.md) — what's fixed live, what's left (pack traces, remaining anim fixes), live bridge and audit tools
