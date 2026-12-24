@@ -164,3 +164,4 @@
 - [Blender: no default slop](blender-no-default-slop.md) - real texturing/shading, no bevel-everything, iterate until it matches
 - [Sheep wool rejections 2026-12-17](sheep-wool-rejections-2026-12-17.md) — 11 wool versions rejected: one crisp part, body-proportioned, reads fluffy; camel-style head hair; small jaw hinge
 - [Pack animals state 2026-12-17](pack-animals-state-2026-12-17.md) — what's fixed live, what's left (pack traces, remaining anim fixes), live bridge and audit tools
+- [Country game lessons](country-game-lessons.md) — workflow, engine traps, design and release lessons of 24 December 2026; full version in the private repo
