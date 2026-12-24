@@ -4,7 +4,7 @@ Written for Daniel (yo_aduns, group 275563434). This is the baseline the daily U
 
 ## 1. The six findings that matter most
 
-1. **3D layered clothing owns the clothing charts, not 2D shirts.** On 2026-12-24 every one of the top 30 paid clothing items by weekly sales was a 3D layered item (shirt, pants, jacket, sweater, bodysuit) or a 3D shoe bundle. Classic 2D shirts also lost their old 70% cut on 2026-07-14 and now pay 30%, the same as 3D.
+1. **2D sells the most units; 3D and accessories make the most per sale.** (Corrected later on 2026-12-24.) The catalog's "Clothing" category (Category=3) holds only 3D items, which is why its top 30 looked all-3D. A keyword search across everything ("christmas", past week and past day) shows 20 of the top 30 are classic 2D shirts and pants at 5 to 7 Robux, while hats sell at 95 and bodysuits at 115. Classic 2D shirts lost their old 70% cut on 2026-07-14 and now pay 30% at the lowest price, the same as 3D. See ideas-2026-12-24-winter.md for the full numbers.
 2. **Meme mascot "suits" are the hottest clothing format right now.** Full-body bodysuits sold as layered shirts: Korblox bodysuit (57.9K favourites, made 2026-11-26), Buzz Cut Pig Suit (20.8K, made 2026-11-15), Winter Silly Happy Starfish, Fat pigeon and pibble suits. They sell at 115 to 120 Robux, about double a normal top. Many are IP rip-offs (Chicken Joe, Fat Freddy); the original animal ones do just as well.
 3. **Seasonal items compound year after year.** This week's best-selling Santa hats were made in Oct 2024, Oct 2025 and Nov 2025. A seasonal item made now sells again every December. Upload 2 to 3 weeks before the holiday at the latest (rowatcher, 2025); the winners went up 6 to 10 weeks early.
 4. **Shoulder items get the most love per item.** Mean favourites by type (ROLearn, 4 Dec 2026, 251K items): shoulder 13, front 9, waist 5, hair 5, neck 5, hat 3, back 4, face 4. Shoulder "pals" and mini-avatars on the shoulder sit in this week's top sellers.
@@ -83,7 +83,7 @@ A 1,000-advance neck item at 55 Robux: you get 16.5 Robux a sale plus up to 16.5
 1. **Rigid accessories first.** Wings, bows, scarves, waist chains, shoulder pals. One mesh, no cages, no rig, 1,000 to 1,500 advance, a few hours each with Blender MCP.
 2. **Shoe bundles and layered tops second**, once the pipeline works. Highest demand in clothing, but cages and skinning add a day per item.
 3. **Bodysuits third.** Biggest prices and hottest trend, but highest advance and the hardest fit.
-4. **Classic 2D only as cheap tests** (80 + 10 Robux). They no longer pay more than 3D and they don't chart.
+4. **Classic 2D as the cheapest bets** (80 + 10 Robux). They dominate unit sales (5 to 7 Robux bestsellers) and meme text shirts have already made Daniel about 5,000 Robux. Thin margin per sale, so price at about twice the lowest price (10) for a 50% cut.
 
 ### Pricing
 - Launch at the band bestsellers sit in (section 2). Don't price below what the category's top sellers charge; the floor won't let you anyway.
@@ -115,7 +115,9 @@ A 1,000-advance neck item at 55 Robux: you get 16.5 Robux a sale plus up to 16.5
    - Accessories, best-selling past week: `https://catalog.roblox.com/v1/search/items/details?Category=11&SortType=2&SortAggregation=3&MinPrice=1&Limit=30`
    - Same, past day: `SortAggregation=1`
    - Clothing (layered + shoes), past week: `Category=3&SortType=2&SortAggregation=3&MinPrice=1&Limit=30`
-   - Keyword, Subcategory and taxonomy filters returned errors without sign-in, and about 3 requests in a row trip a rate limit. Space calls out.
+   - Keyword search works: `Keyword=christmas&Category=1&SortType=2&SortAggregation=3&Limit=30` (all types incl. classic 2D). Don't add MinPrice with Keyword. Subcategory and taxonomy filters return errors without sign-in.
+   - Category=3 ("Clothing") contains only 3D items. Classic 2D shirts and pants only show up through Keyword search with Category=1.
+   - Every second request in quick succession fails with an empty error. Wait 30 seconds between calls.
    - Read: name, taxonomyName, price, favoriteCount, itemCreatedUtc. **A young item (made in the last 30 days) with high favourites is the real signal.**
 2. Note the Marketplace search chips on www.roblox.com/catalog.
 3. Rolimons new UGC page (www.rolimons.com/marketplace/new-ugc) for what's being uploaded.
