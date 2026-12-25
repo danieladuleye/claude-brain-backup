@@ -47,7 +47,7 @@ Most games answer one or two. **Look at which one is missing and you know how it
 2. "I just want to see what's in the next restock." It's 39 minutes of "one more restock". [N]
 3. "The shop refreshes every five minutes, with or without me. Leaving feels like a mistake." [P]
 4. "Stuff grew while I was at school." [P]
-**What would make me quit?** "I worked out it's the same thing over and over, and it started to feel like chores." Two of the most liked comments under a 571K view video say exactly this. [P] **Waiting is a great bonus and a terrible game.**
+**What would make me quit?** "I worked out it's the same thing over and over, and it started to feel like chores." Comments with 1.4K and 414 likes under a 571K view video say these two things. [P] **Waiting is a great bonus and a terrible game.**
 
 ## Steal an Egg
 *42 visits a person, 14 minutes each. One in three newcomers gets a "secret" on day one.* [N]
@@ -191,7 +191,7 @@ All four are my read, I found no good player posts on it. **My own skill is the 
 | Superhero Sim | **best** | good | good | **missing** |
 | Grow Wings, Throw Powers | **best** | weak | good | ok |
 
-(My marks.) **Every game that lasted for years is strong in the last column.** Every quick climber is strong in the first and third. The second column, choice and not knowing what's next, is where nearly everyone is weak, and it's the one the best game on the YouTuber's list won on.
+(My marks.) **Every game here that lasted for years is good or best in the last column.** Every quick climber is strong in the first and third. The second column, choice and not knowing what's next, is where nearly everyone is weak, and it's the one the best game on the YouTuber's list won on.
 
 ---
 
