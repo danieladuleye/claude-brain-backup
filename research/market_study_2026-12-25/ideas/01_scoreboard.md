@@ -34,6 +34,6 @@ The check before that, at 3:06 AM: A look at real players (trends/11) shows Pore
 - Nothing gets lost: the cut code, knives and kitchen go into the cake game. If that works, "Don't Get Chopped" becomes a Saturday event inside it.
 
 ## Why not fix the country game?
-**Put it out small, but don't build on it.** The building lane is hot this month and the game is finished, so a cheap test under the name "Build Your Country!" can't hurt. The full reasoning is in games/build_your_block_games_lane.md. What follows is only for the case that the test surprises us.
+**Put it out small, but don't build on it.** The building lane is hot this month and the game is finished, so a small, cheap release costs little. Keep the name, the "Build Your Country" one is taken twice and dead both times. The full reasoning is in games/build_your_block_games_lane.md. What follows is only for the case that the test surprises us.
 
-It's the backup, and a real one. Build an Army has 98% likes and 22 minute visits because the base does something. If you'd rather save the finished game: add an army you roll, a neighbour that attacks every few minutes and offline tax. My earlier notes on this task have the details.
+It's the backup, and a real one. Build an Army has 98% likes and 22 minute visits because the base does something. The country games that hold 2K to 5K people are all about conquering (RoWorld, Take Over The World!, Control Europe). If you'd rather save the finished game: add an army you roll, a neighbour that attacks every few minutes and offline tax. My earlier notes on this task have the details.
