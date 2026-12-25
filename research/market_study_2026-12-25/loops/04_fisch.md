@@ -27,6 +27,6 @@
 4. Every new place has one odd rule (lava, ice, night, deep).
 
 ## Careful
-Bloodless copies of this loop are dead. It needs tons of places. Not a one person job at this size.
+It needs a lot of places, fish and rods to keep opening. At this size it isn't a one person job (my read).
 
 Sources: https://www.videogameschronicle.com/guide/fisch-progression-guide/ , https://bloxguidesgg.com/games/fisch/beginner-guide
