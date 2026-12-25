@@ -1,5 +1,7 @@
 # Two ideas from a daydream, not from a chart
 
+**Both cut by Daniel, Dec 25 4:20 PM.** The titles name an action and no prize, see design/08. Kept for the record.
+
 Dec 25, 2026, about 4 PM. The first two made with the method in design/05. **They are toys to try, not plans.** Nothing is built and neither is Daniel's pick.
 
 How I got here: wrote daydreams first ("I wish I could stop time", "imagine if my house flew away with me in it", "there's a door in my room that wasn't there yesterday", "I'm a dragon sleeping on my gold", "nobody can see me for a day"). Then the hand action, then the lunch story. Charts came last. Door games: about eight empty ones by that name and the rest of the lane is horror. Dragon: several live already and it needs a rigged custom model. Invisible: nothing in it to collect. Two left.
