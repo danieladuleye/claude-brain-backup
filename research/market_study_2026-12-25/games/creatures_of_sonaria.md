@@ -39,3 +39,16 @@ Hard to start, hard to fly on a phone, shops and tokens that confuse people. Art
 Size is the number, and you wear it. Same root as Steal An Egg's speed and Snipe's range: **the thing that grows is the thing you came to be.**
 
 Source: https://www.youtube.com/watch?v=uL8pxlD7TkY (7 minutes), Roblox numbers read Dec 25
+
+---
+# A real first session (added Dec 25, about 6 PM)
+14 minutes, first time ever, live with viewers talking to him.
+- **0:20** picks the peaceful flyer to survive. **0:50** looks for food, "a wall, can I eat through the wall?"
+- **1:35** he grew to adult while standing around. No feeling attached.
+- **2:10** elder choice: "bread equals bad, right?"
+- **2:55 on** a bigger creature hunts him for ten minutes, across servers. "What do you want from me? He's biting me." He hides in water, gets carried off, dies laughing.
+- Top comment (109 likes): it feels like being a baby turtle, at all times. Another (39): every server has a clan that kills babies and healers.
+
+**What that changes in this file:** the growing isn't what you notice first. Being small and hunted is. **The big one that eats you is the advert for growing up.** It works only for people who find that funny or want revenge.
+
+Source: https://www.youtube.com/watch?v=XoeYZMB4ILk
