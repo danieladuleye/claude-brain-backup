@@ -27,3 +27,35 @@ Auto fishing overnight, index to complete, rods to grind, chat with friends whil
 - Fish itself is taken. Daniel cut sea games, and I agree.
 
 Source: https://roterminal.co/g/6701277882
+
+---
+# In depth, Dec 25 6:50 PM (86K playing, 4.89B visits, 82%, made Oct 2024)
+
+## The fantasy
+**You stand on a small beach with a twig, and next to you somebody pulls a monster out of the water.** That's the guide's own first sentence, nearly: a flimsy rod, a big dream, and other players with gear from another dimension.
+
+Two things made this one different from Fisch: the shine and the size of the catch, and it fishes for you while you're away.
+
+## The ladder (guide, whole game)
+Starter rod, free lava rod out of a volcano, a boat for 7,000 (the first big goal), steampunk rod 215K, astral rod 1M ("this is where you leave the beginners behind"), Ares rod 3M hidden in a crack in a wall, angler rod 8M in an underwater cave, and last the **Ghostfinn rod, which can't be bought.** You need one secret fish for it. Players hunt for weeks.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| Rod | luck, speed, weight | what the others had in minute one, you have now |
+| Boat, diving gear | islands you could only see | the sea opens |
+| Enchants, mutations | the same fish worth 2.5 times | tricks of an old fisherman |
+| Quest rod at the end | proof | money can't get it |
+
+**The end of the ladder changes the currency from money to a deed.** Same as Fisch, Blox Fruits and Bee Swarm.
+
+## The ladder in numbers (badges, all time)
+Played 106M. Sold a fish 66M (62%). A shiny 48.2M (45%). 50 catches 29.8M (28%). 250: 17.5M. 1,000: 12.1M (11%). 10,000: 6.8M (6%). 100,000: 2.9M (3%). **500,000 catches: 1.1M people (1%).** Look at the flat end: who gets to 1,000 mostly goes on. No other game in this study has a tail like that. It's the auto fishing.
+
+## Money
+Hyper Pack 999, Advanced Luck 545, VIP 445, packs 399, Sell Anywhere 315, More Mutations 295.
+
+## Weak
+"I have to stay AFK 5 hours for the steampunk rod and 20 hours in the volcano for a million. Why have other places if I stay in the first one?" The work is waiting, and some notice.
+
+Source: https://www.youtube.com/watch?v=i0yxaPV2L24 (10 minutes), Roblox badges read Dec 25
