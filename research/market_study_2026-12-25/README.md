@@ -4,7 +4,14 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest: thinking as the player (4 PM)
+## Newest (5:40 PM)
+1. **[ideas/08](ideas/08_grab_it_keep_it.md)**: Grab It, Keep It!, the store is free for 60 seconds. Not picked yet.
+2. **[design/08](design/08_titles_and_the_first_minute.md)**: titles of the top 100 and what the hits do in the first minute, watched frame by frame.
+3. **[trends/18](trends/18_makers_with_real_dashboards.md)**: seven makers' real numbers, with the bar a new game has to beat.
+4. **[trends/19](trends/19_everyone_has_the_same_ai_idea.md)**: why the obvious ideas are flooded this week, and where to look now.
+5. [design/09](design/09_lessons_counted.md): every lesson with how many sources stand behind it. [design/07](design/07_deeper_sources.md): about 200 more player comments. [data/evening](data/charts_dec25_evening.md): tonight's charts.
+
+## Thinking as the player (4 PM)
 1. **[design/04](design/04_four_player_questions.md)**: why am I playing, why this long, why can't I stop, why come back, answered for 17 games.
 2. **[design/05](design/05_method_and_player_checklist.md)**: how to find an idea in nine steps, and ten questions to ask as the player.
 3. **[design/06](design/06_my_old_picks_tested.md)**: every earlier pick run through those ten questions, and why they failed.
