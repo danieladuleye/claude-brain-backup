@@ -1,6 +1,8 @@
 # Cake or real: has it been done on Roblox?
 
-**Short answer: tried six times, all as a small quiz or duel, nobody has made the version where you own something.**
+**Short answer: tried about ten times, all as a small quiz or duel as far as the pages show, nobody has made the version where you own something.**
+
+Update 3:18 AM, from Roblox's own search for "real or cake": Cake Or Fake 45 to 61 playing, and then eight more with the same name at **0**: Real or Cake? (four of them), Real Or Cake?, Real or Cake!, Real vs Cake!, Real or Cake World. More tries than I counted at first (six), same result.
 
 | Game | Now | Peak | Likes | What it is |
 |---|---|---|---|---|
@@ -23,4 +25,4 @@
 ## The cake word in general
 226 titles, 7.8K playing. Decorate a Cake has 5K of that (made Nov 17, peak 12.4K, 85%, 12 min, up 224% on the week). Cake FACTORIES flopped (My Cake Factory 284). Cake as something you decorate or reveal works, cake as a conveyor doesn't.
 
-Sources: https://roterminal.co/g/10779369897 , https://roterminal.co/trends/cake , https://roterminal.co/g/10777317895
+Sources: https://www.roblox.com/discover/?Keyword=real%20or%20cake , https://roterminal.co/g/10779369897 , https://roterminal.co/trends/cake , https://roterminal.co/g/10777317895
