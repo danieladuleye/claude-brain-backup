@@ -1,26 +1,24 @@
 # Build an Army!
 
-**In one line:** get soldiers and tanks, line them up at your base, send them to win, grow.
+**In one line:** roll troops and vehicles, line them up, march as far as you can.
 
 | | |
 |---|---|
-| Playing | 15.7K (#88), peak 26.8K on Dec 20 |
-| Made | Nov 17 2026, one team (BugTrainerJed) |
-| Visits | 9.1M |
-| Likes | **98%** of 72.7K |
-| Average visit | 22 min |
+| Playing | 17K (#126), peak **40.9K this morning** |
+| Visits | 9.7M |
+| Likes | **98.4%**, the best I've seen in this study for a new game |
+| Money | about $170K a month (#123), up 317% in a week |
+| Earns best in | Taiwan, Sweden, South Korea, Denmark, 19 countries |
+| Maker | Build the strongest Military |
 
-Average 5.9K, 8K, 10.7K, 12.9K, 14.1K, 16.9K, 18.1K, 18.3K. Tripled in a week with a code in the title ("RELEASE" for 2x luck).
+Average per day Dec 18 to 25: 8K, 10.7K, 12.9K, 14.1K, 16.9K, 18.1K, 18.3K, 19.8K. **Up every single day.**
 
 ## What I notice
-- Same reason Mini War holds 31 minutes: a base that **does something** (fights) keeps people. Links to why Start Your Own Country! was weak.
-- 98% likes and 22 minutes is the best pair among games under six weeks old in this band.
+- Thumbnail: rows and rows of the same green soldier. You see the goal before you play.
+- The copy lane was dead until this one: Build an Army (three of them) 8, 4 and 0. So the same name failed and then worked. **A low count on a name doesn't kill an idea.**
+- Same loop as BLAST Through Buildings: get stronger, go further down one line, new area.
 
-## First minute, from a clip (AlmostDark, a day old)
-"Press the button to roll!" on a big red button, one common soldier drops out, "Open Build!", place it on your plot, then a green **FIGHT** button and a pad to stand on. Roll, place, fight in about thirty seconds, one instruction at a time. Leaderboards stand right beside the button. Another video shows a "Divine Titan, 1 in 41.2M" as its thumbnail, so the rare roll is what creators sell.
-Quacks: Commanding an UNSTOPPABLE Army, 64K views in one day.
+## What we take
+"How far can you get" down one line is the strongest shape on Roblox right now for small makers.
 
-## If Daniel ever returns to the country game
-This is the shape it wants: the country is your base, the army is the toy.
-
-Sources: https://www.youtube.com/results?search_query=roblox+build+an+army+gameplay , https://roterminal.co/g/10777341527
+Source: https://roterminal.co/g/10777341527 and Roblox search (read Dec 25, money is RoTerminal's estimate)
