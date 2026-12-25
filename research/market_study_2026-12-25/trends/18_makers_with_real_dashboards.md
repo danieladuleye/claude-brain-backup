@@ -97,3 +97,11 @@ The last column is my own target, not a rule from anybody.
 Checked but not useful here: https://www.youtube.com/watch?v=QoRTEpjdjZQ is about trading Roblox items, not making games. It does show how gripping a trade back and forth is: seven counter offers for one item, and 71K people watched.
 
 Sources: the videos above, https://roterminal.co/g/10773033667 , https://roterminal.co/studio/p4427538230-kaydz
+
+---
+## 7. Added 5:30 PM: a year of work, 1,200 players
+Vindooly shows his shooter Strafe to Tizzy, https://www.youtube.com/watch?v=tQO0kTZuLAM (18 minutes).
+- **3 of 10 new players don't finish the first match.**
+- The killstreak reward is the best part and nobody had noticed it. The advice: hand it out after one or two easy enemies, so everybody feels it **inside 90 seconds**.
+- After a game has peaked, it only comes back if the loop, the fantasy or the audience changes. New maps don't do it.
+- Nothing in the name or picture said what was different.
