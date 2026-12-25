@@ -1,12 +1,20 @@
 # Roblox market study, Dec 25 2026
 
-193 game and lane files, 13 trend files, a scoreboard of ideas and two full plans. The first 146 files are from the night (1:37 to 3:35 AM), the other 47 from midday, after Daniel dropped the cake idea.
+201 game and lane files, 13 loop breakdowns, 15 trend files, a scoreboard of ideas and three full plans. Made in three rounds on one day: night, midday, and the afternoon after Daniel cut Fling to Defend.
 
-## Start here (midday round)
-1. **[ideas/03_fling_to_defend.md](ideas/03_fling_to_defend.md)**: the new pick. First two minutes, loop, comeback, money, risks, a small test.
-2. **[ideas/01_scoreboard.md](ideas/01_scoreboard.md)**: scored next to Don't Get Chopped and six others.
-3. **[trends/13_small_games_that_earn.md](trends/13_small_games_that_earn.md)**: money per player of 19 small games, and what the rich ones share.
-4. Lanes read at midday: [fling](games/fling_lane.md), [hold the gate](games/horde_defense_lane.md), [flips and stunts](games/flips_and_stunts_lane.md), [hunting](games/hunting_lane.md), [villain lair](games/villain_lair_lane.md).
+**Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
+
+## Start here (afternoon round)
+1. **[ideas/04_sell_wishes.md](ideas/04_sell_wishes.md)**: the current pick, Sell Wishes! First two minutes, eight different jobs for your hands, minute 1 to day 7, updates, money, and what speaks against it.
+2. **[trends/14_what_makes_a_game_good.md](trends/14_what_makes_a_game_good.md)**: everything learned, boiled down, with a test sheet for any idea.
+3. **[trends/15_updates_and_live_events.md](trends/15_updates_and_live_events.md)**: what good games really shipped, what each update pulled in, and a rhythm one student can hold.
+4. **[loops/](loops/)**: 13 step by step breakdowns: core loop, progression, what keeps people, money, where it leaks.
+5. **[ideas/01_scoreboard.md](ideas/01_scoreboard.md)**: every idea with a score, the cut ones too.
+6. **[games/job_sims_with_calls_lane.md](games/job_sims_with_calls_lane.md)** and **[games/superhero_sim.md](games/superhero_sim.md)**: the kind of game Daniel enjoyed, and why.
+7. **[games/tofu_vs_chef.md](games/tofu_vs_chef.md)**: the Don't Get Chopped copies.
+
+## Midday round
+[trends/13_small_games_that_earn.md](trends/13_small_games_that_earn.md): money per player of 19 small games. Lanes: [fling](games/fling_lane.md), [hold the gate](games/horde_defense_lane.md), [flips and stunts](games/flips_and_stunts_lane.md), [hunting](games/hunting_lane.md), [villain lair](games/villain_lair_lane.md). Its pick, [Fling to Defend](ideas/03_fling_to_defend.md), was cut.
 
 Everything below is the front page from the night. Its pick, Everything Is Cake, is off the table.
 
@@ -27,7 +35,8 @@ Everything below is the front page from the night. Its pick, Everything Is Cake,
 
 ## What's in each folder
 - **games/**: one file per game, or per lane when many copies share one idea (names end in `_lane`). Stats, passes, updates, clips, wiki notes, what it means for you.
-- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn.
+- **loops/**: how the best games work, step by step.
+- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates.
 - **ideas/**: scoreboard and the plan.
 - **data/**: the charts as I saw them, 1:39 AM and 3:13 AM.
 
