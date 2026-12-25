@@ -17,6 +17,7 @@ Read Dec 25, midday. This is the most useful thing I found today.
 | Realistic Ragdoll Gym | 571 | 56% | not read | |
 | True Surfers | 428 | 91% | three days old | |
 | Dive & Flip | 107 | 68% | up 93% | |
+| **Cliff Dive Masters** | **8** | **91%** | dead | peak 9.2K on Oct 12 |
 
 Hyper Realistic Ragdoll sits above all of them with 123K at 91%.
 
@@ -26,6 +27,9 @@ Hyper Realistic Ragdoll sits above all of them with 123K at 91%.
 3. **Nothing here needs a famous name, a big map or a full server.** One pool, one wave, one trampoline.
 4. **Real sports bring rich countries and all ages.** Skiing is most played in Austria, Switzerland and Norway.
 5. **They earn badly**, $4K to $11K a month, because there's nothing to own. That's fixable, see golf_for_animals.md: same kind of skill shot, $87K with 3K playing.
+
+## Why I don't pick this lane
+Cliff Dive Masters did almost everything right and died in six weeks. Surf Giant Wave is five days old, so its numbers can't show yet whether people stay. The lane brings clicks. I found nothing in it that proves it keeps people.
 
 ## The dead end to avoid
 "+1 Belly Flop", "Belly Flop For Animals", "Snowboard for Animals", "Cliff Dive for Fish": more than twenty of those, all between 0 and 44 players. Glueing the animal formula on a sport doesn't work by itself. **The sport has to feel good first.**
