@@ -17,3 +17,10 @@ Its description has everything our loop has: haggle, "inspect first: some lie!",
 - Pawn shop is out as a theme.
 
 Source: https://www.roblox.com/discover/?Keyword=pawn%20shop , https://www.roblox.com/discover/?Keyword=real%20or%20fake
+
+## Added 3:30 AM: "real or fake" as a shop name
+Searched "real or fake shop" on Roblox: Real or Fake? Pawn Shop **0**, Jewelry Simulator: Real or Fake? **0**, Real or Fake **0**, Real or Fake! RNG **0**, Real or Fake Language! **0**. No sign that any of them was ever promoted, so it doesn't prove the idea is bad, but nobody has made those words work yet either. **Don't put "real or fake" in our title.** "Everything Is Cake!" says the joke, not the job.
+
+Monster Card Shop, from Koopekool (a YouTuber whose Storage Hunters video has 433K views; the video page says December 20 for the release): 258 playing, 96% likes. Even with an audience, a shop starts small. Expect hundreds in the first week, not thousands.
+
+Extra source: https://www.roblox.com/discover/?Keyword=real%20or%20fake%20shop
