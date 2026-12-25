@@ -20,7 +20,7 @@ Train on bars > more throw power > throw further > rarer hero > he stands at you
 **Collect:** heroes. **Raise:** throw power. **You are:** someone with powers.
 
 ## How far people get
-Welcome 504K > first Mythic 247K > first Secret 178K > Divine 111K > Celestial 82K > Eternal 61K. One in five who sees the first big one also sees the sixth.
+Welcome 504K > first Mythic 247K > first Secret 178K > Divine 111K > Celestial 82K > Eternal 61K. About one in four who sees the first big one also sees the last.
 
 ## Shop
 9 items, middle price 129: Double Throw 249, Auto Throw 199, x3 Luck 199, VIP 139, x2 Training 129, x1.5 Luck 79.
