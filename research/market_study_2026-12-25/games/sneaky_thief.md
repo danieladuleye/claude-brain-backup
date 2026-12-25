@@ -46,3 +46,37 @@ Fleexi (24 chapters, one house each), Showwand "How many houses can I rob withou
 - 96% likes with almost no updates: polish on a small map beats spam updates.
 
 Sources: https://roterminal.co/g/10774788635 , https://www.youtube.com/results?search_query=roblox+sneaky+thief+gameplay
+
+---
+# In depth, Dec 25 6 PM (34.5K playing, 18M visits, 95%)
+
+## The fantasy
+**I'm in somebody's house at night, they're asleep, and I take their stuff.**
+Hide and seek with a stranger's home. Forbidden, funny, and no one is really hurt.
+
+## The first minutes (video, two beginners)
+- **0:40** a rich man in a Lamborghini laughs at you for being poor. "One day I will rob you." **A person to beat, in one minute.**
+- **3:20** in the first house. "There's Harold. He saw me, he saw me!" A bar over Harold's head: suspicious.
+- **4:05** drawers: 263, a phone 600, a ring. A key to a basement.
+- **4:40** "Who's there?" Hide. Run. Pull the lever. Out with 1,200.
+- **9:20** the friend gets caught. "I'm so sorry, Pokey."
+- **14:30** "I have never been so scared of a speaker in my life." Big, worth a lot, heavy.
+- **18:40** seventh house, a safe, a guitar, police outside.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| Quieter steps, faster hands | you get to rooms you couldn't | **the skill of a thief is the number** |
+| Bigger sack | "one more thing" gets possible | greed grows with you |
+| Lockpick, taser, decoy | a door is a choice now | tricks of the trade |
+| Next house | richer owner, cameras, safe | from Harold's drawers to the Baron who laughed at you |
+
+The last house belongs to the man from the first minute. **The story and the ladder have the same end.**
+
+## The ladder in numbers (badges, all time)
+In 9.1M. First score 6.4M (70%). Clean getaway 4.7M (52%). Caught 3.6M (39%). Ghost, never seen: 2.6M (29%). Outlaw 1.9M. Into the vault 692K (8%).
+
+## Weak
+Two of fifteen comments: "Why do I lose all my progress after I leave?" (I can't tell if that's a bug or how it works.) 1.96 visits per person fits: a story you finish, like Road to Area 51.
+
+Source: https://www.youtube.com/watch?v=HO9OwTxw-pk (22 minutes)
