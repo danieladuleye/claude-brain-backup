@@ -1,12 +1,12 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, updated about 2:45 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated about 2:35 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Now: five ideas for him to pick from** in `ideas/05_five_to_pick_from.md` (2:40 PM). No plan and no build before he picks.
+- **Now: five ideas for him to pick from** in `ideas/05_five_to_pick_from.md` (2:35 PM). No plan and no build before he picks.
 - Sell Wishes!: he cut it at 2:09 PM. Too much to build, no single thing to collect, no fantasy.
 - Fling to Defend: he cut it at 1:04 PM. Same action forever, no progression.
 - Everything Is Cake: he said "not yet", then asked for other ideas. Off the table.
@@ -14,7 +14,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - Start Your Own Country: finished, his own doubt is that people build and leave. The study agrees (`games/build_your_block_games_lane.md`).
 
 ## His pattern (Dec 25, 2:09 PM), check this first
-**"I am ___, I go get ___, I raise my ___ to reach better ones."** One thing to collect, one stat, one dream, like eggs and speed in Steal an Egg. The proof is in `trends/16`. From the videos he sent (`trends/17`): a chase sells far better than a calm game.
+**"I am ___, I go get ___, I raise my ___ to reach better ones."** One thing to collect, one stat, one dream, like eggs and speed in Steal an Egg. The proof is in `trends/16`. From the videos he sent (`trends/17`): a game with a chase had 25 times more buyers a day than a calm one, and 3 times the money.
 
 ## His rules, short
 **The game must have:** a clear fantasy with a thing everybody knows. A title you want to click. Fun alone from the first minute. Action fast. A job that changes over time. Visible growth in a place of your own. Money or growth while offline. A reason to come back tomorrow. Collectibles that really look different. Works on a cheap phone. Easy to update with live events. 500 to 5K players is a win, richer countries first, 16+ and everybody else. Small start, empire at the end.
