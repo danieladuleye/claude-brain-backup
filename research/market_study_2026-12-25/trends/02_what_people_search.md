@@ -12,7 +12,7 @@ adopt me, brookhaven, catalog avatar creator, dress to impress, evade, fisch, gr
 | be a teacher | 22K | +356% | job games with a funny side |
 | giftsplosion | 8K | +187% | Roblox event |
 | naruto / origens de shinobi | 24K / 26K | +155% / +125% | anime |
-| **zoo or oof** | 39K | **+144%** | "X or Y" judging |
+| **zoo or oof** | 39K | **+144%** | blend in with the animals, hunter looks for the fake |
 | doors | 28K | +125% | old horror back |
 | unread | 176K | +116% | phone horror |
 | **npc or die** | 205K | **+97%** | spot the fake human |
@@ -36,7 +36,7 @@ adopt me, brookhaven, catalog avatar creator, dress to impress, evade, fisch, gr
 quicksand -31%, 100 miles down the river -24%, 1 spider arm -21%, quiero mas calor -14%, adopt me -9%, incremental -8%, grow wings -8%, tycoon -7%, evolve a pet -7%, snipe for animals -6%, steal a brainrot -7%, steal an egg -5%.
 
 ## What I notice
-1. **People search "is it this or that" more and more.** Zoo or oof, npc or die, is it haunted, would you rather (18.6K), que prefieres (16.8K), wanted. Judging and guessing is a real appetite, and it needs no friends.
+1. **"Which one is the fake?" is having a moment.** Zoo or oof and npc or die are both games where one player hides among things that look the same and the other has to spot them. Is it haunted (+25%) and the shawarma kiosk are the solo version: look closely, decide if something is off. Would you rather (18.6K) and que prefieres (16.8K) are the "pick one" cousins.
 2. **Jobs done up close with your hands** are searched by name: lash and brow, clip it, cut to fit, be a teacher, 911 operator, work at a pizza place, animal hospital.
 3. **Food keeps coming back:** mukbang game, build a bakery (105K), pizza place. Roblox's own year review says "shawarma" got **56 million searches in 2026, up from 240 thousand**, all because of one kiosk game where you check if customers are normal.
 4. **Loot nouns (egg, pet, brainrot, tycoon) are being searched by huge crowds but shrinking.**
