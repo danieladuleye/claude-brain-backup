@@ -93,6 +93,19 @@ It's one YouTuber's fans, so treat it as a rough picture.
 
 **1,254 kids, 12 to 14** (https://www.apa.org/pubs/journals/releases/gpr-14-2-180.pdf): the top reasons are fun, competing and the challenge of figuring things out. About 6 in 10 boys and over 4 in 10 girls use games to relax.
 
+**99 Nights in the Forest, an adult who used to avoid Roblox** (https://www.gosugamers.net/entertainment/news/77777-99-nights-in-the-forest-how-this-endless-roblox-game-had-me-addicted-in-2025)
+- Played nearly 18 hours in one day, then started again the next morning.
+- Kept going to beat their own record, with friends invited to help break it. Also a base they decorated like a home, taming a mammoth, seeing the whole map.
+- What hurt: no saving. Logging off wipes the run, and losing a base after hours was crushing.
+- On the game's wiki in 2025, players ask for "something new and interesting" when an update only adds more to grind or more furniture (https://99-nights-in-the-forest.fandom.com/f/p/4400000000000080210). One says they play for the story, another only for the fighting (https://99-nights-in-the-forest.fandom.com/f/p/4400000000000073421).
+
+**Brookhaven, players of a rival game trying to understand it** (https://welcome-to-bloxburg.fandom.com/f/p/4400000000000083198)
+- The one asking only played because a little sister asked them to. That is the whole marketing plan of Brookhaven in one line.
+- Answers: it's free, houses and cars cost nothing, it's easy, kids play it with cousins and friends all the time. Boring if you're older.
+- A developer forum reply adds: make up your whole personality, live another life, and you do it together instead of each working on your own thing (https://devforum.roblox.com/t/what-makes-these-rp-games-so-popular/2651246).
+
+**Storage hunting.** I found no good talk from players of the Roblox one. The closest is a computer game with the same idea, Storage Hunter Simulator, where a site counts what reviews say (https://vaporlens.app/app/1442430/storage_hunter_simulator): addictive and satisfying 30 times, relaxing 20, fun with friends 18. Against it: bugs 25, repetitive 18. Its summary is the lesson: **strong hook, then it drops once you own the first shop.**
+
 **Steal a Brainrot, seen by a mom** (https://www.thebraggingmommy.com/why-my-kids-cant-stop-playing-robloxs-steal-a-brainrot-a-moms-honest-review/): the rush of grabbing one right before the timer ends, and the story they retell after: it got stolen at the last second. Rounds start again in seconds.
 
 **Steal a Brainrot, seen by a college writer** (https://utdailybeacon.com/206768/opinion/opinion-what-steal-a-brainrot-means-for-the-future-of-youth-entertainment/): there's no ceiling, and walking away might mean missing the rare one.
@@ -102,6 +115,7 @@ It's one YouTuber's fans, so treat it as a rough picture.
 - **It feels like chores.** Same video, 414 likes. Another with 3.1K likes describes it as players who don't want to have to play, against developers who keep pulling them back.
 - **It only runs on waiting.** Same video, 246 likes: lasted 20 minutes.
 - **People take my stuff while my game is still loading.** Same video, 432 likes: left when stealing came in.
+- **A week of work was gone in a second.** Steal a Brainrot player, April 2026: two rare ones that took a week to get were stolen within an hour by cheaters, one hour of the live event gave them nothing, and the next goal needed so many more that they gave up. They'd planned to quit anyway once they got their dream one. (https://stealabrainrot.fandom.com/f/p/4400000000000118652) Losing is a story when it was your mistake. It's a reason to leave when it wasn't.
 - **I got the thing I wanted.** Adopt Me player: once you have your dream pet you have no purpose any more. (https://adoptme.fandom.com/f/p/4400000000007764626) In the same thread, someone who decorates and roleplays doesn't have that problem, because there's no finish line in it. And someone else jokes that people who quit are back two days later.
 - **It's the same machines every time.** Dandy's World, June 2025: most replies call the game repetitive or boring, and several say they stay for the characters, the fans and their friends. (https://dandys-world-robloxhorror.fandom.com/f/p/4400000000000397762)
 - **Too much freedom.** Former Minecraft players: making your own adventure is tiring, sometimes you just want to be told what's next. (https://sportskeeda.com/minecraft/former-minecraft-players-share-reasons-left-game) This is exactly your worry about the country game.
