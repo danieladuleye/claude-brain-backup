@@ -1,6 +1,6 @@
 # Five ideas on Daniel's pattern
 
-Dec 25, 2:40 PM. Sell Wishes! was cut: too much to build, and no fantasy. These five all follow the sentence in `trends/16`: **I am ___, I go get ___, I raise my ___ to reach better ones.** All five have a chase, because of the video Daniel sent (`trends/17`). No full plans yet: Daniel picks first.
+Dec 25, 2:35 PM. Sell Wishes! was cut: too much to build, and no fantasy. These five all follow the sentence in `trends/16`: **I am ___, I go get ___, I raise my ___ to reach better ones.** All five have a chase, because of the video Daniel sent (`trends/17`). No full plans yet: Daniel picks first.
 
 Same skeleton for all, so one build fits any: small map in a straight line, go in, grab, run home while something is behind you, it stands on your plot and earns, also while you're away. Fun alone. A book that starts at 2 of 40.
 
