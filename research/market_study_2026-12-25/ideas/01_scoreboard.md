@@ -1,6 +1,6 @@
 # Idea scoreboard
 
-## Update, Dec 25 2:40 PM: after Sell Wishes! was cut
+## Update, Dec 25 2:35 PM: after Sell Wishes! was cut
 New first test, from Daniel: **"I am ___, I go get ___, I raise my ___ to reach better ones."** One collectible, one stat, one dream. And from the video he sent: something must chase you. Details in ideas/05, no full plans until he picks.
 
 | Idea | Score | Collect | Raise | Best rival with the same idea |
