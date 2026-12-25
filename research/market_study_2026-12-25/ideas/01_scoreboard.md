@@ -1,5 +1,10 @@
 # Idea scoreboard
 
+## Update, Dec 25 5:11 PM: ideas are paused
+**Grab It, Keep It! is cut** (5:04 PM): "your fantasies are not something people would think about." The bare list of dreams after it was no better. Until Daniel asks again this board stays closed and the work is studying front page games (`trends/23`).
+
+---
+
 ## Update, Dec 25 5 PM: both daydream ideas cut, one new idea
 Daniel cut **Fly Your House!** and **Stop Time!** at 4:20 PM: the titles say nothing. He was right, neither names a prize (design/08). New rules on top of the ten questions: the title holds the action and the prize, the action changes as you progress, and it turns a rule around instead of swapping a noun.
 

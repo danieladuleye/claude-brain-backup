@@ -1,12 +1,27 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, updated about 4 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated 7 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Newest (5 PM):** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). New idea: `ideas/08_grab_it_keep_it.md`. **Not his pick yet, nothing is built.**
+- **NOW (Dec 25, 5:11 PM on): study only. No ideas, no pitches, no lists of dreams, no idea questions until Daniel asks for ideas.** His words: "We'll just keep on studying like the front page games. That's just what you'll be doing for now. Just study the front page games, everything in depth." And: "you see the pattern in their fantasies... how the fantasies, like they're intertwined, the progression, everything."
+- **Done for that by 7 PM:** 41 games in the new in depth form (list below), the pattern across them in **`trends/23`**, a video he sent in `trends/22` with its claims checked, badge ladders of 15 more games in `data/front_page_badges_and_passes_dec25.md`.
+- **He cut Grab It, Keep It! at 5:04 PM:** nobody dreams about store goods. The fantasy has to be something players would think about by themselves (having pets, being a superhero, stealing eggs from giants), and it has to be fun while you do it. He hated the bare list of dreams that came after it too.
+- He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
+
+### The in depth form (use it for every new game)
+The fantasy, title and picture, the first minutes with timestamps from a real video, the loop, **a table: step, what changes, how it feeds the dream**, the badge ladder with shares, the rush, what brings people back, money, what players say, where it's weak, sources. Append to the existing file.
+
+### Games that have it
+steal_an_egg, anime_pixel_legends, chop_a_tree_and_grow_an_egg, blox_fruits, steal_a_brainrot, adopt_me, fisch, bee_swarm_simulator, murder_mystery_2, 99_nights_in_the_forest, dandys_world, snipe_for_animals, rivals, thrift_off, road_to_area_51, throw_an_egg_into_space, grow_a_garden, roburbia, hyper_realistic_ragdoll, dress_to_impress, pet_simulator_99, horror_stories, ride_storm, sneaky_thief, patrol_sim, practical_basketball, volleyball_legends, superhero_sim, brookhaven_rp, the_bleak, strongest_battlegrounds, jujutsu_shenanigans, forsaken, build_a_bakery, driving_empire, creatures_of_sonaria, steal_an_anime_pack, fish_it, untitled_monkey_game, dead_rails, toilet_tower_defense
+
+### Not done yet, next in line
+Evade, Berry Avenue, Murderers VS Sheriffs, Catalog Avatar Creator, Anime Adventures, Tower Defense Simulator, Don't Trust Your Friends, GOOF, Sol's RNG, Huss Valley, That's Not Auntie, Shinobi Origins, Attack on Titan Revolution, Flee the Facility, BedWars. Also worth it: **more dead games**, since the pattern so far mostly comes from winners.
+
+## Earlier the same day
+- **5 PM:** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). `ideas/08_grab_it_keep_it.md` was cut at 5:04 PM.
 - **He wants the work done in his own Chrome**, in a tab of your own, not in a cloud browser. Read only, close it when done.
 - Before pitching read `memory/roblox-concept-graveyard.md` in this repo: his older rejections and his two best rules.
 - For every lane check list visits, not only players: under 5,000 visits nobody ever saw it, over 100,000 and empty is a real no.
@@ -29,7 +44,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 **The feeling he's after, in his words:** "they can't resist but play, something has to happen." He liked Superhero Sim because "the quests are different most of the time, and once we finish one, another one immediately comes up." It's an example, not something to copy.
 
 ## Already cut, don't bring these back
-Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped, Sell Wishes. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop, stopping trains, ghost vacuum, beanstalk, time travel, lightning for gods. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
+Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped, Sell Wishes, Shrink the World, Eat Every Country, Raid the Pyramid, Raise the Dead, Become a Wizard, Fly Your House, Stop Time, Grab It Keep It. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop, stopping trains, ghost vacuum, beanstalk, time travel, lightning for gods. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
 
 ## How to judge an idea (the order that works)
 **Start with the nine steps and the ten player questions in `design/05`. A zero on question 1, the dream, kills it.** Then these checks:
@@ -54,7 +69,7 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 10. Likes measure the first visit, nothing else.
 
 ## What's in the folder
-`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 17. `design/` 01 to 06, how to find ideas, what fun is, what players say. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
+`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 23. `design/` 01 to 09, how to find ideas, what fun is, what players say. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
 
 ## How the numbers were read
 - RoTerminal, one page per game: `https://roterminal.co/g/<number>` then the tabs Performance, Monetization, Audience, Strategy. Word lists: `https://roterminal.co/list/word/<word>`. Overview is open to everyone, the other tabs want a sign in. Read slowly, it stops answering after too many pages. Never press its buttons, they spend credit.
@@ -66,10 +81,9 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 Add files, don't overwrite his. One file, one commit, push at once. Links to every source. No long dashes. Short sentences. Say what's a guess.
 
 ## Next steps
-1. Hear which of the two in `ideas/07` he'd play himself, or none.
-2. **If one:** offer the toy first (one grey room, one action, no coins), before any plan. Only after the toy feels good write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
-3. **If none:** write down his reason in `ideas/01_scoreboard.md`, add it to the questions in `design/05`, and go back to step 1 there: daydreams, no charts. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
-4. Watch: Superhero Sim after Christmas (does it hold?), Open the Locks (2K, 89% likes), Record Shop Tycoon (3.4K), My Trading Card Shop (1.4K and steady), Mall Cop Sim.
+1. Keep going through "Not done yet", one game at a time, in his own Chrome, same form. Push each. Don't report game by game.
+2. Study a few that died with good numbers, and check them against the five questions at the end of `trends/23`.
+3. When he asks for ideas, start from `trends/23` and his rules below, and read `memory/roblox-concept-graveyard.md` first. Not before.
 
 ## A prompt you can paste into another AI
-> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then design/04 to 06, trends/14 to 17 and ideas/07. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/23 and trends/22, then five of the files it lists under "Games that have it". Carry on from "Next steps": study only, one front page game at a time, real gameplay from the first second, push a file for each. No ideas until I ask.

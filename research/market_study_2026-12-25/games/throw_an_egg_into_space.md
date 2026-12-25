@@ -41,7 +41,7 @@ Lift, throw, watch it fly, see where it stops, watch it fall, hatch, place, buy 
 | The PC | 352K | 2% |
 | "???" | 229K | 1% |
 
-Each place loses 10 to 40% of the people who reached the one before. No cliff anywhere. **A place name with a joke in it ("The Desktop", "The PC", "???") pulls people further than a bigger number.**
+Each step loses between 2 and 38% of the people who reached the one before, 17 times in a row. Only the last one, Beyond Existence, is a wall: 10K people. **A place name with a joke in it ("The Desktop", "The PC", "???") pulls people further than a bigger number.**
 
 ## The rush
 The seconds when the egg slows down. Does it make it into the next place? Then the hatch, then how big. Three questions in one throw.

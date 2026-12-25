@@ -65,7 +65,7 @@ The third group is the warning. Visits per person: Horror Stories 2.4, Monkey 3.
 |---|---|
 | from life (16) | a pet, a car, a bike, being a cop, a bakery, a garden, fishing, clothes, a baby, camping in the dark |
 | from shows, other games and legends (14) | One Piece, Jujutsu, Gorilla Tag, SCP 096, Area 51, old Roblox myths |
-| **Mostly made by the game (11)** | stealing eggs, sniping animals, brainrots, bees, slimes, knives |
+| **Mostly made by the game (11)** | stealing eggs, sniping animals, brainrots, a swarm, a pet army, trading knives |
 
 - Where the wish was there before, the game can start at once. Car people know what a P1 is.
 - Where it's made up, there's still an old wish underneath (owning a creature nobody has), and the game builds the rest **with size, glow, a name and somebody else who already has it.**
@@ -91,7 +91,7 @@ The third group is the warning. Visits per person: Horror Stories 2.4, Monkey 3.
 | Steal An Egg: hatched a Secret | 35% |
 | Road to Area 51: made it out | 20% |
 
-**Then no cliff.** In Throw An Egg each new place loses 10 to 40% of the people from the one before, eighteen times in a row.
+**Then no cliff.** In Throw An Egg there are 17 steps in a row and each loses between 2 and 38% of the people from the one before. Only the very last one is a wall (229K to 10K).
 **The last step is far, and those who get halfway stay.** 99 Nights: 63% of the people at day 50 reach 100. Dead Rails: 82% from 50 to 80 km. Fisch: of those at 500 fish, almost a third go on to 10,000. **Halfway is when it's theirs.**
 **The last thing often can't be bought:** Ghostfinn rod, Fisch's quest rods, Blox Fruits awakening. Money turns into a deed.
 

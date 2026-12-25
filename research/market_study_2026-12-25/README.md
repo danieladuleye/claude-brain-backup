@@ -1,11 +1,17 @@
 # Roblox market study, Dec 25 2026
 
-205 game and lane files, 13 loop breakdowns, 17 trend files, 6 game design files, a scoreboard of ideas and three full plans. Made in five rounds on one day.
+207 game and lane files, 13 loop breakdowns, 23 trend files, 9 game design files, a scoreboard of ideas and three full plans. Made in five rounds on one day.
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (5 PM)
-1. **[ideas/08](ideas/08_grab_it_keep_it.md)**: Grab It, Keep It!, the store is free for 60 seconds. Not picked yet.
+## Newest (7 PM): front page games in depth, no ideas for now
+1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
+2. **[trends/22](trends/22_why_games_never_take_off.md)**: the video "Why 99% of Roblox Games Never Take Off", with its claims checked. A game that did everything right and is at 3 players.
+3. **41 games in depth** in `games/`, each from the first second of real gameplay. The list is in [HANDOFF.md](HANDOFF.md).
+4. [data/front_page_badges_and_passes](data/front_page_badges_and_passes_dec25.md): badge ladders and prices of 15 more. [trends/21](trends/21_what_players_already_want.md): what the top games are about, counted.
+
+## 5 PM
+1. **[ideas/08](ideas/08_grab_it_keep_it.md)**: Grab It, Keep It!, cut by Daniel at 5:04 PM, nobody dreams about store goods.
 2. **[design/08](design/08_titles_and_the_first_minute.md)**: titles of the top 100 and what the hits do in the first minute, watched frame by frame.
 3. **[trends/18](trends/18_makers_with_real_dashboards.md)**: seven makers' real numbers, with the bar a new game has to beat.
 4. **[trends/19](trends/19_everyone_has_the_same_ai_idea.md)**: why the obvious ideas are flooded this week, and where to look now.
@@ -52,7 +58,7 @@ Everything below is the front page from the night. Its pick, Everything Is Cake,
 ## What's in each folder
 - **games/**: one file per game, or per lane when many copies share one idea (names end in `_lane`). Stats, passes, updates, clips, wiki notes, what it means for you.
 - **loops/**: how the best games work, step by step.
-- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates, 16 collect one thing and raise one stat, 17 two videos.
+- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates, 16 collect one thing and raise one stat, 17 two videos, 18 makers with dashboards, 19 flooded ideas, 20 best games side by side, 21 what players want, 22 why games never take off, 23 the pattern.
 - **design/**: 01 how designers find ideas, 02 what fun is, 03 what players say, 04 four player questions, 05 method and checklist, 06 old picks tested.
 - **ideas/**: scoreboard and the plans.
 - **data/**: the charts as I saw them, 1:39 AM and 3:13 AM.
