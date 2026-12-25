@@ -1,5 +1,25 @@
 # Idea scoreboard
 
+## Update, Dec 25 1 PM: new round on Daniel's list
+Daniel dropped the cake idea at noon and asked for something feasible: 500 to 5K players, kids and adults, first world, easy to earn from, a reason to come back, strong clicks and strong first minutes. Scores are my judgment out of 10, the reasons are in the files.
+
+| Idea | Score | One person can build it | Fun with an empty server | Richer countries | Easy to sell in | Reason to come back | Click and stay |
+|---|---|---|---|---|---|---|---|
+| **Fling to Defend!** (ideas/03) | **7.5** | yes, 40 knights on a phone is the hard part | yes | yes, castle games earn there | yes | ransom, dungeon, castle | strong |
+| Chef holds the kitchen against waves of angry food | 6 | yes, the cut code exists | yes | likely | yes | recipes, knives | eight games called Kitchen Defense, all 0 |
+| **Don't Get Chopped!** as planned | 5.5 | yes | **no, needs a full server** | likely | knife skins only | weak | strong picture |
+| Don't Get Chopped! with bots as the food | 6 | yes | yes | likely | knife skins only | weak | strong picture |
+| High dive with your own tower | 5 | yes | yes | yes | weak so far | **a 91% liked one fell from 9.2K to 8** | strong |
+| Karate chop through everything | 5 | yes | yes | not checked | like BLAST | belts | about nine games called Karate Chop, all 0 or 1 |
+| Hunting on a small map | 5 | half, realistic animals | yes | US | yes | trophies | six makers over 1K already |
+| Villain lair defense (Daniel's) | 3 | yes | yes | not checked | yes | units | made up villains 0, known ones belong to Marvel and DC |
+
+**Second place is a tie between the kitchen and Don't Get Chopped with bots.** If the fling test fails, those two can become one game: you're the chef, the food is bots at first, friends join as food when servers fill up.
+
+---
+
+## Round one, the night before (kept as it was)
+
 Every idea run through the same checks: Paid Lab's four, our failed copy check, Explode / Last / Earn and Daniel's own rules. Scores out of 10 are my judgment, the reasons are numbers.
 
 | Idea | Score | Solo fun | Own place that grows | New every time | Risk or luck to sell | Already done? |
