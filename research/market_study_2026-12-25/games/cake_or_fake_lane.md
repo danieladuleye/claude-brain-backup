@@ -1,0 +1,26 @@
+# Cake or real: has it been done on Roblox?
+
+**Short answer: tried six times, all as a small quiz or duel, nobody has made the version where you own something.**
+
+| Game | Now | Peak | Likes | What it is |
+|---|---|---|---|---|
+| Cake Or Fake | 61 | 667 on Dec 23 | 58% of 59 votes | made Nov 27. Two people at a table, guess, win cash, buy furniture |
+| 1v1 Cake or Real? | 0 | | 21% | duel |
+| Real or Cake? | 0 | | | quiz |
+| Real vs Cake! | 0 | | | quiz |
+| Cake or Real (two games) | 0 | | | quiz |
+
+## Why they died (my read)
+- **Two player table = dead with an empty server.** Same trap as Don't Get Chopped.
+- Picture quiz with a yes/no button. No knife, no slow cut. The one thing everybody watches these videos for is missing.
+- Nothing to keep after a round.
+
+## Why the subject is still strong
+- Outside Roblox: single videos of it with 225M, 45M, 32M, 26M and 15M views, and a Netflix show that has been going since 2022 with new episodes this October. It's not a one month meme.
+- An Indonesian creator got 32K views in 21 hours on Cake Or Fake, a game with 61 players. People click on this.
+- Cake Or Fake searches/players were up 313% on the week, from tiny.
+
+## The cake word in general
+226 titles, 7.8K playing. Decorate a Cake has 5K of that (made Nov 17, peak 12.4K, 85%, 12 min, up 224% on the week). Cake FACTORIES flopped (My Cake Factory 284). Cake as something you decorate or reveal works, cake as a conveyor doesn't.
+
+Sources: https://roterminal.co/g/10779369897 , https://roterminal.co/trends/cake , https://roterminal.co/g/10777317895
