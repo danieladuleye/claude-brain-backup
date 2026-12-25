@@ -22,3 +22,6 @@ The one job game that earns AND keeps people. Why: every call is different, you 
 Judging beats doing. A new small case every minute is what keeps a job game alive. Each object on our counter is a case.
 
 Source: https://roterminal.co/g/10768372261
+
+## Update, Dec 25 1:15 PM
+Playing 34.9K. Money about **$650K a month**, #34 on the earning chart. Average per day Dec 18 to 25: 31K, 38K, 37K, 33K, 31K, 32K, 27K, 25K. Passes: FBI 1,529, Helicopter 1,439, SWAT 899, Custom Server+ 629, K9 Unit 359. Middle price 899. It sells jobs to be, not boosts. Step by step in loops/08_patrol_sim.md, the whole family in games/job_sims_with_calls_lane.md.
