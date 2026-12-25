@@ -4,7 +4,7 @@ Every idea run through the same checks: Paid Lab's four, our failed copy check, 
 
 | Idea | Score | Solo fun | Own place that grows | New every time | Risk or luck to sell | Already done? |
 |---|---|---|---|---|---|---|
-| **Everything Is Cake!** | **7.5** | yes | yes | yes | yes | six tiny quizzes, no shop version |
+| **Everything Is Cake!** | **7** | yes | yes | yes | yes | six tiny quizzes, no shop version |
 | Country game + army ("Build Your Army" shape) | 6.5 | yes | yes | half | yes | Build an Army 15.7K, Mini War 6.9K |
 | Save the Watermelon (crash something you protect) | 6 | yes | weak | yes | weak | crash has 12+ games, still top climber |
 | Don't Get Chopped! as planned | 5.5 | evil you only | no | yes | knife skins | about ten small copies |
@@ -22,6 +22,8 @@ Every idea run through the same checks: Paid Lab's four, our failed copy check, 
 | Watermelon crash | yes | yes | yes | yes, but it's Paid Lab's public idea, 7K people heard it |
 
 So the cake idea has a proven engine and an unproven body. That's why the plan starts with a two day test.
+
+**Update 3:06 AM:** I took the cake idea from 7.5 down to 7. A second check (trends/11) shows PorePop, my example for "video type becomes a game", brings clicks but people don't come back yet, and Be a teacher! lost two thirds in five days on a funny premise alone. It still wins, because the part that keeps people (own shop, risk, collection) comes from games that passed the check. The part that isn't proven is the theme.
 
 ## Why not just finish Don't Get Chopped?
 - Someone has to be the chef and the rest has to be food. In the first weeks servers are empty (your own rule: no game that needs other players).
