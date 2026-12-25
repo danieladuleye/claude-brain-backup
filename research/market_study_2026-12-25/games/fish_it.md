@@ -59,3 +59,16 @@ Hyper Pack 999, Advanced Luck 545, VIP 445, packs 399, Sell Anywhere 315, More M
 "I have to stay AFK 5 hours for the steampunk rod and 20 hours in the volcano for a million. Why have other places if I stay in the first one?" The work is waiting, and some notice.
 
 Source: https://www.youtube.com/watch?v=i0yxaPV2L24 (10 minutes), Roblox badges read Dec 25
+
+---
+# A real first session (added Dec 25, about 6 PM)
+13 minutes, first time, a YouTuber who buys his way in.
+- **0:20** first fish, clicking fast. **0:35** sells, asks for "the best rod", buys the 999 Robux one at once. "It has aura. I can whip somebody with this."
+- **1:20** "How do I have an exclusive rod and I'm not getting any good stuff?" He says this in ten ways until the end.
+- **2:05** a stranger tells him: level up, get a boat. That's the only guide he has.
+- **6:15** a curse on his rod: minus 70% luck. **8:20** "This is literally the point of the game, just sit and fish."
+- Three comments send him to Fisch.
+
+**What that shows:** the top rod in minute one gave him nothing, because nothing had ever torn his line. **He skipped the part where something beats you, and the prize meant nothing.** Clearest proof of beat 3 in the pattern.
+
+Source: https://www.youtube.com/watch?v=D84SNSPRrPM
