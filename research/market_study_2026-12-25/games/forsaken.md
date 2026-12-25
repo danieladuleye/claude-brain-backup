@@ -21,3 +21,32 @@ Average 44K to 71K, holds all week. This is the grown up version of the 1 vs all
 If the chef ever comes back, it should be as an **event inside a cooking game**, not the whole game.
 
 Source: https://roterminal.co/g/6331902150
+
+---
+# In depth, Dec 25 6:20 PM (86K playing, 6.1B visits, 84%, 103.6M people have started, made Jul 2024)
+
+## The fantasy
+**Old Roblox legends are trapped with an old Roblox monster, and I'm one of them.**
+Builderman, Guest, Noob, 1x1x1x1, John Doe, c00lkidd. Every player knows these names from stories. Nobody has to be told who's good.
+
+## A round
+Eight run, one hunts. Generators cut the time left. Each survivor has a job: the pizza boy heals, the guest blocks, the builder sets up a gun.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| Unlock another survivor | another job in the group | **you're the one they need** ("Where's my team!") |
+| Points of malice | you get to be the monster next | your turn comes for sure, it's not luck |
+| Level 100 skins | seen from far away | "If you see a level 100 Jason, run." **Your progress scares others before you've done anything** |
+| Knowing maps and habits | you live longer | the real level |
+
+## The rush
+"He's one hit away." Blocking for somebody else. And the joke when it goes wrong: a pizza thrown at the wall, the healer hiding in a house.
+
+## What players say
+Long tips with exact seconds, 1,500 likes for "finally a guide to get better, not one that explains the moves". And 1,400 likes for "cough cough mobile cough": **phone players feel left out.** Good warning for any skill game.
+
+## Money
+Christmas Pack 699, VIP 599, double emotes 199. Characters and skins are bought with money from rounds. A song and a skin for a monster people love sells itself.
+
+Source: https://www.youtube.com/watch?v=DeUouSM6uNM (7 minutes)
