@@ -5,7 +5,7 @@ The game that earns most per player in this study, about $60 a month for each av
 **Core loop in one breath:** defend a run > gold and loot > back at base: forge a gun, spin its parts, open a new wing of the castle > a harder run.
 
 ## What keeps changing
-- Seven worlds, each on Normal, Hard and Nightmare, then an endless mode.
+- Ten worlds by now (seven when the wiki was written, a new one every 8 to 11 days), each on Normal, Hard and Nightmare, then an endless mode. Dungeons since Dec 24.
 - **Loot with two layers of luck:** the part is Legendary, and each line on it is graded F to SSS. So a Legendary can still be trash, and an Epic can be great.
 - Bounties: "do it this way this time".
 - An index of enemies.
