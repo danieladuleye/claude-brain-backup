@@ -42,3 +42,29 @@ All Heroes Bundle 1,499. Web Hero 899 (was 449). Armor Hero 699 (was 399). Smash
 5. What it lacks is our opening: jobs that **leave something behind** in a place you own.
 
 Sources: https://roterminal.co/g/10786736060 , https://www.roblox.com/games/126076748899817/Superhero-Sim , https://metaforge.app/roblox/superhero-sim
+
+---
+# In depth, Dec 25 6 PM (17.6K playing, 6.9M visits, 94%, one player per server)
+
+## The fantasy
+**I'm the one who flies over the city, and they need me.**
+Everybody's first dream. And its shadow: what if I didn't save them?
+
+## What a visit looks like (video, 5 minutes)
+- Flies, cuts a building in half with laser eyes. It falls. **The power is there in the first second, you don't earn it.**
+- Call: a runaway train. Break it, lift people out one by one, set them down. Reputation goes from minus 31 to minus 3.
+- Giant monster, 2,000 health. Dodge, freeze, laser.
+- Then drops a passerby from the sky for fun. "We're going to start getting some not good reputation there."
+- "Oh, I could help this person right here." Four seconds.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| Saving people gives points | another hero opens | **being good is what makes you stronger** |
+| New hero | not faster flying: running up walls, webs, armor | a new body |
+| Reputation, plus or minus | the city greets or fears you | who you are is the score. The top villain has minus 429,000 |
+
+## Where it breaks
+Flight, lasers and strength are free at the start, so the biggest wish is fulfilled in second one. What's left is more heroes, and those cost 599 to 999. It explains 10 minutes a visit: **the dream comes true too early and then only repeats.** (My read.) Peak 31.8K yesterday, 17.6K now.
+
+Source: https://www.youtube.com/watch?v=mrH_zKLGNpo (5 minutes)
