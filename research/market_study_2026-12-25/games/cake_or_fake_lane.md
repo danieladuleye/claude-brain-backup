@@ -26,3 +26,15 @@ Update 3:18 AM, from Roblox's own search for "real or cake": Cake Or Fake 45 to 
 226 titles, 7.8K playing. Decorate a Cake has 5K of that (made Nov 17, peak 12.4K, 85%, 12 min, up 224% on the week). Cake FACTORIES flopped (My Cake Factory 284). Cake as something you decorate or reveal works, cake as a conveyor doesn't.
 
 Sources: https://www.roblox.com/discover/?Keyword=real%20or%20cake , https://roterminal.co/g/10779369897 , https://roterminal.co/trends/cake , https://roterminal.co/g/10777317895
+
+## Second look at their pictures, 3:30 AM
+I went through the thumbnails on that search page again.
+- Cake Or Fake: green field, two blocky characters, a table, red and green text. Likes **42%** now.
+- Real or Cake? shows a book with a slice missing, or two characters at a table. "Real or Cake!" (0 players) already uses a **red sneaker** with cake inside. Another has a watermelon cake.
+- None of them show a **knife going in**, and none has a clean close up. All cartoon renders with the title written across.
+
+So don't make the sneaker our first picture. Something nobody has there: **a toilet, a toaster or a car, knife halfway through, sponge showing, no text.** Test those three against each other.
+
+Cut the Loot! still has 1 player at 100% likes. Its picture is a crocodile toy cut open with jewels inside, sharp and bright. Good art didn't bring it players by itself, so the release needs the first 100 people from somewhere (trends/05 and trends/12).
+
+Extra source: https://www.roblox.com/discover/?Keyword=cut%20the%20loot
