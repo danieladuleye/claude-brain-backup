@@ -1,6 +1,6 @@
 # Idea scoreboard
 
-## Update, Dec 25 3:40 PM: Daniel's own idea
+## Update, Dec 25 3:30 PM: Daniel's own idea
 He passed on all five below ("ass") and sent his own: a castle that evolves through the ages, one bridge, you fight in it. **7 as written, about 8 cut down to one collectible (enemy captains) and one stat (your age).** Battle Ages is the same idea: 14.6M visits, 63% likes, 18 playing. Details in ideas/06.
 
 ---
