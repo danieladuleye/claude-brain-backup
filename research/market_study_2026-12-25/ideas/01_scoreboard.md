@@ -1,5 +1,10 @@
 # Idea scoreboard
 
+## Update, Dec 25 3:40 PM: Daniel's own idea
+He passed on all five below ("ass") and sent his own: a castle that evolves through the ages, one bridge, you fight in it. **7 as written, about 8 cut down to one collectible (enemy captains) and one stat (your age).** Battle Ages is the same idea: 14.6M visits, 63% likes, 18 playing. Details in ideas/06.
+
+---
+
 ## Update, Dec 25 2:35 PM: after Sell Wishes! was cut
 New first test, from Daniel: **"I am ___, I go get ___, I raise my ___ to reach better ones."** One collectible, one stat, one dream. And from the video he sent: something must chase you. Details in ideas/05, no full plans until he picks.
 
