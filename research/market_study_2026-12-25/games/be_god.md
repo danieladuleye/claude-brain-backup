@@ -21,7 +21,7 @@ You buy "all words" once and you own the whole game. There is nothing else to wa
 
 ## What I notice
 - **It got to 8.2K on the idea alone**, with a white search bar as its icon and no big video (best one I found: 5.8K views).
-- It lost three quarters after that, then held around 2K with no updates at all.
+- It lost three quarters after that, then held around 2K with no updates at all. For comparison: the middle game that reaches 10K has 34% of its best day left after two weeks and 8% after a month (trends/15). So this is a normal to good curve, for a game nobody looks after.
 - Nothing is sold, nothing is hired, nothing earns while you sleep.
 - Weak spot for us: the only country where it is on the popular list is Nigeria. So it does **not** prove that richer countries want this.
 
