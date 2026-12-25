@@ -1,8 +1,15 @@
 # Roblox market study, Dec 25 2026
 
-203 game and lane files, 13 loop breakdowns, 17 trend files, a scoreboard of ideas and three full plans. Made in four rounds on one day.
+205 game and lane files, 13 loop breakdowns, 17 trend files, 6 game design files, a scoreboard of ideas and three full plans. Made in five rounds on one day.
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
+
+## Newest: thinking as the player (4 PM)
+1. **[design/04](design/04_four_player_questions.md)**: why am I playing, why this long, why can't I stop, why come back, answered for 17 games.
+2. **[design/05](design/05_method_and_player_checklist.md)**: how to find an idea in nine steps, and ten questions to ask as the player.
+3. **[design/06](design/06_my_old_picks_tested.md)**: every earlier pick run through those ten questions, and why they failed.
+4. [design/03](design/03_what_players_say.md): real players in their own words. [design/01](design/01_how_designers_find_ideas.md): how designers find ideas. [design/02](design/02_what_fun_is.md): what fun is.
+5. [ideas/07](ideas/07_two_from_a_daydream.md): two ideas made this way, to try as toys.
 
 ## Start here (2:35 PM)
 0. **[ideas/06](ideas/06_daniels_castle_through_the_ages.md)**: Daniel's own idea, rated, the newest file. [ideas/05](ideas/05_five_to_pick_from.md): five ideas he passed on. **[trends/16](trends/16_collect_one_thing_raise_one_stat.md)**: his pattern checked on every top game. **[trends/17](trends/17_two_videos_from_daniel.md)**: the two videos he sent.
@@ -38,7 +45,8 @@ Everything below is the front page from the night. Its pick, Everything Is Cake,
 - **games/**: one file per game, or per lane when many copies share one idea (names end in `_lane`). Stats, passes, updates, clips, wiki notes, what it means for you.
 - **loops/**: how the best games work, step by step.
 - **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates, 16 collect one thing and raise one stat, 17 two videos.
-- **ideas/**: scoreboard and the plan.
+- **design/**: 01 how designers find ideas, 02 what fun is, 03 what players say, 04 four player questions, 05 method and checklist, 06 old picks tested.
+- **ideas/**: scoreboard and the plans.
 - **data/**: the charts as I saw them, 1:39 AM and 3:13 AM.
 
 ## How far to trust it
