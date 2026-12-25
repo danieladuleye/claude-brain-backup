@@ -6,7 +6,7 @@ Written Dec 25 2026, updated about 4 PM Calgary. Everything here is a note from 
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Newest (5:40 PM):** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). New idea: `ideas/08_grab_it_keep_it.md`. **Not his pick yet, nothing is built.**
+- **Newest (5 PM):** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). New idea: `ideas/08_grab_it_keep_it.md`. **Not his pick yet, nothing is built.**
 - **He wants the work done in his own Chrome**, in a tab of your own, not in a cloud browser. Read only, close it when done.
 - Before pitching read `memory/roblox-concept-graveyard.md` in this repo: his older rejections and his two best rules.
 - For every lane check list visits, not only players: under 5,000 visits nobody ever saw it, over 100,000 and empty is a real no.
