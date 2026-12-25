@@ -1,6 +1,6 @@
 # How the fantasy and the progress hold each other up
 
-Dec 25, 2026, 5:45 PM. From 41 games studied one by one today: real gameplay from the first second, every badge and pass read from Roblox, players' own words. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
+Dec 25, 2026, 5:45 PM. From 41 games studied one by one today: videos of real gameplay, most from a player's first minutes, badges and passes read from Roblox, players' own words. For The Strongest Battlegrounds, Jujutsu Shenanigans, Forsaken, Creatures of Sonaria, Fish It! and Dead Rails I read guides instead of a first session, and Brookhaven is a story video. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
 
 **Short version:** what grows is what you came to be (28 of 41). The 13 others let your own hands or your place among people grow. Eight liked games that died show it isn't enough: the next want has to be in sight.
 
