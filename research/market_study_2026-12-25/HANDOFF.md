@@ -1,0 +1,63 @@
+# Handoff: read this first if you're taking over
+
+Written Dec 25 2026, about 1:50 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+
+## The job
+Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
+
+## Where it stands
+- **Current pick: Sell Wishes!** in `ideas/04_sell_wishes.md`, 7 out of 10. He has not said yes. Nothing is built.
+- Fling to Defend: he cut it at 1:04 PM. Same action forever, no progression.
+- Everything Is Cake: he said "not yet", then asked for other ideas. Off the table.
+- Don't Get Chopped: exists as Tofu vs Chef, tiny and not liked. Dropped.
+- Start Your Own Country: finished, his own doubt is that people build and leave. The study agrees (`games/build_your_block_games_lane.md`).
+
+## His rules, short
+**The game must have:** a clear fantasy with a thing everybody knows. A title you want to click. Fun alone from the first minute. Action fast. A job that changes over time. Visible growth in a place of your own. Money or growth while offline. A reason to come back tomorrow. Collectibles that really look different. Works on a cheap phone. Easy to update with live events. 500 to 5K players is a win, richer countries first, 16+ and everybody else. Small start, empire at the end.
+**It must not have:** a big open map. Need for other players. Obbies. Licensed music. Hundreds of 3D models. Lots of AI art. "Steal a" in front. The same action over and over. Only girls or only kids as the audience.
+**The feeling he's after, in his words:** "they can't resist but play, something has to happen." He liked Superhero Sim because "the quests are different most of the time, and once we finish one, another one immediately comes up." It's an example, not something to copy.
+
+## Already cut, don't bring these back
+Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
+
+## How to judge an idea (the order that works)
+1. The test sheet at the end of `trends/14_what_makes_a_game_good.md`. Stop at the first no.
+2. Write minute 1, minute 30, hour 5, day 7. If the player does the same thing in two of them, cut it.
+3. Name what they're waiting for in 10 seconds, 5 minutes and tomorrow.
+4. Search Roblox with at least five wordings (Sell X, My X Shop, Run a X, X Simulator, Be a X). Count the dead ones.
+5. **Look for the well liked one that died** and say what yours does differently at exactly that spot. Remember that the middle hit has 8% left after a month, so falling alone proves little.
+6. Money: what is the 700 Robux dream item?
+7. Updates: is new content a row in a table? (`trends/15_updates_and_live_events.md`)
+
+## What the study found, in ten lines
+1. The job has to change, not only the number (Sell Lemons, Superhero Sim).
+2. Hire away the boring part, never the fun part (Barber Empire against Chocolate Factory).
+3. New ways to play earn the most: Patrol Sim sells FBI for 1,529 Robux and makes about $650K a month.
+4. Own something first, then sell. $60 per player against $4 for the same zombies.
+5. Risking something you could keep beats doing a chore, five to ten times in money per player.
+6. Surprise alone fades (Impossible Animals, 98.6% likes, 12.7K to 350).
+7. A live hour on a fixed day lifts a small game by 82% in the middle case.
+8. People sign up for new things and live hours, not for fixes.
+9. Copies that change only the noun die.
+10. Likes measure the first visit, nothing else.
+
+## What's in the folder
+`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 15. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
+
+## How the numbers were read
+- RoTerminal, one page per game: `https://roterminal.co/g/<number>` then the tabs Performance, Monetization, Audience, Strategy. Word lists: `https://roterminal.co/list/word/<word>`. Overview is open to everyone, the other tabs want a sign in. Read slowly, it stops answering after too many pages. Never press its buttons, they spend credit.
+- Roblox: search page, then the game's page. Events > Past shows real updates with how many signed up.
+- Money, visit length and favorites are estimates or counts from outside. Good for comparing, not for promises.
+- Nobody has played these games for this study. How they feel comes from pages, wikis, guides and videos.
+
+## Rules for writing here
+Add files, don't overwrite his. One file, one commit, push at once. Links to every source. No long dashes. Short sentences. Say what's a guess.
+
+## Next steps
+1. Hear what he says about Sell Wishes!
+2. **If yes:** build only the small test at the end of `ideas/04_sell_wishes.md`, private, no shop. Ask before making a new repo or place. Publishing and ads are his.
+3. **If no:** write down his reason in `ideas/01_scoreboard.md`, add the reason to the test sheet, and go on. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
+4. Watch: Superhero Sim after Christmas (does it hold?), Open the Locks (2K, 89% likes), Record Shop Tycoon (3.4K), My Trading Card Shop (1.4K and steady), Mall Cop Sim.
+
+## A prompt you can paste into another AI
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14, trends/15 and ideas/04. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
