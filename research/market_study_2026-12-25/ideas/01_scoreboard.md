@@ -25,6 +25,8 @@ So the cake idea has a proven engine and an unproven body. That's why the plan s
 
 **Update 3:18 AM: 6.5 now, down from 7.5.** Two late checks cost it a point: Roblox's own search shows about ten dead "real or cake" games, not six, and Own a Pawn Shop (same loop, other theme) has 33 players. That puts it level with the army version of the country game. I still put cake first, for one reason: it can be proven or killed in **two days**, the army version needs about a week.
 
+3:30 AM: five more games with "real or fake" in the name, all at 0. They look like they were never promoted, so the score stays, but it's one more reason to treat this as a two day bet and not as a plan for the winter.
+
 The check before that, at 3:06 AM: A look at real players (trends/11) shows PorePop, my example for "video type becomes a game", brings clicks but people don't come back yet, and Be a teacher! lost two thirds in five days on a funny premise alone. It still wins, because the part that keeps people (own shop, risk, collection) comes from games that passed the check. The part that isn't proven is the theme.
 
 ## Why not just finish Don't Get Chopped?
