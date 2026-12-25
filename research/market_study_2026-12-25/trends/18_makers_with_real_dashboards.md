@@ -1,6 +1,6 @@
 # Makers showing their real numbers
 
-Dec 25, 2026, 4:55 PM. Daniel sent the first video ("study this vid too"). I read it in full, then checked its two games on RoTerminal, then went through six more by makers who show their dashboards. **Self reported unless I say I checked it.**
+Dec 25, 2026, 4:42 PM. Daniel sent the first video ("study this vid too"). I read it in full, then checked its two games on RoTerminal, then went through six more by makers who show their dashboards. **Self reported unless I say I checked it.**
 
 ## 1. The one Daniel sent: CrazpyBlox, two games in 30 days
 Video: https://www.youtube.com/watch?v=CcRm_Y_umr4 (Dec 13, 83K views)
@@ -14,7 +14,7 @@ Video: https://www.youtube.com/watch?v=CcRm_Y_umr4 (Dec 13, 83K views)
 - Second game: **Throw Lucky Block For Animals**, a twist on Throw Food For Animals. 100 to 200 from day one, 1,000 after a week, 13 to 14K at events, about 2,000 in between. Better countries, so **more money with fewer players**: just under 400K Robux a day at best.
 - He ended the month with 1.5M Robux of his own.
 
-**What I checked today (RoTerminal, 4:50 PM Dec 25)**
+**What I checked today (RoTerminal, 4:40 PM Dec 25)**
 | | Best | Today | Visits |
 |---|---|---|---|
 | Be Flash For Eggs | 19.1K on Nov 13 | **157** | 4.8M, 98% likes |
