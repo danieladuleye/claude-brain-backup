@@ -45,3 +45,18 @@ Sell the gold, buy two pieces of coal, drive. Houses, zombies, first night in th
 The same tree. Rails has things you keep between runs, so it still has 30K after a year. Area 51 has the better question in its name. Neither has both. (My read.)
 
 Source: https://www.youtube.com/watch?v=IMzBCMtvAQY (14 minutes), Roblox badges read Dec 25
+
+---
+# A real first session (added Dec 25, about 6 PM)
+45 minutes, first time, alone. He planned less.
+- **1:10** sells the gold, buys coal, the train rolls. "I'm driving. I got to drive it myself?"
+- **3:20** first zombie at 65 speed. Panic. **4:40** night. "This game just got creepy real quick."
+- **5:00** dead bodies are fuel: found by accident. **5:30** dies.
+- **7:30** second run: "I think we beat our high score already." Nobody told him to have one.
+- **9:30** "It gets a little addicting, because you have to use strategy." "I want 10,000 before I end the video."
+- **27:40** 12 km. **37:00** 27 km. "What's the end? 100,000?" **43:40** a castle, werewolves, over.
+- "I ended up playing this longer than I thought."
+
+**What that shows:** a number that counts by itself (meters), a death with a clear reason, a restart in seconds. **He set the goal himself, three times, each a bit further.** The strangest places are the ones that kill him, and those are what he talks about at the end.
+
+Source: https://www.youtube.com/watch?v=y9XPMCqMql0
