@@ -18,6 +18,6 @@ A known sport plus one rude word. "Illegal" tells you: here you may tackle every
 And it's an open lane, no giant. But it needs full servers and good netcode.
 
 ## What we take
-The one word trick: **"Illegal Bakery"**, "Illegal Cake Shop" for the name test. (Everything Is Cake stays my first choice, it explains the game by itself.)
+The one word trick: "Illegal Cake Shop" for the name test ("Illegal Bakery" is already taken on Roblox). (Everything Is Cake stays my first choice, it explains the game by itself.)
 
 Source: https://roterminal.co/trends/soccer
