@@ -4,7 +4,7 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Start here (2:45 PM)
+## Start here (2:35 PM)
 0. **[ideas/05_five_to_pick_from.md](ideas/05_five_to_pick_from.md)**: five ideas, one line each, waiting for Daniel. **[trends/16](trends/16_collect_one_thing_raise_one_stat.md)**: his pattern checked on every top game. **[trends/17](trends/17_two_videos_from_daniel.md)**: the two videos he sent.
 1. [ideas/04_sell_wishes.md](ideas/04_sell_wishes.md): cut by Daniel, kept for its update plan.
 2. **[trends/14_what_makes_a_game_good.md](trends/14_what_makes_a_game_good.md)**: everything learned, boiled down, with a test sheet for any idea.
