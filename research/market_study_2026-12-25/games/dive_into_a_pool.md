@@ -18,6 +18,6 @@
 - It died because a number was all it had. Reach max height and you're done. The dive itself had no skill.
 
 ## What we take
-"Max height" is a title that gets clicks by itself. Height has to be the ladder, and the dive has to stay fun at every height. Crazy Diver has the dive without the ladder, this one had the ladder without the dive. **Nobody has put the two together.**
+"Max height" is a title that gets clicks by itself. Height has to be the ladder, and the dive has to stay fun at every height. Crazy Diver has the dive without the ladder, this one had the ladder without the dive. Correction: Cliff Dive Masters had both, was liked by 91% and still fell to 8 players, see cliff_dive_masters.md.
 
 Sources: https://roterminal.co/g/8218591943 and YouTube search (read Dec 25)
