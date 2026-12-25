@@ -1,5 +1,14 @@
 # Idea scoreboard
 
+## Update, Dec 25 5:40 PM: both daydream ideas cut, one new idea
+Daniel cut **Fly Your House!** and **Stop Time!** at 4:20 PM: the titles say nothing. He was right, neither names a prize (design/08). New rules on top of the ten questions: the title holds the action and the prize, the action changes as you progress, and it turns a rule around instead of swapping a noun.
+
+| Idea | Player score | Weak spot |
+|---|---|---|
+| **Grab It, Keep It!** (ideas/08, not his pick yet) | 17, my own score | one action unless every store plays differently, and someone else started the same thing on Dec 21 |
+
+---
+
 ## Update, Dec 25 4 PM: scored as the player now
 Daniel isn't sure about the castle either, it's on hold. He asked to study game design and the player's side first. From here on ideas get the ten player questions (0 to 2 each, 20 in total) from design/05. Old picks with their scores are in design/06.
 
