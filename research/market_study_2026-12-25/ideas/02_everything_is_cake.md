@@ -8,7 +8,7 @@ It keeps what you liked in Don't Get Chopped (the knife, the cut, the kitchen, l
 | What the market study says | How this game uses it |
 |---|---|
 | You look at a thing, risk your own money, find out: the best earners per player (Flip for Profit $22, Storage Hunters $20 a month per player online. Job sims $2) | Every object costs money to cut. Wrong = you lose it |
-| Checking "is it real or not" got Shawarma Kiosk 1.36 billion visits with one developer, and it has no plot at all | Same check, but the finds are yours |
+| Checking "is it real or not" got Shawarma Kiosk 1.36 billion visits from one developer's account, and from the clips it has nothing you own (I couldn't play it) | Same check, but the finds are yours |
 | Random find + own place + earns while away = 4.1 to 5.6 visits per person. Without them 1.5 to 2 | Cake cases on your plot, offline money |
 | An old satisfying video type turned into a hands on game went 105 to 6,900 players in a week (PorePop) | Cake or real videos: 225M, 45M, 32M, 26M, 15M views, and a TV show since 2022 |
 | X or Y games are rising (zoo or oof +144%, npc or die +97%, hang or fall 325 to 9.4K) | Cake or real is one of those |
@@ -67,15 +67,16 @@ Dates that fit by themselves: Feb 14 heart cakes, Apr 1 everything lies, Easter 
 | Golden chainsaw | 1,999 |
 No Robux for a random result directly, so none of the paid random item rules apply to it (check Roblox's text again before release).
 
-**What it could make, honest range:** at 1,000 players online $2,000 a month if it behaves like a job sim, up to $15,000 to $20,000 if it behaves like Roll for Cars or Storage Hunters. RoTerminal guesses, before Roblox's cut and your ads are considered.
+**What it could make, honest range:** at 1,000 players online $2,000 a month if it behaves like a job sim, up to $15,000 to $20,000 if it behaves like Roll for Cars or Storage Hunters. Built from RoTerminal's estimates, ads and tax not included.
 
 ## What could go wrong
 1. **It's been tried.** Six small cake or real games, best peak 667, now 0 to 62 players. All quizzes or two player tables, none with risk, cutting or a shop. By our own failed copy check that's a yellow light, not green.
 2. Cutting games are small too outside Cut To Fit. If the cut isn't gorgeous, there's nothing here.
-3. After 30 objects people know them all. That's why clues are random each time and places add rules.
-4. It could look like a baby game. Keep the kitchen warm and normal, objects realistic-ish, no pink.
-5. Someone will copy it within ten days. Weekly objects and the Saturday bus are the answer.
-6. Stay away from the name and look of Netflix's "Is It Cake?" and from real brands on objects.
+3. **Cut the Loot!** (cut open toys full of jewels) opened these days and has 1 player. Watch it.
+4. After 30 objects people know them all. That's why clues are random each time and places add rules.
+5. It could look like a baby game. Keep the kitchen warm and normal, objects realistic-ish, no pink.
+6. Someone will copy it within ten days. Weekly objects and the Saturday bus are the answer.
+7. Stay away from the name and look of Netflix's "Is It Cake?" and from real brands on objects.
 
 ## Test it before building it
 | When | What | Go on if |
