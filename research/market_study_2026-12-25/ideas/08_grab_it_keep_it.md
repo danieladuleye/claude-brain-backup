@@ -6,7 +6,7 @@ Dec 25, 2026, 5:30 PM. **Not Daniel's pick yet, nothing is built.** The first on
 
 ## Why this one
 - **The dream is already proven.** "Anything you can fit in the circle, I'll pay for": 353 million views. The triangle version: 279 million. "Anything you can carry": 96 and 97 million. The free store: 101 million. "Everything at Walmart is free for 1 minute": 2.6 million, and that channel keeps making them.
-- **Nobody can play it.** I searched Roblox with 14 different wordings. One game does the same: Fit It, Keep It!, 11 visits, made Dec 21, still being worked on today. Five minute rounds against other players, no home.
+- **Nobody can play it.** I searched Roblox with more than 20 wordings. One game does the same: Fit It, Keep It!, 11 visits, made Dec 21, still being worked on today. Five are called Shopping Spree, the most seen one has 1,642 visits, ever. Five minute rounds against other players, no home.
 - **It turns a rule around.** In every other game you earn money to buy things. Here money is worthless and **time and room in your cart** are the price.
 
 ## The title test (design/08)
