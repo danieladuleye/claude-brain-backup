@@ -8,8 +8,8 @@ New first test, from Daniel: **"I am ___, I go get ___, I raise my ___ to reach 
 | Shrink the World! | 6.5 | famous things | shrink ray power | 3 players |
 | Eat Every Country! | 6.5 | countries | size | 1 player, war versions up to 3.5K |
 | Raid the Pyramid! | 6 | cursed treasure | speed | 11, one is advertising now |
-| Raise the Dead! | 6 | skeletons | dark magic | 6, shadow armies about 500 |
-| Become a Wizard! | 6 | magical creatures | wand power | 1, twelve dead ones |
+| Raise the Dead! | 6 | skeletons | dark magic | 12, shadow armies about 500 |
+| Become a Wizard! | 6 | magical creatures | wand power | 25, about twelve dead ones |
 | Sell Wishes! | cut by Daniel | wishes, too many things | nothing clear | |
 
 ---
