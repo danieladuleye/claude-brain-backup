@@ -1,5 +1,16 @@
 # Idea scoreboard
 
+## Update, Dec 25 4 PM: scored as the player now
+Daniel isn't sure about the castle either, it's on hold. He asked to study game design and the player's side first. From here on ideas get the ten player questions (0 to 2 each, 20 in total) from design/05. Old picks with their scores are in design/06.
+
+| Idea | Player score | Weak spot |
+|---|---|---|
+| Fly Your House! (ideas/07) | 16 | about nine dead names, hooking could get old |
+| Stop Time! (ideas/07) | 14 | little reason to come back tomorrow, every scene is hand made |
+| Castle through the ages (his, on hold) | 14 | no surprise, six ages is an ending |
+
+---
+
 ## Update, Dec 25 3:30 PM: Daniel's own idea
 He passed on all five below ("ass") and sent his own: a castle that evolves through the ages, one bridge, you fight in it. **7 as written, about 8 cut down to one collectible (enemy captains) and one stat (your age).** Battle Ages is the same idea: 14.6M visits, 63% likes, 18 playing. Details in ideas/06.
 
