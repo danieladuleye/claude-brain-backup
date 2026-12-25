@@ -51,6 +51,19 @@ Apprentices only take **easy** wishes. Barber Empire gave the fun part away and 
 - **Next 5 minutes:** the next lamp on the shelf, with a dark shape on it.
 - **Tomorrow:** the Big Wish is done, and your town made money all night.
 
+## Can one person keep it updated? Yes, that's its best side
+Everything is a list. One new thing in town (a car, a cow, a piano) works with all 8 lamps at once: 8 results alone and 28 with two lamps, so **one model adds 36 empty pages to the Wish Book.** Three models a week is 108 new pages. One new lamp works on every thing that's already there.
+
+| When | What | Work |
+|---|---|---|
+| Every Saturday, same hour | **You join as the Grand Genie and grant players' own wishes, live.** In other games "admin abuse" is glued on. Here it is the game | an evening |
+| Every week | 3 new things, 10 new wishes | text and three models |
+| Every third week | a new lamp or a new genie to buy | the real work |
+| Holidays | snow stall, Santa as a customer, his wishes come back every year | a skin |
+| Busy week (exams) | 2x coins weekend | minutes |
+
+For a game under 1,000 players, one listed live event lifts the day by about 82% in the middle case (trends/15). My Chocolate Factory went from 177 signups to 11,797 in one week with exactly this mix.
+
 ## Money
 | What | Robux | Why |
 |---|---|---|
@@ -76,7 +89,7 @@ No paid lucky boxes, so nothing gets switched off in some countries. Everything 
 - "Sell" games are up 20% this week, 29.5K players together.
 
 **Against, and I mean it:**
-1. **Be God lost three quarters of its peak.** Wishes alone don't hold people. The shop, the ladder and the town have to.
+1. **Be God lost three quarters of its peak.** That is normal, the middle Roblox hit has 8% left after 30 days (trends/15), and Be God had about a quarter after 20 days with no updates. Still, wishes alone don't hold people. The shop, the ladder and the town have to.
 2. Be God is on the popular list only in Nigeria. **Richer countries aren't proven.** Superhero Sim, with the same rhythm, is: Denmark, Norway, Belgium, Australia.
 3. Magic shops are a graveyard: about a dozen, the best has 22 players. They mix potions at a counter. So never call it a magic shop, never show a potion.
 4. Eight lamps have to feel good in the hands. If Grow is boring, everything is.
