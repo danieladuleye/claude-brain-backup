@@ -1,11 +1,12 @@
 # Roblox market study, Dec 25 2026
 
-201 game and lane files, 13 loop breakdowns, 15 trend files, a scoreboard of ideas and three full plans. Made in three rounds on one day: night, midday, and the afternoon after Daniel cut Fling to Defend.
+203 game and lane files, 13 loop breakdowns, 17 trend files, a scoreboard of ideas and three full plans. Made in four rounds on one day.
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Start here (afternoon round)
-1. **[ideas/04_sell_wishes.md](ideas/04_sell_wishes.md)**: the current pick, Sell Wishes! First two minutes, eight different jobs for your hands, minute 1 to day 7, updates, money, and what speaks against it.
+## Start here (2:45 PM)
+0. **[ideas/05_five_to_pick_from.md](ideas/05_five_to_pick_from.md)**: five ideas, one line each, waiting for Daniel. **[trends/16](trends/16_collect_one_thing_raise_one_stat.md)**: his pattern checked on every top game. **[trends/17](trends/17_two_videos_from_daniel.md)**: the two videos he sent.
+1. [ideas/04_sell_wishes.md](ideas/04_sell_wishes.md): cut by Daniel, kept for its update plan.
 2. **[trends/14_what_makes_a_game_good.md](trends/14_what_makes_a_game_good.md)**: everything learned, boiled down, with a test sheet for any idea.
 3. **[trends/15_updates_and_live_events.md](trends/15_updates_and_live_events.md)**: what good games really shipped, what each update pulled in, and a rhythm one student can hold.
 4. **[loops/](loops/)**: 13 step by step breakdowns: core loop, progression, what keeps people, money, where it leaks.
@@ -36,7 +37,7 @@ Everything below is the front page from the night. Its pick, Everything Is Cake,
 ## What's in each folder
 - **games/**: one file per game, or per lane when many copies share one idea (names end in `_lane`). Stats, passes, updates, clips, wiki notes, what it means for you.
 - **loops/**: how the best games work, step by step.
-- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates.
+- **trends/**: 01 four checks for an idea, 02 what people search, 03 how Roblox picks games, 04 outside trends, 05 first 100 players, 06 what ads buy, 07 money, 08 who keeps players, 09 thumbnails, 10 suggestions, 11 real players or bots, 12 YouTubers, 13 small games that earn, 14 what makes a game good, 15 updates, 16 collect one thing and raise one stat, 17 two videos.
 - **ideas/**: scoreboard and the plan.
 - **data/**: the charts as I saw them, 1:39 AM and 3:13 AM.
 
