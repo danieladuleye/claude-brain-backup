@@ -1,5 +1,19 @@
 # Idea scoreboard
 
+## Update, Dec 25 2:40 PM: after Sell Wishes! was cut
+New first test, from Daniel: **"I am ___, I go get ___, I raise my ___ to reach better ones."** One collectible, one stat, one dream. And from the video he sent: something must chase you. Details in ideas/05, no full plans until he picks.
+
+| Idea | Score | Collect | Raise | Best rival with the same idea |
+|---|---|---|---|---|
+| Shrink the World! | 6.5 | famous things | shrink ray power | 3 players |
+| Eat Every Country! | 6.5 | countries | size | 1 player, war versions up to 3.5K |
+| Raid the Pyramid! | 6 | cursed treasure | speed | 11, one is advertising now |
+| Raise the Dead! | 6 | skeletons | dark magic | 6, shadow armies about 500 |
+| Become a Wizard! | 6 | magical creatures | wand power | 1, twelve dead ones |
+| Sell Wishes! | cut by Daniel | wishes, too many things | nothing clear | |
+
+---
+
 ## Update, Dec 25 1:45 PM: after Fling to Defend was cut
 Daniel cut **Fling to Defend!** at 1:04 PM: you do the same throw over and over and nothing progresses. He's right, I had scored it 7.5 and missed my own test. New test for everything from now on: 10 seconds, 5 minutes, tomorrow, and a different job at minute 1, minute 30, hour 5 and day 7 (trends/14).
 
