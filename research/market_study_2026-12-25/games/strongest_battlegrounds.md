@@ -18,3 +18,34 @@ Funnel: Baby Steps 174M > Head First 54% > A Natural 35% > Turning Point 31% > S
 115 visits per person in 11 minute bites: skill you can feel yourself getting better at. That's why the cake cut and the clue reading must reward getting better.
 
 Source: https://roterminal.co/g/3808081382
+
+---
+# In depth, Dec 25 6:20 PM (98.5K playing, 19.9B visits, 83%, made Aug 2022)
+
+## The fantasy
+**One punch and they fly through the wall. And one day that's me.**
+Players start with the moves of the strongest hero there is. The dream isn't getting his power. It's being good enough that nobody can touch you.
+
+## The ladder in numbers (badges, all time)
+Baby Steps 174M. Head First 93.5M (54%). A Natural 32.8M (19%). Turning Point 10.1M (6%). Seasoned Killer 1.1M (0.6%). A steep ladder, and it's all hours, no money.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| Everybody has the full power from minute one | nothing to buy or wait for | **the fantasy is given, the respect is earned** |
+| You learn a trick (circling behind, baiting a punch) | you win fights you lost yesterday | your hands got stronger |
+| Kill count beside your name | "a guy with 35,000 kills" | a number that can't be bought |
+| Ultimate, filled by fighting | ten seconds of being a god | a small taste, again and again |
+
+The most watched video isn't gameplay, it's a **ten minute lesson**: how to dash, when to block, how to read a person. 141 people like a comment that says he can now stand up to the toxic pros. **They study a Roblox game like a sport, to stop being laughed at.**
+
+## The rush
+A long combo you can't escape, or the one second where you slip out and turn it around.
+
+## Money
+Private Servers+ 499, VIP 299, Early Access 299 (a new hero before the others), Kill Sound 199, emote slots 99. Nothing makes you hit harder. **They sell how it sounds and looks when you win.**
+
+## Weak
+No help for the new ones: "I still get destroyed and made fun of." It runs on people who come angry and stay stubborn.
+
+Source: https://www.youtube.com/watch?v=Dfodhr_huyQ (11 minutes), Roblox badges read Dec 25
