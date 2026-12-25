@@ -96,12 +96,19 @@ Rules that came out of the numbers:
 - New things on the same weekday every week.
 - **Streak rewards alone don't do it.** 16.6 million got the day 1 badge in Clean The Ballpit, 7,412 got day 10.
 
+## 9b. Easy to keep alive
+- New content is a row in a table, and it multiplies with what's already there.
+- A live hour that fits the theme. For games under 1,000 players a listed event lifts the day by 82% in the middle case.
+- People sign up for new things to collect and the live hour, not for fixes (Roll for Cars: new cars 13,133, auto merge 369).
+- The whole update file: trends/15_updates_and_live_events.md
+
 ## 10. Why people click
 - The title is a sentence you'd shout. The picture asks "can I do that?".
 - Something everybody knows (lemons, dogs, police), in a situation they've never seen.
 - **A click is not love.** Musical Chairs gets 1.9 million new people a day and stays small.
 
 ## 11. How good games die (seen, not guessed)
+Almost all of them do: the middle hit has 8% of its best day left after a month. These are the reasons I could see:
 1. One action. Clean a Painting, Cliff Dive Masters.
 2. One joke. Be a teacher! 49K to 17K average.
 3. The fun part got automated. Barber Empire.
