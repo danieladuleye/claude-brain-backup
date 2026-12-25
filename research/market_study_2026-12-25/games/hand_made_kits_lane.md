@@ -19,6 +19,9 @@ Next to them in the same feeling: Decorate a Cake 5.7K (85%), Create a Bakery! 1
 "Order a kit on the laptop and open the box. Pop the pieces out of their sheets. Snip the paper and press on the stickers. Flip the switch and watch it light up. Show it off in your cabinet." You can sit down with a friend and build one kit together. "More kits coming soon."
 So: order, unbox, do it by hand, one big finish (the light), shelf. Made by one small group, Game Thing.
 
+## Unscrew Every Screw, from the videos
+Pretending to be a Noob (Melon and Sunny, 380K views in three weeks), I Can't Leave Until I Remove EVERY Screw (eXn, 207K in three days), trapped until i UNSCREW A MILLION SCREWS (BemmyBlock, 82K). In the clip: upgrades called Hand Grab, Screw Value, Gem Value, and **classes you roll**, one at 1% for the "most powerful class in the game". So it's the cookie game with screws, not a kit game.
+
 ## What I notice
 - Likes of 90% and up in nearly all of them, but players stay in the 300 to 4,000 range. **Loved, small, steady.** Good for 1K, hard for 10K.
 - The finish moment is always a switch: the light comes on, the key clicks. One clear "done".
@@ -28,4 +31,4 @@ So: order, unbox, do it by hand, one big finish (the light), shelf. Made by one 
 ## What it means for Daniel
 Everything Is Cake shares the hands, the table and the shelf, and adds the thing these don't have: **your own money on the line before you know the answer.** If the cut test shows people love the cutting but don't care about the guess, this lane is where the game would end up, at 1K to 4K instead of 10K. Good to know before you start.
 
-Sources: https://www.roblox.com/discover/?Keyword=build%20a%20book%20nook , https://www.roblox.com/charts
+Sources: https://www.youtube.com/results?search_query=roblox+unscrew+every+screw , https://www.roblox.com/discover/?Keyword=build%20a%20book%20nook , https://www.roblox.com/charts
