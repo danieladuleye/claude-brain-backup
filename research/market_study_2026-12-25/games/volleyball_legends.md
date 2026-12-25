@@ -19,7 +19,7 @@ The Saturday spike is 3x the normal day. Every lasting game I looked at has a fi
 Source: https://roterminal.co/g/6931042565
 
 ---
-# In depth, Dec 25 6 PM (96K playing, 4.35B visits, 95%)
+# In depth, Dec 25, about 5:35 PM (96K playing, 4.35B visits, 95%)
 
 ## The fantasy
 **I jump, everything slows down, and I hit it like in the anime.**

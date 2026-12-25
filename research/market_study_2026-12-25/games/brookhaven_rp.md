@@ -25,7 +25,7 @@ Let players **own a space on the street and be seen in it.** And seasonal dressi
 Source: https://roterminal.co/g/1686885941
 
 ---
-# In depth, Dec 25 6 PM (350K playing, 90.8B visits, 85%, 30 per server)
+# In depth, Dec 25, about 5:35 PM (350K playing, 90.8B visits, 85%, 30 per server)
 
 ## The fantasy
 **I can be anybody, right now, and the others play along.**

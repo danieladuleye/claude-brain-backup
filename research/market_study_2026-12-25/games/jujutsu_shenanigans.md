@@ -19,7 +19,7 @@ Things that BREAK where you hit them are fun for four years. Small debris, big s
 Source: https://roterminal.co/g/3508322461
 
 ---
-# In depth, Dec 25 6:20 PM (107K playing, 8.31B visits, 86%, made Apr 2022)
+# In depth, Dec 25, about 5:40 PM (107K playing, 8.31B visits, 86%, made Apr 2022)
 
 ## The fantasy
 **I am this exact character from the show, with this exact move.**

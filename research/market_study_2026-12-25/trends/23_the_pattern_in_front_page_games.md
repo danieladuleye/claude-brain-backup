@@ -1,8 +1,12 @@
 # How the fantasy and the progress hold each other up
 
-Dec 25, 2026, 7 PM. From 41 games studied one by one today: real gameplay from the first second, every badge and pass read from Roblox, players' own words. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
+Dec 25, 2026, 5:45 PM. From 41 games studied one by one today: real gameplay from the first second, every badge and pass read from Roblox, players' own words. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
+
+**Short version:** what grows is what you came to be (28 of 41). The 13 others let your own hands or your place among people grow. Eight liked games that died show it isn't enough: the next want has to be in sight.
 
 **No ideas in here.** Only what the games do. Sorting and wording are mine, numbers are from Roblox. Each game has its own file in `games/`.
+
+Sources: the 41 files carry their own links. Charts and badges: https://www.roblox.com/charts
 
 ## The pattern in one line
 **The thing that grows is the thing you came to be.**
@@ -118,7 +122,26 @@ Highest single prices are on both sides, but the dream side **shows** at once. P
 ## The proof from the other side
 Shovel All Snow had good clicks, 22 minutes of play, funny weapons, weekly events. It fell from 3,130 players to 3 in six weeks (`trends/22`). Shovel, flamethrower, more snow: the number grew. **Nobody became anyone.** Its maker's other game, about motorbikes, had worse first months and has lived for years.
 
-## Five questions that come out of it
+## Tested on eight games that people liked and that died
+Read from Roblox at 5:47 PM. If the pattern were the whole truth, all eight would break it. **They don't, and that's the useful part.**
+
+| Game | Best, now | Follows the pattern? | Where it broke |
+|---|---|---|---|
+| Shovel All Snow | 3,130, now 3 | no | nobody became anyone |
+| Impossible Animals (98.6% likes) | 12.7K, now 426 | no | nothing ever beats you. Pick two, press, look |
+| Polish a Rock into a MIRROR | 8.8K, now 1.7K | half | the dream has an end. 510K of 2.34M finished the rock (22%), 48K did a second thing (2%) |
+| Throw Key to Escape Prison (91%) | 25.1K, now 280 | on paper | **the title promises to escape prison. The Prison Break badge: 20K of 3.24M people, 0.6%** |
+| Dive into a Pool (98.7%) | about 188 three months ago, now 4 | yes, height grows | top reached, and the dive never asks more of you |
+| Cliff Dive Masters (91%) | 9.2K, now 11 | yes | 18 cliffs, then done |
+| **Be Flash For Eggs (98%)** | 19.1K, now 247 | **yes, all of it.** Speed is Flash | nothing new after day one, and Steal An Egg stood next to it, bigger |
+| Throw Lucky Block For Animals | about 14K, now 18 | yes | same |
+
+**So: without the pattern a game dies. With it, it can still die.** Three more things had to be there in the ones that live:
+1. **The next want is already in sight when this one is filled.** Another sea, another species, another name on the car.
+2. **The way up has no wall in the wrong place.** Same action, two games: in Throw An Egg 62% got a one in a million and 57% a rainbow. In Throw Key 19% and 3%. (Badges can be added late, so take the gap, not the exact share.)
+3. **It isn't the second one.** A copy with every piece in place lasted six weeks.
+
+## Six questions that come out of it
 For reading any game, not for choosing one:
 1. After an hour, how does the player finish "now I'm the one who..."?
 2. Is the number they raise the same thing as that sentence?
@@ -126,10 +149,12 @@ For reading any game, not for choosing one:
 4. Who sees it, without opening a menu?
 5. Did they want this before they ever heard of the game?
 
-In the 28, all five have an answer, though in a few (Road to Area 51, Thrift Off!) number 3 is weak. In Shovel All Snow only the second one does.
+6. What do they want next, the second they have it?
+
+In the 28, all six have an answer, though in a few (Road to Area 51, Thrift Off!) number 3 or 6 is weak. In the dead ones number 6 is missing nearly every time.
 
 ## How far to trust this
 - One video per game mostly, by people who make videos. They skip the boring parts, so real first minutes are slower.
 - Badges count people since the beginning, and some games renamed or added badges later.
 - "28 follow, 13 don't" is my sorting. Somebody else could move three or four. The table is there so you can check me.
-- All of these games are winners. I only have Shovel All Snow and the earlier lane files for the dead ones, so this shows what winners share, not that it's enough to win.
+- The 41 are winners, and eight dead ones are few. The pattern looks needed and clearly isn't enough.

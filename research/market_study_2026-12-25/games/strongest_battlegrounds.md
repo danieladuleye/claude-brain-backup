@@ -20,7 +20,7 @@ Funnel: Baby Steps 174M > Head First 54% > A Natural 35% > Turning Point 31% > S
 Source: https://roterminal.co/g/3808081382
 
 ---
-# In depth, Dec 25 6:20 PM (98.5K playing, 19.9B visits, 83%, made Aug 2022)
+# In depth, Dec 25, about 5:40 PM (98.5K playing, 19.9B visits, 83%, made Aug 2022)
 
 ## The fantasy
 **One punch and they fly through the wall. And one day that's me.**

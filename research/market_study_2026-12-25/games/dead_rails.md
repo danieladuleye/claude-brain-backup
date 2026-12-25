@@ -19,7 +19,7 @@ Split one event into three dated parts. One piece of work, three spikes.
 Source: https://roterminal.co/g/7018190066
 
 ---
-# In depth, Dec 25 6:50 PM (30K playing, 6.74B visits, over a year old)
+# In depth, Dec 25, about 5:45 PM (30K playing, 6.74B visits, over a year old)
 
 ## The fantasy
 **One old train through a dead West, and my friends and I keep it moving.**

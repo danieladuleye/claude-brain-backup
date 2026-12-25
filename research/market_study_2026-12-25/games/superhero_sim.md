@@ -44,7 +44,7 @@ All Heroes Bundle 1,499. Web Hero 899 (was 449). Armor Hero 699 (was 399). Smash
 Sources: https://roterminal.co/g/10786736060 , https://www.roblox.com/games/126076748899817/Superhero-Sim , https://metaforge.app/roblox/superhero-sim
 
 ---
-# In depth, Dec 25 6 PM (17.6K playing, 6.9M visits, 94%, one player per server)
+# In depth, Dec 25, about 5:35 PM (17.6K playing, 6.9M visits, 94%, one player per server)
 
 ## The fantasy
 **I'm the one who flies over the city, and they need me.**

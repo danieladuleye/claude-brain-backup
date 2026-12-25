@@ -37,7 +37,7 @@ Create a Bakery!, My Christmas Bakery, Cozy Bakery Street. "Bakery" is being swa
 Sources: https://roterminal.co/g/9469309118?tab=monetization
 
 ---
-# In depth, Dec 25 6:20 PM (28K playing, 62.7M visits, 97%)
+# In depth, Dec 25, about 5:40 PM (28K playing, 62.7M visits, 97%)
 
 ## The fantasy
 **My own little bakery with my name on it, and it smells good in there.**

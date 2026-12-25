@@ -29,7 +29,7 @@ Auto fishing overnight, index to complete, rods to grind, chat with friends whil
 Source: https://roterminal.co/g/6701277882
 
 ---
-# In depth, Dec 25 6:50 PM (86K playing, 4.89B visits, 82%, made Oct 2024)
+# In depth, Dec 25, about 5:45 PM (86K playing, 4.89B visits, 82%, made Oct 2024)
 
 ## The fantasy
 **You stand on a small beach with a twig, and next to you somebody pulls a monster out of the water.** That's the guide's own first sentence, nearly: a flimsy rod, a big dream, and other players with gear from another dimension.

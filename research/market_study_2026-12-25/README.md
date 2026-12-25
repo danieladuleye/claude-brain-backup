@@ -4,7 +4,7 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (7 PM): front page games in depth, no ideas for now
+## Newest (5:45 PM): front page games in depth, no ideas for now
 1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
 2. **[trends/22](trends/22_why_games_never_take_off.md)**: the video "Why 99% of Roblox Games Never Take Off", with its claims checked. A game that did everything right and is at 3 players.
 3. **41 games in depth** in `games/`, each from the first second of real gameplay. The list is in [HANDOFF.md](HANDOFF.md).

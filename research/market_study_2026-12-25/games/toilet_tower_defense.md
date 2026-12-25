@@ -20,7 +20,7 @@ Christmas badges: Easy 1.06M > Medium 57% > Hard 32% > Nightmare 97% of those wh
 Source: https://roterminal.co/g/4778845442
 
 ---
-# In depth, Dec 25 6:50 PM (47K playing, 6.43B visits)
+# In depth, Dec 25, about 5:45 PM (47K playing, 6.43B visits)
 
 ## The fantasy
 **My team of legends holds the line.** And the second one, which took over: **I'm a trader who made a million from nothing.**

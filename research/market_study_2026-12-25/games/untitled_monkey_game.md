@@ -25,7 +25,7 @@ A lowercase, dry joke is a fair second style for our thumbnail test: "it's cake.
 Source: https://roterminal.co/g/10777305926
 
 ---
-# In depth, Dec 25 6:50 PM (34K playing, 150M visits)
+# In depth, Dec 25, about 5:45 PM (34K playing, 150M visits)
 
 ## The fantasy
 **I'm a monkey with only arms, I swing up the wall, and something wants to eat me.**

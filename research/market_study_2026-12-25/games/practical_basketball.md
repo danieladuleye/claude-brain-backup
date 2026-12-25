@@ -22,7 +22,7 @@ Not a genre a solo dev enters in a month. The lesson is the audience: **aim the 
 Source: https://roterminal.co/g/7529591378
 
 ---
-# In depth, Dec 25 6 PM (52K playing, 226M visits, 6.2M people, 92%)
+# In depth, Dec 25, about 5:35 PM (52K playing, 226M visits, 6.2M people, 92%)
 
 ## The fantasy
 **I walk onto the court, nobody knows me, and I cook everybody.**

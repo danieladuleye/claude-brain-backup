@@ -23,7 +23,7 @@ First Mythical 3.29M > Cosmic 2.33M (71%) > Divine 1.68M (72%) > Omniversal 1.33
 Source: https://roterminal.co/g/10701622575
 
 ---
-# In depth, Dec 25 6:35 PM (75K playing, 67M visits, 96%)
+# In depth, Dec 25, about 5:40 PM (75K playing, 67M visits, 96%)
 
 ## The fantasy
 **I run off with a pack, tear it open, and the strongest character from my show falls out.**

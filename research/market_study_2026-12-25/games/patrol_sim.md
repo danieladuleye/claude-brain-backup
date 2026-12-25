@@ -27,7 +27,7 @@ Source: https://roterminal.co/g/10768372261
 Playing 34.9K. Money about **$650K a month**, #34 on the earning chart. Average per day Dec 18 to 25: 31K, 38K, 37K, 33K, 31K, 32K, 27K, 25K. Passes: FBI 1,529, Helicopter 1,439, SWAT 899, Custom Server+ 629, K9 Unit 359. Middle price 899. It sells jobs to be, not boosts. Step by step in loops/08_patrol_sim.md, the whole family in games/job_sims_with_calls_lane.md.
 
 ---
-# In depth, Dec 25 6 PM (26.4K playing, 54.6M visits, 94%)
+# In depth, Dec 25, about 5:35 PM (26.4K playing, 54.6M visits, 94%)
 
 ## The fantasy
 **I have the badge, I decide.**

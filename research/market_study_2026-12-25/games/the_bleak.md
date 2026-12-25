@@ -32,7 +32,7 @@ Let newcomers win something in the first round. "I survived" at 49% beats every 
 Source: https://roterminal.co/g/10781882949
 
 ---
-# In depth, Dec 25 6 PM (48.5K playing, 25.5M visits, 92%)
+# In depth, Dec 25, about 5:35 PM (48.5K playing, 25.5M visits, 92%)
 
 ## The fantasy
 **Don't look at it.**

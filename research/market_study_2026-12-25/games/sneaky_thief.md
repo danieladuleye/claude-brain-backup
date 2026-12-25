@@ -48,7 +48,7 @@ Fleexi (24 chapters, one house each), Showwand "How many houses can I rob withou
 Sources: https://roterminal.co/g/10774788635 , https://www.youtube.com/results?search_query=roblox+sneaky+thief+gameplay
 
 ---
-# In depth, Dec 25 6 PM (34.5K playing, 18M visits, 95%)
+# In depth, Dec 25, about 5:35 PM (34.5K playing, 18M visits, 95%)
 
 ## The fantasy
 **I'm in somebody's house at night, they're asleep, and I take their stuff.**

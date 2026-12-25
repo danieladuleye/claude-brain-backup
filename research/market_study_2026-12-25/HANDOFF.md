@@ -1,13 +1,13 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, updated 7 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated 5:45 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
 - **NOW (Dec 25, 5:11 PM on): study only. No ideas, no pitches, no lists of dreams, no idea questions until Daniel asks for ideas.** His words: "We'll just keep on studying like the front page games. That's just what you'll be doing for now. Just study the front page games, everything in depth." And: "you see the pattern in their fantasies... how the fantasies, like they're intertwined, the progression, everything."
-- **Done for that by 7 PM:** 41 games in the new in depth form (list below), the pattern across them in **`trends/23`**, a video he sent in `trends/22` with its claims checked, badge ladders of 15 more games in `data/front_page_badges_and_passes_dec25.md`.
+- **Done for that by 5:45 PM:** 41 games in the new in depth form (list below), the pattern across them in **`trends/23`**, a video he sent in `trends/22` with its claims checked, badge ladders of 15 more games in `data/front_page_badges_and_passes_dec25.md`.
 - **He cut Grab It, Keep It! at 5:04 PM:** nobody dreams about store goods. The fantasy has to be something players would think about by themselves (having pets, being a superhero, stealing eggs from giants), and it has to be fun while you do it. He hated the bare list of dreams that came after it too.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
@@ -18,7 +18,7 @@ The fantasy, title and picture, the first minutes with timestamps from a real vi
 steal_an_egg, anime_pixel_legends, chop_a_tree_and_grow_an_egg, blox_fruits, steal_a_brainrot, adopt_me, fisch, bee_swarm_simulator, murder_mystery_2, 99_nights_in_the_forest, dandys_world, snipe_for_animals, rivals, thrift_off, road_to_area_51, throw_an_egg_into_space, grow_a_garden, roburbia, hyper_realistic_ragdoll, dress_to_impress, pet_simulator_99, horror_stories, ride_storm, sneaky_thief, patrol_sim, practical_basketball, volleyball_legends, superhero_sim, brookhaven_rp, the_bleak, strongest_battlegrounds, jujutsu_shenanigans, forsaken, build_a_bakery, driving_empire, creatures_of_sonaria, steal_an_anime_pack, fish_it, untitled_monkey_game, dead_rails, toilet_tower_defense
 
 ### Not done yet, next in line
-Evade, Berry Avenue, Murderers VS Sheriffs, Catalog Avatar Creator, Anime Adventures, Tower Defense Simulator, Don't Trust Your Friends, GOOF, Sol's RNG, Huss Valley, That's Not Auntie, Shinobi Origins, Attack on Titan Revolution, Flee the Facility, BedWars. Also worth it: **more dead games**, since the pattern so far mostly comes from winners.
+Evade, Berry Avenue, Murderers VS Sheriffs, Catalog Avatar Creator, Anime Adventures, Tower Defense Simulator, Don't Trust Your Friends, GOOF, Sol's RNG, Huss Valley, That's Not Auntie, Shinobi Origins, Attack on Titan Revolution, Flee the Facility, BedWars. Also worth it: **more dead games**. Eight are tested in `trends/23`, and they showed that the pattern is needed but not enough.
 
 ## Earlier the same day
 - **5 PM:** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). `ideas/08_grab_it_keep_it.md` was cut at 5:04 PM.
@@ -82,7 +82,7 @@ Add files, don't overwrite his. One file, one commit, push at once. Links to eve
 
 ## Next steps
 1. Keep going through "Not done yet", one game at a time, in his own Chrome, same form. Push each. Don't report game by game.
-2. Study a few that died with good numbers, and check them against the five questions at the end of `trends/23`.
+2. Study a few that died with good numbers, and check them against the six questions at the end of `trends/23`.
 3. When he asks for ideas, start from `trends/23` and his rules below, and read `memory/roblox-concept-graveyard.md` first. Not before.
 
 ## A prompt you can paste into another AI

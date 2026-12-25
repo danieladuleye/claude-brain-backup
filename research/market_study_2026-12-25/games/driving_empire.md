@@ -20,7 +20,7 @@ Five cars come almost by themselves (they hand them out), so everybody is a coll
 Source: https://roterminal.co/g/1202096104
 
 ---
-# In depth, Dec 25 6:35 PM (29K playing, 3.58B visits, 418.8M people)
+# In depth, Dec 25, about 5:40 PM (29K playing, 3.58B visits, 418.8M people)
 
 ## The fantasy
 **One day that car is mine.** Not any car. The McLaren P1, by name.

@@ -23,7 +23,7 @@ If the chef ever comes back, it should be as an **event inside a cooking game**,
 Source: https://roterminal.co/g/6331902150
 
 ---
-# In depth, Dec 25 6:20 PM (86K playing, 6.1B visits, 84%, 103.6M people have started, made Jul 2024)
+# In depth, Dec 25, about 5:40 PM (86K playing, 6.1B visits, 84%, 103.6M people have started, made Jul 2024)
 
 ## The fantasy
 **Old Roblox legends are trapped with an old Roblox monster, and I'm one of them.**
