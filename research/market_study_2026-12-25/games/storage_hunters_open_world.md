@@ -40,6 +40,10 @@ OTTER 187K, ImCadeBlox 161K, Hallow Jack guide 123K, VitaminSleepy 109K, Quacks 
 ## Where it leaks
 Slow start, open world, lots of walking and menus. It fell from 24.5K to 6K since October. A tighter, faster version with one clear action at the front is an open spot.
 
+## How deep people get (badges on Roblox)
+Joined 29.5M > 10 auctions won 9.3M (31%) > 100 auctions won 2.0M (7%). Net worth $1,000 9.6M > $10,000 2.2M > $100,000 767K.
+A third of everybody makes ten blind buys. That's the number our cake game should beat: **ten cuts by 35% of new players.**
+
 ## What we take
 Blind buy + a hands-on job + your own shop + net worth ladder. This is the best "keeps players at our size" pattern in the whole study.
 
