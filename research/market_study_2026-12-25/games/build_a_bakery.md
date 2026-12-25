@@ -35,3 +35,39 @@ Create a Bakery!, My Christmas Bakery, Cozy Bakery Street. "Bakery" is being swa
 - A few well named badges as a ladder. People do climb them.
 
 Sources: https://roterminal.co/g/9469309118?tab=monetization
+
+---
+# In depth, Dec 25 6:20 PM (28K playing, 62.7M visits, 97%)
+
+## The fantasy
+**My own little bakery with my name on it, and it smells good in there.**
+Cozy, sweet, a shop you'd really like to have. And a cookbook you fill yourself.
+
+## The first twenty minutes and on (video)
+- **0:15** choose the colors of your shop. Yours before you do anything.
+- **0:35** stop the needle in the green, bread. First customer sits, eats, reads the paper, pays.
+- **1:25** flour from the market next door. "There are different parts of the map to unlock."
+- **2:10** the recipe book: buns, bread, and rows of dark pictures. **"Can we unlock all of these?" From here on it's not about money.**
+- **2:40** looks into the neighbor's shop. "Might be a little better than mine. Bakery next door, we're coming for you."
+- **3:05** a letter: hire a honey bear, a midnight cat or a snow bunny.
+- **4:20** first villager with a wish: a chocolate pastry for a dandelion.
+- **14:00** 32 of 32, a new town opens. **19:00** recipe 40.
+
+## How each step makes you more of the thing you came to be
+| Step | What changes | How it feeds the dream |
+|---|---|---|
+| New recipe found by mixing | a name, a picture, a page | **a baker is somebody who knows recipes.** The collection IS the skill |
+| New ingredients | thirty new things to try | "Red bean and matcha?" |
+| Animal helpers | they run the till and the oven | the shop lives |
+| New town, villagers | people who know your cakes | known for it |
+
+## The ladder in numbers
+First sale 10.3M. Apprentice 7.5M (73%). Pastry Chef 5.9M (57%). Pâtissier 3.7M (36%). **Master Baker 2.2M (21%).** One of the softest ladders in the study, and the steps have real job names.
+
+## Where it's weak
+From minute 15: "I'm feeling overwhelmed", eight wishes at once, waits of 400 seconds. Once the book is full it's over.
+
+## What I note for the pattern
+Same genre as a hundred dead shop tycoons. The others raise the price of bread. **This one gives you new bread.**
+
+Source: https://www.youtube.com/watch?v=k9YANt_E3qw (20 minutes; first five in full), Roblox badges read Dec 25
