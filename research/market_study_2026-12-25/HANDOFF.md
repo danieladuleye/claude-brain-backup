@@ -1,16 +1,20 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, about 1:50 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated about 2:45 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Current pick: Sell Wishes!** in `ideas/04_sell_wishes.md`, 7 out of 10. He has not said yes. Nothing is built.
+- **Now: five ideas for him to pick from** in `ideas/05_five_to_pick_from.md` (2:40 PM). No plan and no build before he picks.
+- Sell Wishes!: he cut it at 2:09 PM. Too much to build, no single thing to collect, no fantasy.
 - Fling to Defend: he cut it at 1:04 PM. Same action forever, no progression.
 - Everything Is Cake: he said "not yet", then asked for other ideas. Off the table.
 - Don't Get Chopped: exists as Tofu vs Chef, tiny and not liked. Dropped.
 - Start Your Own Country: finished, his own doubt is that people build and leave. The study agrees (`games/build_your_block_games_lane.md`).
+
+## His pattern (Dec 25, 2:09 PM), check this first
+**"I am ___, I go get ___, I raise my ___ to reach better ones."** One thing to collect, one stat, one dream, like eggs and speed in Steal an Egg. The proof is in `trends/16`. From the videos he sent (`trends/17`): a chase sells far better than a calm game.
 
 ## His rules, short
 **The game must have:** a clear fantasy with a thing everybody knows. A title you want to click. Fun alone from the first minute. Action fast. A job that changes over time. Visible growth in a place of your own. Money or growth while offline. A reason to come back tomorrow. Collectibles that really look different. Works on a cheap phone. Easy to update with live events. 500 to 5K players is a win, richer countries first, 16+ and everybody else. Small start, empire at the end.
@@ -18,7 +22,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 **The feeling he's after, in his words:** "they can't resist but play, something has to happen." He liked Superhero Sim because "the quests are different most of the time, and once we finish one, another one immediately comes up." It's an example, not something to copy.
 
 ## Already cut, don't bring these back
-Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
+Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped, Sell Wishes. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop, stopping trains, ghost vacuum, beanstalk, time travel, lightning for gods. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
 
 ## How to judge an idea (the order that works)
 1. The test sheet at the end of `trends/14_what_makes_a_game_good.md`. Stop at the first no.
@@ -42,7 +46,7 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 10. Likes measure the first visit, nothing else.
 
 ## What's in the folder
-`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 15. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
+`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 17. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
 
 ## How the numbers were read
 - RoTerminal, one page per game: `https://roterminal.co/g/<number>` then the tabs Performance, Monetization, Audience, Strategy. Word lists: `https://roterminal.co/list/word/<word>`. Overview is open to everyone, the other tabs want a sign in. Read slowly, it stops answering after too many pages. Never press its buttons, they spend credit.
@@ -54,10 +58,10 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 Add files, don't overwrite his. One file, one commit, push at once. Links to every source. No long dashes. Short sentences. Say what's a guess.
 
 ## Next steps
-1. Hear what he says about Sell Wishes!
-2. **If yes:** build only the small test at the end of `ideas/04_sell_wishes.md`, private, no shop. Ask before making a new repo or place. Publishing and ads are his.
+1. Hear which of the five in `ideas/05` he picks.
+2. **If he picks one:** write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
 3. **If no:** write down his reason in `ideas/01_scoreboard.md`, add the reason to the test sheet, and go on. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
 4. Watch: Superhero Sim after Christmas (does it hold?), Open the Locks (2K, 89% likes), Record Shop Tycoon (3.4K), My Trading Card Shop (1.4K and steady), Mall Cop Sim.
 
 ## A prompt you can paste into another AI
-> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14, trends/15 and ideas/04. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14 to 17 and ideas/05. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
