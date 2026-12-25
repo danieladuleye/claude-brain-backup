@@ -1,5 +1,7 @@
 # Fling to Defend!
 
+> **CUT by Daniel, Dec 25 1:04 PM:** "you easily get tired of flinging things, there's no progression in that." Kept only as a lesson. The current pick is ideas/04_sell_wishes.md.
+
 **Knights run at your castle. You grab them and throw them away. The rare ones you throw in your dungeon, and their kingdom pays you ransom.**
 
 Status: an idea with proof behind its parts. The mix is mine and untested. Nothing is built.
