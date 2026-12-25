@@ -68,3 +68,9 @@ Only two passes: 2x growth speed 467, 2x money 299. The rest is sold in the game
 New players get robbed by faster ones. After the last animal only bigger numbers are left. It's the most copied game on Roblox.
 
 Sources: https://www.youtube.com/watch?v=gzk-dV13OfA (31 minutes, no Robux start), Roblox badges and passes read Dec 25, https://roterminal.co/g/10563114921
+
+---
+# Added Dec 25: a creator who quit
+Vindooly made videos on this game for five or six months and stopped ("My Last Video", 418K views). His reasons: "I don't know what's going on half the time", players set traps for each other, updates came at 5 AM, and he only opened the game to record it. **When the updates outrun even the biggest fans, they feel like work.** The game was still at the top that day.
+
+Source: https://www.youtube.com/watch?v=SCL_KEmCB20
