@@ -1,6 +1,6 @@
 # Roblox market study, night of Dec 25 2026
 
-140 game and lane files, 12 trend files, a scoreboard of ideas and one full plan. Written between 1:37 and 3:35 AM.
+145 game and lane files, 12 trend files, a scoreboard of ideas and one full plan. Written between 1:37 and 3:35 AM.
 
 ## Read these first, in this order
 1. **[ideas/02_everything_is_cake.md](ideas/02_everything_is_cake.md)**: the pick, with the first minute, the loop, money, risks and a two day test.
