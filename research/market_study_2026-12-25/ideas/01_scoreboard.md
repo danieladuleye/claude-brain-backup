@@ -1,5 +1,24 @@
 # Idea scoreboard
 
+## Update, Dec 25 1:45 PM: after Fling to Defend was cut
+Daniel cut **Fling to Defend!** at 1:04 PM: you do the same throw over and over and nothing progresses. He's right, I had scored it 7.5 and missed my own test. New test for everything from now on: 10 seconds, 5 minutes, tomorrow, and a different job at minute 1, minute 30, hour 5 and day 7 (trends/14).
+
+He also found Don't Get Chopped on Roblox as **Tofu vs Chef**: two games, 17 people between them, 50 to 56% likes. Dropped.
+
+| Idea | Score | 10 s / 5 min / tomorrow | Job changes over time | Yours and stays | Who already did it |
+|---|---|---|---|---|---|
+| **Sell Wishes!** (ideas/04) | **7** | pop or not / next lamp / overnight wish | yes, eight kinds | yes, a town | Be God 2.5K, no shop, no updates |
+| Trading card shop | 5.5 | next pack / shelf sold / offline sales | yes, proven on Steam | yes | one healthy (1.4K), ten dead, hundreds of card pictures needed |
+| Mix two animals | 4 | what comes out / egg / pen paid | **no** | yes | Impossible Animals: 98.6% likes, 12.7K down to 350 |
+| Crack safes | 3.5 | what's inside / drill / overnight drill | half | yes | about twenty tries, best 349 |
+| Be a ghost, haunt a house | not scored | | | | the few on search have 0 to 4 players, no proof either way |
+| Magic shop | 2.5 | | | | about a dozen, best 22 |
+| Another job with calls (rescue, ranger, ambulance) | 4 | next call / rank / **nothing** | half | no | copies land at 200 to 900 |
+| Fling to Defend! | cut by Daniel | | **no** | | |
+| Don't Get Chopped! | cut | | **no** | no | Tofu vs Chef |
+
+---
+
 ## Update, Dec 25 1 PM: new round on Daniel's list
 Daniel dropped the cake idea at noon and asked for something feasible: 500 to 5K players, kids and adults, first world, easy to earn from, a reason to come back, strong clicks and strong first minutes. Scores are my judgment out of 10, the reasons are in the files.
 
