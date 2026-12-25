@@ -18,3 +18,12 @@ This is the size Daniel is aiming at, so they matter more than the giants.
 5. All five were made in under a month. Speed is normal here.
 
 Sources: https://roterminal.co/g/10782095153 , https://roterminal.co/g/10779493273 , https://roterminal.co/g/10781006055 , https://roterminal.co/g/10788705688 , https://roterminal.co/g/10779394556 , https://roterminal.co/trends/shop
+
+## Added 3:28 AM: the "My ... Shop" shelf on Roblox's own search
+My ASMR Shop 4.9K (85%), My KPOP Shop! 4.5K (94%), My KPOP Store 2K (93%), My Tattoo Shop! 1.3K (75%), Record Shop Tycoon 1.3K (87%), My Trading Card Shop! 792 (91%), Unboxing Blindboxes! 680 (90%), My Candy Business 523 (93%), Open All Packages 196, Squishy Trading 113, Toy Store 78. Then about twenty with 0 to 66: jewelry, candles, bracelets, perfume, donuts, sneakers, mystery boxes, squishies.
+
+- **A shop holds people when the thing you sell is something the player already collects or loves in real life** (K-pop, cards, records, ASMR). Jewelry, candles, donuts and perfume don't.
+- So for the cake shop the stuff on the counter should be things kids know and want: sneakers, consoles, plushies, scooters. Made up brands only.
+- "Mystery Box Shop Simulator" has 0. The mystery alone isn't enough, you need to want what's inside.
+
+Source: https://www.roblox.com/discover/?Keyword=mystery%20box%20shop
