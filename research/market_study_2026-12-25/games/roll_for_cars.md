@@ -17,6 +17,9 @@ Truck level badges: 6 at 785K > 12 at 85K (11%) > 16 at 27K > 20 at 6K.
 "RNG" as a word is down 38%, but the same thing dressed as cars is fine. **The dressing is what gets old, not the randomness.**
 4.1 visits per person puts it with Storage Hunters (5.6) as the best keepers in the 5K to 20K band. Both: random reward + your own lot + earns while away.
 
+## How deep people get (badges on Roblox)
+Welcome 5.06M > first roll 4.79M (**95%**) > five floors 696K (14%). The first roll comes so fast that nearly nobody misses it. Copy that: first cut within ten seconds.
+
 ## What we take
 Same skeleton. New dressing nobody has.
 
