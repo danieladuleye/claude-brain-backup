@@ -47,7 +47,7 @@ Laughability, "Every Age's FAVORITE Roblox Game", Jan 25 2026, 2.73M views, thou
 | 30 to 40 | Grow a Garden, Work at a Pizza Place |
 | 40 to 60 | Build a Boat, Lumber Tycoon 2: very few answers |
 
-Forsaken was first in every age under 30, so he lists what came after it. Two things to take from it:
+He says Forsaken came first in nearly every age under 30, so he mostly lists what came after it. Two things to take from it:
 - **No game ever got more than about a tenth of an age group.** There is no one game kids want. There's room.
 - The top comment with a story (3.7K likes): a dad over 40 who can barely walk straight in Roblox asks to play Build a Boat whenever he wants time with his kid. Older players come for the person, and for things they already understand: pizza, gardens, wood, boats.
 
@@ -103,7 +103,7 @@ It's one YouTuber's fans, so treat it as a rough picture.
 - **It only runs on waiting.** Same video, 246 likes: lasted 20 minutes.
 - **People take my stuff while my game is still loading.** Same video, 432 likes: left when stealing came in.
 - **I got the thing I wanted.** Adopt Me player: once you have your dream pet you have no purpose any more. (https://adoptme.fandom.com/f/p/4400000000007764626) In the same thread, someone who decorates and roleplays doesn't have that problem, because there's no finish line in it. And someone else jokes that people who quit are back two days later.
-- **It's the same machines every time.** Dandy's World, June 2025: nearly every reply calls the game repetitive, and most say they stay for the characters, the fans and their friends. (https://dandys-world-robloxhorror.fandom.com/f/p/4400000000000397762)
+- **It's the same machines every time.** Dandy's World, June 2025: most replies call the game repetitive or boring, and several say they stay for the characters, the fans and their friends. (https://dandys-world-robloxhorror.fandom.com/f/p/4400000000000397762)
 - **Too much freedom.** Former Minecraft players: making your own adventure is tiring, sometimes you just want to be told what's next. (https://sportskeeda.com/minecraft/former-minecraft-players-share-reasons-left-game) This is exactly your worry about the country game.
 - **It wants my money, or I'm not getting anywhere.** Survey of phone players: 60% leave when it turns pay to win, 55% when they don't feel progress. What keeps them: 57% progress and new achievements, 50% not wanting to lose what they built. (https://gamedevreports.substack.com/p/mistplay-north-american-players-behaviour)
 - **The first try was confusing or empty.** Under the age video, 869 likes: everyone who tries Forsaken for the first time hates it. It still won, because friends pull you back in for a second try. A solo dev's game doesn't get a second try.
