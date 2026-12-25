@@ -1,11 +1,11 @@
 # Roblox market study, night of Dec 25 2026
 
-145 game and lane files, 12 trend files, a scoreboard of ideas and one full plan. Written between 1:37 and 3:35 AM.
+146 game and lane files, 12 trend files, a scoreboard of ideas and one full plan. Written between 1:37 and 3:35 AM.
 
 ## Read these first, in this order
 1. **[ideas/02_everything_is_cake.md](ideas/02_everything_is_cake.md)**: the pick, with the first minute, the loop, money, risks and a two day test.
 2. **[ideas/01_scoreboard.md](ideas/01_scoreboard.md)**: all eight ideas with a score, Don't Get Chopped and the country game included.
-3. **[games/build_your_block_games_lane.md](games/build_your_block_games_lane.md)**: what this wave means for Start Your Own Country!
+3. **[games/build_your_block_games_lane.md](games/build_your_block_games_lane.md)**: what this wave means for Start Your Own Country! Next to it [games/conquer_countries_lane.md](games/conquer_countries_lane.md): conquering holds about 21K players, building a country about 600.
 4. **[trends/07_what_makes_money.md](trends/07_what_makes_money.md)** and **[trends/08_who_keeps_players.md](trends/08_who_keeps_players.md)**: the two tables behind the pick.
 5. **[trends/10_what_i_notice_and_suggestions.md](trends/10_what_i_notice_and_suggestions.md)**: the short version of everything I noticed.
 
