@@ -1,6 +1,6 @@
 # Daniel's idea: your castle evolves through the ages
 
-Dec 25, about 3:40 PM. Daniel passed on all five in ideas/05 and sent this one himself. In short: your castle on one end of a bridge, the enemy's on the other. You fight on the bridge with your squad, fire the wall turret, and hit EVOLVE: Stone, Medieval, Pirate, Industrial, Laser, Mythic. It has no title yet.
+Dec 25, about 3:30 PM. Daniel passed on all five in ideas/05 and sent this one himself. In short: your castle on one end of a bridge, the enemy's on the other. You fight on the bridge with your squad, fire the wall turret, and hit EVOLVE: Stone, Medieval, Pirate, Industrial, Laser, Mythic. It has no title yet.
 
 ## Score: 7 out of 10 as written, about 8 if it's cut down
 Better than all five of mine. The score is my judgment, the numbers below were read today.
@@ -33,7 +33,7 @@ Build an Army! 15.7K at 98%, Siege A Kingdom 10.9K, Zombie Castle Defense 3.2K, 
 2. Your hands get a new job at minute 1 and at minute 30. That's what Fling to Defend didn't have.
 3. Something comes at you. If the gate breaks you lose something, and that's the moment a 9 Robux repair sells.
 4. The map is one bridge. Phones can take it.
-5. Two of his own test's answers are in it: a two day test, and a number on units.
+5. It already comes with a two day test and a cap on units.
 
 ## What's weak
 1. **Too many things to collect.** Weapons with grades, blueprints, statues, turrets, units, classes, mixed ages. His own rule from 2:09 PM: one selected thing, one stat. The pitch has about seven.
