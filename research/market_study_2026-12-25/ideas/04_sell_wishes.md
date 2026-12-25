@@ -1,5 +1,7 @@
 # Sell Wishes!
 
+**CUT by Daniel, Dec 25 2:09 PM:** "you need tons of building", wishes can be anything, and "there's no fantasy there." He's right: no single thing to collect, no single stat. Kept for the update ideas. The next round is in ideas/05.
+
 **In one line:** you're a genie with a little street stall. People walk up and wish for crazy things, you make each one come true with your own hands, they pay, and everything you ever did stays standing in your town.
 
 Status: **my pick, not Daniel's yet.** Nothing is built. Written Dec 25, after he cut Fling to Defend for being one action with no progression.
