@@ -50,6 +50,8 @@ Every place has new objects AND one new rule:
 - The kitchen and the knives you planned move over directly.
 
 ## Friends, without needing them
+**Eat it:** take a bite of your own toilet cake, crunchy sound, a minute of luck. Mukbang Game holds 22K people on eating alone.
+
 Works with zero others. With others: you see their cases, a gold or galaxy cut is announced to the server, server luck helps everybody. Version 2 flip: **bake a fake and put it in the queue of another player.** They cut a real brick, you get paid.
 
 ## Every Saturday, 11:30 AM New York
