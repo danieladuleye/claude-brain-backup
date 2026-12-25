@@ -13,7 +13,7 @@
 
 Average 0.7K, 1.1K, 1.5K, 2.9K, 2.8K, 3.1K, 4.6K, 5K, 4.9K. Up 455%.
 
-**Roblox's page says: "My ASMR Shop has some bots but mostly real players."** 489 votes for 2.7M visits fits that (My Chocolate Factory has 12.8K votes for the same visits). So take the climb with some salt.
+**The game page in your Chrome says: "My ASMR Shop has some bots but mostly real players."** (I think that line is from one of your extensions, not Roblox.) 489 votes for 2.7M visits fits that (My Chocolate Factory has 12.8K votes for the same visits). So take the climb with some salt.
 
 ## Passes: 18, all 99 to 399
 Jamie the Stocker 399, Christmas Store Theme 399, 2x XP 349, 2x Customers 299, 2x Cash 299, Rich Customers 249, ...
