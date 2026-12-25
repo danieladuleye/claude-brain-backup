@@ -49,3 +49,16 @@ Private Servers+ 499, VIP 299, Early Access 299 (a new hero before the others), 
 No help for the new ones: "I still get destroyed and made fun of." It runs on people who come angry and stay stubborn.
 
 Source: https://www.youtube.com/watch?v=Dfodhr_huyQ (11 minutes), Roblox badges read Dec 25
+
+---
+# A real first session (added Dec 25, about 6 PM)
+10 minutes, complete beginner.
+- **0:30** private server, tries four moves on a dummy. "I wish there was a dummy that fought back."
+- **1:20** public server. Dead in half a minute to someone with 641 kills.
+- **2:05** goes to ranked duels, where he meets people of his own level. **3:05** first good trade. **3:30** "I'm the strongest man!" with the ultimate, a second later dead again.
+- **5:00** first kill, badge, "yes, baby steps!". **5:45** first won duel. **7:10** two in a row. "I'll be that guy with 493,000 kills on the leaderboard."
+- Most liked comment (161): this game isn't welcoming to beginners.
+
+**What that shows:** the first real win took five minutes and he only got it because he found fair opponents by himself. The badges say the same: 46% never get the second one. **The ones who do have already named their goal, and it's a person on a board.**
+
+Source: https://www.youtube.com/watch?v=mN0AT7G8S5k
