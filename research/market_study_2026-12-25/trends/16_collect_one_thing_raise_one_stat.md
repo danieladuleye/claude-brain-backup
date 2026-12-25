@@ -12,7 +12,7 @@ Players are from my Dec 25 readings. The columns are my reading of each game's o
 | Game | Playing | What you collect | What you raise | What it opens | Who you get to be |
 |---|---|---|---|---|---|
 | Steal An Egg | 494K to 806K | eggs that hatch pets | speed | eggs further in | thief who outruns the monster |
-| Steal a Brainrot | 75K, 640K at an event | silly characters | money, then rebirth | rarer ones on the belt | owner of a base everyone wants to rob |
+| Steal a Brainrot | 75K at night, 640K at 2:30 PM | silly characters | money, then rebirth | rarer ones on the belt | owner of a base everyone wants to rob |
 | Chop a Tree and Grow an Egg | 182K to 382K | eggs from trees | axe | bigger trees | lumberjack with a zoo |
 | Snipe For Animals | 143K | animals | rifle and range | animals further away | big game sniper |
 | Throw An Egg Into Space | 75K | pets | throw power | clouds, planets, space | strongest arm on Earth |
