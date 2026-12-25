@@ -19,11 +19,15 @@
 - You can improvise with eight notes that always fit the chords, so nobody can sound terrible.
 - Difficulty per person, so a new player and a good one share the same song.
 
+## On YouTube
+Shorts do the work: "symphony orchestra simulator" 1.4M views in two weeks, **"the horrors of solos" 726K in three weeks**, "This Jazz Band Was on The Wild Side" 45K. The clip is always the same: spotlight, one player, a terrible wrong note.
+
 ## What I notice
+- One person failing in front of everybody is a ready made Short.
 - 92% likes with a grown up theme. Older players (the 16+ he wants) do show up for things with taste.
 - Watching is a part of the game. That's rare on Roblox and it's cheap to build.
 
 ## What it means for Daniel
 Music itself is a problem for us (rights), so not this lane. **Steal the spotlight.** In Everything Is Cake: when somebody buys the expensive mystery object, the whole street gets a five second look at that table, others bet "real" or "cake", and can throw a tomato or a rose. One player's risk becomes everybody's fun. (My idea, untested, for the week after release and not for the two day test.)
 
-Source: https://www.roblox.com/discover/?Keyword=jazz%20band%20simulator
+Sources: https://www.youtube.com/results?search_query=roblox+jazz+band+simulator , https://www.roblox.com/discover/?Keyword=jazz%20band%20simulator
