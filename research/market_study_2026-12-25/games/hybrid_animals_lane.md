@@ -15,6 +15,8 @@ Impossible Animals has everything on paper: endless mixes, shiny ones, eggs that
 ## Why it falls (my read)
 You always do the same thing: pick two, press, look. The result changes, **your hands don't.** After the first hundred mixes nothing new is asked of you.
 
+To be fair, 3% left after 55 days is exactly what the middle hit has (trends/15). It fell like everybody falls. It just had nothing that made it an exception.
+
 **Verdict: out.** A surprise every time is not enough. The job has to change too.
 
 Sources: https://roterminal.co/g/10765635650 , https://roterminal.co/g/10502793346 , https://roterminal.co/g/10770788897
