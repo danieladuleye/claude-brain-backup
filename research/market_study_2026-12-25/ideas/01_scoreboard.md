@@ -24,7 +24,7 @@ Every idea run through the same checks: Paid Lab's four, our failed copy check, 
 So the cake idea has a proven engine and an unproven body. That's why the plan starts with a two day test.
 
 ## Why not just finish Don't Get Chopped?
-- Someone has to be the chef and the rest has to be food. In the first weeks servers are empty (that's your own rule from November).
+- Someone has to be the chef and the rest has to be food. In the first weeks servers are empty (your own rule: no game that needs other players).
 - 1 against all is growing (+57%), but Forsaken, Murder Mystery 2 and THE BLEAK own it.
 - After a round nothing stays with you. The plan itself says "LAST: weak for now".
 - Nothing gets lost: the cut code, knives and kitchen go into the cake game. If that works, "Don't Get Chopped" becomes a Saturday event inside it.
