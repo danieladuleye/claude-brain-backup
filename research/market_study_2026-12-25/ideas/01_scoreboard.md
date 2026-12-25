@@ -11,7 +11,7 @@ Every idea run through the same checks: Paid Lab's four, our failed copy check, 
 | Night guard / doorman who checks people | 5.5 | yes | weak | yes | weak | Shawarma, 911 operator, Not Auntie |
 | Open lost luggage | 5 | yes | yes | yes | yes | 51 titles, 9 people playing. Dead noun |
 | "What's Inside?" cut anything | 4.5 | yes | yes | yes | yes | ten games with that very name, all 0 or 1 player |
-| Start Your Own Country! as it is | 4 | yes | yes | no | no | Build Your Pixel Island went flat in 3 days |
+| Start Your Own Country! as it is | 4.5 | yes | yes | no | no | eight block building games, 75K players together, people return only 2.2 times |
 
 ## Paid Lab's four checks on the top three
 | | Three makers with 1,000+ | Not one single giant | Still climbing | New twist |
@@ -32,4 +32,6 @@ So the cake idea has a proven engine and an unproven body. That's why the plan s
 - Nothing gets lost: the cut code, knives and kitchen go into the cake game. If that works, "Don't Get Chopped" becomes a Saturday event inside it.
 
 ## Why not fix the country game?
+**Put it out small, but don't build on it.** The building lane is hot this month and the game is finished, so a cheap test under the name "Build Your Country!" can't hurt. The full reasoning is in games/build_your_block_games_lane.md. What follows is only for the case that the test surprises us.
+
 It's the backup, and a real one. Build an Army has 98% likes and 22 minute visits because the base does something. If you'd rather save the finished game: add an army you roll, a neighbour that attacks every few minutes and offline tax. My earlier notes on this task have the details.
