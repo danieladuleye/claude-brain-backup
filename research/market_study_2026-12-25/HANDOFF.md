@@ -1,12 +1,14 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, updated about 2:35 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated about 4 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Now: Daniel's own idea**, a castle that evolves through the ages, in `ideas/06_daniels_castle_through_the_ages.md`. Rated 7, about 8 if cut down. Nothing built, he hasn't said to go on yet.
+- **Now (3:40 PM on): he wanted the study first, then ideas.** How to find ideas, game design, and above all the player's side: why am I playing, why this long, why can't I stop, why do I come back. All of it is in **`design/`**, start with `design/04` and `design/05`.
+- Two new ideas from that method, as toys and not plans: `ideas/07_two_from_a_daydream.md`. Neither is his pick. Nothing is built.
+- His own castle through the ages (`ideas/06`) is on hold: "I'm not even sure." Don't write its plan unless he asks. `design/06` shows its three weak spots.
 - He passed on all five of these: ideas in `ideas/05_five_to_pick_from.md` (2:35 PM). No plan and no build before he picks.
 - Sell Wishes!: he cut it at 2:09 PM. Too much to build, no single thing to collect, no fantasy.
 - Fling to Defend: he cut it at 1:04 PM. Same action forever, no progression.
@@ -26,6 +28,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth fairy, diamond mine, giant cookie, terraform planet, dream team, sky show, claw prize room, catch a fairy, animal control, firework to the moon, engine garage, pixel hero, airport, movie theater, skatepark, teach a ragdoll to walk, sneaker customs, race to win cars, meteor, snowman army, stomp giant, back cracking, smoothie, bowling, marble racing, car wash, Everything Is Cake, villain lair defense, Fling to Defend, Don't Get Chopped, Sell Wishes. By me on numbers: diving tower, karate chop, safe cracking, mixing animals, magic or potion shop, stopping trains, ghost vacuum, beanstalk, time travel, lightning for gods. Older rounds with scores: `../game_ideas_2026-12-17/` and `../game_ideas_2026-12-19/`.
 
 ## How to judge an idea (the order that works)
+**Start with the nine steps and the ten player questions in `design/05`. A zero on question 1, the dream, kills it.** Then these checks:
 1. The test sheet at the end of `trends/14_what_makes_a_game_good.md`. Stop at the first no.
 2. Write minute 1, minute 30, hour 5, day 7. If the player does the same thing in two of them, cut it.
 3. Name what they're waiting for in 10 seconds, 5 minutes and tomorrow.
@@ -47,7 +50,7 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 10. Likes measure the first visit, nothing else.
 
 ## What's in the folder
-`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 17. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
+`games/` one file per game or lane. `loops/` step by step loops of the best ones. `trends/` 01 to 17. `design/` 01 to 06, how to find ideas, what fun is, what players say. `ideas/` scoreboard and plans. `data/` charts as I saw them. `README.md` is the front page.
 
 ## How the numbers were read
 - RoTerminal, one page per game: `https://roterminal.co/g/<number>` then the tabs Performance, Monetization, Audience, Strategy. Word lists: `https://roterminal.co/list/word/<word>`. Overview is open to everyone, the other tabs want a sign in. Read slowly, it stops answering after too many pages. Never press its buttons, they spend credit.
@@ -59,10 +62,10 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 Add files, don't overwrite his. One file, one commit, push at once. Links to every source. No long dashes. Short sentences. Say what's a guess.
 
 ## Next steps
-1. Hear if he wants the cut down version of `ideas/06` written up.
-2. **If yes:** find a title, then write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
-3. **If no:** write down his reason in `ideas/01_scoreboard.md`, add the reason to the test sheet, and go on. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
+1. Hear which of the two in `ideas/07` he'd play himself, or none.
+2. **If one:** offer the toy first (one grey room, one action, no coins), before any plan. Only after the toy feels good write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
+3. **If none:** write down his reason in `ideas/01_scoreboard.md`, add it to the questions in `design/05`, and go back to step 1 there: daydreams, no charts. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
 4. Watch: Superhero Sim after Christmas (does it hold?), Open the Locks (2K, 89% likes), Record Shop Tycoon (3.4K), My Trading Card Shop (1.4K and steady), Mall Cop Sim.
 
 ## A prompt you can paste into another AI
-> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14 to 17 and ideas/06. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then design/04 to 06, trends/14 to 17 and ideas/07. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
