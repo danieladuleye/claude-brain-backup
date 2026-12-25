@@ -1,6 +1,6 @@
 # Everybody's AI has the same idea this week
 
-Dec 25, 2026, 5:20 PM. Found while testing new ideas in Daniel's Chrome. It changes how ideas should be made from now on.
+Dec 25, 2026, 4:50 PM. Found while testing new ideas in Daniel's Chrome. It changes how ideas should be made from now on.
 
 ## What I saw
 I came up with "fish up a whole island and add it to your land". Felt fresh, great picture, good title. Then I searched Roblox and looked at when each game was made and how many people ever opened it:
@@ -50,4 +50,4 @@ Not charts, not a word game. A dream with hundreds of millions of views is prove
 
 Read before pitching anything: `memory/roblox-concept-graveyard.md` in this repo. It has his two best rules: **the action has to change as you progress**, and **an original game turns a rule around, it doesn't swap a noun.**
 
-Sources: Roblox search and each game's public visit count and creation date, YouTube search, both Dec 25 between 5 and 5:20 PM.
+Sources: Roblox search and each game's public visit count and creation date, YouTube search, both Dec 25 between 4:42 and 4:55 PM.
