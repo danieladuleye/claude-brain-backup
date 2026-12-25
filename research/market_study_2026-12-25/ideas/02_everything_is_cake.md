@@ -72,7 +72,8 @@ No Robux for a random result directly, so none of the paid random item rules app
 **What it could make, honest range:** at 1,000 players online $2,000 a month if it behaves like a job sim, up to $15,000 to $20,000 if it behaves like Roll for Cars or Storage Hunters. Built from RoTerminal's estimates, ads and tax not included.
 
 ## What could go wrong
-1. **It's been tried.** Six small cake or real games, best peak 667, now 0 to 62 players. All quizzes or two player tables, none with risk, cutting or a shop. By our own failed copy check that's a yellow light, not green.
+1. **It's been tried.** About ten small cake or real games, best peak 667, now 0 to 62 players. From their pages they're quizzes and two player tables, I found none with risk, cutting or a shop. By our own failed copy check that's a yellow light, close to orange.
+   And the loop isn't magic either: Own a Pawn Shop has inspect, haggle, own shop, 170 items, and 33 players (games/pawn_shop_lane). The first look decides.
 2. Cutting games are small too outside Cut To Fit. If the cut isn't gorgeous, there's nothing here.
 3. **Cut the Loot!** (cut open toys full of jewels) opened these days and has 1 player. Watch it.
 4. **A funny premise alone dies in five days.** Be a teacher! went 49K to 17K average between Dec 19 and 24. So the case, the offline money and the index must be in on release day.
