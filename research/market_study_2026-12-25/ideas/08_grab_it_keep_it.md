@@ -1,6 +1,6 @@
 # Grab It, Keep It!
 
-Dec 25, 2026, 5:30 PM. **Not Daniel's pick yet, nothing is built.** The first one from this study I'd open myself.
+Dec 25, 2026, 4:52 PM. **Not Daniel's pick yet, nothing is built.** The first one from this study I'd open myself.
 
 **In one line:** the store is free for 60 seconds. Whatever you get to the checkout is yours.
 
@@ -73,4 +73,4 @@ One toy store, 60 seconds, a basket, the checkout. No home, no shop, no other st
 - Let five people play and say nothing. **Do they start a third run without being asked?** If not, stop here.
 - Then two pictures as a small ad. Under 5 of 100 clicking: change the picture once, then stop.
 
-Sources: YouTube search for the circle, carry and free store videos, Dec 25. https://www.roblox.com/games/127128535384563/Grab-a-Deal (badge counts, read 5:10 PM), https://www.roblox.com/games/138339748764306/Fit-It-Keep-It , https://roterminal.co/list/word/deal , gameplay: https://www.youtube.com/watch?v=YQ0DVGKLluI
+Sources: YouTube search for the circle, carry and free store videos, Dec 25. https://www.roblox.com/games/127128535384563/Grab-a-Deal (badge counts, read 4:50 PM), https://www.roblox.com/games/138339748764306/Fit-It-Keep-It , https://roterminal.co/list/word/deal , gameplay: https://www.youtube.com/watch?v=YQ0DVGKLluI
