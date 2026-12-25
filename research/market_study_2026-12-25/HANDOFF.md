@@ -6,7 +6,8 @@ Written Dec 25 2026, updated about 2:35 PM Calgary. Everything here is a note fr
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
 
 ## Where it stands
-- **Now: five ideas for him to pick from** in `ideas/05_five_to_pick_from.md` (2:35 PM). No plan and no build before he picks.
+- **Now: Daniel's own idea**, a castle that evolves through the ages, in `ideas/06_daniels_castle_through_the_ages.md`. Rated 7, about 8 if cut down. Nothing built, he hasn't said to go on yet.
+- He passed on all five of these: ideas in `ideas/05_five_to_pick_from.md` (2:35 PM). No plan and no build before he picks.
 - Sell Wishes!: he cut it at 2:09 PM. Too much to build, no single thing to collect, no fantasy.
 - Fling to Defend: he cut it at 1:04 PM. Same action forever, no progression.
 - Everything Is Cake: he said "not yet", then asked for other ideas. Off the table.
@@ -58,10 +59,10 @@ Cars, aquarium, fix and flip shop, K-pop, obby, teacher, microwave, kite, tooth 
 Add files, don't overwrite his. One file, one commit, push at once. Links to every source. No long dashes. Short sentences. Say what's a guess.
 
 ## Next steps
-1. Hear which of the five in `ideas/05` he picks.
-2. **If he picks one:** write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
+1. Hear if he wants the cut down version of `ideas/06` written up.
+2. **If yes:** find a title, then write minute 1, minute 30, hour 5 and day 7, the book of 40, the shop with a 3 to 9 Robux boost, then a small private test. Ask before making a new repo or place. Publishing and ads are his.
 3. **If no:** write down his reason in `ideas/01_scoreboard.md`, add the reason to the test sheet, and go on. Not looked at yet: running a haunted house as the ghost, a tiny town mayor who gets odd requests, a delivery game with strange parcels, a night market. None of these has been checked, they're only starting points.
 4. Watch: Superhero Sim after Christmas (does it hold?), Open the Locks (2K, 89% likes), Record Shop Tycoon (3.4K), My Trading Card Shop (1.4K and steady), Mall Cop Sim.
 
 ## A prompt you can paste into another AI
-> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14 to 17 and ideas/05. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/14 to 17 and ideas/06. Carry on from "Next steps". Study games one by one with real numbers, push a file for each, no generic advice, and test every idea with the sheet in trends/14 before you show it to me.
