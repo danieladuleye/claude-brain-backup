@@ -15,7 +15,7 @@ Status: an idea with proof behind its parts. The mix is mine and untested. Nothi
 
 It's also the part of **Don't Get Chopped** that works: one against everybody, chaos, funny deaths. Except here the crowd is made of knights the game controls, so it's fun with nobody else online.
 
-And it's close to your lair defense idea, without needing Marvel: people know knights, kings, ninjas and pirates, and nobody owns them.
+And it's close to your lair defense idea, without needing Marvel: people know knights, kings, ninjas and pirates, and nobody owns them. You said custom characters don't break out because people want ones they know. True for made up villains (all near 0). Knights are ones they know: Roll Knights to Fight holds 6.6K with no famous name.
 
 ## The first two minutes
 1. **0 seconds.** You're on your castle wall. Five knights are already running at the gate with buckets on their heads. No menu.
@@ -57,7 +57,7 @@ Help hold their gate, or throw your knights onto their castle. Later an event wh
 
 Every one of them has a moment where you want it: the gate breaks, a golden one gets away, the cells are full. Free players can reach everything.
 
-**What it could make:** fling games earn about $3 per average player a month, castle loot games up to $60. With 1,000 people in it all day that's anywhere from $3K to $60K a month. I'd plan with $10K to $20K, where the middle of my table sits, and see the rest as luck.
+**What it could make:** the one fling game I could read earns about $3 per average player a month, the best castle loot game $60. With 1,000 people in it all day that's anywhere from $3K to $60K a month. I'd plan with $10K to $20K, where the middle of my table sits, and see the rest as luck.
 
 ## Click and stay
 - **Picture:** your avatar on a wall holding a screaming knight by the leg, thousands more below. The clip that plays on phones shows one grab and one long throw.
@@ -71,7 +71,7 @@ One small map with four castles. One knight body with about 20 hats and props. G
 
 ## Honest risks
 1. **The feel is everything.** Fling Things and People is loved for its grab. A stiff one kills this.
-2. "Defend Your Castle" as a name is worn out: nine on Roblox, the best has 71 players. Don't use it. The old game's name and art belong to XGen anyway.
+2. "Defend Your Castle" as a name is worn out: eight on Roblox, the best has 71 players. Don't use it. The old game's name and art belong to XGen anyway.
 3. The old game was called shallow. The dungeon has to carry the second week.
 4. Knights lean a little to boys. Funny buckets and pets in cells help, it's still a guess.
 5. I haven't played any of these games, I read numbers, pages and videos.
