@@ -50,3 +50,18 @@ Long tips with exact seconds, 1,500 likes for "finally a guide to get better, no
 Christmas Pack 699, VIP 599, double emotes 199. Characters and skins are bought with money from rounds. A song and a skin for a monster people love sells itself.
 
 Source: https://www.youtube.com/watch?v=DeUouSM6uNM (7 minutes)
+
+---
+# A real first session (added Dec 25, about 6 PM)
+11 minutes, first time.
+- **1:10** he's in a round before he knows anything. "What am I supposed to do?" Dead in 40 seconds.
+- **3:30** fried chicken in his hand. "What does the fried chicken do?" Three times.
+- **5:00** opens the info page, gives up reading.
+- **6:20** a generator is a small puzzle he knows from an old tablet game. First thing that works.
+- **7:15** throws a pizza, somebody gets healed. "I didn't know that's what my power did."
+- **8:20** last one alive by accident. **8:45** he's the killer, slowed all the time, never finds out why (his stamina is at zero).
+- Comments: "It needs a tutorial you can't skip" (196). "This hurts to watch as someone who plays it every day" (258). Ten people write him lessons.
+
+**What that shows:** one of the worst first sessions of all 41, on a game with 6 billion visits. He still says "I'm open to continue". What carried him: he already knew the fan art, and **the players themselves are the tutorial.** A game with no crowd yet can't afford this start.
+
+Source: https://www.youtube.com/watch?v=WwtE56fsNtA
