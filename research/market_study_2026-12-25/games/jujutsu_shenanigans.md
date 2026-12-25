@@ -45,3 +45,16 @@ First Kill badge: 26.2M. No ladder at all beside that. It breaks the pattern on 
 Early Access 345, more emotes 175, Kill Sound 140, Awakening Outfits 135, Build Saves 110. **Early Access works because the next character is somebody they already love.**
 
 Source: https://www.youtube.com/watch?v=0_TheGxecHk (6 minutes), Roblox badges read Dec 25
+
+---
+# A real first session (added Dec 25, about 6 PM)
+16 minutes, first time, a player who knows other fighting games and the show.
+- **0:30** Gojo. Doesn't know a single move, uses one, "wait, did I just break the map?"
+- **1:15** destroyed. "Touch some grass." Laughs, because everybody runs in a silly way.
+- **2:25** changes to Yuji: "one of my favorites in the show."
+- **4:20** the bar is nearly full, he says "let me cook" seven times. **5:20** the big scene: domain expansion. It misses. He's happy anyway.
+- **7:30** two Sonics and a Shadow in a fight. **12:45** servers where players turned it into a medieval village.
+
+**What that shows:** he loses for five minutes and never minds, since he's *Gojo* losing. In TSB the same five minutes were about being bad. **Love for the character pays for the bad start.**
+
+Source: https://www.youtube.com/watch?v=NbkLRK4tIpY
