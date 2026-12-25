@@ -16,8 +16,8 @@ Same skeleton for all, so one build fits any: small map in a straight line, go i
 1. **Shrink:** about eight games called Shrink and Steal (mostly An Egg), best 3 players. Shrink the Moon, being advertised right now, 1. Nobody collects the world. BE TINY AND ROB GRANDPA has 1.2K, the other way round.
 2. **Countries:** four countryball war games between 863 and 3.5K players, so the crowd is there. All are war maps with other people. Eat Countries to Grow HUGE! has 1 player and 21% likes. Countryball Simulator 96, Steal a Countryball 70.
 3. **Tombs:** about seven, best 11. One of them, Raid a Pyramid, is buying ads now. Lift for Loot (same prize, no chase) 2.7K.
-4. **Skeletons:** about ten, best 6. Three shadow army games sit at 490 to 569 each, so people like the dream.
-5. **Wizards:** about twelve called Cast Spells For something, all at 0 or 1. All wizard titles together 1,670 players. The Harry Potter series started today and runs to Feb 7.
+4. **Skeletons:** about ten, best 12. Three shadow army games sit at 490 to 569 each, so people like the dream.
+5. **Wizards:** about twelve called Cast Spells or Magic For something, nearly all at 0, best 25. All wizard titles together 1,670 players. The Harry Potter series started today and runs to Feb 7.
 
 Every simple title has dead copies. That's true for the winners too: Throw Powers for Superheroes had six rivals with the same collectible. So copies alone cut nothing here, they only show that the name isn't enough.
 
@@ -34,7 +34,7 @@ Every simple title has dead copies. That's true for the winners too: Throw Power
 
 ## Looked at and left out
 - **Stop a Train!** (superhuman, stops trains with bare hands): ten tries, best 166.
-- **Ghost hunter with a vacuum:** about fifteen, best 27.
+- **Ghost hunter with a vacuum:** about fifteen with vacuum in the name, best 5. Ghost Hunters, without one, 55.
 - **Grow a beanstalk to the giant:** about fifteen, best 139.
 - **Time traveler who brings things home:** Time Travel For Animals 22, a whole world to build for each age.
 - **Throw lightning, collect gods:** closest to Throw Powers, but throwing the same way over and over is what Daniel already called tiring. Summon a God 47.
