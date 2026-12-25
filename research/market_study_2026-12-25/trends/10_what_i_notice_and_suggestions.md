@@ -1,6 +1,6 @@
 # What I notice, and what I'd do about it
 
-After 77 game files and about 500 search words. Each point has the games behind it.
+After close to 80 game files and the top 300 search words. Each point has the games behind it.
 
 ## About ideas
 1. **The dressing gets old, the skeleton doesn't.** Random find + own plot + offline money runs Grow a Garden, Steal An Egg, Roll for Cars, Steal an Anime Pack, Chop a Tree. New noun, same bones.
@@ -38,7 +38,8 @@ After 77 game files and about 500 search words. Each point has the games behind 
 | Build an Army! | best likes and visit length in its size | still over 10K |
 | Flip for Profit | top earner, falling since Sunday | 6K to 8K, still earning |
 | Clean the Driveway! | +390% today | short spike |
-| Cut the Loot! | not out yet, picture shows cutting a toy crocodile full of jewels. **Closest thing to our idea coming** | look at it the day it opens |
+| Cut the Loot! | cut open toys full of jewels. **Closest thing to our idea.** Just opened, 1 player, 100% of very few votes | look at it again, it could move |
+| +1 Slash for Treasure | cutting with numbers going up, 1.8K, 90% | stays around there |
 | Cake Or Fake | if it ever adds a shop | stays small |
 
 If my guesses are wrong, that's useful too. Write the real number next to them.
