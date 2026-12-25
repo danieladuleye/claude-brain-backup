@@ -22,13 +22,13 @@ This channel is the best match. In the last month:
 | I Can't Leave Until I Remove EVERY Screw | 207K | 3 days |
 | Destroying PLANETS for Superpowers | 84K | 21 hours |
 
-Several of those games are tiny on Roblox (Hammer Million Nails 6K, sticky notes 2.2K, Unscrew 1.5K, hammer chicken much less). **You don't need a big game to get 200K views. You need a premise that's a title.**
+Several of those games are tiny on Roblox (Hammer Million Nails 6K, sticky notes 2.2K, Unscrew 1.5K). **You don't need a big game to get 200K views. You need a premise that's a title.**
 
 ## Who else
 - **FoltynPlays / Foltyn**: ROBLOX EAT ONE MILLION COOKIES 865K, IN THIS WORLD 2.5M in 5 days, Throw Food For Baddies 1.7M.
 - **Kat (and Zhong)**: "BOYS vs GIRLS ROBLOX PANCAKE ART vs IN REAL LIFE!" 754K. Food made in Roblox next to food made for real. That's exactly the format for cake or real.
 - **Melon and Sunny / Sunny and Melon**: Unscrew Every Screw 380K, Eating ONE MILLION Cookies 145K.
-- **MoreBeckBros**: "Real or Cake?!" **185K two months ago**, on one of the small dead cake or real games.
+- **MoreBeckBros**: "Real or Cake?!" **185K two months ago**. I checked the opening: it's not a Roblox game, it's three friends watching real cake clips. "That is cake." "What, dude? That is definitely real." They lock in an answer, tell viewers to lock theirs in the comments, then see the cut and scream.
 - **Cakemiix**: "I Opened a CAKE SHOP in Roblox!" 68K in 6 days. The name fits too.
 - **Quacks**: Storage Hunters 93K, Build an Army 64K in a day. Likes shop and money games.
 - **OTTER ON ROBLOX** (Storage Hunters 187K), **ImCadeBlox** (161K), **YoBros** (Flip for Profit 200K), **DustyTV** (38K), **th3c0nnman** (Flip for Profit 111K in 2 days).
@@ -44,6 +44,7 @@ Several of those games are tiny on Roblox (Hammer Million Nails 6K, sticky notes
 1. **The titles write themselves:** "I Can't Leave Until I Cut EVERYTHING", "I SCAMMED People With FAKE Cakes", "Real or Cake vs IN REAL LIFE", "I Bought a $1,000,000 Sneaker... And It Was Cake".
 2. **Add a scam.** Players should be able to sell a fake to a customer as real, with a chance to get caught. It's the biggest story word in this lane and the loop already has room for it: cut a bit, close the icing, sell it as real, or don't. I'd put it in week one after release, not in the two day test.
 3. **Who to write to first** (he decides, nobody was contacted): eXn, Kat, MoreBeckBros, Cakemiix, YoBros. One line each, a private server, and the most expensive mystery object for free so the video has its big moment.
-4. The cake or real video on a dead game got 185K. So the theme gets views even when the game behind it was thin. The question our test has to answer is if they stay.
+4. **The fun in the BeckBros video is the argument before the cut,** not the cut alone. So friends in the game should lock in "real" or "cake" against each other before the knife goes down, and see who was wrong. That's cheap to build: two big buttons over the table and a name list.
+5. I found no big video on any of the small cake or real games on Roblox. The theme gets views, the games never did. The question our test has to answer is if they stay.
 
-Sources: https://www.youtube.com/results?search_query=eXn+roblox , https://www.youtube.com/results?search_query=roblox+flip+for+profit , https://www.youtube.com/results?search_query=roblox+storage+hunters+open+world , https://www.youtube.com/results?search_query=roblox+is+it+cake , https://www.youtube.com/results?search_query=roblox+eat+one+million+cookies
+Sources: https://www.youtube.com/results?search_query=eXn+roblox , https://www.youtube.com/results?search_query=roblox+flip+for+profit , https://www.youtube.com/results?search_query=roblox+storage+hunters+open+world , https://www.youtube.com/results?search_query=roblox+is+it+cake , https://www.youtube.com/results?search_query=roblox+real+or+cake+beckbros , https://www.youtube.com/results?search_query=roblox+eat+one+million+cookies
