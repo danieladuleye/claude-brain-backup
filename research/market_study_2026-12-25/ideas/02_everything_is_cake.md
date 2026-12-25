@@ -30,6 +30,14 @@ It keeps what you liked in Don't Get Chopped (the knife, the cut, the kitchen, l
 - **Rarity is the colour you see inside:** vanilla, chocolate, strawberry, red velvet, mint, rainbow, gold, galaxy. No text needed.
 - **Size roll:** sometimes the object comes GIANT. Same model, worth 10x, everybody on the server looks.
 
+## Four changes after reading the last games and videos (3:27 AM)
+1. **You pay before you know.** From the third object on, each one has a price tag: $20 for a phone, $5,000 for a statue. Buy it, then cut it. A real one can still be sold back for a bit. That's the part Flip for Profit, Storage Hunters and Roll for Cars share, and it's where their money per player comes from. Without a price it's only a quiz, and the quizzes died.
+2. **Friends lock in an answer.** Two big buttons, REAL and CAKE, over your table. Anyone standing there presses one before the knife goes down, right answers get a small tip. In the BeckBros cake or real video (185K views) the arguing before the cut is the funny part.
+3. **The spotlight.** When somebody buys the most expensive object on the street, everybody gets a five second look at that table, with a rose or a tomato to throw. Jazz Band Simulator does this with solos (5K players, 92% likes) and "the horrors of solos" got 726K views.
+4. **The scam, first update.** Cut a corner, see it's real, close the icing again and sell it as cake. Small chance to get caught. "I SCAMMED players" is the title of half the Flip for Profit videos.
+
+Number 1 belongs in the test on days 3 to 4. The rest waits until people like the cutting.
+
 ## Why it doesn't get old (this is what killed the others)
 Every place has new objects AND one new rule:
 
