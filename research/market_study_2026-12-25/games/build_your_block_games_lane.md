@@ -18,6 +18,9 @@ Together about 75K people, eight different makers. That passes "three makers ove
 ## What they all are
 Own plot that saves, 500 to 1,000 blocks, fly, visit others, and **trolling**: TNT, nukes, tornadoes, shields. Pictures: two hands or a bacon hair holding a block in front of a half built house. A hammer emoji in the title.
 
+## On YouTube: nearly nothing
+Biggest clip I found for Build Your Dreams! has 2.6K views, for the voxel ones 2.1K. The before and after picture (dirt hut, then castle) shows up again and again. So Roblox's home page feeds this lane, not creators. Good for a solo dev: no video budget needed, the picture decides.
+
 ## Do people come back? Mostly no
 - Build Your World! 8.0M visits from 3.65M people = 2.2 each. Build it 2.2. Build Your Pixel World! 2.4.
 - Build it: 77% place 10 blocks, 61% place 100, 49% place 250, 18% reach 1,000.
@@ -43,4 +46,4 @@ Weak. Make your country 307 playing (record 729 since October), Run a Country 20
 4. $5 to $10 of ads for the picture test, no more. Under 5% clicks or under 10 minutes: leave it there and move on without regret.
 5. If it does better than expected: the cheapest boost isn't more buildings, it's **meteor, nuke and tornado on other people's countries, with a shield**. Everyone in this lane sells exactly that.
 
-Sources: https://roterminal.co/trends/build , https://roterminal.co/trends/country , https://www.roblox.com/games/89435993101348 , https://www.roblox.com/games/103334120494551 , https://www.roblox.com/games/113441483479719
+Sources: https://www.youtube.com/results?search_query=roblox+build+your+dreams+gameplay , https://roterminal.co/trends/build , https://roterminal.co/trends/country , https://www.roblox.com/games/89435993101348 , https://www.roblox.com/games/103334120494551 , https://www.roblox.com/games/113441483479719
