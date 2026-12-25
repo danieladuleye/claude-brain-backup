@@ -32,6 +32,8 @@ Mega Bundle 1,499, VIP 399, 2X Coins 360, Locker Buddy 299, Leviathan Splash 299
 4. Nobody else matters. You dive alone, nobody scores you.
 
 ## What we take
-**This is the clearest gap I've found.** 56M visits, 25K at once, and people still come every day to a game that a third of them dislike and nobody updates. The wish to dive off something high is real. The game that does it right isn't there.
+56M visits, 25K at once, and people still come every day to a game a third of them dislike. The wish to dive off something high is real.
+
+**Correction, same day:** I first wrote here that this is the clearest gap in the market. It isn't. Cliff Dive Masters was liked by 91%, had higher and higher cliffs, judges and daily dares, and fell from 9.2K to 8 players in six weeks. See cliff_dive_masters.md. People want to dive, and then they're done.
 
 Sources: https://roterminal.co/g/10767840473 https://bloxodes.com/articles/crazy-diver-beginners-guide https://bloxodes.com/wiki/crazy-diver (read Dec 25, money is RoTerminal's estimate)
