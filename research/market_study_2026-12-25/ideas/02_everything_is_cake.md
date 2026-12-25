@@ -10,7 +10,7 @@ It keeps what you liked in Don't Get Chopped (the knife, the cut, the kitchen, l
 | You look at a thing, risk your own money, find out: the best earners per player (Flip for Profit $22, Storage Hunters $20 a month per player online. Job sims $2) | Every object costs money to cut. Wrong = you lose it |
 | Checking "is it real or not" got Shawarma Kiosk 1.36 billion visits from one developer's account, and from the clips it has nothing you own (I couldn't play it) | Same check, but the finds are yours |
 | Random find + own place + earns while away = 4.1 to 5.6 visits per person. Without them 1.5 to 2 | Cake cases on your plot, offline money |
-| An old satisfying video type turned into a hands on game went 105 to 6,900 players in a week (PorePop) | Cake or real videos: 225M, 45M, 32M, 26M, 15M views, and a TV show since 2022 |
+| An old satisfying video type turned into a hands on game went 105 to 6,900 players in a week (PorePop, but it's young and people barely return yet, see trends/11) | Cake or real videos: 225M, 45M, 32M, 26M, 15M views, and a TV show since 2022 |
 | X or Y games are rising (zoo or oof +144%, npc or die +97%, hang or fall 325 to 9.4K) | Cake or real is one of those |
 | The gate wants 100 players of 16+ who already spend | A joke every age gets, not pink, not babyish |
 
@@ -75,10 +75,11 @@ No Robux for a random result directly, so none of the paid random item rules app
 1. **It's been tried.** Six small cake or real games, best peak 667, now 0 to 62 players. All quizzes or two player tables, none with risk, cutting or a shop. By our own failed copy check that's a yellow light, not green.
 2. Cutting games are small too outside Cut To Fit. If the cut isn't gorgeous, there's nothing here.
 3. **Cut the Loot!** (cut open toys full of jewels) opened these days and has 1 player. Watch it.
-4. After 30 objects people know them all. That's why clues are random each time and places add rules.
-5. It could look like a baby game. Keep the kitchen warm and normal, objects realistic-ish, no pink.
-6. Someone will copy it within ten days. Weekly objects and the Saturday bus are the answer.
-7. Stay away from the name and look of Netflix's "Is It Cake?" and from real brands on objects.
+4. **A funny premise alone dies in five days.** Be a teacher! went 49K to 17K average between Dec 19 and 24. So the case, the offline money and the index must be in on release day.
+5. After 30 objects people know them all. That's why clues are random each time and places add rules.
+6. It could look like a baby game. Keep the kitchen warm and normal, objects realistic-ish, no pink.
+7. Someone will copy it within ten days. Weekly objects and the Saturday bus are the answer.
+8. Stay away from the name and look of Netflix's "Is It Cake?" and from real brands on objects.
 
 ## Test it before building it
 | When | What | Go on if |
@@ -88,6 +89,8 @@ No Robux for a random result directly, so none of the paid random item rules app
 | Days 5 to 10 | kitchen + bathroom, 12 objects, 8 insides, offline money, saves, knives, 3 passes, funnel events | works on a cheap phone |
 | Thu Jan 7 | release, $5 to $10 thumbnail test, then the "Kids and Select" campaign | best picture over 8% clicks |
 | Two weeks later | look at the numbers | average visit over 12 minutes and home page players rising |
+
+**Numbers to beat in the first week:** 90% make the first cut (Roll for Cars gets 95% to a first roll), 35% make ten cuts (Storage Hunters gets 31% to ten auctions), 3 or more visits per person after two weeks.
 
 **Kill it if:** two rounds of fixes and it's still under 8 minutes a visit, or no picture out of 25 gets over 5% clicks. Then nothing is lost but two weeks, and the cut code is ready for Don't Get Chopped.
 School starts Jan 11, so the plan ends before that on purpose.
