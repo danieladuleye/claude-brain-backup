@@ -20,7 +20,7 @@ A schoolyard game every human already knows needs no tutorial. "Real or cake" is
 Source: https://roterminal.co/g/10764627709
 
 ---
-# In depth, Dec 25, about 8:55 PM (35.2K playing, 433.5M visits, made Aug 31, 2026)
+# In depth, Dec 25, about 8:40 PM (35.2K playing, 433.5M visits, made Aug 31, 2026)
 
 ## The fantasy
 **I ran past thirty people and nobody touched me.** It's the schoolyard game (British bulldog, sharks and minnows). Everybody who ever ran across a field already knows the feeling.

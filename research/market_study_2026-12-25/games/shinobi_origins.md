@@ -2,12 +2,12 @@
 
 **In one line:** you're a ninja from a leaf village, you roll for the eyes your clan was born with, and fight up the levels to deserve them.
 
-In depth, Dec 25, about 8:55 PM.
+In depth, Dec 25, about 8:40 PM.
 
 | | |
 |---|---|
 | Playing | 31.4K (#58), peak 56.4K on Dec 24 |
-| Made | Oct 28, 2026, by Anime Core Studio. 134 people on average on Dec 11, **35.5K on Dec 20** |
+| Made | Oct 28, 2026, by Anime Core Studio. About 130 people on average on Dec 11, **35.5K on Dec 20** |
 | Visits | 16.9M |
 | Likes | **96%** of 77K |
 | Average visit | **21.5 min** |
@@ -42,6 +42,6 @@ Shindo Life, Bloodlines (7.6K playing, 82% likes) and many others came first. Pl
 Players say it already: few bosses, few missions, one kind of beast mode. Level cap moved from 100 to 200 to 275 in weeks. **That's more zeros,** and the games that only did that fell. Watch this one in January.
 
 ## Money
-One pass (double mastery, 299). The rest is spins inside the game. $24 a player is among the highest I've seen, and it all comes from one question: which eyes do I get?
+One pass (double mastery, 299). The rest is spins inside the game. That $24 a player is a lot next to most games here, and most of it comes from one question: which eyes do I get?
 
 Sources: https://www.youtube.com/watch?v=TRR3lE9Mn-0 , https://roterminal.co/g/10773435967 , https://www.roblox.com/charts

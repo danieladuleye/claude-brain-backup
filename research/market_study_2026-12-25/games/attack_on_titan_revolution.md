@@ -18,7 +18,7 @@ The kill is ONE clean cut in the right place, and people did that for three year
 Source: https://roterminal.co/g/4658598196
 
 ---
-# In depth, Dec 25, about 8:55 PM (27.1K playing, 1.32B visits, made May 2023)
+# In depth, Dec 25, about 8:40 PM (27.1K playing, 1.32B visits, made May 2023)
 
 ## The fantasy
 **I fly between houses on wires and take down something fifty feet tall with one cut.** Being small and winning anyway.

@@ -27,7 +27,7 @@ You Came to Dinner 1.2M > Dot Comes Home 9.2% > She Shut the Door 7.2% > That's 
 Source: https://roterminal.co/g/10788077468
 
 ---
-# In depth, Dec 25, about 8:55 PM (25.8K playing, 6.9M visits, ten days old)
+# In depth, Dec 25, about 8:40 PM (25.8K playing, 6.9M visits, ten days old)
 
 It had 43 people on average on Dec 20. Then 364, 3.3K, 9.9K, 8.7K, 19K, with a peak of 35.6K on Christmas Day.
 
@@ -67,6 +67,6 @@ There's no progress that stays. You get further into one evening.
 About $16K a month so far. Dad's gun 180, infinite lives 115, big flashlight 45, haunt your friends 75, nightmare mode 79. Cheap help, sold at the moment you're scared.
 
 ## Compared with Mouse
-Both are horror stories. Mouse has 31.7K playing after ten weeks because the keys lie somewhere else each time and one round takes twelve minutes. Auntie has the same evening each time.
+Both are horror stories. Mouse has 31.7K playing after ten weeks because one round takes about twelve minutes, other people drop the keys when they die, and the keys seem to move (the player who watched it guessed so too). Auntie has the same evening each time.
 
 Sources: https://www.youtube.com/watch?v=vVXKtaj-Lmc , https://roterminal.co/g/10788077468 , https://www.roblox.com/charts

@@ -48,7 +48,7 @@ Nothing stays. The ladder is made of how you did it:
 **"Untouched" is the clever one.** 23% of the people who escaped did it again without being hit, or did it that way first. It costs nothing to build and it makes the same ship a new one. **Grade: one round.**
 
 ## Next to That's Not Auntie
-Same genre, same week. **Escaping Mouse is something people do** (3.5M out of 113M visits have the badge), finishing Auntie is not (1%). One is a round, the other is a film.
+Same genre, same week. **Escaping Mouse is something people do** (about 3 for every 100 visits), finishing Auntie is not (about 0.3 for every 100 visits). One is a round, the other is a film.
 
 And a game called Mouse Hide & Seek (30.6K playing) sits right beside it. It isn't by the same maker as far as the page shows, and it came two months later with the cute version of the same word.
 
