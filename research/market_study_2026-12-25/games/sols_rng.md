@@ -26,7 +26,7 @@ Galaxy cake needs its own two second show: lights off, glow out of the cut, serv
 Source: https://roterminal.co/g/5361032378 , https://roterminal.co/trends/rng
 
 ---
-# In depth, Dec 25, about 6:20 PM (29K playing, 2.39B visits, made Dec 2023)
+# In depth, Dec 25, about 6:10 PM (29K playing, 2.39B visits, made Dec 2023)
 
 ## The fantasy
 **I walk in and everybody turns around.** The aura isn't a pet or a number. It's on your own body, with its own music.

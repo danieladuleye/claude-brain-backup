@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Playing | 27.2K, Dec 25 about 6:20 PM. Season 18 |
+| Playing | 27.2K, Dec 25 about 6:10 PM. Season 18 |
 | Made | May 27, 2021 |
 | Visits | 11.9 billion |
 | Likes | 82% |

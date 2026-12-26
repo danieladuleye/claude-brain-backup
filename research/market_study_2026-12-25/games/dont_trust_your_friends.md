@@ -21,7 +21,7 @@ Social deduction as a type is +85% this week (287K players).
 Source: https://roterminal.co/g/10773898062
 
 ---
-# In depth, Dec 25, about 6:20 PM (45K playing, 35.9M visits, made Oct 30, 2026)
+# In depth, Dec 25, about 6:10 PM (45K playing, 35.9M visits, made Oct 30, 2026)
 
 ## The fantasy
 **One of us isn't one of us.** Its page: something in here can copy your friends, even their voice.

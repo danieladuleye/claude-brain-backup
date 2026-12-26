@@ -20,7 +20,7 @@ Cosmetics in a game where you're always in front of others make it #9 in money a
 Source: https://roterminal.co/g/3647333358
 
 ---
-# In depth, Dec 25, about 6:20 PM (53K playing, 9.70B visits, 93%, made Jun 2022)
+# In depth, Dec 25, about 6:10 PM (53K playing, 9.70B visits, 93%, made Jun 2022)
 
 ## The fantasy
 **I'm the one who can't be caught.** The things chasing you are flat pictures of memes, so it's a scare you can laugh at.

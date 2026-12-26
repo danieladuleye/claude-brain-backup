@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Playing | 38.7K, Dec 25 about 6:20 PM |
+| Playing | 38.7K, Dec 25 about 6:10 PM |
 | Made | Jan 7, 2022 |
 | Visits | 9.15 billion |
 | Likes | 86% |

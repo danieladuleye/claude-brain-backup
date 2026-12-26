@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Playing | 34.0K, Dec 25 about 6:20 PM |
+| Playing | 34.0K, Dec 25 about 6:10 PM |
 | Made | Jun 5, 2019 |
 | Visits | 5.15 billion |
 | Likes | 94% |
