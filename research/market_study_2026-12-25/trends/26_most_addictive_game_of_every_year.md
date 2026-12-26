@@ -12,7 +12,7 @@ Laughability, 3M subscribers, 2.7M views, 49 minutes, Oct 10, 2026. Daniel sent 
 | 2011 | Longest Tycoon | D | gone | "I wanted to stop the second I started" |
 | 2012 | Apocalypse Rising | B | 6, part 2 has 2.1K | losing your things makes you want revenge |
 | 2013 | Medieval Warfare | C | can't find it | first one about showing off a rare sword |
-| 2014 | The Quarry | not great | 3 | slow, but better than the one it copied |
+| 2014 | The Quarry | low (the letter got lost) | 3 | slow, but better than the one it copied |
 | 2015 | **Retail Tycoon** | **A** | 18, part 2 has 2.6K | nearly broke, had to think, free to build it any way |
 | 2016 | Treelands | C | 3 | 20 minutes of walking for a car, then the same again |
 | 2017 | Snow Shoveling Simulator | B | 20 | ten minutes before the first upgrade |
@@ -24,11 +24,11 @@ Laughability, 3M subscribers, 2.7M views, 49 minutes, Oct 10, 2026. Daniel sent 
 | 2022 | **Raise a Floppa** | **S** | 161 | planned ten minutes, stayed two hours |
 | 2023 | Pet Simulator 99 | B | 53.7K | an event gave him a pet doing 27 quintillion damage, game over |
 | 2024 | Sol's RNG | D | **29.9K** | "not hooking me at all" |
-| 2025 | Grow a Garden | not kept | 88.5K | leaving feels stressful, but that trick wore out on him |
+| 2025 | Grow a Garden | A | 88.5K | six hours without stopping the first time, because leaving feels stressful. Now that trick has worn out on him |
 | 2026 | Steal An Egg | A, barely | **881,955** | good without the video feed |
 
 ## What he found (his words, shortened)
-He began with two rules: an obsessed community, and never a dull second. **He threw his own rules out halfway.** The games built on nothing but quick rewards got a B or a D, and none of them held him. What did hold him:
+He began with two rules: an obsessed community, and never a dull second. **He threw his own rules out halfway.** Most games built on nothing but quick rewards got a B or a D and didn't hold him (the two egg and garden giants got an A). What did hold him:
 
 1. **Bee Swarm:** it tells you what the goal is and not how to get there. Five quests at once, and you choose. He went red, his friend went blue. "I got to cut myself off and stop playing so I can eat dinner", then two more hours.
 2. **Raise a Floppa:** you stay to see what happens next.
@@ -40,7 +40,7 @@ He began with two rules: an obsessed community, and never a dull second. **He th
 ## Does that hold up tonight?
 **Yes for the ones that last.** Bee Swarm is almost nine years old and has 183K playing, made by one person. In this study it's also the cleanest tie between the dream and the progress. Two different roads to the same game.
 
-**No for "quick rewards don't work".** Steal An Egg has 882K and Sol's RNG, his D, has 29.9K, nearly all of them people coming back (`games/sols_rng.md`). One man's hour isn't the crowd. He's in his twenties and has played simulators for ten years.
+**No for "quick rewards don't work".** He says none of the quick reward games lasted. Steal An Egg has 882K and Sol's RNG, his D, has 29.9K, nearly all of them people coming back (`games/sols_rng.md`). One man's hour isn't the crowd. He's in his twenties and has played simulators for ten years.
 
 **And fun isn't the same as staying.** His other S has 161 people, because it ends.
 
