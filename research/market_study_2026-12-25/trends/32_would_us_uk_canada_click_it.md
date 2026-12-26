@@ -24,7 +24,7 @@ Dec 26, 2026, between 12:35 and 12:45 AM. Read from Roblox's own lists per count
 Half Punch makes about $720K a month with 18K players. untitled boxing game makes about $61K with 14K. **Same number of people, twelve times the money.** The first is a joke with fists, and it's played where people pay.
 
 ## The catch
-- **That lane is filling up right now.** Of the ragdoll fighting games I looked up, eleven were made since the end of October. Half Punch is already down a third on the week.
+- **That lane is filling up right now.** Of the ragdoll fighting games I looked up, eleven were made since late October. Half Punch is already down a third on the week.
 - So we take the floppy knockout as **the best moment**, not as the theme. No "ragdoll" in the title, and we don't sell ourselves as another ragdoll game.
 - Daniel said on Dec 10 that ragdoll isn't ruled out. He also said flinging things gets tiring because nothing grows. That fits: here the flying body fills your seats.
 
@@ -43,4 +43,4 @@ This is my reading of the lists, not proven. The cheap way to prove it later is 
 - Second choice to put next to it in a picture test: **Knockout Empire.** Also free on search, and it says the funny part out loud.
 - I'd keep My Boxing Empire. It passes four of the five title tests. The fifth, an old game that got big on the theme, is only half true: boxing got big, boxing with your own arena never did.
 
-Sources: Roblox chart lists per country, read Dec 26 , https://roterminal.co/g/10773149360 , https://roterminal.co/g/10786821804 , https://roterminal.co/g/10786371548 , https://roterminal.co/g/10777522599 , https://roterminal.co/g/4730278139
+Sources: Roblox chart lists per country, read Dec 26 , survey by Two Circles (2021), written up at https://frontofficesports.com/whats-different-about-gen-z-sports-preferences/ , https://roterminal.co/g/10773149360 , https://roterminal.co/g/10786821804 , https://roterminal.co/g/10786371548 , https://roterminal.co/g/10777522599 , https://roterminal.co/g/4730278139

@@ -4,7 +4,11 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (Dec 26, 12:20 AM): the boxing game, designed
+## Newest (Dec 26, 12:55 AM): what the best ones do
+- **[design/13](design/13_what_makes_a_punch_feel_good.md)**: what makes a punch feel good, measured frame by frame. **[design/14](design/14_action_plus_business_done_right.md)**: games that mix action with a business. **[design/15](design/15_opponents_that_teach.md)**: opponents that teach, from Punch-Out.
+- **[trends/32](trends/32_would_us_uk_canada_click_it.md)**: would the US, UK and Canada click it, and the name check. **[untitled boxing game](games/untitled_boxing_game.md)**, studied.
+
+## Dec 26, 12:20 AM: the boxing game, designed
 1. **[gdd/03](gdd/03_which_one_and_why.md)**: which version and why, on one page. Start here.
 2. **[gdd/01](gdd/01_my_boxing_empire_you_are_the_fighter.md)**: My Boxing Empire, you are the fighter. **[gdd/02](gdd/02_my_boxing_academy_you_sign_the_fighters.md)**: My Boxing Academy, you sign the fighters.
 3. **[design/12](design/12_how_to_raise_every_stat.md)**: how to raise playtime, return visits and money per buyer.

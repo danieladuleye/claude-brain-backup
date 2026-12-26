@@ -1,6 +1,6 @@
 # What makes a punch feel good
 
-Dec 26, 2026, about 1 AM. For My Boxing Empire. Built from the best sources I could find: the biggest boxing game on Roblox stepped through frame by frame, the maker of Smash Bros on his own tricks, a well known talk by the makers of Nuclear Throne, and the Punch-Out team.
+Dec 26, 2026, 12:50 AM. For My Boxing Empire. Built from the best sources I could find: the biggest boxing game on Roblox stepped through frame by frame, the maker of Smash Bros on his own tricks, a well known talk by the makers of Nuclear Throne, and the Punch-Out team.
 
 ## The short version
 1. **The swing is almost nothing. The hold is everything.** In untitled boxing game the glove crosses the gap in one or two frames, then stays on the face for a third of a second.

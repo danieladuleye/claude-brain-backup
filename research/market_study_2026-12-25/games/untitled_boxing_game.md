@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Playing | 14.5K on Dec 26 at 1 AM, high of 27.8K on Dec 25 |
+| Playing | 14.5K on Dec 26 at 12:40 AM, high of 27.8K on Dec 25 |
 | Best | 87.8K on Oct 9 2026 |
 | Made | June 2 2023, drowningsome and his brother |
 | Visits | 1.55 billion |
@@ -34,4 +34,4 @@ I'm that guy from the boxing anime with the move nobody can stop.
 2. **A new way to fight beats a stronger punch** as an update.
 3. The gap: nobody in this game has a home. We're the one where the ring is yours.
 
-Sources: https://roterminal.co/g/4730278139 (read Dec 26, 12:50 AM) , https://www.youtube.com/watch?v=N0YCzeq58GQ , https://www.youtube.com/watch?v=pn_3gjLAbN8 , https://www.youtube.com/watch?v=HwmOUgEntro , https://www.youtube.com/watch?v=ut3HsIoeVEc
+Sources: https://roterminal.co/g/4730278139 (read Dec 26, 12:40 AM) , https://www.youtube.com/watch?v=N0YCzeq58GQ , https://www.youtube.com/watch?v=pn_3gjLAbN8 , https://www.youtube.com/watch?v=HwmOUgEntro , https://www.youtube.com/watch?v=ut3HsIoeVEc

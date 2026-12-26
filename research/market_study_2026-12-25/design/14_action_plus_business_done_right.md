@@ -6,7 +6,7 @@ Dec 26, 2026. My Boxing Empire is two games in one: you fight, and you run a pla
 You catch fish by day and run a sushi bar by night. Millions sold.
 **The first version had the sushi bar running by itself while you dived. Players couldn't focus on either one.** Splitting it into day and night fixed it. The maker tells it himself.
 
-They also tried a bar that runs alone, and it "didn't feel like serving customers". So they gave you hands on jobs: pour the tea, carry the plate.
+A bar that runs alone also "didn't feel like serving customers". So they added jobs for your own hands: pour the tea, carry the plate.
 
 **How the halves feed each other:** the fish you catch is what you sell. A VIP wants one certain dish, and that sends you back down for that one fish.
 
@@ -18,7 +18,7 @@ Fight at night, sell the loot by day. No experience points at all. **You can't g
 ## Punch Club: the warning
 A boxer's life: train, eat, work, fight. Good reviews. But **the fight plays by itself** and you watch the same kick for the fiftieth time. It's the same hole My Football Academy Tycoon has.
 
-## The best made tycoons on Roblox now (Dec 26, about 1 AM)
+## The best made tycoons on Roblox now (Dec 26, 12:45 AM)
 | Game | Now | Likes | What you do yourself | What keeps coming |
 |---|---|---|---|---|
 | Thrift Off! | 63K | 95% | dig through bins | finds, a new theme each round |
