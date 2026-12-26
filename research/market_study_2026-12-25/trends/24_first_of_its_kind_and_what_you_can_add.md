@@ -14,7 +14,7 @@ Both points tested on the front page games. Making dates, visits and players are
 ## Part 1. Who came before the kings
 Players now in brackets.
 
-### Followers that beat an older one
+### Followers that passed an older one, or live next to it
 | Front page game | Made | Came before it | Years between |
 |---|---|---|---|
 | **Steal a Brainrot** (161K) | May 2025 | **Steal a Character.** The maker says he bought the rights and improved it (Bloomberg). It doesn't come up in Roblox search any more | short |
@@ -48,7 +48,7 @@ Players now in brackets.
 **19 followers, 4 firsts.** The rest of my 41 (The Bleak, Horror Stories, Superhero Sim, Sneaky Thief and so on) I couldn't trace, so they're not counted. "Came before" is my judgment of how alike two games are. The dates are facts.
 
 ### Firsts that didn't last
-Fashion Famous, Fishing Simulator, Arsenal, MeepCity, Volleyball 4.2, Steve's One Piece, Adopt and Raise a Baby!, Steal a Character, Be Flash For Brainrots. MeepCity was the first game on Roblox past a billion visits as I remember it, and has 150 players tonight.
+Fashion Famous, Fishing Simulator, Arsenal, MeepCity, Volleyball 4.2, Steve's One Piece, Adopt and Raise a Baby!, Steal a Character, Be Flash For Brainrots. MeepCity has 16.3 billion visits and 150 players tonight.
 
 ### Copies of a game that was already king
 | Copy | Best | Now |
@@ -60,12 +60,15 @@ Fashion Famous, Fishing Simulator, Arsenal, MeepCity, Volleyball 4.2, Steve's On
 | Break and Steal an Egg, Steal a Dino Egg, Speed up and Steal an Egg | small | 1.3K, 8, 1.5K |
 
 **So this is the real rule under what Daniel said:**
-> **A king that's awake can't be passed. A first one that's asleep, small or ugly gets passed every time.**
+> **Nobody I found passed an awake king with the king's own game. An old, small or ugly first one got passed again and again.**
+
+Mine, from the games above, not a law.
 
 - Awake means: big, updated each week, in everybody's videos. Even the man who made Grow a Garden couldn't beat Grow a Garden.
 - Asleep means: Fashion Famous with 2016 clothes, Bloxburg behind a paywall, Arsenal going four to five months without a big update.
 - The ones that passed weren't a bit better. They made the same wish look like now: Dress To Impress had hands, fingers and layers where Fashion Famous had blocks.
-- Two kings can stand side by side when they're for different people. Fish It! earns its best rank in Indonesia. Fisch has the US.
+- **An awake king does get passed by a game that takes one piece and changes the dream.** 99 Nights took the run from Dead Rails and made it a campfire in the dark. Steal An Egg took stealing from Steal a Brainrot and swapped the other players for a giant hen that chases you. Plants vs Brainrots and Garden Horizons kept the dream and changed the details.
+- Two can stand side by side: Fisch and Fish It!, The Strongest Battlegrounds and Jujutsu Shenanigans. Fish It! is the top earner in Indonesia on the tracker I use.
 
 ---
 
@@ -75,25 +78,25 @@ Steal An Egg, every Saturday from Aug 22 to Nov 28 (fan site's list, so kinds ar
 
 | Kind of new thing | How many of 15 updates | Examples |
 |---|---|---|
-| New place with new eggs and pets | 9 or more | Cherry Blossom, Alien, Stormlands, Tundra |
+| New place with new eggs and pets | 8 | Cherry Blossom, Alien, Stormlands, Tundra |
 | Something new to **do** | about 9 | Abyss Overlord and Mecha bosses, wisp quests, Nitro Race, fishing milestones, Pumpkin boss, King Gobble |
 | A new machine or rule | about 9 | incubator, fusion, rideable mounts, black market |
-| A mutation or currency | about 8 | Spectral, Dark Matter, feathers |
+| A mutation or currency | about 7 | Spectral, Dark Matter, feathers |
 
-A player who started over for 100 hours fought a wyvern, solved door codes in a lab and used bunkers with enemies in hours 20 to 100. None of that is an egg.
+A player who started over for 100 hours fought a wyvern, solved door codes in a lab and used bunkers with enemies later on. None of that is an egg.
 
-**So an egg game doesn't have to run out. This one didn't because 14 million people were waiting on Saturday.** Be Flash For Eggs: 98% likes, three codes named 1MVISITS, SOON and RELEASE, 19.1K at its best on Nov 13, last touched Dec 24. No update list anywhere that I could find. In the past day about 26% of its visits were people who had never been there. In Steal An Egg it's under 2%.
+**So an egg game doesn't have to run out. This one didn't because millions were waiting each Saturday.** Be Flash For Eggs: 98% likes, three codes named 1MVISITS, SOON and RELEASE, 19.1K at its best on Nov 13, last touched Dec 24. No update list anywhere that I could find. In the past day about 26% of its visits were people who had never been there. In Steal An Egg it's under 2%.
 
 ### But adding isn't free
 - **Steal An Egg:** the alien place needed 250 billion speed. Three weeks later they cut it to 150 billion, because a newer place stood on top of it. A chicken paid 1 a second in July, the best pet pays trillions now. A comment with 42 likes: he got bored when he saw others with trillions of speed.
 - **Grow a Garden:** each update brought pets, cooking, trading, dinosaurs. Players of a gardening game asked for bigger gardens. *"I want to play grow a garden, not grow a pet."* **It added many kinds of things and lost the one thing people came for.**
-- **Escape Tsunami For Brainrots:** each week a new color. About 5M to 2.9K in a year.
+- **Escape Tsunami For Brainrots:** each week a new color. About 5M in January, 2.9K now.
 - **Fisch:** fell to 10 to 20K under a big owner's paid bundles, got its maker back, took out a whole bad sea, and passed a million. **Removing something was an update.**
 
 ### What the new thing does to you
 | Type | Games | New thing means | Holds? |
 |---|---|---|---|
-| **People are the content** | MM2, Brookhaven, Volleyball, Forsaken, Dandy's World, Dress To Impress | a knife, a prop, a theme. The other players make the evening | **years, with the smallest updates.** MM2's whole December is one box |
+| **People are the content** | MM2, Brookhaven, Volleyball, Forsaken, Dandy's World, Dress To Impress | a knife, a prop, a theme. The other players make the evening | **years, with the smallest updates.** MM2's update for Christmas week was one new box |
 | **New thing = new way to play** | Jujutsu Shenanigans, TSB, RIVALS, Blox Fruits, Sonaria, Toilet Tower Defense | one character, one gun, one fruit, one creature changes what your hands do | years |
 | **New place with its own test** | Fisch, Bee Swarm, 99 Nights, Dead Rails | a sea needs another rod, a field another bee | years, if places differ |
 | **Same thing, more zeros** | Throw An Egg, Snipe, Chop a Tree, most "for Animals" games, Be Flash | the next zone, the next rarity | weeks to months |
@@ -128,7 +131,7 @@ Roblox has a chart called **Top Revisited**. 50 games, read at 6:12 PM. Full lis
 | Top Playing Now | 360 days | 35 of 99 |
 | **Top Revisited** | **909 days** | **1 of 50** |
 
-What's on it: tower defense 10, vehicle games 9 (trains, mopeds, wheelies), fighting 6, action RPG 5, sports 4, two fishing games, and **only one "carry it home" game: Steal An Egg, at 36.** No horror story, no ragdoll, no "for Animals". Fisch is number 1.
+What's on it: tower defense 9, driving, trains and bikes 8, fighting 6, action RPG 5, sports 4, two fishing games, and **only one "carry it home" game: Steal An Egg, at 36.** No horror story, no ragdoll, no "for Animals". Fisch is number 1.
 
 Many are tiny: Tower Heroes 1K, a Japanese train simulator 849. **People come back to what they're good at or build up in. How big the game is doesn't matter.**
 
