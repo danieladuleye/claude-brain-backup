@@ -4,7 +4,7 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (9:15 PM): front page games in depth, no ideas for now
+## Newest (9:12 PM): front page games in depth, no ideas for now
 **Read this one first: [trends/28](trends/28_what_84_games_come_to.md), what 84 games come to, on one page.** Then [trends/29](trends/29_what_a_1000_player_game_earns.md), a real 1,000 player dashboard.
 1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
    **[trends/24](trends/24_first_of_its_kind_and_what_you_can_add.md)**: does the first of its kind win, what can a game still add, and who really comes back.
