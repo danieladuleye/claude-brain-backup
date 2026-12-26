@@ -7,7 +7,7 @@ In depth, Dec 25, about 8:55 PM. Found through the "most addictive game of every
 | | |
 |---|---|
 | Playing | 161 now, part 2 has 600, a fan remake from Nov 24 has 2.6K |
-| Made | March 2026 minus four years: Mar 26, 2022 |
+| Made | Mar 26, 2022 |
 | Visits | 239M, part 2 222M |
 
 ## The fantasy

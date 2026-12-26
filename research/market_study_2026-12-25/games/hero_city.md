@@ -2,7 +2,7 @@
 
 **In one line:** a city where you're a hero or a villain, and also a driver, a pilot, a yacht owner and a famous person.
 
-Daniel sent it on Dec 25 at 8:47 PM. It's CuliRBLX's new game, the one from his "$0 marketing" video. In depth at about 9:05 PM, from its own page, its badges and his videos. **Nobody has put up a real first session yet, so I haven't seen a stranger play it.**
+Daniel sent it on Dec 25 at 8:47 PM. It's CuliRBLX's new game, the one from his "$0 marketing" video. In depth at about 8:55 PM, from its own page, its badges and his videos. **Nobody has put up a real first session yet, so I haven't seen a stranger play it.**
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ Next to it, Superhero Sim sells powers and heroes: freeze breath 99, telekinesis
 | Hero City | 862 | 82% | 1.96 |
 | Superhero Universe | 684 | 80% | 1.93 |
 
-Superhero Sim is five weeks younger than its first rival here and does **about a dozen scenes well** (hold the bus, lift the ferry, stop the train), alone on a server. Hero City's page lists around twenty systems. Superhero Universe took in 82,763 new people yesterday and has 684 in it. **This whole theme pulls people in and lets them go again.** That's the thing to remember about it.
+Superhero Sim came out three weeks after Hero City and does **about a dozen scenes well** (hold the bus, lift the ferry, stop the train), alone on a server. Hero City's page lists around twenty systems. Superhero Universe took in 82,763 new people yesterday and has 684 in it. **This whole theme pulls people in and lets them go again.** That's the thing to remember about it.
 
 ## What players say (under his video)
 - "Its kinda hard when your trying to fight a villain. You can barely hit them."
@@ -52,10 +52,10 @@ Superhero Sim is five weeks younger than its first rival here and does **about a
 - One told him his clip types don't fit what works on Roblox.
 
 ## His $0 test
-Three short clips a day for seven days. Four days in it went from almost nobody to about 870 playing, and his own comment says 2K on Dec 23 to 25. **Not proven that the clips did it:** a badge jump of 32K new people in one day looks more like Roblox's home page showing it (my read). He hasn't posted the results yet.
+Three short clips a day for seven days. He started about four days ago with "almost nobody knows it exists". Tonight about 870 are playing, and a comment under his newest video says it touched 2K. **Not proven that the clips did it:** a badge jump of 32K new people in one day looks more like Roblox's home page showing it (my read). He hasn't posted the results yet.
 
 ## What decides it now
-By his own rule from the snow game: who's back on day two and day eight. Two visits a person after five weeks isn't a good sign, though half of those people came in the last few days.
+By his own rule from the snow game: who's back on day two and day eight. Two visits a person after five weeks isn't a good sign, though a fifth of those people only came yesterday.
 
 **Grade: no, for now.** The honor number and the powers grow, but the road leads to a garage.
 
