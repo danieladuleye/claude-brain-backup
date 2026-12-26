@@ -1,6 +1,6 @@
 # My Boxing Empire
 
-Dec 25, 2026, 11:20 PM. **An idea, not Daniel's pick. Nothing is built.** It comes from the two games he said he'd maybe click: My Mall Empire and Be a Boxing Legend.
+Dec 25, 2026, 11:09 PM. **An idea, not Daniel's pick. Nothing is built.** It comes from the two games he said he'd maybe click: My Mall Empire and Be a Boxing Legend.
 
 **In one line:** you start with a ring in your backyard and fight in it yourself. Then you sign the fighters you beat, sell the seats, and turn it into the biggest arena in the world.
 

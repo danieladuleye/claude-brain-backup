@@ -1,6 +1,6 @@
 # Fighting plus a business: who tried it
 
-Dec 25, 2026, about 11:15 PM. Daniel picked My Mall Empire ("if you do it right") and maybe Be a Boxing Legend. So I looked at every game that sits between those two.
+Dec 25, 2026, about 11:08 PM. Daniel picked My Mall Empire ("if you do it right") and maybe Be a Boxing Legend. So I looked at every game that sits between those two.
 
 ## Boxing is up and one kind is missing
 42 games have "boxing" in the name. **39.7K people are in them, up 38% in a week.** They are fighting games, click and grow games and sports games. **Not one of the top ones is a tycoon.** That's the sign Tizzy looks for: people play the theme, one kind of game isn't there.

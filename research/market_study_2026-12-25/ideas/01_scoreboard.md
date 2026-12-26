@@ -1,6 +1,6 @@
 # Idea scoreboard
 
-## Update, Dec 25 11:20 PM: built from games Daniel would click
+## Update, Dec 25 11:09 PM: built from games Daniel would click
 11:05 PM, Daniel: My Mall Empire "maybe if you do it right", Be a Boxing Legend maybe. Throw for X games are Steal An Egg again and older players don't play them. Build an Army is taken. Not sure about Sneaky Thief.
 
 | Idea | From | Weak spot |
