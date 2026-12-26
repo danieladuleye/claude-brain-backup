@@ -36,8 +36,8 @@ Newcomers meet people who build to the sky in half a second. Very high skill, fe
 Kits 320 each, more than a dozen, a bundle 640. A new fighter who plays differently, every few weeks. **New thing = new way to play.** But it's also strength you can buy, and that's the main complaint.
 
 ## First or not
-Minecraft's Bed Wars was years older. On Roblox it was the first big one, made with real money behind it. A first that lived, at a third of what it was at its best.
+Minecraft's Bed Wars was years older. On Roblox it was the first big one, made with real money behind it. A first that lived.
 
-What I didn't check: its best numbers. "A third" is a guess from how people talk about 2021, so don't use it.
+What I didn't check: its best numbers. A comment says big modes used to be 30 against 30, now they're smaller.
 
 Sources: https://www.youtube.com/watch?v=RDV6snQl9_s , https://www.roblox.com/charts

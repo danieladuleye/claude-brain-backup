@@ -120,6 +120,8 @@ Two readings from Roblox, 5:50 and 6:01 PM: how many of the visits in those elev
 - Ride Storm's owner calls his players loyal. Its game is made of new people.
 - A young game always has more new people. Compare games of one age: Snipe 11, Throw An Egg 14, Monkey 25, The Bleak 30.
 
+**Added about 6:20 PM, the lowest of all:** new people in the past day for each person online. Sol's RNG 0.2, Tower Defense Simulator 0.3 (next: Jujutsu Shenanigans 0.5, Fisch 1.2, Steal An Egg 2.6, Horror Stories 44). Both are run almost entirely by people who were there before. One is a plan you get better at, the other 400 auras that sit on your own body.
+
 ## Part 4. Roblox's own list of what people return to
 Roblox has a chart called **Top Revisited**. 50 games, read at about 6:06 PM. Full list in `data/top_revisited_dec25.md`.
 

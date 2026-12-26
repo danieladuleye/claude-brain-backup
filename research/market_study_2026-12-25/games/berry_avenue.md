@@ -33,6 +33,6 @@ Nothing the game keeps, apart from houses you buy. **Grade: people.** What moves
 Premium Houses 640, Hotel Penthouse 480, Connecticut Mansion 480, Top Floor Penthouse 480, First Class Travel 480, Vehicle Pack 400, Yacht 120. **Every pass is a place to be seen in.** She wanted the penthouse four minutes in, before she owned anything.
 
 ## First or not
-Brookhaven (2020), Bloxburg (2014) and others came first. It got 9 billion visits next to them by being prettier and by letting people dress in every detail. **A follower that lives beside the king,** for people who care about looks. Two years ago its rivals were bigger, today it's at a ninth of Brookhaven.
+Brookhaven (2020), Bloxburg (2014) and others came first. It got 9 billion visits next to them by being prettier and by letting people dress in every detail. **A follower that lives beside the king,** for people who care about looks. Tonight it has a ninth of Brookhaven's players.
 
 Sources: https://www.youtube.com/watch?v=I0kXa2FBKA8 , https://www.roblox.com/charts

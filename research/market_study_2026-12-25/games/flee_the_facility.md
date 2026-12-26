@@ -32,7 +32,7 @@ Level and gems, hammers for looks. Mostly your hands (loops, wriggling, knowing 
 **The beast chance is a small genius thing:** each round you weren't it, your number goes up. So even a bad round moves you toward the role you want.
 
 ## Nine years with small updates
-The latest one: the season changed to winter, a plush toy came out. "I used to play this with my brothers." It fell and came back several times, and it's at 48K today. Newer games with the same idea stand next to it: Forsaken 89K, Violence District 32K.
+The latest one: the season changed to winter, a plush toy came out. "I used to play this with my brothers." Videos tell of a fall and a comeback (I only saw the titles). It's at 48K today. Newer games with the same idea stand next to it: Forsaken 89K, Violence District 32K.
 
 ## Money
 One pass: VIP 336. The rest is hammers and gems for looks. A "Donation" badge: 1.7 million people.
