@@ -1,6 +1,6 @@
 # 215 real titles, side by side
 
-Read on Roblox's own charts in Daniel's Chrome, Dec 25, 2026, about 10:15 PM: Trending, Up and coming, Top playing now. 100 games each, 215 different ones that I could read and sort. Brackets like [UPD] and emojis are taken off. Number is players at that minute, percent is likes. The sorting is mine.
+Read on Roblox's own charts in Daniel's Chrome, Dec 25, 2026, about 10:08 PM: Trending, Up and coming, Top playing now. 100 games each, 215 different ones that I could read and sort. Brackets like [UPD] and emojis are taken off. Number is players at that minute, percent is likes. The sorting is mine.
 
 ## Counted
 | | |

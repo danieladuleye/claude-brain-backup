@@ -1,5 +1,16 @@
 # Idea scoreboard
 
+## Update, Dec 25 10:25 PM: made Tizzy's way
+**Beat a Giant, Get His Power! is cut** (9:55 PM, title and fantasy).
+
+| Idea | Passed | Weak spot |
+|---|---|---|
+| **Become Famous!** (ideas/10, not his pick yet) | dream, name, worked elsewhere, big on Roblox before, weak today | the name was tried twice in October and died, crowds on phones, running could get old |
+
+Runners up from `data/dreams_180_searched_dec25_night.md`: basketball career, being rich.
+
+---
+
 ## Update, Dec 25 9:41 PM: he asked for one idea
 | Idea | Against the seven questions | Weak spot |
 |---|---|---|

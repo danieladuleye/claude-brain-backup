@@ -1,4 +1,6 @@
-# Beat a Giant, Get His Power!
+# Beat a Giant, Get His Power! (CUT)
+
+**Cut by Daniel, Dec 25, 9:55 PM.** He wouldn't click the title and the fantasy isn't something he'd want. Why it missed is counted in design/11. Kept as it was below.
 
 Dec 25, 2026, 9:41 PM. Daniel asked for one idea with a clickable title at 9:37 PM. **An idea, not his pick yet. Nothing is built.** Numbers read on Roblox a few minutes before.
 

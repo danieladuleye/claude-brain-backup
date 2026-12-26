@@ -1,13 +1,13 @@
 # Real titles, my titles, and what Daniel actually likes
 
-He said it three times today: my titles sound like nothing on the front page. This time I counted. The full list is `data/titles_215_dec25_night.md`.
+He's told me more than once today that my titles sound like nothing on the front page. This time I counted. The full list is `data/titles_215_dec25_night.md`.
 
 ## 1. What the real ones do
 1. **Three words.** Superhero Sim. Sneaky Thief. Build a Bakery. Throw An Egg Into Space is already long.
 2. **One idea.** None of the 215 has a comma. None says "his" or "their". Nobody tells the whole story in the name.
 3. **The big word is something you already know and like.** Egg, bakery, superhero, thief, army, garden, baby, boss.
 4. **They say it flat.** Only one in ten has a "!".
-5. Names that say who you are are liked the most of the common kinds: 92.5% in the middle one.
+5. Names that say who you are have 92.5% likes in the middle one. Plain names and plain actions sit at 85. Small group though, 12 games.
 
 **Beat a Giant, Get His Power!** has six words, a comma and a "his". It was the odd one out in every way that can be counted. My own rule from this afternoon (put the action **and** the prize in the name) made it that way. **That rule is wrong. Drop it.** Only 5 of 215 do it, and they do it in three or four words: Snipe For Animals.
 
