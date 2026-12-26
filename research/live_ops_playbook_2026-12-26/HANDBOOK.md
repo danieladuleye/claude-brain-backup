@@ -252,6 +252,11 @@ From their 2025 report. **Pick your row by your own session time, then compare.*
 | 19 to 24 | 11.5 / 13.6 / 18.2 | 1.6 / 2.8 / 5.2 |
 | 25+ | 10.8 / 12.3 / 18.9 | 1.8 / 2.9 / 5.9 |
 
+**The shape matters as much as the height.** In this table D7 is about **one eighth of D1** (between a tenth and a sixth). Divide yours: [Maths]
+- D7 ÷ D1 about 0.10 to 0.17: the curve is normal. If D1 is low, work on **D1**. D7 will follow.
+- Under about 0.08: people like day one and run out of reasons in the first week. Work on **what comes after day one** (card F), even if D1 looks great.
+- Over 0.2: those who stay really love it. Get more people through the start.
+
 **Don't use "D1 should be 20%, great is 40%".** That's all over videos and blogs. It comes from mobile games or from a few hits. The top 1% of big Roblox games sits at 22%.
 
 ### The first session [Dev]
@@ -288,6 +293,10 @@ One action developer saw 1.6% as typical, 4.2% for the top tenth and one game at
 
 So D1 of 10% from 100 new players really means "somewhere between 4% and 16%".
 
+**Comparing two weeks? Both of them swing.** Take the ± from the table and add 40%. Example: D1 went from 14.9% to 12.8% with about 1,500 new players in each week. One week swings ±1.8, so the difference can swing ±2.5 by luck. A fall of 2.1 is inside that. **Not proven, don't act on it yet.**
+
+**Play through rate:** at about 3%, 10,000 impressions give ±0.3 and 50,000 give ±0.15. In real life it swings more, because the same person sees the tile again and Roblox keeps changing who it asks. Want a week and at least 0.5 points before you call it a change [Guess].
+
 **New players needed on each side to spot a real change:** [Maths]
 
 | Change | Players before, and again after |
@@ -301,6 +310,8 @@ So D1 of 10% from 100 new players really means "somewhere between 4% and 16%".
 | Buyers 1.5% to 2% | 10,800 |
 
 **The most useful thing in this table for a small game:** funnel steps and the first minutes show real changes with a few hundred players. Buyers and D30 need thousands. **Under about 500 new players a day, steer by the funnel and the first session, and treat money and D30 as background.**
+
+**One odd number is usually luck.** "19 times out of 20" also means that when you look at 20 numbers, one will look wrong by chance. A real problem shows in its neighbours too: a phone loading problem moves bounce, the first funnel step **and** leaving times, all on phones. A number that moves alone, by a bit more than the table allows, gets one more week before you act.
 
 **More rules**
 - Compare whole weeks. On Roblox, Saturday and Sunday run about 20% over the weekly average and Tuesday to Thursday about 20% under [Data, from public charts].
@@ -324,6 +335,8 @@ Do it top to bottom and **stop at the first level that's clearly weak.** Fixing 
 6. **Do they still come in week 2 and later?** D7, Day 8 to 28, D30.
 7. **Do they pay?** Only now conversion, ARPPU, shop funnel.
 8. **Do they bring friends?** Co-play days, invites.
+
+**"Why did it drop?" and "what's weakest?" are two questions. Answer both.** A drop has a date, so look for what else has that date: update, ads, season, a new picture. The weakest level may have been weak all along, and it's often the better thing to fix. Example: D1 falls from 14% to 10% because ads started. That's the drop. But D7 was only 0.7% before the ads as well. That's the real job.
 
 **Which leak is the biggest?** For each weak level, ask: if this one reached the middle of my band, how many more daily players or Robux would I have? Use the formulas in section 5. Fix the largest one that Daniel can build in a week.
 
@@ -395,6 +408,7 @@ Each card: what you see, likely causes with **the number that tells them apart**
 | Nothing left open | Ask: what's half finished when they leave? If nothing, this is it |
 | They finished it all | Many reach the last funnel step in visit one |
 | The reason to return is there but unseen | It exists, but few new players ever open it |
+| It's the last step that's missing | The funnel is healthy to the end, nothing is broken, and D1 is still low: the game's fun once and says "done" |
 | Lost progress | Feedback says "my stuff is gone". Check save errors first. It's the worst bug there is |
 | More ad players | D1 by source |
 
@@ -409,6 +423,7 @@ Each card: what you see, likely causes with **the number that tells them apart**
 | Bigger numbers, same job | People say "it gets boring", nobody's stuck |
 | No fixed day to come back for | Return visits are flat over the week with no update peak |
 
+If you can't see where people are after day 1, add `Tracker.Progress` from section 10 first. One week of it settles wall against content.
 **Fix:** for a wall, lower that one price. For content, add a new **thing to do**, not 20 more items. Weekly live hour or update on a fixed day. A collection with clear gaps.
 **Check:** Day 2 to 7 play days first (faster), then D7.
 
@@ -631,6 +646,38 @@ function Tracker.OfferStep(player, offerName, stepName)
 	end)
 end
 
+-- call this once per visit, after the save has loaded
+-- level is their main progress number, daysSinceFirstPlay comes from a date you keep in the save
+-- it shows if people get stuck at one level, or have already finished everything
+function Tracker.Progress(player, level, daysSinceFirstPlay)
+	if type(level) ~= "number" or type(daysSinceFirstPlay) ~= "number" then
+		return
+	end
+
+	local days = math.max(0, math.floor(daysSinceFirstPlay))
+	local group = "Later"
+	if days <= 3 then
+		group = "Day " .. days
+	elseif days <= 7 then
+		group = "Day 4 to 7"
+	elseif days <= 28 then
+		group = "Day 8 to 28"
+	end
+
+	-- roblox groups everything past 8,000 different labels, so very high levels share one
+	local levelName = "Level " .. math.floor(level)
+	if level > 200 then
+		levelName = "Level over 200"
+	end
+
+	send("progress", function()
+		AnalyticsService:LogCustomEvent(player, "ProgressOnJoin", level, {
+			[Enum.AnalyticsCustomFieldKeys.CustomField01.Name] = group,
+			[Enum.AnalyticsCustomFieldKeys.CustomField02.Name] = levelName,
+		})
+	end)
+end
+
 -- amount is always positive, balance is what they have after it
 -- source examples: "Gameplay", "TimedReward", "IAP"
 function Tracker.Earned(player, currency, amount, balance, source, itemName)
@@ -699,6 +746,9 @@ local Tracker = require(ServerScriptService:WaitForChild("Tracker"))
 -- if loading FAILED, pass false, or a returning player gets counted as new
 Tracker.Start(player, loadWorked and savedData == nil)
 
+-- once per visit. firstPlayed is os.time() from their very first visit, kept in the save
+Tracker.Progress(player, savedData and savedData.level or 1, (os.time() - firstPlayed) / 86400)
+
 -- after the server gave the reward
 Tracker.Reach(player, "First reward")
 
@@ -720,6 +770,8 @@ Notes: that second block is lines to put in his own scripts, `player` and the sa
 3. Split by platform. If phones lose twice as many at a step, it's a control or a button.
 4. For the cliff, do that step yourself on a phone, then watch a stranger do it. Three strangers show most of it.
 5. Look at `NewPlayerLeft` split by last step. Many leaving at 20 seconds on step 2 is confusion. Many leaving at 6 minutes on step 5 is boredom.
+
+6. For week one trouble, open `ProgressOnJoin`, filter day group "Day 2" and "Day 3", split by level. A pile on one level in the middle is a **wall**. A pile on the last level is **content running out**. Spread out means neither, so look for boredom or nothing to come back for.
 
 **Rough feel for step losses [Guess]:** 3% to 8% lost between two steps is normal. 15% is worth a look. 25%+ is the thing to fix this week.
 
@@ -1006,4 +1058,4 @@ If he sent too little to say anything, give the three things to send, by page na
 - [Tizzy RBLX, live ops of a $131K a month game](https://sozai.app/transcript/roblox-game-live-ops-tutorial/) (transcript)
 - [Plane Crazy bounce thread](https://devforum.roblox.com/t/4972794)
 
-**More in this folder:** `BEST_RUN_GAMES.md` (each game's calendar in detail), `SOURCES_AND_LIMITS.md` (what each number rests on), `TEST_LOG.md` (blind tests of this handbook).
+**More in this folder:** `BEST_RUN_GAMES.md` (each game's calendar in detail), `SOURCES_AND_LIMITS.md` (what each number rests on), `TEST_LOG.md` (tests of this handbook, answers hidden until the end).
