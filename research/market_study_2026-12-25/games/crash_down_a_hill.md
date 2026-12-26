@@ -45,3 +45,23 @@ Elitelupus 17K and 17K, Cnest 3.5K, lots of small guide videos ("best way to get
 - Daniel cut car games on Dec 17 because they need friends. This one doesn't, but cars are heavy physics work.
 
 Sources: https://roterminal.co/g/10778937218 , https://roterminal.co/trends/crash , https://www.youtube.com/results?search_query=roblox+crash+down+a+hill+gameplay
+
+---
+## A real first session, watched Dec 25, about 9:12 PM
+Now 28.4K, average 34.2K today. Growing for eight days, flat the last four.
+
+- **0:00** first run, wrecked before the first ramp. "Oh, we make money."
+- **1:30** second car, a few runs later. **3:00** 390K, third car.
+- **3:20** starts buying bigger payouts instead of cars. He's planning now.
+- **4:15** passengers: more people in the car, more money when it crashes.
+- **7:30** **new hill, a scrapyard**, with exploding barrels, tires and a giant blender.
+- **8:00** opens rebirth, can't afford it yet.
+- **9:35** 11 million for the next car. Slow motion just before every hit.
+- **16:00** "It's a single player game for some reason."
+
+### How the fantasy and the progress fit
+You came to crash harder, and what grows is speed, weight and how far you get. **Grade: yes.** Each car folds in its own way, so a new car is a new crash and not only a number. The question is what comes after the last hill.
+
+Next to `games/crash_engine.md`: the same toy without a road went from 65K to 8K.
+
+Sources: https://www.youtube.com/watch?v=zJ-Zyq-MCiI , https://roterminal.co/g/10778937218
