@@ -137,11 +137,13 @@ Night = seats x how full x ticket x **the show meter** x snacks, plus your warm 
 |---|---|
 | Right now | the clock on the poster, always under three minutes |
 | This visit | the place across the street with the price on it |
-| Tomorrow | your fighters earned overnight, a letter under the door: somebody wants a rematch, **and a name on the poster you can't read yet** |
+| Tomorrow | **you sent a fighter to an away fight before you left, and the newspaper at your door says how it went.** A letter: somebody wants a rematch. A name on the poster you can't read yet |
 | This week | Friday's champion, a real belt that stays on your wall |
 | Long | a wall of 40 fighters. **Two photos are already hanging there on day one** |
 
 Three goals on the screen at all times: a one minute one, a twenty minute one, a one week one. If you miss a day you lose nothing.
+
+**All the ways to push playtime, coming back and money per buyer are in `design/12_how_to_raise_every_stat.md`,** in the order to build them. Money waiting for you is the weakest reason to come back, so it's never the only one.
 
 ## 10. Other players
 - Six to a server, all on one street. You hear their crowd go off next door.

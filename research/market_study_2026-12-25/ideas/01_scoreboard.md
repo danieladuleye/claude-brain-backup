@@ -1,5 +1,15 @@
 # Idea scoreboard
 
+## Update, Dec 26 12:20 AM: the first one he likes
+**My Boxing Empire** (11:44 PM: "I actually fuck with this"). Two full design documents and my pick are in `gdd/`. He likes the kind of game, he hasn't said yes to building.
+
+| Version | Good | Weak spot |
+|---|---|---|
+| **1. You're the fighter** (gdd/01, my pick, with the signing inside) | the main job is the fun part, a clip every night | the punch has to feel great, five tiny games already use the name |
+| 2. You sign the fighters (gdd/02) | you care about people, more to sell | seven games tried watching, nearly all empty |
+
+---
+
 ## Update, Dec 25 11:09 PM: built from games Daniel would click
 11:05 PM, Daniel: My Mall Empire "maybe if you do it right", Be a Boxing Legend maybe. Throw for X games are Steal An Egg again and older players don't play them. Build an Army is taken. Not sure about Sneaky Thief.
 

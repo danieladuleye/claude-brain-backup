@@ -4,7 +4,13 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (9:12 PM): front page games in depth, no ideas for now
+## Newest (Dec 26, 12:20 AM): the boxing game, designed
+1. **[gdd/03](gdd/03_which_one_and_why.md)**: which version and why, on one page. Start here.
+2. **[gdd/01](gdd/01_my_boxing_empire_you_are_the_fighter.md)**: My Boxing Empire, you are the fighter. **[gdd/02](gdd/02_my_boxing_academy_you_sign_the_fighters.md)**: My Boxing Academy, you sign the fighters.
+3. **[design/12](design/12_how_to_raise_every_stat.md)**: how to raise playtime, return visits and money per buyer.
+4. **[trends/31](trends/31_boxing_demand_check.md)**: is the demand there. **[My Football Academy Tycoon](games/my_football_academy_tycoon.md)**, studied.
+
+## Earlier (9:12 PM): front page games in depth, no ideas for now
 **Read this one first: [trends/28](trends/28_what_84_games_come_to.md), what 84 games come to, on one page.** Then [trends/29](trends/29_what_a_1000_player_game_earns.md), a real 1,000 player dashboard.
 1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
    **[trends/24](trends/24_first_of_its_kind_and_what_you_can_add.md)**: does the first of its kind win, what can a game still add, and who really comes back.

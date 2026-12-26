@@ -1,5 +1,7 @@
 # Fighting plus a business: who tried it
 
+**Corrected Dec 26: "nobody did both" below is wrong.** At least three tiny new games do, all called Boxing Empire. See `trends/31_boxing_demand_check.md`.
+
 Dec 25, 2026, about 11:08 PM. Daniel picked My Mall Empire ("if you do it right") and maybe Be a Boxing Legend. So I looked at every game that sits between those two.
 
 ## Boxing is up and one kind is missing

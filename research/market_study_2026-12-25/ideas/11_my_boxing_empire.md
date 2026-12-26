@@ -1,6 +1,8 @@
 # My Boxing Empire
 
-Dec 25, 2026, 11:09 PM. **An idea, not Daniel's pick. Nothing is built.** It comes from the two games he said he'd maybe click: My Mall Empire and Be a Boxing Legend.
+Dec 25, 2026, 11:09 PM. **An idea. Nothing is built.** Update Dec 26, 12:20 AM: Daniel likes this kind of game and asked for full design documents. **They're in `gdd/`, use those instead of this page.** Correction: I wrote here that I found nobody doing both, and that no game has this name. Five tiny games are called Boxing Empire, one from Dec 24 has almost this pitch (`trends/31`).
+
+How it started: It comes from the two games he said he'd maybe click: My Mall Empire and Be a Boxing Legend.
 
 **In one line:** you start with a ring in your backyard and fight in it yourself. Then you sign the fighters you beat, sell the seats, and turn it into the biggest arena in the world.
 
