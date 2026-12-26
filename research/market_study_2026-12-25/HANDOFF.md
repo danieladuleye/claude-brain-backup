@@ -25,6 +25,9 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - **Before you pitch anything, use the five title tests at the end of design/11.** The older rule in design/08 (put the action and the prize in the name) is wrong.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
+- **Dec 26, 1:17 AM:** he asked for live ops research, written as a handbook he can give any AI when he runs out of usage. **Done, in `../live_ops_playbook_2026-12-26/`: open `START_HERE.md` first.** `HANDBOOK.md` is the one file to give an AI. It also has a first month plan for My Boxing Empire. He still hasn't said yes to building, so build nothing. Three older notes in this folder are out of date because of it: the under 16 gate is 100 highly engaged players and not 500, "qualified play through rate" was replaced in June 2026, and D1 15% with D7 4% is the top tenth or better, not a pass mark.
+- **Next for live ops:** use the handbook on the first real dashboard he sends, and write down in its `TEST_LOG.md` what it missed. Keep his private numbers out, this repo is public.
+
 ### The in depth form (use it for every new game)
 The fantasy, title and picture, the first minutes with timestamps from a real video, the loop, **a table: step, what changes, how it feeds the dream**, the badge ladder with shares, the rush, what brings people back, money, what players say, where it's weak, sources. Append to the existing file.
 
