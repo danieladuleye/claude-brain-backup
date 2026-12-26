@@ -1,6 +1,6 @@
 # Idea scoreboard
 
-## Update, Dec 25 10:25 PM: made Tizzy's way
+## Update, Dec 25 10:22 PM: made Tizzy's way
 **Beat a Giant, Get His Power! is cut** (9:55 PM, title and fantasy).
 
 | Idea | Passed | Weak spot |

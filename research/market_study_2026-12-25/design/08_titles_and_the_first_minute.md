@@ -1,6 +1,6 @@
 # Titles of the top 100, and what happens in the first minute
 
-**Correction, 10:25 PM:** the "new rule" in section 3 (action and prize in the name) is wrong, only 5 of 215 real titles do it. See design/11.
+**Correction, 10:22 PM:** the "new rule" in section 3 (action and prize in the name) is wrong, only 5 of 215 real titles do it. See design/11.
 
 Dec 25, 2026, 4:25 PM. Daniel: "Let's look at the titles. They don't even say anything. Just look at the top games right now." He was talking about mine, and he's right. This is what the big ones do, read on RoTerminal's live chart, plus gameplay I stepped through frame by frame in his Chrome.
 

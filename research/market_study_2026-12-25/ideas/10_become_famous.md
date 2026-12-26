@@ -1,6 +1,6 @@
 # Become Famous!
 
-Dec 25, 2026, 10:25 PM. **An idea, not Daniel's pick. Nothing is built.** Made the other way round this time: demand first, then the name, then the game (design/10 and design/11).
+Dec 25, 2026, 10:22 PM. **An idea, not Daniel's pick. Nothing is built.** Made the other way round this time: demand first, then the name, then the game (design/10 and design/11).
 
 **In one line:** nobody knows you. You pull a move on the street, people stare, and they start running after you. By the end a whole city is chasing your car.
 
@@ -12,7 +12,7 @@ Dec 25, 2026, 10:25 PM. **An idea, not Daniel's pick. Nothing is built.** Made t
 | Do people dream about it by themselves? | Yes. **57% of Americans aged 13 to 26 said they'd be an influencer if they could** (Morning Consult, 1,000 people, 2023) |
 | Did it work outside Roblox? | Two parts did. **Crowd City** (walk around, people join your crowd, bigger crowds swallow smaller ones): 4.7 stars from about a million ratings on the US App Store. **Kim Kardashian: Hollywood** (start as nobody, become a star): 45M downloads and $160M by 2016 |
 | Did it once get big on Roblox? | Yes, four times: 39.6M, 26.8M, 26.6M and 14.6M visits. All at about 0 players today |
-| Were they good? | No. In all four you make posts or videos and watch a number. **You never see your fans** |
+| Were they good? | Going by their own pages, no. You make posts or videos, buy things and watch a number. **None of them promises you a crowd you can see.** I read the pages, I have not played them |
 | Does a hit already teach the mechanic? | Yes. Build an Army! (17K, 98%) is a crowd behind you that grows. Be a Boxing Legend (6.7K, 95%) puts a crowd outside your door |
 | Is Crowd City on Roblox? | Not really. Four games have "crowd" in the name, the best has 129 players and 69% |
 | The name between real ones | Superhero Sim, Truck Driver, Become The Boss!, Thrift Off!, **Become Famous!**, My Mall Empire, Sneaky Thief. It doesn't stick out |
