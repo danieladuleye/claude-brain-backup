@@ -1,6 +1,6 @@
-# Roblox's "Top Revisited" chart, Dec 25, 2026, 6:12 PM
+# Roblox's "Top Revisited" chart, Dec 25, 2026, about 6:06 PM
 
-Read from Roblox's own charts (all devices, all countries). It gives 50 games. The chart for Canada on a computer, read ten minutes earlier, has 100 and more big names: Volleyball Legends, The Strongest Battlegrounds, Jujutsu Shenanigans, Creatures of Sonaria, Forsaken, RIVALS, Dress To Impress, Steal a Brainrot, Murder Mystery 2, Toilet Tower Defense, Flee the Facility, Evade, BedWars, Sol's RNG.
+Read from Roblox's own charts (all devices, all countries). It gives 50 games. The chart for Canada on a computer, read a few minutes earlier, has 100 and more big names: Volleyball Legends, The Strongest Battlegrounds, Jujutsu Shenanigans, Creatures of Sonaria, Forsaken, RIVALS, Dress To Impress, Steal a Brainrot, Murder Mystery 2, Toilet Tower Defense, Flee the Facility, Evade, BedWars, Sol's RNG.
 
 What it doesn't have in either version: Grow a Garden, Brookhaven, 99 Nights, Fish It!, Anime Pixel Legends, and every "for Animals", ragdoll and horror story game. Roblox doesn't say how it counts.
 

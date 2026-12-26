@@ -37,3 +37,7 @@ Tuned Bikes 800, VIP 560, Police Bikes 480, 2x cash 200, Starter Pack 120, track
 A big empty map, a start that sends you away from the bike, other players hard to find. Falling 37% in a week while Christmas games take over.
 
 Sources: https://www.youtube.com/watch?v=P4tIifSjY1s (13 minutes), Roblox badges and passes read Dec 25, https://roterminal.co/g/4420562665
+
+---
+# Added Dec 25: who plays it
+In an eleven minute reading 17.7% of its visits were people who had never been there, one of the higher shares among older games (`trends/24`). About 159,500 new people a day for 5,900 playing. Its owner calls the players loyal. The numbers say it lives on newcomers.

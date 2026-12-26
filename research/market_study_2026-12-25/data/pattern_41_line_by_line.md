@@ -1,6 +1,6 @@
 # All 41 games, line by line: the dream, what grows, does it follow the pattern
 
-Dec 25, 2026, 6:25 PM. For checking `trends/23`, which said 28 of 41. The dream sentences and the grading are mine.
+Dec 25, 2026, 6:10 PM. For checking `trends/23`, which said 28 of 41. The dream sentences and the grading are mine.
 
 **Grades**
 - **Yes:** the number you raise is the dream itself, and it's still there tomorrow.

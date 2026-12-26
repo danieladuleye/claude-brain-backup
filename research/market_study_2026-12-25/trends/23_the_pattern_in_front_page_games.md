@@ -1,6 +1,8 @@
 # How the fantasy and the progress hold each other up
 
-Dec 25, 2026, 5:45 PM. From 41 games studied one by one today: videos of real gameplay, most from a player's first minutes, badges and passes read from Roblox, players' own words. For The Strongest Battlegrounds, Jujutsu Shenanigans, Forsaken, Creatures of Sonaria, Fish It! and Dead Rails I read guides instead of a first session, and Brookhaven is a story video. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
+Dec 25, 2026, 5:45 PM. From 41 games studied one by one today: videos of real gameplay, most from a player's first minutes, badges and passes read from Roblox, players' own words. Superhero Sim is the one I know only from a short guide. For the others I've since watched a real first session, each in its game file. Daniel asked for this: *"you see the pattern in their fantasies... they're intertwined, the progression, everything."*
+
+**Rechecked at 6:10 PM:** 28 was too generous. It's **23 clearly**, 2 half (votes decide) and 3 only inside one round. Every game is listed in `data/pattern_41_line_by_line.md`. Why some that follow it still fall, and whether the first one wins: `trends/24`.
 
 **Short version:** what grows is what you came to be (28 of 41). The 13 others let your own hands or your place among people grow. Eight liked games that died show it isn't enough: the next want has to be in sight.
 
@@ -158,3 +160,9 @@ In the 28, all six have an answer, though in a few (Road to Area 51, Thrift Off!
 - Badges count people since the beginning, and some games renamed or added badges later.
 - "28 follow, 13 don't" is my sorting. Somebody else could move three or four. The table is there so you can check me.
 - The 41 are winners, and eight dead ones are few. The pattern looks needed and clearly isn't enough.
+
+## Added 6:10 PM: what the first sessions showed
+- **A bad first session doesn't kill a game people already want.** The Strongest Battlegrounds, Forsaken and Creatures of Sonaria beat up newcomers and have lived for years. Love for the character was there before the click, or another player explained it.
+- **Buying the top on minute one kills beat 3.** In Fish It! a player bought the best rod at once and felt nothing, since nothing had beaten them yet.
+- **People set their own goal when the number is in the world.** In Dead Rails: this many meters, then again, three times.
+- **In Brookhaven another person makes the goal.** Banned from a house, then a whole evening of revenge.

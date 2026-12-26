@@ -1,8 +1,8 @@
 # Does the first one win, and what can you still add?
 
-Dec 25, 2026, 6:20 PM. Daniel, 5:53 PM: *"be flash for eggs is more of a short term game. the only stuff u can really add are more eggs and pets... the only reason why steal an egg is still as big as it is its cuz it was the pioneer and first of its kind. same for steal a brainrot, grow a garden etc. pioneers usually lead."*
+Dec 25, 2026, 6:10 PM. Daniel, 5:53 PM: *"be flash for eggs is more of a short term game. the only stuff u can really add are more eggs and pets... the only reason why steal an egg is still as big as it is its cuz it was the pioneer and first of its kind. same for steal a brainrot, grow a garden etc. pioneers usually lead."*
 
-Both points tested on the front page games. Making dates, visits and players are read from Roblox between 5:50 and 6:15 PM. Where I only have somebody's word for it, it says so. No ideas in here.
+Both points tested on the front page games. Making dates, visits and players are read from Roblox between 5:50 and 6:08 PM. Where I only have somebody's word for it, it says so. No ideas in here.
 
 **Short version**
 1. **"First" is half right.** Nearly every king on the front page had a game like it before. What it was first at is getting BIG. **After that, copies lose. Before that, an old or small first one gets passed.**
@@ -121,7 +121,7 @@ Two readings from Roblox, 5:50 and 6:01 PM: how many of the visits in those elev
 - A young game always has more new people. Compare games of one age: Snipe 11, Throw An Egg 14, Monkey 25, The Bleak 30.
 
 ## Part 4. Roblox's own list of what people return to
-Roblox has a chart called **Top Revisited**. 50 games, read at 6:12 PM. Full list in `data/top_revisited_dec25.md`.
+Roblox has a chart called **Top Revisited**. 50 games, read at about 6:06 PM. Full list in `data/top_revisited_dec25.md`.
 
 | Chart | Median age of its games | Under 60 days old |
 |---|---|---|

@@ -8,6 +8,8 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 ## Where it stands
 - **NOW (Dec 25, 5:11 PM on): study only. No ideas, no pitches, no lists of dreams, no idea questions until Daniel asks for ideas.** His words: "We'll just keep on studying like the front page games. That's just what you'll be doing for now. Just study the front page games, everything in depth." And: "you see the pattern in their fantasies... how the fantasies, like they're intertwined, the progression, everything."
 - **Done for that by 5:45 PM:** 41 games in the new in depth form (list below), the pattern across them in **`trends/23`**, a video he sent in `trends/22` with its claims checked, badge ladders of 15 more games in `data/front_page_badges_and_passes_dec25.md`.
+- **5:53 PM, Daniel:** Be Flash For Eggs is short term because you can only add eggs and pets, and Steal An Egg, Steal a Brainrot and Grow a Garden are big because they were first. Tested in **`trends/24`** (6:10 PM). Short: 19 of the 23 I could trace had one before them, but nobody passed a king that was already big by copying it. New things hold people when they change what you do, or when other people are the content.
+- Same time: `data/pattern_41_line_by_line.md` (every game graded, **23 clear** and 5 loose instead of 28), `data/top_revisited_dec25.md` (Roblox's own chart of what people return to: median age 909 days), real first sessions of seven games that were only known from guides.
 - **He cut Grab It, Keep It! at 5:04 PM:** nobody dreams about store goods. The fantasy has to be something players would think about by themselves (having pets, being a superhero, stealing eggs from giants), and it has to be fun while you do it. He hated the bare list of dreams that came after it too.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
@@ -82,8 +84,8 @@ Add files, don't overwrite his. One file, one commit, push at once. Links to eve
 
 ## Next steps
 1. Keep going through "Not done yet", one game at a time, in his own Chrome, same form. Push each. Don't report game by game.
-2. Study a few that died with good numbers, and check them against the six questions at the end of `trends/23`.
+2. Go deep on small games in Top Revisited (Tower Heroes, Project Wheelie, Obakyu Electric Railway, Merge Shop, Heavyweight Fishing): people come back with hardly anybody there. Study a few that died with good numbers, and check them against the six questions at the end of `trends/23`.
 3. When he asks for ideas, start from `trends/23` and his rules below, and read `memory/roblox-concept-graveyard.md` first. Not before.
 
 ## A prompt you can paste into another AI
-> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/23 and trends/22, then five of the files it lists under "Games that have it". Carry on from "Next steps": study only, one front page game at a time, real gameplay from the first second, push a file for each. No ideas until I ask.
+> Read research/market_study_2026-12-25/HANDOFF.md in my claude-brain-backup repo, then trends/23, trends/24 and trends/22, then five of the files it lists under "Games that have it". Carry on from "Next steps": study only, one front page game at a time, real gameplay from the first second, push a file for each. No ideas until I ask.

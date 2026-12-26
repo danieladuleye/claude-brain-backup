@@ -6,6 +6,7 @@
 
 ## Newest (5:45 PM): front page games in depth, no ideas for now
 1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
+   **[trends/24](trends/24_first_of_its_kind_and_what_you_can_add.md)**: does the first of its kind win, what can a game still add, and who really comes back.
 2. **[trends/22](trends/22_why_games_never_take_off.md)**: the video "Why 99% of Roblox Games Never Take Off", with its claims checked. A game that did everything right and is at 3 players.
 3. **41 games in depth** in `games/`, each from the first second of real gameplay. The list is in [HANDOFF.md](HANDOFF.md).
 4. [data/front_page_badges_and_passes](data/front_page_badges_and_passes_dec25.md): badge ladders and prices of 15 more. [trends/21](trends/21_what_players_already_want.md): what the top games are about, counted.
