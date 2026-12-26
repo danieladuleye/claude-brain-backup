@@ -20,9 +20,8 @@
   ```
 - **Why this matters:** Converting `EditableMesh` / `EditableImage` to opaque `DataModelContent` frees the per-session live Editable memory budget immediately while allowing `AssetService:CreateMeshPartAsync` and `Decal.TextureContent` to render crisply in unsaved Studio places with zero upload latency.
 
-### B. `EditableMesh` -> `CreateMeshPartAsync` Pivot Auto-Centering
-- `AssetService:CreateMeshPartAsync` recenters the resulting `MeshPart`'s local origin at the bounding-box center `(minV + maxV) * 0.5` of its vertices, NOT at `(0, 0, 0)`.
-- **Verified fix:** Before baking/destroying the `EditableMesh`, iterate `em:GetVertices()` / `em:GetPosition(vid)` to compute `center = (minV + maxV) * 0.5`, and weld the created `MeshPart` at `CFrame.new(center * scale)`. Multi-part assets (leather shell + piped trim/laces + brass eyelets) then lock together at **0.000 studs** drift on both mirrored sides.
+### B. `EditableMesh` -> `CreateMeshPartAsync` Origin Preservation
+- `AssetService:CreateMeshPartAsync` **preserves the `EditableMesh`'s `(0, 0, 0)` local coordinate origin** inside the generated `MeshPart` — do **NOT** add a bounding-box center offset when welding multi-part `EditableMesh` submeshes (`Glove_LeatherShell`, `Glove_LacesAndTrim`, `Glove_BrassEyelets`), or asymmetric submeshes will double-shift apart! Weld all sibling submeshes at `CFrame.identity` relative to the same bone (`RightHand`/`LeftHand`) for **0.000 studs** lock.
 - **Left/Right mirroring:** Negate `X` on vertices (`rv.X * side`) AND flip triangle winding (`AddTriangle(v0, v2, v1)`) plus face-color order (`{ c0, c2, c1 }`) when `side < 0` so outward face normals never invert.
 - **Outward CCW ring winding & R15 square-forearm clearance:** When sweeping horizontal superellipse rings in `(cos θ, sin θ)` around `+Y` (CW from `+Y`), connect `(r0[j], r1[jn], r0[jn])` and `(r0[j], r1[j], r1[jn])` so `(v1-v0) × (v2-v0)` points **outward** (reversed winding makes the entire glove leather shell invisible from outside via backface culling!). For R15 blocky `1.0 × 1.0` `LowerArm` wrists whose corners sit at `(±0.50, ±0.50)`, a cuff superellipse of `rx = rz = 0.60, p = 6.5` gives `0.60 * cos(45°)^(2/6.5) = 0.539 > 0.50` — 100% zero forearm corner poke-through!
 
