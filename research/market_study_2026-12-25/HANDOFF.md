@@ -15,6 +15,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - **8:47 PM:** three more links to study, done: **`trends/26`** (the most addictive game of every year, with tonight's player counts), **`trends/27`** (why your game has 0 players, every claim checked with Roblox's own page), **`games/hero_city.md`** (CuliRBLX's new game) and his $0 video inside it.
 - **9:05 PM: 76 games in depth.** All graded in `data/pattern_42_to_76_line_by_line.md`: 34 clear yes, 14 hands, 10 people, 6 one round, 5 half, 7 no.
 - **9:03 PM:** he says CuliRBLX could be legit because he owns Hero City, and asks if the research is done. **It is: 84 games. Start with `trends/28_what_84_games_come_to.md`,** one page with everything. `trends/29` is a real 1,000 player dashboard.
+- **9:15 PM:** he says money depends on age and country, and asks what I've decided. Answer: **`trends/30_the_decision_what_kind_of_game.md`**. He was asked if he wants one idea that fits it.
 - **He still hasn't asked for ideas.** Don't pitch until he does. When he does, hold each one against the seven questions at the end of `trends/28` and his cut list first.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
