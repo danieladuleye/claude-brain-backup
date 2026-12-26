@@ -31,3 +31,30 @@ Only ONE game pass, a 49 R$ starter pack. The $350K is all products bought insid
 - Being scammed should be funny and filmable.
 
 Sources: https://roterminal.co/g/10778051662 , https://www.youtube.com/results?search_query=roblox+flip+for+profit+gameplay
+
+---
+# In depth, Dec 25, about 9:00 PM (18.5K playing, 14.3M visits, 84%)
+
+## The fantasy
+**I saw what it was worth and you didn't.**
+
+## A real first session (18 minutes)
+- **0:25** Earl gives him a truck. "Hey, your phone's buzzing." A dirt bike, way too cheap.
+- **0:55** drives along a purple line. "This looks pretty cool."
+- **1:20** rides the bike. **1:30** takes a picture, posts it, sold for more. "Just like that, you made money. That's flipping, partner." **The whole game in 90 seconds.**
+- **2:25** makes an offer. "You're not a negotiator." Pays full price.
+- **3:40** the seller lives far out. "I'm in another world at this point."
+- **6:30** bought at 14, asks 30 something. "Oh my gosh, I'm so rich."
+- **7:05** an offer is taken at once. **"Why'd you agree that quick at my price? Now I'm concerned."** The best line of the video: he's reading a person who isn't there.
+- **10:55** "It feels like my money's not going up." "Having to meet up with them, that's the thing I hate the most."
+- **12:00** now he has to deliver too. "Nah, gang. You're going to wait respectfully."
+- **13:40** "Everybody's going to be after this one. Taking that before anyone."
+- **15:15** always presses "ambitious" now.
+- **17:20** "What if I just bought all of the houses?" "This game is fun, though."
+
+**What that shows:** the thrill is the second between offer and answer. **The driving, which fills most of the time, is what he wants to skip.** He says so five times.
+
+## How the fantasy and the progress fit
+Bigger things to flip: bike, truck, sports car, house. Same act, more zeros, plus your garage. **Grade: yes, and thin.** Peak 36K on Dec 20, half of it five days later.
+
+Sources: https://www.youtube.com/watch?v=_0grvJu3Uoo , https://www.roblox.com/charts
