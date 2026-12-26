@@ -1,6 +1,6 @@
 # Idea scoreboard
 
-## Update, Dec 25 9:42 PM: he asked for one idea
+## Update, Dec 25 9:41 PM: he asked for one idea
 | Idea | Against the seven questions | Weak spot |
 |---|---|---|
 | **Beat a Giant, Get His Power!** (ideas/09, not his pick yet) | 7 of 7, my own judgment | pure boss fight games stay small on Roblox, and it needs a new giant every week |
