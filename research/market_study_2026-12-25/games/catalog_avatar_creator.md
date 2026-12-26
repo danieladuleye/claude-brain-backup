@@ -36,7 +36,7 @@ He made a card of avatar kinds: headless, noob, anime, video game, emo, chibi, m
 - **8:25** "This guy is still making his avatar." Minutes in, still there.
 - **10:50** found the last one. Double bingo.
 
-**What that shows:** the tool is half of it. The other half is the room: a hundred people trying to be somebody in front of each other. He never opened the shop, he looked at people for half an hour.
+**What that shows:** the tool is half of it. The other half is the room: a square full of people trying to be somebody in front of each other. He never opened the shop, he looked at people for half an hour.
 
 ## What grows
 Saved outfits. And a taste. **Grade:** people.

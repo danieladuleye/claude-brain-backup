@@ -39,7 +39,7 @@ Source: https://roterminal.co/g/3183403065
 **What that shows:** slow and stingy on purpose, so each pull stays worth something. Games that hand out the top rarity (Steal An Egg: about one in 20 has a Divine) lose exactly this.
 
 ## It died and came back
-Anime Defenders, a newer one of the same kind, has 3.4 billion visits and **73 players** tonight. Anime Vanguards under its new name 442, Anime Last Stand 10. This one, older than all three, has 65K. It's on Roblox's Top Revisited chart, at 48.
+Anime Defenders, a newer one of the same kind, has 3.4 billion visits and **73 players** tonight. what looks like Anime Vanguards under a new name 442, Anime Last Stand 10. This one, older than all three, has 65K. It's on Roblox's Top Revisited chart, at 48.
 **Reason I can see:** people kept a team they were proud of, so there was something to come back to when the makers returned. (Mine, from one video and the numbers.)
 
 **Grade:** yes. The team is the dream.
