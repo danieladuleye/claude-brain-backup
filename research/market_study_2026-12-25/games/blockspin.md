@@ -7,7 +7,7 @@ In depth, Dec 25, about 9:00 PM.
 | | |
 |---|---|
 | Playing | 19.9K (#86) |
-| Made | Nov 2024, by the makers of LifeTogether's sister studio name (Cinnamon Go!) |
+| Made | Nov 2024, by Cinnamon Go! (LifeTogether is by Cinnamon Software, so probably the same people) |
 | Visits | 1.4B |
 | Likes | 79% of 379K |
 
