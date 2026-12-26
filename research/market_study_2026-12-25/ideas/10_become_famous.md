@@ -1,4 +1,6 @@
-# Become Famous!
+# Become Famous! (DROPPED)
+
+**Daniel, Dec 25, 10:43 PM: "It's not really giving."** He heard the full loop first. No other reason given. Don't bring it back.
 
 Dec 25, 2026, 10:22 PM. **An idea, not Daniel's pick. Nothing is built.** Made the other way round this time: demand first, then the name, then the game (design/10 and design/11).
 

@@ -1,5 +1,10 @@
 # Idea scoreboard
 
+## Update, Dec 25 10:44 PM
+**Become Famous! is dropped** (10:43 PM, "not really giving"). It passed all five title tests, so those tests are not enough. Next: start from real games Daniel would click himself, and change those.
+
+---
+
 ## Update, Dec 25 10:22 PM: made Tizzy's way
 **Beat a Giant, Get His Power! is cut** (9:55 PM, title and fantasy).
 

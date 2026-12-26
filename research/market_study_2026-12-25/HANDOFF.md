@@ -18,6 +18,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - **9:15 PM:** he says money depends on age and country, and asks what I've decided. Answer: **`trends/30_the_decision_what_kind_of_game.md`**. He was asked if he wants one idea that fits it.
 - **9:37 PM: he asked for ONE idea with a clickable title** (not sure about points 1 to 3 of trends/30, doesn't mind). Given: **`ideas/09_beat_a_giant_get_his_power.md`**. Not his pick until he says so. Nothing gets built without his yes.
 - **9:55 PM: he cut the giant idea hard** (title and fantasy) and said to study the top games' own titles, TIZZY RBLX and videos on finding ideas. Done by 10:22 PM: **`design/10`** (Tizzy's method), **`design/11`** (215 real titles counted, and what he likes against what he cuts), `data/titles_215_dec25_night.md`, `data/dreams_180_searched_dec25_night.md`, `games/be_a_boxing_legend.md`. One idea came out of it: **`ideas/10_become_famous.md`**, not his pick until he says so.
+- **10:43 PM: he dropped Become Famous! too** after hearing the loop. No new pitch until he's named real games he'd click; build from those.
 - **Before you pitch anything, use the five title tests at the end of design/11.** The older rule in design/08 (put the action and the prize in the name) is wrong.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
