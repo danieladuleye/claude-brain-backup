@@ -1,6 +1,6 @@
 # What 84 games come to
 
-Dec 25, 2026, 9:15 PM. The end of the front page study Daniel asked for. One page, no ideas in it. Every number is in the game's own file in `games/`. Sorting and wording are mine.
+Dec 25, 2026, 9:11 PM. The end of the front page study Daniel asked for. One page, no ideas in it. Every number is in the game's own file in `games/`. Sorting and wording are mine.
 
 ## 1. What grows is what you came to be
 | Grade | Games of 84 |
@@ -36,11 +36,13 @@ Estimated dollars a month for each person online. Money is RoTerminal's estimate
 |---|---|---|
 | Mechanic Legends | about 3.7K | **54** |
 | Zombie Castle Defense | 2.9K | **48** |
+| Flip for Profit | 9.4K | **39** |
 | Deepwoken | 3.3K | **30** |
 | Golf for Animals | 3K | **29** |
 | Hypershot | 18K | 24 |
 | Shinobi Origins | about 31K | 24 |
 | Storage Hunters | 6.5K | 20 |
+| Thrift Off! | 44K | 14 |
 | Retail Tycoon 2 | 2.8K | 12 |
 | Huss Valley | about 35K | 11 |
 | Squid Game X | 18K | 5 |
@@ -49,12 +51,12 @@ Estimated dollars a month for each person online. Money is RoTerminal's estimate
 | Barber Empire | 10K | 3 |
 | Mouse Hide & Seek | 31K | 3 |
 | Hero City | 862 | 3 |
-| My ASMR Shop | | 2 |
+| My ASMR Shop | 4.7K | 2 |
 | Half Ragdoll | 29K | 1 |
 
-**Between top and bottom it's about fifty times.** The top four all have around 3,000 people. The bottom are mostly laughs you've had after ten minutes. So for a goal of 500 to 5K players, who comes and whether they stay counts for more than how many.
+**Between top and bottom it's about fifty times.** Four of the top five have around 3,000 people. The bottom is jokes you've had after ten minutes and cheap little shops. So for a goal of 500 to 5K players, who comes and whether they stay counts for more than how many.
 
-What the top sells: tools that save you walking, stronger defense, characters and rooms of your own. What the bottom sells: looks for a game you won't open next week.
+Mechanic Legends sells tools that save you walking, the kind a real mechanic would want.
 
 ## 6. First isn't what wins
 19 of 23 big games had an older one before them. They were the first **good** one. But no copy of a game that was still awake has passed it.

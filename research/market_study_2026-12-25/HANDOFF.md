@@ -1,6 +1,6 @@
 # Handoff: read this first if you're taking over
 
-Written Dec 25 2026, updated 9:05 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
+Written Dec 25 2026, updated 9:15 PM Calgary. Everything here is a note from another AI. Check anything that can change (player counts, prices) before you lean on it.
 
 ## The job
 Daniel is a solo Roblox developer. He wants **his next game idea**: one he can build alone, that people can't stop playing and that earns. He doesn't want generic advice. He wants each game studied on its own, with real numbers, and every finding pushed here.
@@ -14,6 +14,8 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - **8:43 PM:** he sent "If I Started Roblox Dev Again in 2027" and asked if the man is making it up. Answer in **`trends/25`**: mostly true, he leaves out his own ads, the $50,000 can't be checked.
 - **8:47 PM:** three more links to study, done: **`trends/26`** (the most addictive game of every year, with tonight's player counts), **`trends/27`** (why your game has 0 players, every claim checked with Roblox's own page), **`games/hero_city.md`** (CuliRBLX's new game) and his $0 video inside it.
 - **9:05 PM: 76 games in depth.** All graded in `data/pattern_42_to_76_line_by_line.md`: 34 clear yes, 14 hands, 10 people, 6 one round, 5 half, 7 no.
+- **9:03 PM:** he says CuliRBLX could be legit because he owns Hero City, and asks if the research is done. **It is: 84 games. Start with `trends/28_what_84_games_come_to.md`,** one page with everything. `trends/29` is a real 1,000 player dashboard.
+- **He still hasn't asked for ideas.** Don't pitch until he does. When he does, hold each one against the seven questions at the end of `trends/28` and his cut list first.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
 ### The in depth form (use it for every new game)
@@ -22,10 +24,10 @@ The fantasy, title and picture, the first minutes with timestamps from a real vi
 ### Games that have it
 steal_an_egg, anime_pixel_legends, chop_a_tree_and_grow_an_egg, blox_fruits, steal_a_brainrot, adopt_me, fisch, bee_swarm_simulator, murder_mystery_2, 99_nights_in_the_forest, dandys_world, snipe_for_animals, rivals, thrift_off, road_to_area_51, throw_an_egg_into_space, grow_a_garden, roburbia, hyper_realistic_ragdoll, dress_to_impress, pet_simulator_99, horror_stories, ride_storm, sneaky_thief, patrol_sim, practical_basketball, volleyball_legends, superhero_sim, brookhaven_rp, the_bleak, strongest_battlegrounds, jujutsu_shenanigans, forsaken, build_a_bakery, driving_empire, creatures_of_sonaria, steal_an_anime_pack, fish_it, untitled_monkey_game, dead_rails, toilet_tower_defense
 
-**Added in the evening:** evade, flee_the_facility, berry_avenue, bedwars, tower_defense_simulator, sols_rng, dont_trust_your_friends, murderers_vs_sheriffs, catalog_avatar_creator, anime_adventures, goof, huss_valley, thats_not_auntie, shinobi_origins, attack_on_titan_revolution, violence_district, stand_out, lifetogether_rp, mouse_horror, heavyweight_fishing, azure_latch, bloodlines, merge_shop, hero_city, raise_a_floppa, native_southerner, fling_things_and_people, voxel_wars, illegal_soccer, build_an_ai, reverse_tower_defense, mukbang_game_and_lane, flip_for_profit, blockspin, natural_disaster_survival (76 in all)
+**Added in the evening:** evade, flee_the_facility, berry_avenue, bedwars, tower_defense_simulator, sols_rng, dont_trust_your_friends, murderers_vs_sheriffs, catalog_avatar_creator, anime_adventures, goof, huss_valley, thats_not_auntie, shinobi_origins, attack_on_titan_revolution, violence_district, stand_out, lifetogether_rp, mouse_horror, heavyweight_fishing, azure_latch, bloodlines, merge_shop, hero_city, raise_a_floppa, native_southerner, fling_things_and_people, voxel_wars, illegal_soccer, build_an_ai, reverse_tower_defense, mukbang_game_and_lane, flip_for_profit, blockspin, natural_disaster_survival, ragdoll_soccer, hypershot, deepwoken, retail_tycoon_2, squid_game_x, mouse_hide_and_seek, crash_down_a_hill, half_ragdoll (84 in all)
 
 ### Not done yet, next in line
-Ragdoll Soccer, Half Ragdoll, Mouse Hide & Seek, Squid Game X, Hypershot, One Tap, My Avatar!, Crash Down a Hill, Deepwoken, Moped Drag, The Last Train, Lethal Ape Experience, 13 Days to Escape, Siren: INVASION, Animal Hospital, Clean a Pool. Retail Tycoon 2 too (the only other A in `trends/26` that lets you do it your own way). And more dead games: they teach the most.
+Only if he asks for more: One Tap, My Avatar!, Moped Drag, The Last Train, Lethal Ape Experience, 13 Days to Escape, Siren: INVASION, Animal Hospital, Clean a Pool, and more dead games, which teach the most.
 
 ## Earlier the same day
 - **5 PM:** he cut Fly Your House! and Stop Time! at 4:20 PM. Titles have to say what you do and what you get. New study: `design/08` (titles and first minutes, watched), `design/09` (lessons counted), `trends/18` (makers with real dashboards, the bar to beat), `trends/19` (why obvious ideas are flooded, and where to look). `ideas/08_grab_it_keep_it.md` was cut at 5:04 PM.

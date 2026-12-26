@@ -84,4 +84,18 @@ Young games always sit high, because everybody is new. So compare games of the s
 4. **A game can be loved and still empty out when it ends:** Raise a Floppa, That's Not Auntie.
 5. **One idea turned around gets the click:** you're the wave, football without rules, the walls fall, the wrong stand. All four took one piece of something big and changed the wish.
 
+## Eight more, 9:11 PM, 84 in all
+| # | Game | "I'm the one who..." | What grows | Grade |
+|---|---|---|---|---|
+| 77 | Ragdoll Soccer | scored and looked ridiculous | touch, division | Hands |
+| 78 | Hypershot | nothing can stop | aim, abilities | Hands |
+| 79 | Half Ragdoll | wins with a body that won't listen | steering | Hands |
+| 80 | Deepwoken | became someone, and can lose them | the character | Yes |
+| 81 | Retail Tycoon 2 | drew that whole store | the store | Yes |
+| 82 | Crash Down a Hill | crashed hardest | cars, distance | Yes |
+| 83 | Squid Game X | would have made it | one run | One round |
+| 84 | Mouse Hide & Seek | the cat can't find | one round, your tunnels | One round |
+
+All 84: yes 37, hands 17, people 10, one round 8, half 5, no 7.
+
 Sources: each game's own file in `games/`. Badges and players: https://www.roblox.com/charts

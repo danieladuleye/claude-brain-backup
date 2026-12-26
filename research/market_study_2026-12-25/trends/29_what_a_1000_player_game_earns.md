@@ -1,6 +1,6 @@
 # What a 1,000 player game earns, from a real dashboard
 
-Dec 25, 2026, 9:15 PM. The video "How Much My 1,000 CCU GAME MADE", put up today. A small maker opens the dashboard of a game that had about 800 people on and 1,300 at its best. He never says the money out loud, he calls it "quite bad".
+Dec 25, 2026, 9:11 PM. The video "How Much My 1,000 CCU GAME MADE", put up today. A small maker opens the dashboard of a game that had about 800 people on and 1,300 at its best. He never says the money out loud, he calls it "quite bad".
 
 ## What he shows
 | | |

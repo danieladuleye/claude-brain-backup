@@ -4,11 +4,12 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (5:45 PM): front page games in depth, no ideas for now
+## Newest (9:15 PM): front page games in depth, no ideas for now
+**Read this one first: [trends/28](trends/28_what_84_games_come_to.md), what 84 games come to, on one page.** Then [trends/29](trends/29_what_a_1000_player_game_earns.md), a real 1,000 player dashboard.
 1. **[trends/23](trends/23_the_pattern_in_front_page_games.md)**: the pattern. How the fantasy and the progress hold each other up in 41 games, and the 13 that break it.
    **[trends/24](trends/24_first_of_its_kind_and_what_you_can_add.md)**: does the first of its kind win, what can a game still add, and who really comes back.
 2. **[trends/22](trends/22_why_games_never_take_off.md)**: the video "Why 99% of Roblox Games Never Take Off", with its claims checked. A game that did everything right and is at 3 players.
-3. **76 games in depth** in `games/`, each from the first second of real gameplay. The list is in [HANDOFF.md](HANDOFF.md).
+3. **84 games in depth** in `games/`, each from the first second of real gameplay. The list is in [HANDOFF.md](HANDOFF.md).
    Graded one by one: [games 1 to 41](data/pattern_41_line_by_line.md) and [games 42 to 76, with the count of all](data/pattern_42_to_76_line_by_line.md). Videos Daniel sent, checked: [starting over in 2027](trends/25_is_culi_right_starting_over_2027.md), [most addictive game of every year](trends/26_most_addictive_game_of_every_year.md), [0 players](trends/27_why_your_game_has_0_players_checked.md).
 4. [data/front_page_badges_and_passes](data/front_page_badges_and_passes_dec25.md): badge ladders and prices of 15 more. [trends/21](trends/21_what_players_already_want.md): what the top games are about, counted.
 
