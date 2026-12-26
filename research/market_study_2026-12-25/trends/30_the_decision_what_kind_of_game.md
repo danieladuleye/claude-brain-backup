@@ -1,6 +1,6 @@
 # The decision: what kind of game
 
-Dec 25, 2026, 9:17 PM. Daniel, 9:15 PM: *"Monetization depends on the demographic... So what's all your research come to? What have you decided?"* This is the kind of game, not an idea. He hasn't asked for an idea yet.
+Dec 25, 2026, 9:16 PM. Daniel, 9:15 PM: *"Monetization depends on the demographic... So what's all your research come to? What have you decided?"* This is the kind of game, not an idea. He hasn't asked for an idea yet.
 
 ## Is he right about who pays?
 **Yes, mostly.**
