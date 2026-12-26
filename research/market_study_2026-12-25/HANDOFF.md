@@ -16,7 +16,7 @@ Daniel is a solo Roblox developer. He wants **his next game idea**: one he can b
 - **9:05 PM: 76 games in depth.** All graded in `data/pattern_42_to_76_line_by_line.md`: 34 clear yes, 14 hands, 10 people, 6 one round, 5 half, 7 no.
 - **9:03 PM:** he says CuliRBLX could be legit because he owns Hero City, and asks if the research is done. **It is: 84 games. Start with `trends/28_what_84_games_come_to.md`,** one page with everything. `trends/29` is a real 1,000 player dashboard.
 - **9:15 PM:** he says money depends on age and country, and asks what I've decided. Answer: **`trends/30_the_decision_what_kind_of_game.md`**. He was asked if he wants one idea that fits it.
-- **He still hasn't asked for ideas.** Don't pitch until he does. When he does, hold each one against the seven questions at the end of `trends/28` and his cut list first.
+- **9:37 PM: he asked for ONE idea with a clickable title** (not sure about points 1 to 3 of trends/30, doesn't mind). Given: **`ideas/09_beat_a_giant_get_his_power.md`**. Not his pick until he says so. Nothing gets built without his yes.
 - He also said (5:31 PM): "obviously I won't tell you everything you need to know. As a game designer you need to know everything yourself." So don't ask him what to study.
 
 ### The in depth form (use it for every new game)

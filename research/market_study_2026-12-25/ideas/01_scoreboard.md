@@ -1,5 +1,12 @@
 # Idea scoreboard
 
+## Update, Dec 25 9:42 PM: he asked for one idea
+| Idea | Against the seven questions | Weak spot |
+|---|---|---|
+| **Beat a Giant, Get His Power!** (ideas/09, not his pick yet) | 7 of 7, my own judgment | pure boss fight games stay small on Roblox, and it needs a new giant every week |
+
+---
+
 ## Update, Dec 25 5:11 PM: ideas are paused
 **Grab It, Keep It! is cut** (5:04 PM): "your fantasies are not something people would think about." The bare list of dreams after it was no better. Until Daniel asks again this board stays closed and the work is studying front page games (`trends/23`).
 
