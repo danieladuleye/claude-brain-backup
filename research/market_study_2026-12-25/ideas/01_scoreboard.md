@@ -3,7 +3,7 @@
 ## Update, Dec 26 12:20 AM: the first one he likes
 **My Boxing Empire** (11:44 PM: "I actually fuck with this"). Two full design documents and my pick are in `gdd/`. He likes the kind of game, he hasn't said yes to building.
 
-**12:55 AM, after more research:** version 1 still, with floppy knockouts as the picture and a punch book. Its open risk: boxing by itself doesn't chart in the US, UK or Canada (`trends/32`).
+**12:52 AM, after more research:** version 1 still, with floppy knockouts as the picture and a punch book. Its open risk: boxing by itself doesn't chart in the US, UK or Canada (`trends/32`).
 
 | Version | Good | Weak spot |
 |---|---|---|

@@ -7,7 +7,7 @@ Dec 26, 2026. Daniel asked for my opinion after both documents. This is an opini
 
 **Say it in one line:** you're the main event in your own arena, and the people you beat or find become your team.
 
-**Checked again at 12:55 AM after more research: the pick stands.** What changed is how the knockout looks, not which game. Serious boxing doesn't chart in the US, UK or Canada, floppy funny punching does, and a place of your own does. See `trends/32`, and the five changes on top of `gdd/01`.
+**Checked again at 12:52 AM after more research: the pick stands.** What changed is how the knockout looks, not which game. Serious boxing doesn't chart in the US, UK or Canada, floppy funny punching does, and a place of your own does. See `trends/32`, and the five changes on top of `gdd/01`.
 
 ## Side by side
 | | 1. You're the fighter | 2. You sign the fighters |

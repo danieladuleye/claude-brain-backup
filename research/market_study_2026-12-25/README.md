@@ -4,7 +4,7 @@
 
 **Taking over from another AI? Read [HANDOFF.md](HANDOFF.md) first.**
 
-## Newest (Dec 26, 12:55 AM): what the best ones do
+## Newest (Dec 26, 12:52 AM): what the best ones do
 - **[design/13](design/13_what_makes_a_punch_feel_good.md)**: what makes a punch feel good, measured frame by frame. **[design/14](design/14_action_plus_business_done_right.md)**: games that mix action with a business. **[design/15](design/15_opponents_that_teach.md)**: opponents that teach, from Punch-Out.
 - **[trends/32](trends/32_would_us_uk_canada_click_it.md)**: would the US, UK and Canada click it, and the name check. **[untitled boxing game](games/untitled_boxing_game.md)**, studied.
 

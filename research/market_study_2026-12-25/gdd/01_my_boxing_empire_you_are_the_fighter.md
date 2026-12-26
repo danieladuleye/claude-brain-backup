@@ -4,7 +4,7 @@
 
 Dec 26, 2026. Written so you can put it next to document 2, same sections in the same order. Nothing is built. Numbers for prices and time come from a small simulation (`scripts/boxing_economy_sim.py`) and are a first guess to change after real players.
 
-## Changed after more research (Dec 26, 12:55 AM)
+## Changed after more research (Dec 26, 12:52 AM)
 Five changes. Where they differ from the text further down, these win.
 1. **Knockouts are floppy and funny.** The last punch turns him into a ragdoll and he flies out of the ring into the front row. That's what US, UK and Canadian players click and pay for (`trends/32`). It's the best moment, not the theme, and "ragdoll" stays out of the title.
 2. **The first picture is that moment:** a guy in mid air over the front row, popcorn flying, your name in lights above. Not a man with a belt, five other games have that one.
