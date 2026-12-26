@@ -1,5 +1,14 @@
 # Idea scoreboard
 
+## Update, Dec 25 11:20 PM: built from games Daniel would click
+11:05 PM, Daniel: My Mall Empire "maybe if you do it right", Be a Boxing Legend maybe. Throw for X games are Steal An Egg again and older players don't play them. Build an Army is taken. Not sure about Sneaky Thief.
+
+| Idea | From | Weak spot |
+|---|---|---|
+| **My Boxing Empire** (ideas/11, not his pick yet) | My Mall Empire + Be a Boxing Legend | the fight must feel good, tycoons fall fast |
+
+---
+
 ## Update, Dec 25 10:44 PM
 **Become Famous! is dropped** (10:43 PM, "not really giving"). It passed all five title tests, so those tests are not enough. Next: start from real games Daniel would click himself, and change those.
 

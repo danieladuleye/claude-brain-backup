@@ -44,7 +44,7 @@ Then the next name is already on the poster by the door, and he's talking about 
 Ring and arena styles, walkouts, knockout effects, fireworks, a jet to the fight, double tickets, one more spot for a fighter. Two games next door already sell exactly these for 49 to 2,499.
 
 ## How to keep it fresh
-A new named champion every week with his own trick. A new city every month. A live title night where I'd let the whole server watch one ring.
+A new named champion every week with his own trick. A new city every month. A live title night where the whole server watches one ring.
 
 ## Can Daniel build it alone
 - Small map: one lot that changes five times. Rings, seats and stands are simple.
