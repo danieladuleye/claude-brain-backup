@@ -81,6 +81,7 @@ Using HANDBOOK.md section 10, write my funnel steps for this first session and p
 | `BEST_RUN_GAMES.md` | How ten well run games plan their updates, one by one |
 | `MY_BOXING_EMPIRE_FIRST_MONTH.md` | Week by week plan, only for if you decide to build it |
 | `SOURCES_AND_LIMITS.md` | Which numbers are solid and which aren't |
+| `SPONSORING_TIPS.md` | Another developer's do's and don'ts for launching and running ads, checked point by point. **Running ads? Upload it together with the handbook** |
 | `TEST_LOG.md` | How the handbook was tested and what was fixed |
 
 **This repo is public.** Don't put your dashboard screenshots or numbers in it.
