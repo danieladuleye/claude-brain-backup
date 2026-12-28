@@ -1,0 +1,97 @@
+# Roblox Video Study: Idea Selection, Retention Locks & Post-Mortems (2026-12-28)
+
+Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + full transcripts/captions). Five are recent Roblox dev videos (published Dec 25–27, 2026); one (`qUrW3j5SIDU`) is an unrelated 32s 2011 NBA clip.
+
+---
+
+## Cross-Video Patterns (What Actually Matters Right Now)
+
+1. **The 28-Day / 60-Minute Algorithm Reality:** Multiple creators independently cite Roblox's shift from 7-day to **28-day** Home Recommendation evaluation (`ectPUb8lTAM` shows the June 15 Roblox staff post; `uBD4E_K6bLI` details the **60-minute/day cap**). One 5-hour binge = 60 min credit; 20 min/day × 7 days = 140 min credit. Thin 2-week clones die when the 28-day window catches up.
+2. **Paid Ads Don't Fix or Rank a Weak Loop:** `zv-OxF93v4I` (16% organic CTR, 2% D1, 2,170 R$ in 57 days) and `ectPUb8lTAM` (~100K R$ spent, 0 CCU in 3 weeks) both proved that buying traffic only exposes retention leaks faster—and Roblox docs state ad-sourced sessions don't count toward organic homepage ranking.
+3. **First-Minute Bounce Is the #1 Kill Switch:** `zv-OxF93v4I` lost 47% before round start due to a menu + "How to Play" card + 20–30s lobby wait, and lost 94% on *30 Nights* by making horror players chop a tree first ("homework"). `uBD4E_K6bLI` gives the exact diagnostic: `Analytics > Engagement > New User First Session Retention` → find the cliff timestamp → join with a timer and look at your screen at that exact second.
+4. **Boilerplate Simulator Features Don't Save Flops:** `3GxoUit57xc` audited 313 hits vs. 73 "finished-looking flops" (store + full description + 3+ thumbnails, <1K visits) launched Sep–Dec 2026: **58% of finished-looking flops** advertised ≥2 of `{rebirths, rare pets, daily rewards, codes}` vs. only **26% of hits**.
+5. **Test Ugly, Fast, and Before Polishing:** Both `ktgRrYOW7-A` (1 map, gray blocks, 1 weekend) and `3GxoUit57xc` (1 boat, 1 rod, 1 titan) hammer the same rule: watch 5 friends play silently; if they don't ask to play again, drop it.
+
+---
+
+## 1. Konner — "How to Find a VIRAL Roblox Game Idea" (`ktgRrYOW7-A`)
+- **Meta:** 6m50s | Posted 2026-12-27 | 9,737 views, 173 likes, 33 comments | 54 cuts (avg 7.5s)
+- **URL:** https://www.youtube.com/watch?v=ktgRrYOW7-A
+- **Format & Build:** 1920x1080 gameplay B-roll (school bus obby, surf, FPS, subway boxing, rally), glassmorphic floating step cards (`Step 2 of 7`–`Step 7 of 7`), bottom-center white outlined captions.
+- **Core Framework (7 Steps):**
+  1. **Filter by age & CCU, not total visits:** Target **<30 days old** and **>10,000 CCU** (e.g., *Last Warzone*: <1M visits, 16k CCU, 11d old vs. 7-year-old *Blox Fruits*).
+  2. **Count the wave:** Group rising hits. 20+ games = too late (cites 22 ragdoll/crash games); 2–3 growing games = sweet spot (*Thrift Off* 26d / 69k CCU; *Flip for Profit* 15k CCU).
+  3. **Look outside Roblox:** Mobile ad runners (*Last Warzone*), TikTok challenges (*Bomb Chip* 310M visits), viral gross videos (*PorePop!* 11d / 10k CCU), Steam/YouTuber comments ("where can I play this? I don't have a PC"), browser games. Never copy names, characters, or maps.
+  4. **Change ONE thing (obvious in the title):** Play the reference for 2 hours (not 5 min), mine complaints/un-updated hits (*Break In* ~1.5k–2k CCU, un-updated >3 yrs), and twist 1 mechanic (*Reverse TD* 24d / 28k CCU). If you need 5 changes, drop it.
+  5. **Picture first:** Make thumbnails for your top 3 ideas before opening Studio; send to friends with zero context and ask which they'd click.
+  6. **Roblox Search Bar autocomplete:** Type your keyword without pressing enter to verify search demand + weak competition.
+  7. **Build the ugly one in a weekend:** 1 map, gray blocks, core fun only. Watch 5 people play silently.
+- **Live Example Pitched:** *Cursed Pawn Shop* (combines *Thrift Off* / *Flip for Profit* appraisal wave + "1 item is cursed" horror twist; "pawn shop" autocompletes on Roblox search, top existing game ~90 CCU; MVP = 1 room, 1 counter, 10 items).
+- **Claims / Sponsor Check:**
+  - **Sponsored by ForgeGUI (`forgegui.com`)** at 3:52–4:25 (shown generating icons, shop UI, and 3D models via Claude integration). Treat tool claims as sponsored.
+  - Intro hook ("over 1 million Roblox games made on one Saturday this month") is unverified hyperbole.
+
+---
+
+## 2. sirjam — "Making Money On Roblox Is So Easy" (`zv-OxF93v4I`)
+- **Meta:** 23m09s | Posted 2026-12-25 | 12,644 views, 295 likes, 132 comments | 295 cuts (avg 4.7s)
+- **URL:** https://www.youtube.com/watch?v=zv-OxF93v4I
+- **Format & Build:** 1920x1080 docu-storytelling with Roblox avatar skits, Discord/Claude chat overlays, Creator Dashboard screenshots, and sarcastic pacing.
+- **Case Study (*It Hears You*):**
+  - Built with Claude + Obsidian. Cites Roblox saying >80% of top 100 games used AI in Oct (unverified stat in transcript; treat as his claim).
+  - **Funnel Metrics:** **16% homepage CTR** (his prior max was 3–4%), but **47%** never started a round (menu + "How to Play" card + 20–30s lobby wait), **50%** left within 2 minutes, **13%→15%** round completion, **2% D1 retention**.
+  - **Money:** ~$32.55 initial ads for 1,830 sessions (<2¢/play); ~$117 on *It Hears You*, ~$300 total across flops (*Toss a Pizza*, *Snow Day*, *Infection Wars*, *Minigame Battlegrounds*, *30 Nights*). Earned **2,170 Robux in 57 days** (vs. 30,000 Robux DevEx minimum).
+  - **Key Fixes & Lessons:**
+    - *Ads don't feed the homepage algo:* Roblox docs confirm homepage ranking only counts organic homepage clicks.
+    - *Lobby wait killer:* Letting players skip the wait and possess an active bot raised round starts from **53% → ~70%**.
+    - *Core loop > cosmetic tweaks:* 2 months of menu/tutorial/monster tweaks moved round completion 13% → 15%. Rebuilding from scratch in 16 hours (blind sound-only monster inspired by *Blind but Dangerous*, no menu/Play button, ~10s to hiding) jumped completion **15% → 36%** (though round length shrank from 8–10m to 2.5m; 5-min survival stayed ~20–22%).
+    - *Homework-in-horror trap:* *30 Nights* opened with chopping a tree; **94% left without touching it**.
+
+---
+
+## 3. CCU Dev — "How to Make Players NEVER Leave Your Roblox Game" (`uBD4E_K6bLI`)
+- **Meta:** 7m04s | Posted 2026-12-26 | 3,564 views, 122 likes, 20 comments | 41 cuts (avg 10.1s)
+- **URL:** https://www.youtube.com/watch?v=uBD4E_K6bLI
+- **Format & Build:** Clean white-background motion graphics + Roblox docs screenshots + gameplay clips + bold pill captions.
+- **The 5 Retention Locks:**
+  1. **First Minute (Bounce Rate):** Check `Analytics > Engagement > New User First Session Retention`. Find the cliff timestamp, join your game with a timer, and inspect that exact second. Kill walls of text, delay shop popups, and point at **ONE** thing.
+  2. **Minute Five ("Always Almost Done"):** Fast early levels; put the next reward visibly in the world (not menus); **never let two progress bars finish at the same time** (when one fills, another should already be halfway).
+  3. **End of Session ("Other People" + Co-play):** Unsolvable games use other players (PvP, trading, racing, co-op). Roblox tracks **Intentional co-play days per user**. **Make private servers free** and add 1 mechanic that's easier/funnier with 2 players.
+  4. **Tomorrow (The 60-Minute Rule):** Roblox caps recommendation playtime credit at **60 min/player/day** and tracks unique return days up to **Day 28**. Build offline progress (*Grow a Garden*, 8h egg, morning shop) + personal ownership (built base, named pet, 1 empty collection slot). Never punish missed days.
+  5. **Next Week (Endgame Pacing + Events):** Avoid "Auto Roll" / idle-skip that lets players cap out in 3 hours. Ask your top player how long maxing out takes, and ship new content *before* they hit it. Cadence: small update every 2–4 weeks, big update every 2–3 months. Use **Creator Dashboard Events ("Notify Me")** on a fixed weekly day.
+- **Triage Rule:** Always fix the **earliest** broken lock first.
+
+---
+
+## 4. Paid Lab — "How to Pick a Roblox Game Idea That Can Make Money" (`3GxoUit57xc`)
+- **Meta:** 7m18s | Posted 2026-12-26 | 4,347 views, 49 likes, 16 comments | 96 cuts (avg 4.5s)
+- **URL:** https://www.youtube.com/watch?v=3GxoUit57xc
+- **Format & Build:** High-polish data-journalism style with custom concept renders, RoWatcher charts, and transparent methodology notes in both on-screen lower-thirds and description.
+- **4 Free Checks (tested on "Mythical Fishing / Titan Fish / Multiple Worlds"):**
+  1. **The Click:** 3-second rough-sketch test with a friend + homepage side-by-side comparison. (In 100+ fishing games, *River Hunter* stood out via Thai riverside town theme → 24M+ visits).
+  2. **The First Minute:** Put the best part inside the first 60s (*Cast for Sea Monsters* hid Titans behind a 40-min timer; *Titan Fishing* put a boss fish at Level 1).
+  3. **Day Two:** *"They'll come back tomorrow to ___"* cannot be *"get more coins"*. (*Titan Fishing* peaked 79,652 CCU in Mar 2026 → ~50 CCU due to stopped updates + 32h rod grind / 67M Island 8 wall; *Heavyweight Fishing* peaked 27,652 CCU in Oct → ~5,400 30d avg because each Titan has a distinct fight mechanic).
+  4. **The Cheap Test:** Test first, build second (1 boat + 1 rod + 1 titan in gray blocks). Cites Cole (*Hide or OOF!*, $45K/mo from a 2-week build after a 3-year / $300K failure).
+- **Original Dataset (Sep 11 – Dec 9, 2026 launches):**
+  - 313 hits (15M+ visits) vs. 73 finished-looking flops (<1,000 visits despite store, full description, 3+ thumbnails) and 285 total flops.
+  - Pages advertising ≥2 of `{rebirths, rare pets, daily rewards, codes}`: **26%** of hits vs. **58%** of finished-looking flops (36% of all flops).
+
+---
+
+## 5. Aproxis — "I Wasted 100K Robux on my Roblox Game, Don't Make My Mistake" (`ectPUb8lTAM`)
+- **Meta:** 4m08s | Posted 2026-12-26 | 7,431 views, 91 likes, 23 comments | 81 cuts (avg 3.0s)
+- **URL:** https://www.youtube.com/watch?v=ectPUb8lTAM
+- **Format & Build:** Fast-paced (3.0s avg shot) human-narrated/edited post-mortem over *+1 Crossing Road* gameplay + Creator Analytics screenshots.
+- **What Happened:**
+  - Built *+1 Crossing Road* (+1 Speed/Keyboard Escape clone with moving cars) in 1 month (late Sep – early Nov), ~3–5% AI (hard scripts only).
+  - Spent **50K Robux** to unlock all-ages access (bypassing 215 age-verified users) + ~50K Robux on ads (1 week). One thumbnail hit 2.3%–2.7% CTR and got homepage impressions, then **died to 0 CCU in 3 weeks**.
+  - **Analytics Snapshot (from video):** Avg playtime **9.5 min** (35th pct), D1 **6.91%** (42nd pct), D7 **0.00%** (24th pct), Payer conversion **0.46%** (48th pct), ARPPU **22.6** (12th pct).
+- **3 Lessons:**
+  1. **Pick ideas with update runway for the 28-day algo** (cites June 15 Roblox staff post shifting Home Recommendations from 7d → 28d; thin clone died at day 14).
+  2. **Fix each stat separately** (monetization → limited packs/passes; playtime → new mechanics; D7 → daily rewards/events).
+  3. **Plan ≥2 weeks of simple updates before launch** and time ads with each update (his single update—2 random treadmills + night 2x speed—had no tomorrow hook).
+
+---
+
+## 6. Off-Topic Clip (`qUrW3j5SIDU`)
+- **KillaExclusive — "Kobe Bryant Calls A Ref..."** (32s, posted 2011-04-13): 2011 TMZ NBA clip of Kobe Bryant getting a technical foul. Unrelated to Roblox development; excluded from takeaways.
