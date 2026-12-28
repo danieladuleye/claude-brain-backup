@@ -95,3 +95,19 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
 
 ## 6. Off-Topic Clip (`qUrW3j5SIDU`)
 - **KillaExclusive — "Kobe Bryant Calls A Ref..."** (32s, posted 2011-04-13): 2011 TMZ NBA clip of Kobe Bryant getting a technical foul. Unrelated to Roblox development; excluded from takeaways.
+
+---
+
+## 7. Konner — "How to FORCE Players to Spend in your Roblox Game" (`jF8lM9PrSBk`)
+- **Meta:** 7m28s (448s) | Roblox Monetization & Shop Design
+- **URL:** https://www.youtube.com/watch?v=jF8lM9PrSBk
+- **Format & Build:** 1920x1080 gameplay B-roll (bus obby, surf, soccer, FPS, rally, jet) + glassmorphic UI cards + custom Roblox illustrations (Cornell mug, delivery truck).
+- **Monetization Framework:**
+  1. **Playtime drives spend:** Cites GameAnalytics data—paying players spend ~48¢/day in <3-min avg playtime games vs. >$2/day in 25+ min games (>4x). His own ad for *Copy Lip Bar* got 26,000+ plays and only **690 Robux** (<$3) due to low playtime.
+  2. **Separate Conversion Rate vs. ARPPU:** Low conversion = poor visibility or unappealing items; low ARPPU = players buy once and hit a ceiling.
+  3. **Endowment Effect ("Try for 3 minutes"):** Cites the Cornell mug study ($3 unowned vs. $7 owned). Put the best item in the world (e.g., golden truck in a garage on the first delivery route), lend it for **3 minutes with a visible timer**, then prompt to buy when it reverts to the rusty default.
+  4. **Repeatable Dev Products + Server-Wide Boosts:** Don't rely only on one-time Game Passes. Add repeatable dev products (revives, coins, boosts)—especially **server-wide boosts** (e.g., *Rush Hour*: 2x pay for the whole server for 10 min) that broadcast the buyer's name.
+  5. **Price Anchoring + Manage Pricing:** Cites Williams-Sonoma ($279 bread maker doubled sales after adding a $429 anchor). Place an 800–900 R$ item next to a 200–250 R$ target item. Turn on Roblox **Manage Pricing** (price testing + regional pricing).
+  6. **Timing, Discovery & Trust:** Show the starter pack **after Round 1** (not on join); don't re-popup on every death. Toggle **"Listed"** on developer products so Roblox can surface them in search. Never use fake resetting countdown timers; show real odds on random rewards.
+  7. **3-Step Shop Funnel:** Track `Open Shop → Click Item → Buy Item` in Roblox Analytics Funnels to isolate visibility vs. appeal vs. price.
+- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 2:59–3:36 (shown generating matching shop UI, icons, and 3D models). Treat tool claims as sponsored.
