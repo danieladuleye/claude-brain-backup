@@ -20,6 +20,8 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 ## Recent Research Highlights
 
 - **`research/video_study_2026-12-28/MASTER_PLAYBOOK_2027.md`** — Unified 2027 execution playbook synthesizing all 190+ studied videos, 2026+ Roblox platform shifts (Server Authority, Audio API, Regional Pricing, PTR/Bounce), Steam Next Fest benchmarks, and `@gognaa` 20 mechanics.
+- **`research/video_study_2026-12-28/INDIE_ENGINE_AND_LAUNCH_2027.md`** — Godot 4 vs. Unity 6 vs. UE5 decision matrix, Steam Next Fest wishlist/demo benchmarks, and trailer first-5-seconds rules.
+- **`research/video_study_2026-12-28/SHADER_VFX_ANIMATION_2027.md`** — Single-hit Game Feel timeline (Trauma `T^2`, Hitstop, Squash & Stretch), GPU shader primitives (Hit Flash, Fresnel, Dissolve), Roblox 5-layer VFX, and audio layering.
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
 - **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
