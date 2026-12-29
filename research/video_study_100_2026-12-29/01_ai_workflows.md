@@ -100,3 +100,47 @@
 - this JSON configuration option. Click on this copy button to copy the code to your clipboard. That's all you have to
 - MCP server to open code and paste the code you copied from Roblox Studio earlier. It will go ahead and do the job
 
+## 16. feri — How to make a combat skill with ai in roblox studio! (`5vwyGY_SI50`)
+- **Duration:** 11m57s | **URL:** https://www.youtube.com/watch?v=5vwyGY_SI50
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 17. Dev Total — Professional Roblox Game Development with Rojo + Visual Studio Code + Git Version Control (`0K-5sifYhxs`)
+- **Duration:** 28m05s | **URL:** https://www.youtube.com/watch?v=0K-5sifYhxs
+- welcome to death total in this video I'm going to teach you how to code like a pro using Rojo and visual studio code
+- to do that press Ctrl shift p type in Rojo click open menu
+- code and it will update Roblox studio so let's go back to vs code let's go to a client file hello world from client
+- your command and you can say commit okay so now it's been commit to a specific Branch you can create multiple different
+- path that I painted and then there's also some little um spheres that are being placed just to
+
+## 18. MonzterDEV — You NEED To Use Github on Roblox Projects! (`3jpK1xZ5iBM`)
+- **Duration:** 11m22s | **URL:** https://www.youtube.com/watch?v=3jpK1xZ5iBM
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 19. RoBuilder — I Made 4 Roblox Games in 12 Hours with This AI.. (`CqURW0YPo4A`)
+- **Duration:** 14m04s | **URL:** https://www.youtube.com/watch?v=CqURW0YPo4A
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 20. SmartyRBX — The Real Way to Vibe Code a Roblox Game (`da-wHJpNhBo`)
+- **Duration:** 9m49s | **URL:** https://www.youtube.com/watch?v=da-wHJpNhBo
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 21. Amex — Doom In Roblox Studio (Open Source) (`ieGNGDseQpQ`)
+- **Duration:** 1m55s | **URL:** https://www.youtube.com/watch?v=ieGNGDseQpQ
+- guys the port of Doom into Roblox Studio. Let's start the game.
+- first um uh server the first place done. I
+- Uh this is fully open source. Go ahead and download to it to your liking. You can kill. You can also die, too.
+- &gt;&gt; [groaning] &gt;&gt; Yeah, the first level's done. Um I'll add more to the source code,
+- uh actually star my repo as well on GitHub. And yeah.
+
+## 22. DesignCode — Can Claude Fable 5.2 Build an Insane Game Website? I Tried (`1TVq4MMySik`)
+- **Duration:** 16m57s | **URL:** https://www.youtube.com/watch?v=1TVq4MMySik
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 23. TooElite — My Dad Got The BELT In Gorilla Tag.. (Soundboard Trolling) (`y0xkfbuCggA`)
+- **Duration:** 14m46s | **URL:** https://www.youtube.com/watch?v=y0xkfbuCggA
+- I got to tell you how many was [Music] it what's going on with bre wait what
+- you I'm nine what the heck wait is that you oh my God how do people
+- no hell no no bro yo guys I just got a new Alexa today what should I ask
+- what what I didn't think she was going to say that Alexa do you love illegal drugs yes
+- okay Granda everybody who wants to play you so the police over tell them tell
+
