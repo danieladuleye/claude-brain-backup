@@ -116,3 +116,91 @@
 - deep within the planet to power up a machine, and then worked my way back up to the surface. All in all, the round trip left me with just
 - illusion of reality, without the need for absolute clockwork choreography. See this video for more on that.
 
+## 16. Game Maker's Toolkit — How To Think Like A Game Designer (`iIOIT3dCy5w`)
+- **Duration:** 13m07s | **URL:** https://www.youtube.com/watch?v=iIOIT3dCy5w
+- Okay, so during the development of Alien:&nbsp;&nbsp; Isolation, the game had a&nbsp; pretty basic save system.
+- And, finally, aesthetics - not to be&nbsp; confused with the graphics or the art style. Here, aesthetics is how the player&nbsp;
+- deceitful, cooperative, flustered. So MDA lets us see game mechanics as powerful&nbsp; vessels for delivering emotions to players.
+- it wasn’t scary enough. The music made players feel heroic,&nbsp; and they wanted them [to feel] scared."
+- And so will need to change&nbsp; the mechanics accordingly. If the story depicts a character who&nbsp;
+
+## 17. Game Maker's Toolkit — How Games Use Feedback Loops (`H4kbJObhcHw`)
+- **Duration:** 13m11s | **URL:** https://www.youtube.com/watch?v=H4kbJObhcHw
+- Hey. Mark here. Over Christmas, I played the latest game from Bastion and Transistor developer Supergiant.
+- But loops do have their place. They might just be an inherent part of the game’s design, like how in Splatoon, the
+- If they die, they’re replaced by vulnerable, weak rookies, who are likely to die and be replaced by vulnerable, weak rookies.”
+- up and use everyone on my team - and then fight the last, most difficult battles not with my best soldiers but the weaker units who had not
+- to do that - but it will naturally happen in multiplayer, too, as everyone gangs up on the leading player to stop them from winning.
+
+## 18. Game Maker's Toolkit — Super Mario 3D World's 4 Step Level Design (`dBmIkEvEBtA`)
+- **Duration:** 5m10s | **URL:** https://www.youtube.com/watch?v=dBmIkEvEBtA
+- hi this is Mark Brown with game makers talkit a series on video game design and I want to talk about Super Mario 3D
+- batch of panels are hovering over a lower level so if you fall you don't lose a life the concept is then
+- each Mario level has a satisfying Arc of introduction development twist and conclusion optional Collectibles like
+- stalks and it concludes with a foot race with a rabbit don't get me wrong this game is brilliant in its
+- treasure Tracker Concepts can be introduced developed and twisted though it's often a little less focused because
+
+## 19. Game Maker's Toolkit — How Games Get Balanced (`WXQzdXPTb2A`)
+- **Duration:** 15m35s | **URL:** https://www.youtube.com/watch?v=WXQzdXPTb2A
+- If you’ve spent any amount of time in a multiplayer lobby, you’ve probably heard words like overpowered, cheap, and unfair.
+- choice to players than two types of assault rifle - even though the latter is much easier to balance.
+- over the other. McCree will outperform Tracer, but his chance of winning is far from 100%. When it comes to counters, it’s really important
+- pick from: a teleporter or a shield generator. That’s why player feedback is so important - as well as pick-rate, which tells you how
+- those who are very used to the way a specific character, or its counters, work. So when the game gets patched, it’s important to
+
+## 20. Game Maker's Toolkit — The Games That Designed Themselves (`kMDe7_YwVKI`)
+- **Duration:** 12m15s | **URL:** https://www.youtube.com/watch?v=kMDe7_YwVKI
+- It's almost impossible to imagine the game Ape Out without an ape. And yet, that's exactly how it started life.
+- it's our job to simply play the game, listen to it, feel it, and kind of feel out what it seems to want to become - and just follow
+- in mind. That's how Gunpoint went from being about a robot in space who drops fridges on people,
+- Now obviously, this sort of design process can make it very difficult to predict how long a game will take to make.
+- Or perhaps paper prototypes, LEGO, or the PS4 game-creation suite Dreams. If you've already made most of the game and
+
+## 21. Game Maker's Toolkit — Roguelikes, Persistency, and Progression (`G9FB5R4wVno`)
+- **Duration:** 11m37s | **URL:** https://www.youtube.com/watch?v=G9FB5R4wVno
+- One of the most fascinating genres in gaming, is the roguelike. The term was originally used to describe games
+- of the game’s systems. Other than a particularly lucky, or unlucky random roll, of course. And this means that a highly skilled player
+- you can really start focusing on winning. But once you finally do win one of these games - it’s ambiguous whether it was because
+- they have no impact on the balance of the game whatsoever. Then, go look at Hades. This one does actually
+- and failures are due to the game’s difficulty level - or your own skill. But the designers of these games are often careful to introduce
+
+## 22. Masahiro Sakurai on Creating Games — Squeeze and Release  [Game Essence] (`TYh5SJb5gWk`)
+- **Duration:** 2m40s | **URL:** https://www.youtube.com/watch?v=TYh5SJb5gWk
+- foreignch. Fore speech.
+- Fore speech. Go foreign.
+- speech. Go foreign. Fore!
+- Go foreign. Fore! Foreign! Foreign!
+- Fore! Foreign! Foreign! Foreign
+
+## 23. Masahiro Sakurai on Creating Games — Giving "Weight" to Buttons  [Design Specifics] (`9qzUwoKT9T8`)
+- **Duration:** 2m24s | **URL:** https://www.youtube.com/watch?v=9qzUwoKT9T8
+- 例えば ゲーム を プレイ し て いる と ボタン に 何らかの 重み を 感じる こと は ありま せん か? 私 は あり ます。 PS 5 の DualSense コントローラー の よう な しっかり 演出
+- アナログ スティック や ポリゴン による モーション だ と 感じ にくい かも し れ ま せん が、 例えば ファミコン の 十字 ボタン による 操作 っていう の は マイ キャラ の 移動 仕様 によって タッチ が 大きく 異
+- ラ グ、 フレーム レート など 色々 な もの も 影響 し ます。 同じ 物理 ボタン で ある はず なのに、 画面 上 で 動かせる もの によって こんなに 与える 印象 の 差 が 出る。 これ は ビデオ ゲーム
+- 目 と 耳 で コンピュータ から の 情報 を 受け取り、 手 で 自ら の 情報 を 与 えて 遊ぶ もの。 それぞれ 片道 通行 だ と 思 われ がち です。 だけど、 手 から 得
+- スマ ブラ で 各 ファイター に 与 え ら れ た 移動 の 緩急 や 攻撃 の 隙、 モーション の 大げさ さ など、 これら は 純粋 に 対戦 の 駆け引き を 生む こと も そうですが、 手触り について 様々 な 検討 が
+
+## 24. Masahiro Sakurai on Creating Games — Establishing Characters Through Their Design [Graphics] (`PDjdquhVHU4`)
+- **Duration:** 2m41s | **URL:** https://www.youtube.com/watch?v=PDjdquhVHU4
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 25. Masahiro Sakurai on Creating Games — Being Kind to Beginners [Planning & Game Design] (`R7rd4-ua2AI`)
+- **Duration:** 2m59s | **URL:** https://www.youtube.com/watch?v=R7rd4-ua2AI
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 26. Masahiro Sakurai on Creating Games — Making Tutorials Feel Natural  [Planning & Game Design] (`Xz53DEwuAcU`)
+- **Duration:** 2m58s | **URL:** https://www.youtube.com/watch?v=Xz53DEwuAcU
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 27. Masahiro Sakurai on Creating Games — Making a Living Making Games  [Planning & Game Design] (`_-WyivvfibM`)
+- **Duration:** 3m54s | **URL:** https://www.youtube.com/watch?v=_-WyivvfibM
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 28. Masahiro Sakurai on Creating Games — Too Much is Just Right  [Animation] (`zNBKzLzDKtM`)
+- **Duration:** 2m57s | **URL:** https://www.youtube.com/watch?v=zNBKzLzDKtM
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 29. Masahiro Sakurai on Creating Games — Game Music and Ambient Sounds  [Audio] (`t_tRnBj9tqc`)
+- **Duration:** 3m04s | **URL:** https://www.youtube.com/watch?v=t_tRnBj9tqc
+- *(No captions available; cataloged by title/channel for manual review.)*
+

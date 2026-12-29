@@ -1,6 +1,6 @@
 # General Game Dev Video Research Index (2026-12-29)
 
-Progress: **15/80** videos studied & summarized.
+Progress: **30/80** videos studied & summarized.
 
 - [Core Loops, Systems Design & Retention (GDC / GMTK / Sakurai)](01_game_design_loops_gdc.md)
 - [Indie Game Marketing, Hooks, Thumbnails & Launch Strategy](02_indie_marketing_hooks.md)
