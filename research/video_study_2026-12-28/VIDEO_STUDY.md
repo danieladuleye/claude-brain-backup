@@ -182,3 +182,18 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   - **\$4–\$6/month per 1 avg CCU (24/7):** Use \$4 safely → \$2K/mo ≈ `500` avg CCU; \$4K/mo ≈ `1,000` avg CCU.
   - **~\$2/day per 1,000 DAU** (`0.9` R$/player/day small, `1.7` mid, `1.8` big). Way under \$2/1K DAU = fix shop; near \$2/1K DAU = shop is fine, **fix retention**.
   - **Why the 10K game scales:** Not monetization per player, but **7 in 10** returning players (vs. `2 in 10` on Snow Game), **>22 min** playtime (vs. `16` min), and `11.14%` D1 benchmark (vs. `5.32%`).
+
+---
+
+## 12. Scott — "Don't Make a Roblox Game With AI Until You Watch This !" (`hZJQsGL4qCA`)
+- **Meta:** 7m36s (456s) | 7 AI-Game Pitfalls Audited Against Top 50 Roblox Games
+- **URL:** https://www.youtube.com/watch?v=hZJQsGL4qCA
+- **Format & Build:** R6 avatar (photo-head) presenter over Roblox Studio / Creator Hub / Top 50 gameplay clips.
+- **7 Mistakes & Fixes:**
+  1. **Thumbnails (43/50 Top Games Have ≥3):** One big subject in the center, **3 words max**, readable tiny on mobile (*RIVALS*, *99 Nights*, *Grow a Garden*). Test 2–5 in `Creator Hub > Configurations > Places > Thumbnails > Home Page` (needs ~1K+ daily users; test with friends before that).
+  2. **First-Minute Confusion:** Force 1 full core loop in the first 60s (*Grow a Garden*: `Seeds → Garden → Sell`; *Overworld*: 1-line prompt + yellow ground path). Track every tutorial step in Analytics Funnels.
+  3. **AI-Looking Menus:** Lock **1 frame, 1 font, 1 primary button color, X in the same corner** (*Overworld*: dark panel + gold button). Ask AI only for **flat white icons (no frame/text)** and use **9-slice (`ScaleType = Slice`)** frames in Studio.
+  4. **Missing/Bad Audio:** AI can't hear SFX. Give the top 5 actions both visual + audio feedback; pull free recordings from **Toolbox > Audio > `Pro Sound Effects`** and layer 2–3 (e.g., rock + crystal + magic).
+  5. **Oversized Maps & Flat Lighting:** Make maps **smaller** or expand progressively (*99 Nights* campfire, *DOORS* room-by-room). Use warm lantern light + blue distance fog + contrast (delete `Atmosphere` in `Lighting` if fog doesn't render).
+  6. **Unchecked Errors & Blind AI Edits:** 48/50 Top Games updated this week. Check `Creator Hub > Monitoring > Error Report` (example: `189,600` errors from 1 bug) and fix the top error first. Enable **Studio Assistant > Manage MCP Servers** so Claude Code can playtest, screenshot, and verify its own work.
+  7. **Half-Finished Scope + No AI Memory:** Ship 1 complete room/loop first (*Grow a Garden*, *DOORS* Floor 1). Maintain a **`Mistakes` note** (or `CLAUDE.md`) logging what the AI got wrong and *why*, and require it to read that before starting.
