@@ -14,9 +14,12 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 | `figma_ui/` & `figma_vectors_1to1/` | Roblox UI style studies, Figma-to-Studio layout specs, and 1:1 vector assets |
 | `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
 | `tools/` | Sync, inspection, and pipeline helper scripts |
+| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`) |
 | `CLAUDE.md` | Global workspace rules and conventions |
 
 ## Recent Research Highlights
+
+- **`research/video_study_2026-12-28/MASTER_PLAYBOOK_2027.md`** — Unified 2027 execution playbook synthesizing all 190+ studied videos, 2026+ Roblox platform shifts (Server Authority, Audio API, Regional Pricing, PTR/Bounce), Steam Next Fest benchmarks, and `@gognaa` 20 mechanics.
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
 - **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
