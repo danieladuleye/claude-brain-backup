@@ -120,3 +120,34 @@ Compiled from 12 full video transcripts studied on Dec 29, 2026 across every pil
     - **Spatial collectible/hazard beacons:** Subtle 3D looping audio on hidden chests/collectibles and approaching hazards so players navigate by ear as well as eye.
     - **State/urgency warnings:** Low-ammo click cues on final shots; tempo-accelerating music or warning beeps for timers/low HP instead of relying only on HUD numbers.
     - **Dynamic range:** Keep quiet moments actually quiet so loud combat/reward peaks hit hard.
+
+---
+
+## 8. Marketing, Publishing & The June 2026 Algorithm
+
+### Roblox Creators Official (`tUz_OekIIiU`, 35m) & Tizzy RBLX (`pu2o80prNV8`, 15m42s) — "How Home Recommendations & Ads Actually Work / June 2026 Algorithm Update"
+- **URLs:** https://www.youtube.com/watch?v=tUz_OekIIiU | https://www.youtube.com/watch?v=pu2o80prNV8
+- **June 2026 Algorithm Shift:**
+  - **QPTR was deprecated** and replaced by **PTR (Play-Through Rate)** + **First-Play Bounce Rate** (`<60s` and `61–180s` windows) for cleaner visibility into packaging vs. onboarding leaks.
+  - **28-Day Evaluation Window:** Tracks **D28 retention**, **Play days per user**, and **Playtime per user** (capped at 60 min/day).
+  - **How Ads Interact with Home Recs:** Ads create retrieval/initial player volume, **not** permanent Home Rec rank—if ad-acquired or organic players don't stay, impressions decay. Ads are also useful mid-lifecycle for testing new thumbnails/updates, not just launch day.
+  - **Onboarding vs. Bounce Rate:** Top devs use fast **15s intro cutscenes** or immediate world hooks to carry players smoothly past the `<60s` bounce cliff into the core loop.
+
+### CallMeDogey (`7QfaQe4rsq8`, 9m38s) & DitchyDevelopments (`cfLbW2j2VLs`, 4m04s) — Organic + Paid Acquisition
+- **URLs:** https://www.youtube.com/watch?v=7QfaQe4rsq8 | https://www.youtube.com/watch?v=cfLbW2j2VLs
+- **Organic Pre-Launch Community:** Build in public on TikTok/Shorts/YouTube by letting viewers name maps, vote on features, and follow the dev journey so launch day hits an invested audience rather than cold strangers.
+- **Publishing & Creator Hub Checklist:**
+  - Age-16+ initial launch gate (or 215 verified users / 50K R$ bypass—prefer organic validation first).
+  - Enable **Thumbnail Personalization** (2–5 distinct thumbnails) in `Creator Hub > Configurations > Places > Thumbnails > Home Page`.
+  - Use **Creator Events ("Notify Me")** + **Update Announcements** (1 free 60-char push every 3 days) + **Manage Pricing** + **Listed** Dev Products + **Error Report** monitoring.
+
+---
+
+## 9. 2D UI Motion, Béziers & Spring Juice
+
+### Stewiepfing (`h-POiqC120Y`, 16m12s) & PineappleDev (`2z4rebjBnQA`, 8m35s)
+- **URLs:** https://www.youtube.com/watch?v=h-POiqC120Y | https://www.youtube.com/watch?v=2z4rebjBnQA
+- **Beyond Linear Tweens:**
+  - Use **Quadratic Bézier curves** (3 control points: start, arc midpoint, target) for curved coin/projectile/reward arcs.
+  - Use **damped Spring physics** (`RunService.RenderStepped`) for interruptible, responsive UI, camera, and hover motion instead of rigid `TweenService` linear curves.
+- **Global UI Button Polish (`PlayerGui.DescendantAdded`):** Hook all existing and dynamically spawned buttons (or `CollectionService`-tagged buttons) to automatically apply `Enum.EasingStyle.Back` hover/press scale tweens + hover/click SFX.
