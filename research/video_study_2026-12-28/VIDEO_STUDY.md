@@ -155,3 +155,18 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   - **Bonus — Board Games:** 5× since May (*Online Chess* ~400 CCU), but now packed (*RoChess*, *Chess Battle*, *Phonk Chess*, *Anime Chess*, *First Person Chess*).
 - **Players ≠ Money:** CreatorExchange estimates *Brookhaven* (617K CCU) ~16M R$/day vs. *Practical Basketball* ~13M R$/day with <1/10th the players.
 - **4-Step Playbook:** (1) Check concentration (if 1 game owns 93% like fashion shopping, walk away), (2) Put the action in the title, (3) Mix 2 waves (e.g., ragdoll + horror, one-job sim gone wrong), (4) Thumbnail first → smallest fun MVP → watch PTR + D1.
+
+---
+
+## 10. Konner — "Why Your Roblox Game Dies After You Stop Advertising" (`ciZoKuZ-xZY`)
+- **Meta:** 7m39s (459s) | Post-Ad Retention, Acquisition Math & Update Timing
+- **URL:** https://www.youtube.com/watch?v=ciZoKuZ-xZY
+- **Format & Build:** 1920x1080 gameplay B-roll + Roblox Acquisition/CTR/Bounce analytics screenshots + illustrated Haunted Hotel example.
+- **Myth Bust:** Pausing ads doesn't hurt homepage ranking—Roblox only scores organic homepage-discovered sessions. (Screenshot: his *Copy Lip Art* ad spent `$47.59` for `26.8k` plays at `$0.002` CPP; pausing dropped ad plays `6,293 → 14`/day while Home Recs rose `~500 → 92,000+`/day).
+- **4 Reasons Games Die After Ads Stop:**
+  1. **Retention Math:** `Post-Ad CCU = (Ad Players × D1 × Playtime_min) / 1,440`. `10,000 × 6% × 10m / 1,440 ≈ 4 CCU` (vs. `70` CCU during ad). Doubling D1 + playtime = **4×** post-ad CCU.
+  2. **Players Forget Your Name:** Ask for **1 thing** (e.g., Notifications) right after a win/rare moment—not all 3 prompts on join. Notifications unlock **1 free 60-char announcement every 3 days** + Creator Events ("Notify Me") with a **new thumbnail per update**.
+  3. **Empty-Server Death Spiral:** Test **solo in a private server for 10 minutes**. Fixes: smaller server caps (6-player vs. 50-player), bots until real players join, and a solo practice/high-score loop while waiting.
+  4. **Bad Ad/Update Timing:** Finish **2 updates before turning ads on**. Run ads with an in-lobby teaser/countdown, end the ad **Thursday** (never Sunday night), and drop Update 2 on Friday.
+- **Acquisition Diagnostic:** Compare D7 retention of **Home Recs vs. Sponsored Ads** separately: Home Recs retain + Ads don't = thumbnail/ad promise mismatch; neither retains = fix the game; Home Recs drop too = check PTR + first-minute bounce rate.
+- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 3:22–3:56.
