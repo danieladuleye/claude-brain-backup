@@ -1,6 +1,6 @@
 # 100+ Roblox Dev Video Research Index (2026-12-29)
 
-Progress: **75/110** videos studied & summarized.
+Progress: **90/110** videos studied & summarized.
 
 - [AI-Assisted Roblox Dev, Rojo, Studio MCP & CI/CD](01_ai_workflows.md)
 - [Marketing, TikTok/Shorts, Ads, Publishing & Algorithm](02_marketing_ads_algorithm.md)

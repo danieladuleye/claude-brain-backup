@@ -116,3 +116,19 @@
 - anything except open, so if it says moderate or strict like mine does right now, then be sure to watch my other
 - installed, then you could go over here to Microsoft Store, open that up and install the app from there. But you
 
+## 76. NINJA MAX YT — FIX LAG & FPS DROP on LOW END PHONES! 🔥 | 2GB/3GB RAM | NO ROOT | 4.6 Update Lag Fix Gfx Tools (`XZ4kCYlnzQw`)
+- **Duration:** 6m55s | **URL:** https://www.youtube.com/watch?v=XZ4kCYlnzQw
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 77. Has & Hoss — How to Fix Network Problem High Ping & Packet Loss in Valorant | Reduce Ping & Packet Loss 2025 (`7TfwZ804oEc`)
+- **Duration:** 4m35s | **URL:** https://www.youtube.com/watch?v=7TfwZ804oEc
+- *(No captions available; cataloged by title/channel for manual review.)*
+
+## 78. 𝔞𝔷𝔲𝔫𝔬 — SHINDO LIFE INFINITE SPINS SCRIPT 🐸| INF SPINS, FREE SPINS, AUTO REJOIN & MORE... (`Fn-DpGg_X0E`)
+- **Duration:** 1m14s | **URL:** https://www.youtube.com/watch?v=Fn-DpGg_X0E
+- Welcome to a dedicated infinite spin system for Shindo Life. A clean interface, automated features, and a
+- bar to roll your favorite bloodlines, elements, and races without any downtime.
+- anti-latency system, never waste a spin again. The script automatically saves your data and teleports you at the
+- promo codes. One click claims them and the script forces an instant save to secure your rewards 100%.
+- webhook to receive live notifications every time you roll a rare item. Optimized, secure, and ready to use.
+
