@@ -20,6 +20,11 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
 - **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
+- **`research/video_study_2026-12-28/WEB_SAUCE_2026-12-29.md`** — Verified web benchmarks & platform rules (GameAnalytics P50/P90/P99 benchmarks, Creator Docs June 2026+ PTR/Bounce/D28/60m cap discovery algorithm, DevForum `buffer` & Luau optimization, Zukowski Steam wishlist/demo strategy).
+- **`research/video_study_2026-12-28/RESOURCES_AND_REFS_2026-12-29.md`** — Curated, safe open-source libraries, CC0 asset packs (Kenney, PolyHaven, Quaternius, AmbientCG, Freesound/Sonniss), and Luau/Blender/Godot/Unity references.
+- **`research/video_study_2026-12-28/GOGNAA_20_MECHANICS_2026-12-29.md`** — 20 addictive game-feel & loop mechanics from `@gognaa` mapped to Self-Determination Theory, *4 Keys to Fun*, build recipes, and Roblox policy guardrails.
+- **`research/video_study_100_2026-12-29/`** — 110+ Roblox dev video studies organized across 8 pillars (scripting, building/lighting, UI/UX, animation, monetization, algorithm/marketing, VFX/GFX, sound/gamefeel).
+- **`research/gamedev_general_2026-12-29/`** — 80+ general game-dev video studies across 8 pillars (game design, engines/architecture, shaders/VFX, 3D/2D animation, monetization/Steam, lighting/art, audio, AI workflows).
 - **`research/live_ops_playbook_2026-12-26/`** — Live-ops cadence, events, and retention playbook.
 - **`research/market_study_2026-12-25/`** — Genre saturation and market opportunity scans.
 - **`research/game_design_learning_2026-12-19/`** — 53-video game design synthesis (`LEARNING.md`) and core rules.
