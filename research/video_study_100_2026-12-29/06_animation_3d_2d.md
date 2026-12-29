@@ -96,3 +96,19 @@
 - issue is the issue here is that there's no there's there's gonna be okay so the the
 - it looks a little bit weird uh definitely not my best work it's very wiggly leg there
 
+## 106. Meep Man — Roblox Blender Animation Tutorial 2025 | Roblox Studio + Blender (`k8hanW7FFuA`)
+- **Duration:** 19m31s | **URL:** https://www.youtube.com/watch?v=k8hanW7FFuA
+- [Music] n [Music]
+- [Music] he [Music]
+- [Music] [Applause] [Music]
+- [Music] he [Music]
+- [Music] [Applause] [Music]
+
+## 107. A for Adley - Learning & Fun — MY NEW ROOM!!  Adley's Bedroom Makeover! and Sneaking in a Mini Fridge with Snacks for Ask Adley (`p6sv8-vlhyY`)
+- **Duration:** 37m51s | **URL:** https://www.youtube.com/watch?v=p6sv8-vlhyY
+- Today we're doing a room swap. I'm going to take everything out of my room. I'm just ying stuff. It's not going to
+- cousin's cat. My picture of me and my mom and Jesus. Okay, so now I'm just putting my
+- &gt;&gt; Moving your bed? &gt;&gt; Yeah. &gt;&gt; By yourself?
+- like no. I like don't like to clean. I'm like no I don't want to right now. And I'm like so like I don't really like to
+- you dream of?" I said, "Cat Noir." She said, "Why?" I was like, "He was my boyfriend."
+
