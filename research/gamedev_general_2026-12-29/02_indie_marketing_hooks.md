@@ -120,3 +120,51 @@
 - to get your game seen by as many people as possible. PR and marketing people send out
 - look at screenshots, watch the trailer, and that will give them a better look at the game.
 
+## 46. Artindi — How To Fail at Marketing Indie Games (`LLY6KPHmmmQ`)
+- **Duration:** 4m04s | **URL:** https://www.youtube.com/watch?v=LLY6KPHmmmQ
+- the best way to fail any game development is to never try but if you never try then one could argue that
+- marketing is all about how you can trick a potential player into thinking your game is worthwhile marketing isn't about
+- need to start building a community before your game is actually out streamers and reviewers you could reach
+- than no trailer at all right even if your trailer makes your game look like absolutely awful like so bad that paid
+- that's a good thing they do because that's such an easy thing to Market man it would be so much work to show off
+
+## 47. Let's Talk Game Design — How To Make A Devlog Series For Your Indie Game (`laSmItPiId0`)
+- **Duration:** 16m51s | **URL:** https://www.youtube.com/watch?v=laSmItPiId0
+- i make videos quite a few actually i've been doing it for a while and i'd like to think i'm pretty good at it i've had
+- about things like the method you've used to accomplish your feature what struggles and challenges you faced in
+- look back through the devlogs i've made so far you'll notice the titles and thumbnails of them all reference
+- it and why i made the choices i did that led me to the outcome that i got basically it shows that i know what i'm
+- were you wouldn't want to know them i also balanced this out occasionally in the videos with overly dramatic
+
+## 48. Andrzej Gieralt Creative — Indie Game Marketing is Really Easy, Actually. (`cesQgqbYpVs`)
+- **Duration:** 7m40s | **URL:** https://www.youtube.com/watch?v=cesQgqbYpVs
+- Over the past few months, I've totally changed my views on indie game marketing. It turns out that everybody
+- 100,000 wish lists converting at 1% and everything in between. So, what's easier to do? Gain more wish lists that convert
+- list? First of all, obviously, you need a Steam page, but a bad Steam page won't help you much. Your Steam page is
+- way of doing this was to launch a demo and send that demo to streamers and sign up for online festivals. That changed
+- now is that the hardest part of indie game development is parting with your idea in favor of something that is
+
+## 49. Still Not Famous — Should you release a demo? Indie Game Marketing (`J4sGKYWxyEc`)
+- **Duration:** 5m10s | **URL:** https://www.youtube.com/watch?v=J4sGKYWxyEc
+- [Music] hello my friends and welcome to another indie game
+- games and if you want to participate in that you do indeed
+- as you should if you're creating a demo uh you want to just give people enough of a taste that they really
+- the game [Music] that's a lot of people
+- you right now i have to have this demo for the steam next fest
+
+## 50. Ask Gamedev — 7 Tips for Indie Game Developers Using TikTok in 2022 (`XQjTkZsR8M4`)
+- **Duration:** 13m21s | **URL:** https://www.youtube.com/watch?v=XQjTkZsR8M4
+- Are you looking for new ways to create awareness for your indie game? Getting new people to learn about your game
+- filters, add captions, record voice-over, and grab audio for your content's background. You can also create content outside of the
+- The sooner you respond with content of your own related to those trends, the better your chances are with the algorithm.
+- them right at the start of your video to maximize your engagement. Tip number 5: You’ve heard them a million
+- He has amassed nearly 1.5 million followers and nearly 50 million likes. Devseb: a great example of how to implement
+
+## 51. Artindi — 10 Tips To Improve Influencer Outreach For Your Indie Game (`t-h5-f706fA`)
+- **Duration:** 7m05s | **URL:** https://www.youtube.com/watch?v=t-h5-f706fA
+- Hey, my name is Artindi and this is not a sarcastic video. Yes, I do sometimes make those. In today's very saturated
+- convince them, which you shouldn't anyway. Number three, make it easy. because they get so many emails a day.
+- Or, "Hey, my game is the best and you should play it on your stream." People don't like being told what to do.
+- to see my game. Maybe it's just me, but I feel like if they actually saw what my creative style was, they wouldn't want
+- channel focuses on good and bad game design. And I'm not trying to knock anybody, but if I had a more typical
+
