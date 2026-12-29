@@ -60,3 +60,11 @@
 - was they in addition to sending sk ad network postbacks to the ad networks
 - based upon what kind of transpired from our last call to today who are some of the winners and losers and uh obviously
 
+## 61. blogphilofilms — Gabe Newell: On Productivity, Economics, Political Institutions, and the Future of Corporations (`Td_PGkfIdIQ`)
+- **Duration:** 62m04s | **URL:** https://www.youtube.com/watch?v=Td_PGkfIdIQ
+- We are obviously very honored to have Gabe Newell, founder of Valve Corporation here with us today. I know
+- to that those were the people who were least correctly uh valued.
+- but it is pretty much part of the design of Valve now is if you're not making quantitative predictions, you're
+- super different about how value gets created. I mean money I mean if you look at people say, "But these things aren't
+- would also be uh entertaining if some of the prediction markets are how long until Lindsay Lohan goes into rehab
+
