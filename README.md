@@ -14,7 +14,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 | `figma_ui/` & `figma_vectors_1to1/` | Roblox UI style studies, Figma-to-Studio layout specs, and 1:1 vector assets |
 | `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
 | `tools/` | Sync, inspection, and pipeline helper scripts |
-| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`) |
+| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`, `HitboxShapecast`, `PityAndLootTable`, `UIScaleButtonJuice`) |
 | `CLAUDE.md` | Global workspace rules and conventions |
 
 ## Recent Research Highlights
@@ -23,7 +23,9 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 - **`research/video_study_2026-12-28/INDIE_ENGINE_AND_LAUNCH_2027.md`** — Godot 4 vs. Unity 6 vs. UE5 decision matrix, Steam Next Fest wishlist/demo benchmarks, and trailer first-5-seconds rules.
 - **`research/video_study_2026-12-28/SHADER_VFX_ANIMATION_2027.md`** — Single-hit Game Feel timeline (Trauma `T^2`, Hitstop, Squash & Stretch), GPU shader primitives (Hit Flash, Fresnel, Dissolve), Roblox 5-layer VFX, and audio layering.
 - **`research/video_study_2026-12-28/ECS_AND_GAME_LOOPS_2027.md`** — `ProfileStore` + `Jecs` ECS hydration/serialization architecture and 2026–2027 breakout game-loop teardowns (*99 Nights*, *Steal a Brainrot*, *Dead Rails*, *Grow a Garden*).
-- **`research/craft_and_loops_2026-12-29/`** — Deep craft & game-loop video study (8 pillars: Parallel Luau/ECS, Building/Sightlines, Animation/IK, VFX/Shaders, Blender Trim Sheets/UVs, Game Loops, Player Psychology/Onboarding, Breakout Case Studies).
+- **`research/craft_and_loops_2026-12-29/`** — 117-video deep craft & game-loop study (8 pillars: Parallel Luau/ECS, Building/Sightlines, Animation/IK, VFX/Shaders, Blender Trim Sheets/UVs, Game Loops, Player Psychology/Onboarding, Breakout Case Studies).
+- **`research/video_study_2026-12-28/OPTIMIZATION_AND_COMBAT_2027.md`** — MicroProfiler X-Ray mode, `StreamingEnabled` (`Atomic`/`SLIM`), draw-call budgets, and `Shapecast` melee lag-compensation guide.
+- **`research/specialty_craft_2026-12-29/`** — Specialty craft video study (Combat/Hitboxes, Progression/Pity, UI/UX Juice, Terrain/Biomes, Battle Pass/LiveOps, MicroProfiler/Draw Calls).
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
 - **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
