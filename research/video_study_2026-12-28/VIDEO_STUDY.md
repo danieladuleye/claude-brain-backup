@@ -111,3 +111,26 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   6. **Timing, Discovery & Trust:** Show the starter pack **after Round 1** (not on join); don't re-popup on every death. Toggle **"Listed"** on developer products so Roblox can surface them in search. Never use fake resetting countdown timers; show real odds on random rewards.
   7. **3-Step Shop Funnel:** Track `Open Shop → Click Item → Buy Item` in Roblox Analytics Funnels to isolate visibility vs. appeal vs. price.
 - **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 2:59–3:36 (shown generating matching shop UI, icons, and 3D models). Treat tool claims as sponsored.
+
+---
+
+## 8. Tizzy RBLX — "How to get ahead of 99% of Roblox Devs in 2027" (`J4Bfgs8utZ8`)
+- **Meta:** 16m07s (967s) | Market Sophistication, PTR & Bounce Rate
+- **URL:** https://www.youtube.com/watch?v=J4Bfgs8utZ8
+- **Format & Build:** 1920x1080 Miro-board walkthrough + facecam + Roblox Creator Analytics screenshots + RoTerminal live searches (`New & Rising`, `throw seed`, `snipe for animals`, `throw`).
+- **The Opening Proof (Why "Just Make a Good Game" Caps Out):**
+  - **Game A (90th+ pct stats, weak PTR):** `51.5 min` avg playtime (96th), `21.89%` D1 (98th), `2.28%` D7 (80th), `2.08%` payer conv (90th), `223.3` ARPPU (81st), **but `1.30%` PTR (32nd)** → peaked at **3K CCU** (1.4K today).
+  - **Game B (mid stats, stronger PTR):** `13.1 min` playtime (55th), `9.43%` D1 (58th), `3.57%` D7 (94th), `0.60%` payer conv (40th), `104.2` ARPPU (47th), **but `2.69%` PTR (64th)** → peaked at **8.5K CCU** (4.7K today).
+  - **Tizzy's Benchmarks Shown:** `14.22%` PTR (99th pct) and `9.19%` PTR (98th pct); `9.63%` QPTR across `1.8M` impressions; `6.82%` / `11.88%` first-play bounce rate.
+  - **4 Most Important Scaling Signals (Roblox Docs screenshot):** `Play through rate`, `First play bounce rate` (`<60s` & `61–180s`), `Play days per user`, `Playtime per user` (60 min/day cap).
+- **Core Framework — Eugene Schwartz's 5 Levels of Market Sophistication:**
+  1. **Level 1 (First Mover):** First in the niche; any claim works (*Steal An Egg*, 7/25/2026).
+  2. **Level 2 (Better Claim / ~20% Twist):** Twist the core loop (*Break and Steal an Egg*, 9/5/2026, 528M visits).
+  3. **Level 3 (New Mechanism):** Fundamentally different core gameplay (*Throw An Egg Into Space*, 11/10/2026, 174M visits).
+  4. **Level 4 (Even Better Mechanism):** Almost an entirely new game (*Chop a Tree and Grow an Egg*, 11/10/2026).
+  5. **Level 5 (Identity-Level Marketing):** Community & creator-insulated OG (*Steal An Egg* + YouTube ecosystem).
+- **Actionable Rules:**
+  - **Don't clone Level 1 into a Level 4/5 market** ("selling a computer when devs have iPhones").
+  - **Win by entering Stage N and introducing Stage N+1:** Find a Stage 1 niche and ship Stage 2 (e.g., *Snipe for Animals* twisting *Throw Food for Animals*, beating direct Stage 1 clones like *Throw Seeds for Plants* or *Bow Snipe for Animals*).
+  - **Derivative loops die in Bounce Rate:** A hot niche can still give high PTR, but cloning the same core loop tanks first-play bounce rate.
+- **Note:** Credits his thumbnail artist Devin (`@m0nsoons`) in his Discord's featured talent channel.
