@@ -14,7 +14,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 | `figma_ui/` & `figma_vectors_1to1/` | Roblox UI style studies, Figma-to-Studio layout specs, and 1:1 vector assets |
 | `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
 | `tools/` | Sync, inspection, and pipeline helper scripts |
-| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`, `HitboxShapecast`, `PityAndLootTable`, `UIScaleButtonJuice`) |
+| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`, `HitboxShapecast`, `PityAndLootTable`, `UIScaleButtonJuice`, `StateMachine`, `StyleSheetTheme`, `SocialInviteAndBoost`) |
 | `CLAUDE.md` | Global workspace rules and conventions |
 
 ## Recent Research Highlights
@@ -26,6 +26,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 - **`research/craft_and_loops_2026-12-29/`** — 117-video deep craft & game-loop study (8 pillars: Parallel Luau/ECS, Building/Sightlines, Animation/IK, VFX/Shaders, Blender Trim Sheets/UVs, Game Loops, Player Psychology/Onboarding, Breakout Case Studies).
 - **`research/video_study_2026-12-28/OPTIMIZATION_AND_COMBAT_2027.md`** — MicroProfiler X-Ray mode, `StreamingEnabled` (`Atomic`/`SLIM`), draw-call budgets, and `Shapecast` melee lag-compensation guide.
 - **`research/video_study_2026-12-28/STYLING_LIVEOPS_EDITABLE_2027.md`** — Roblox `StyleSheet`/`StyleQuery` UI styling, GDC Battle Pass XP pacing (60–80% rule), and `EditableImage:WritePixelsBuffer` pattern.
+- **`research/video_study_2026-12-28/AI_PROC_SOCIAL_2027.md`** — Hybrid Boss AI (FSM/BT + Utility scoring), two-layer procedural dungeons (Room Graph + WFC), and `SocialService` co-op virality.
 - **`research/specialty_craft_2026-12-29/`** — Specialty craft video study (Combat/Hitboxes, Progression/Pity, UI/UX Juice, Terrain/Biomes, Battle Pass/LiveOps, MicroProfiler/Draw Calls).
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
