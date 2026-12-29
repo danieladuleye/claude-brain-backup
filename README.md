@@ -15,6 +15,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 | `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
 | `tools/` | Sync, inspection, and pipeline helper scripts |
 | `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`, `HitboxShapecast`, `PityAndLootTable`, `UIScaleButtonJuice`, `StateMachine`, `StyleSheetTheme`, `SocialInviteAndBoost`) |
+| `templates/project_setup/` | Ready-to-copy Roblox Studio-grade toolchain configs (`rokit.toml`, `selene.toml`, `.luaurc`, `stylua.toml`, `default.project.json`) |
 | `CLAUDE.md` | Global workspace rules and conventions |
 
 ## Recent Research Highlights
@@ -27,7 +28,8 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 - **`research/video_study_2026-12-28/OPTIMIZATION_AND_COMBAT_2027.md`** — MicroProfiler X-Ray mode, `StreamingEnabled` (`Atomic`/`SLIM`), draw-call budgets, and `Shapecast` melee lag-compensation guide.
 - **`research/video_study_2026-12-28/STYLING_LIVEOPS_EDITABLE_2027.md`** — Roblox `StyleSheet`/`StyleQuery` UI styling, GDC Battle Pass XP pacing (60–80% rule), and `EditableImage:WritePixelsBuffer` pattern.
 - **`research/video_study_2026-12-28/AI_PROC_SOCIAL_2027.md`** — Hybrid Boss AI (FSM/BT + Utility scoring), two-layer procedural dungeons (Room Graph + WFC), and `SocialService` co-op virality.
-- **`research/specialty_craft_2026-12-29/`** — Specialty craft video study (Combat/Hitboxes, Progression/Pity, UI/UX Juice, Terrain/Biomes, Battle Pass/LiveOps, MicroProfiler/Draw Calls).
+- **`research/specialty_craft_2026-12-29/`** — 69-video specialty craft study (Combat/Hitboxes, Progression/Pity, UI/UX Juice, Terrain/Biomes, Battle Pass/LiveOps, MicroProfiler/Draw Calls).
+- **`research/wave4_deep_craft_2026-12-29/`** — Wave 4 craft study (Blender Sculpting/Baking, Godot 4/Unity 6/UE5 Architecture, 2D Animation/Aseprite, Economy Sinks/Inflation, Co-op Horror Tension, High-CTR Thumbnails/Capsules).
 
 - **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
 - **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
