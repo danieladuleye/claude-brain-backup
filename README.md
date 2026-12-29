@@ -1,23 +1,29 @@
 # claude-brain-backup
 
-This is a private backup of what Claude has learned while working with Daniel. If the laptop or the Claude setup is ever lost, restore from here.
+Persistent knowledge base, Roblox game-design research, asset pipelines, and restore point for Daniel's AI-assisted Roblox development workflow.
 
-- `memory/` holds Claude Code's persistent memory files. `MEMORY.md` is the index. Restore them to `~/.claude/projects/C--Users-Eriol/memory/`.
-- `vault/` holds the Roblox Sauce Obsidian vault, Daniel's rulebook. Media over the GitHub size limit is left out.
-- `study/` holds the video-study pipeline, notes, the R6 animation research, the Krita animation scripts and the rhino design notes.
-- `CLAUDE.md` holds the global instructions.
+## Repository Structure
 
-Skills live in a separate repo, `claude-skills-backup`.
+| Directory | Contents |
+|---|---|
+| `research/` | Structured video studies, market scans, game-design teardowns, and live-ops playbooks |
+| `vault/` | Mirror of the **Roblox Sauce** Obsidian vault (design rules, research inbox, reference notes) |
+| `memory/` | Persistent AI memory & rule index (`MEMORY.md`) |
+| `skills/` | Custom workflow & domain skills (synced alongside `claude-skills-backup`) |
+| `study/` & `study_pipeline/` | Video-study scripts, R6 animation research, and Krita/Blender study notes |
+| `figma_ui/` & `figma_vectors_1to1/` | Roblox UI style studies, Figma-to-Studio layout specs, and 1:1 vector assets |
+| `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
+| `tools/` | Sync, inspection, and pipeline helper scripts |
+| `CLAUDE.md` | Global workspace rules and conventions |
 
-To update this backup, run `sync.ps1 "message"`. It mirrors everything here, commits and pushes. Claude runs it after every session where it learns something.
+## Recent Research Highlights
 
-- v20 (Dec 18): 16+ tycoons. 24 business nouns tested, all have a leader plus dead copies. Being first on a noun is what wins (Build an AI). See research/game_ideas_2026-12-17/v20_16plus_tycoons.md
-- v21 (Dec 18): isometric tycoon. Gas station vs bus station vs airport; airport picked (content runway, weak leader). See research/game_ideas_2026-12-17/v21_isometric_airport.md
-- v22 (Dec 18): Build an Airport, avatar camera. Planes exploding (Real Plane Damage 21K, +265%). Grow a Garden restock and mutations on an airport plot. See research/game_ideas_2026-12-17/v22_build_an_airport.md
-- v23 (Dec 18): every 16+ genre checked (crash physics, fishing, realistic sims). Crash wave peaks fast and needs heavy tech; fishing crowded. Build an Airport stays the pick. See research/game_ideas_2026-12-17/v23_16plus_genres.md
-- v28_simple_loops_scan.md: Dec 18 scan of simple loops; food factory wave, Build an AI, weapon wave, 20 nouns taken
-- v29_build_your_mini_golf.md: Dec 18, Build Your Mini Golf idea plus barber, cleaning, soccer and builder lane numbers
-- v30_christmas_project_ranked.md: Dec 18, small Christmas project ranked: Prison Guard Sim, Run a Cinema!, Build Your Mini Golf!; job sim wave numbers
-- v31_all_genres_deep_pass.md: Dec 19, all genre pass; Golf For Cars ranked first over the 3 benchmarks
+- **`research/video_study_2026-12-28/VIDEO_STUDY.md`** — Frame-by-frame & transcript teardown of 12 Roblox dev videos (idea selection, 5 Levels of Market Sophistication, PTR vs. bounce rate, 5 retention locks, 100/1K/10K CCU real payout dashboards, post-ad retention math, and 7 AI-game pitfalls).
+- **`research/video_study_2026-12-28/DEEP_RESEARCH_2026-12-29.md`** — Full-stack reference covering VS Code + Rojo + Claude Code + CI/CD, game-agnostic Luau services, `buffer` remotes & anti-exploit, consumables monetization, Unified Lighting & Atmosphere, Blender R6/R15 animation, Cycles GFX + Mist/AO compositing, and mechanical audio design.
+- **`research/live_ops_playbook_2026-12-26/`** — Live-ops cadence, events, and retention playbook.
+- **`research/market_study_2026-12-25/`** — Genre saturation and market opportunity scans.
+- **`research/game_design_learning_2026-12-19/`** — 53-video game design synthesis (`LEARNING.md`) and core rules.
 
-- research/game_design_learning_2026-12-19/: Dec 19, 53 game design video transcripts studied (Tizzy, Roblox Learn, studio founders, GMTK, Baszucki) plus every rule relearned; LEARNING.md and video_notes_53.md
+## Syncing
+
+Run `sync.ps1 "commit message"` to mirror local state, commit, and push, or `git add <specific-files>` for targeted research updates.
