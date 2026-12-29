@@ -134,3 +134,24 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   - **Win by entering Stage N and introducing Stage N+1:** Find a Stage 1 niche and ship Stage 2 (e.g., *Snipe for Animals* twisting *Throw Food for Animals*, beating direct Stage 1 clones like *Throw Seeds for Plants* or *Bow Snipe for Animals*).
   - **Derivative loops die in Bounce Rate:** A hot niche can still give high PTR, but cloning the same core loop tanks first-play bounce rate.
 - **Note:** Credits his thumbnail artist Devin (`@m0nsoons`) in his Discord's featured talent channel.
+
+---
+
+## 9. DouvelyRBLX — "The 5 BEST Genres on Roblox Right Now (Build These)" (`kQM3RL3JTps`)
+- **Meta:** 3m53s (233s) | Genre & Market Concentration Study (1,100+ games via Live Charts Dec 28, RoTerminal, CreatorExchange, CCUCheck)
+- **URL:** https://www.youtube.com/watch?v=kQM3RL3JTps
+- **Format & Build:** Clean white/dark motion-graphic slides (3x3 contact sheets) with R6 avatar narrator, bar charts, and game thumbnail cards.
+- **Top 100 Snapshot:** Half of the top 100 didn't exist 4 months ago; 20 are <30 days old.
+- **3 Traps to Avoid:**
+  1. **RPGs:** 2M CCU total, but 85% are in just 2 games.
+  2. **Roleplay:** +1% growth since May; >50% in *Brookhaven* & *Adopt Me*.
+  3. **"Steal a [X]" clones:** New entries dropped >50% in 1 month.
+- **5 Best Genres Right Now:**
+  - **#5 Silly Sports:** +161% since May (*Ragdoll Soccer*, *Slap Volleyball*, *Surf Giant Wave* — 8d old, 24K CCU).
+  - **#4 One-Job Simulators:** *Truck Driver*, *Drive an Uber*, *Be a Teacher*, *Clean a Pool*, blackhead-removal (40K CCU). Ideal for small teams.
+  - **#3 The Collect Loop:** *Snipe for Animals* (120K CCU in 6 wks), *Throw an Egg Into Space* (1 action → random reward → sell → upgrade). Caveat: *Golf for Animals* only has 3K CCU—the core action itself must be fun.
+  - **#2 Horror with Friends:** *The Bleak* (3 wks, 87K CCU), *That's Not Auntie* (13d, 46K CCU).
+  - **#1 Ragdoll Physics:** 6× growth since May; largest game holds only **15%** of genre players (*Half Ragdoll* 15d old, 70K CCU).
+  - **Bonus — Board Games:** 5× since May (*Online Chess* ~400 CCU), but now packed (*RoChess*, *Chess Battle*, *Phonk Chess*, *Anime Chess*, *First Person Chess*).
+- **Players ≠ Money:** CreatorExchange estimates *Brookhaven* (617K CCU) ~16M R$/day vs. *Practical Basketball* ~13M R$/day with <1/10th the players.
+- **4-Step Playbook:** (1) Check concentration (if 1 game owns 93% like fashion shopping, walk away), (2) Put the action in the title, (3) Mix 2 waves (e.g., ragdoll + horror, one-job sim gone wrong), (4) Thumbnail first → smallest fun MVP → watch PTR + D1.
