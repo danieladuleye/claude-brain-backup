@@ -27,8 +27,7 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   6. **Roblox Search Bar autocomplete:** Type your keyword without pressing enter to verify search demand + weak competition.
   7. **Build the ugly one in a weekend:** 1 map, gray blocks, core fun only. Watch 5 people play silently.
 - **Live Example Pitched:** *Cursed Pawn Shop* (combines *Thrift Off* / *Flip for Profit* appraisal wave + "1 item is cursed" horror twist; "pawn shop" autocompletes on Roblox search, top existing game ~90 CCU; MVP = 1 room, 1 counter, 10 items).
-- **Claims / Sponsor Check:**
-  - **Sponsored by ForgeGUI (`forgegui.com`)** at 3:52–4:25 (shown generating icons, shop UI, and 3D models via Claude integration). Treat tool claims as sponsored.
+- **Claims Check:**
   - Intro hook ("over 1 million Roblox games made on one Saturday this month") is unverified hyperbole.
 
 ---
@@ -110,7 +109,6 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   5. **Price Anchoring + Manage Pricing:** Cites Williams-Sonoma ($279 bread maker doubled sales after adding a $429 anchor). Place an 800–900 R$ item next to a 200–250 R$ target item. Turn on Roblox **Manage Pricing** (price testing + regional pricing).
   6. **Timing, Discovery & Trust:** Show the starter pack **after Round 1** (not on join); don't re-popup on every death. Toggle **"Listed"** on developer products so Roblox can surface them in search. Never use fake resetting countdown timers; show real odds on random rewards.
   7. **3-Step Shop Funnel:** Track `Open Shop → Click Item → Buy Item` in Roblox Analytics Funnels to isolate visibility vs. appeal vs. price.
-- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 2:59–3:36 (shown generating matching shop UI, icons, and 3D models). Treat tool claims as sponsored.
 
 ---
 
@@ -169,7 +167,6 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   3. **Empty-Server Death Spiral:** Test **solo in a private server for 10 minutes**. Fixes: smaller server caps (6-player vs. 50-player), bots until real players join, and a solo practice/high-score loop while waiting.
   4. **Bad Ad/Update Timing:** Finish **2 updates before turning ads on**. Run ads with an in-lobby teaser/countdown, end the ad **Thursday** (never Sunday night), and drop Update 2 on Friday.
 - **Acquisition Diagnostic:** Compare D7 retention of **Home Recs vs. Sponsored Ads** separately: Home Recs retain + Ads don't = thumbnail/ad promise mismatch; neither retains = fix the game; Home Recs drop too = check PTR + first-minute bounce rate.
-- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 3:22–3:56.
 
 ---
 
@@ -185,4 +182,3 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   - **\$4–\$6/month per 1 avg CCU (24/7):** Use \$4 safely → \$2K/mo ≈ `500` avg CCU; \$4K/mo ≈ `1,000` avg CCU.
   - **~\$2/day per 1,000 DAU** (`0.9` R$/player/day small, `1.7` mid, `1.8` big). Way under \$2/1K DAU = fix shop; near \$2/1K DAU = shop is fine, **fix retention**.
   - **Why the 10K game scales:** Not monetization per player, but **7 in 10** returning players (vs. `2 in 10` on Snow Game), **>22 min** playtime (vs. `16` min), and `11.14%` D1 benchmark (vs. `5.32%`).
-- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 3:28–4:25 (notes free tier is small/images-only; in-game use requires paid plan).
