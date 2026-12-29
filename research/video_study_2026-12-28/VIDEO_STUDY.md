@@ -170,3 +170,19 @@ Studied 6 YouTube links on Dec 28, 2026 using `reel-study` (contact sheets + ful
   4. **Bad Ad/Update Timing:** Finish **2 updates before turning ads on**. Run ads with an in-lobby teaser/countdown, end the ad **Thursday** (never Sunday night), and drop Update 2 on Friday.
 - **Acquisition Diagnostic:** Compare D7 retention of **Home Recs vs. Sponsored Ads** separately: Home Recs retain + Ads don't = thumbnail/ad promise mismatch; neither retains = fix the game; Home Recs drop too = check PTR + first-minute bounce rate.
 - **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 3:22–3:56.
+
+---
+
+## 11. CuliRBLX — "100 vs 1,000 vs 10,000 CCU: What Roblox ACTUALLY Pays" (`wuJ1mWmrh2E`)
+- **Meta:** 8m16s (496s) | Real Revenue Dashboards Across 3 CCU Tiers
+- **URL:** https://www.youtube.com/watch?v=wuJ1mWmrh2E
+- **Format & Build:** R6 avatar studio host + screen-recorded Roblox Creator Analytics dashboards (DAU, MAU, Hourly Robux Spent, Robux Sources, D1 Retention).
+- **The 3 Real Dashboards:**
+  1. **~100 CCU (Snow Game, ~60 avg CCU):** `5,441` DAU, `43` buyers/day, `115.6` ARPPU → `~4,900` R$/day → **~\$13/day (~\$390/mo)** after 30% cut + DevEx (dev nets ~\$0.27 per 100 R$ spent). Reaches 30K R$ DevEx in **~9 days**. Many 0-Robux hours; 1–2 spikes make the day.
+  2. **~1,000 CCU (New Game, ~900 avg CCU):** Up to ~100K DAU → `~44,000` R$/day → **~\$118/day (~\$3,500/mo)**. Reaches 30K R$ DevEx in **~1 day**. Evening rush makes >10× morning (`400` R$/hr at 6 AM → `>5,000` R$/hr evening) → **drop updates/sales before evening rush**. Early split: `137,543` R$ Passes vs. `91,267` R$ Dev Products.
+  3. **~10,000 CCU (Partners' Game, ~8K avg / 10K peak):** `504,202` DAU, `6,941,762` MAU. Over 3 slow post-Christmas days (~6K CCU): `1,149,404` R$ (`583,422` Passes vs. `562,882` Dev Products — **50/50 split**) → **~\$1,000/day (~\$30K/mo)**; estimates **~\$1,600/day** at 10K CCU before taxes/splits (excl. Creator Rewards). Reaches 30K R$ DevEx in **<3 hours**. Weekend peaks (Fri 590K → Sat 700K+) → **ship weekly updates by Friday**.
+- **Benchmarks & Diagnostic Rules:**
+  - **\$4–\$6/month per 1 avg CCU (24/7):** Use \$4 safely → \$2K/mo ≈ `500` avg CCU; \$4K/mo ≈ `1,000` avg CCU.
+  - **~\$2/day per 1,000 DAU** (`0.9` R$/player/day small, `1.7` mid, `1.8` big). Way under \$2/1K DAU = fix shop; near \$2/1K DAU = shop is fine, **fix retention**.
+  - **Why the 10K game scales:** Not monetization per player, but **7 in 10** returning players (vs. `2 in 10` on Snow Game), **>22 min** playtime (vs. `16` min), and `11.14%` D1 benchmark (vs. `5.32%`).
+- **Claims / Sponsor Check:** **Sponsored by ForgeGUI (`forgegui.com`)** at 3:28–4:25 (notes free tier is small/images-only; in-game use requires paid plan).
