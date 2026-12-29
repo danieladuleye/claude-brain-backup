@@ -92,3 +92,11 @@
 - the style and most importantly, [music] I add contrast. Contrast is what really makes your game look sharp and clean. As
 - show through walls. Another trick I use is randomizing textures [music] and colors. To do this,
 
+## 91. RoBuilder — How to Change Lighting Depending where you are! (Roblox Studio) (`41ODscGm28E`)
+- **Duration:** 6m45s | **URL:** https://www.youtube.com/watch?v=41ODscGm28E
+- hey guys and welcome back to another video on the road Builder YouTube channel today we got to make this video
+- development so like we're close to getting done but there's also a few more things that we have to work out a little
+- these parts do however matter in regions so we made a folder called regions and then a folder inside of regions that
+- folder you're good to go you do want to make sure that these parts are anchored and can Collide off so players can walk
+- name of your zones we just have Zone 1 Zone 2 Zone 3 and then in these are the bounds so this box right here while this
+
