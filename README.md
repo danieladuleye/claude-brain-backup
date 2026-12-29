@@ -14,7 +14,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 | `figma_ui/` & `figma_vectors_1to1/` | Roblox UI style studies, Figma-to-Studio layout specs, and 1:1 vector assets |
 | `blender_animals/`, `cars/`, `clothing/`, `structures/`, `ugc/`, `vfx/` | 3D modeling, rigging, PBR texturing, and asset QA pipelines |
 | `tools/` | Sync, inspection, and pipeline helper scripts |
-| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`) |
+| `templates/luau/` | Drop-in strict Luau modules (`BufferNet`, `JuiceService`, `AudioGraphHelper`, `UnifiedLightingPreset`, `ComboAndTelegraph`, `DataStoreSessionLock`, `SpringModule`, `ProceduralIKFootPlant`, `ParallelActorWorker`, `ClientVFXPool`) |
 | `CLAUDE.md` | Global workspace rules and conventions |
 
 ## Recent Research Highlights
