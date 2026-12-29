@@ -76,3 +76,35 @@ Following Daniel's go-all-out instruction, Part 2 of the nightshift moved beyond
 - `client/FighterIntakeAndGymHUD.client.luau` (2-second Fighter License card, top 3-button nav bar, compact bottom-left stats plate)
 - `client/LocalNewsTVController.client.luau` (world-embedded `SurfaceGui` driving `LocalNewsScreen` with live player DisplayName headlines, fan vote odds bar, and fan reactions)
 - Verification status: All 8 `.luau` scripts (~2,100 lines) passed static verification (`--!strict`, balanced syntax, zero deprecated APIs, server-validated `OnServerEvent`s). Not yet playtested in live Roblox Studio.
+
+---
+
+## Wave 3 Expansion Drop (2026-12-29 Late Morning Sprint)
+
+### 10. Wave 3 Arena & Loadout 3D Pack (4 New Models, 20/20 Total Roblox QA PASS + 64x 1K PBR Maps)
+- **Source & Exports (in `my-boxing-empire/assets/3d/`):** `Boxing_Arena_Expansion_Wave3.blend`, 4 new `.glb` + `.fbx` exports (`20` total), and 16 additional `1024x1024` Cycles-baked `SurfaceAppearance` PBR maps (`64` total across `16` hero models).
+
+| Asset | Tris | Roblox Studs (X x Y x Z) | QA Profile `roblox` | Notes |
+|---|---:|---|---|---|
+| `SM_WeightBench_Barbell` | 3,540 | 7.41 x 5.77 x 5.18 | **PASS** (0 errors, 0 warnings) | Olympic bench press, red/gold/black plates, chrome J-cups |
+| `SM_EntranceArch_Pyro` | 1,992 | 17.07 x 2.54 x 13.22 | **PASS** (0 errors, 0 warnings) | Pro walkout truss arch, glowing cyan marquee, crimson LEDs, dual pyro pots |
+| `SM_RingAnnouncer_Mic` | 2,280 | 0.68 x 0.51 x 3.84 | **PASS** (0 errors, 0 warnings) | Hanging chrome & gold boxing ring announcer drop mic with 5 grille ribs |
+| `SM_Locker_Equipment` | 1,460 | 5.50 x 3.29 x 7.28 | **PASS** (0 errors) | Open steel fighter locker with maple bench, towels, water bottle, gold cup |
+
+### 11. Character-in-Action High-CTR Thumbnails, 1K Action Icon & 4 Paid Gym Style Previews
+- Archived in both `my-boxing-empire/assets/3d/renders/` and `media/`:
+  - `Asset_Showcase_20Panel.png` (5x4 master catalog of all 20 QA-passing Roblox assets)
+  - `Thumb_D_ChairSlam_KO_1920x1080.png` (Stylized Roblox hero boxer swinging our real folding chair into a dizzy mid-air opponent with golden stars)
+  - `Thumb_E_MainEvent_FaceOff_1920x1080.png` (Red contender vs Gold heavyweight champ staredown beneath hanging chrome announcer mic & live TV)
+  - `Game_Icon_Action_1024x1024.png` (Square 1024x1024 action game icon for Roblox mobile/home tile CTR)
+  - `Gym_Styles_4Pack_1920x1080.png` + individual `1024x576` store previews (`Classic Brick FREE`, `Neon Night 49 R$`, `Gold Palace 399 R$`, `Main Event Arena 2,499 R$`)
+
+### 12. 12 Roblox Creator Hub GamePass & DevProduct Icons + 2 Seamless Arena BGM Loops
+- 12 custom `512x512` circular medal badges (`my-boxing-empire/assets/icons/gamepasses/`), verified at `128px` (`media/gamepass_icons_shrink_128px.png`).
+- 2 seamless looping `44.1 kHz` 16-bit WAV arena tracks (`bgm_gym_training_loop.wav` at 112 BPM and `bgm_fight_night_hype.wav` at 128 BPM, `-5.68 dBFS`, `0` clipping) verified on `media/bgm_loops_waveforms.png`.
+
+### 13. 3 Production Luau Vertical-Slice Modules (11 Total Static-Audited Modules, ~2,920 Lines)
+- `server/DataStorePersistenceService.luau` (`UpdateAsync` retries, schema migration, 60s autosave, `BindToClose`, Studio in-memory fallback)
+- `server/AIBoxerSpawnerService.server.luau` (solo-first articulated R6 AI contenders with 0.32s golden attack telegraphs & `RagdollKnockoutService` integration)
+- `client/CombatJuiceAndSFXController.client.luau` (16-SFX audio router, `ReducedMotion`-safe camera hit recoil, floating `TextScaled` damage/KO popups, orbiting 3D cartoon `DizzyStars`)
+- Verification status: All 11 `.luau` scripts passed static verification (`--!strict`, balanced syntax, zero deprecated APIs, server-validated remotes). Not yet playtested in live Roblox Studio.
