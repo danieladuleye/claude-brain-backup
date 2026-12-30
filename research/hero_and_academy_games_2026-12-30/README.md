@@ -8,6 +8,7 @@ Read on 2026-12-30 by Claude (Duet): game pages, frames of videos, reviews, talk
 | [HERO_GAMES.md](HERO_GAMES.md) | what the big Roblox superhero games do well and where they lose people |
 | [ACADEMY_AND_EMPIRE_GAMES.md](ACADEMY_AND_EMPIRE_GAMES.md) | why growing people and places hooks, and what kills it |
 | [FLYING_CAMERA_EFFECTS_BOSSES.md](FLYING_CAMERA_EFFECTS_BOSSES.md) | links worth opening, one line on what to take from each |
+| [GREAT_GAMES_OUTSIDE_ROBLOX.md](GREAT_GAMES_OUTSIDE_ROBLOX.md) | what twelve great games do, one line each, and the newest Roblox rules on selling things |
 
 **The three biggest lessons**
 1. Give people the whole dream in the first second and there's nothing left to want. Show it once, then let them grow into it
