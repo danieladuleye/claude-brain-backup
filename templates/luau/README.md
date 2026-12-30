@@ -20,3 +20,6 @@ Production-ready, `--!strict` Luau building blocks designed for Rojo + Wally + R
 | `UnifiedLightingPreset.luau` | Client / Shared | `Lighting.LightingStyle` (`Soft` / `Realistic`) + `Atmosphere` + ACES `ColorGradingEffect` presets |
 | `UIScaleButtonJuice.luau` | Client | Crisp vector `UIScale` hover/press juice (avoids `CanvasGroup` mobile blur) honoring `ReducedMotionEnabled` |
 | `StyleSheetTheme.luau` | Client / Shared | Programmatic `StyleSheet` + `StyleRule` + `@PreferredInputGamepad` `StyleQuery` setup |
+| `SecureTradeEscrow.luau` | Server | 2-phase trade escrow with 3s anti-bait-and-switch cooldown and double-commit guard |
+| `HapticAndMobileZone.luau` | Client | `HapticService` vibration pulse + `PreferredInput` mobile/gamepad detector |
+| `MatchmakingQueueMemory.luau` | Server | `MemoryStoreService` SortedMap cross-server queue + `TeleportAsync` party transfer |
