@@ -21,6 +21,7 @@ Persistent knowledge base, Roblox game-design research, asset pipelines, and res
 
 ## Recent Research Highlights
 
+- **[`research/video_lessons/`](research/video_lessons/README.md)**: start here for how to do something. Lessons from videos read in full, merged by topic (first minutes, Home and launch, money, coming back, movement and camera, effects, city building, measuring), with links to the minute and what was checked. Grows every week, see its `LOG.md`.
 - **`research/video_study_2026-12-28/MASTER_PLAYBOOK_2027.md`** — Unified 2027 execution playbook synthesizing all 190+ studied videos, 2026+ Roblox platform shifts (Server Authority, Audio API, Regional Pricing, PTR/Bounce), Steam Next Fest benchmarks, and `@gognaa` 20 mechanics.
 - **`research/video_study_2026-12-28/INDIE_ENGINE_AND_LAUNCH_2027.md`** — Godot 4 vs. Unity 6 vs. UE5 decision matrix, Steam Next Fest wishlist/demo benchmarks, and trailer first-5-seconds rules.
 - **`research/video_study_2026-12-28/SHADER_VFX_ANIMATION_2027.md`** — Single-hit Game Feel timeline (Trauma `T^2`, Hitstop, Squash & Stretch), GPU shader primitives (Hit Flash, Fresnel, Dissolve), Roblox 5-layer VFX, and audio layering.

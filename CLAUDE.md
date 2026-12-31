@@ -11,3 +11,4 @@ When the user types `/graphify`, use the installed graphify skill or instruction
 - **New third-party skill or plugin:** scan it with SkillSpector first (see memory `skill-security-scanning`).
 - **Local uncensored model:** `ollama run gemma4-e4b-heretic` (fast) or `gemma4-12b-heretic` (smarter); Ollama starts with Windows.
 - **Research notes from 2026-11-20:** `Documents\claude-setup-research\`.
+- **Before designing or building a game feature** (tutorial, shop, event, power, camera, city, analytics, launch): read `research/video_lessons/README.md` in the claude-brain-backup repo, then only the topic file it points to. Rules from Daniel and `roblox-sauce` win over it.
